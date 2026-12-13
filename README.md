@@ -12,6 +12,14 @@ An open, sourced guide to the tax and social benefit legislation of Senegal: wha
 
 Guide ouvert et sourcé de la législation fiscale et sociale du Sénégal : ce que dit le droit, comment il a évolué, d’où vient chaque règle, avec renvoi aux textes officiels. État : ébauche. Site : <https://public-policy-guides.github.io/senegal/>. Corrections et remarques bienvenues dans les *issues*.
 
+## License
+
+- **Code** (scripts, simulators, models): [GNU AGPL v3 or later](LICENSE). If you run a modified version as a service, you must offer its source code to its users.
+- **Content** (texts, tables, series compiled for the guide): [Creative Commons Attribution-ShareAlike 4.0](LICENSE-content.txt) (CC BY-SA 4.0).
+- Official texts quoted or reproduced remain subject to their own terms. To cite the guide, see [CITATION.cff](CITATION.cff).
+
+Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
+
 ## For maintainers (notes in French)
 
 Repères socio-fiscaux du **Sénégal** : registre des sources, séries macro (comptes nationaux, TOFE,

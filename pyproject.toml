@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Repères socio-fiscaux du Sénégal : sources, séries macro (comptes nationaux, TOFE, prix), Journal officiel. Bâti sur le cœur socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "AGPL-3.0-or-later" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
 dependencies = [
     "socle-socio-fiscal",
