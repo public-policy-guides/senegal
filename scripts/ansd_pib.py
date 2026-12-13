@@ -18,7 +18,7 @@
   aux prix de l'année précédente chaînés », ligne B.1 (référence 2021, millions convertis en milliards).
 
 Les classeurs sont lus dans un dossier local (par défaut
-`../sources-afrique-ouest/corpus/senegal/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
+`../../sources-afrique-ouest/corpus/senegal/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
 empreintes SHA-256) ; source : https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
 
     uv run scripts/ansd_pib.py [--dossier CHEMIN]
@@ -33,7 +33,7 @@ import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
-DEFAUT = RACINE.parent / "sources-afrique-ouest" / "corpus" / "senegal" / "ansd"
+DEFAUT = RACINE.parent.parent / "sources-afrique-ouest" / "corpus" / "senegal" / "ansd"
 
 
 def _annees(ligne) -> dict[int, int]:

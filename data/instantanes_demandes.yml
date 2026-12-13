@@ -1,8 +1,8 @@
 # Déclaration des instantanés OpenFisca à capturer pour les pages fiscalité (volet A, voir
-# ../socle-socio-fiscal/docs/conventions/rejeux-incrementaux.md).
+# ../../socle-socio-fiscal/docs/conventions/rejeux-incrementaux.md).
 #
 # Régénération (hors rendu, seulement quand le modèle openfisca-senegal change) :
-#   uv run --with-editable ../openfisca-senegal socle-instantanes \
+#   uv run --with-editable ../../openfisca-senegal socle-instantanes \
 #       --module openfisca_senegal:CountryTaxBenefitSystem \
 #       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
 #       --sortie data/instantanes.yml

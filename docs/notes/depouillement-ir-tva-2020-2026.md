@@ -173,7 +173,7 @@ compter du 1er janvier 2013 ; le nouveau barème pourrait donc valoir dès les *
 - `site/fr/fiscalite/_impot_revenu.qmd` : la tranche à 43 % était dite « propre aux revenus 2022 » ;
   elle s'applique **à compter** des revenus 2022 (inchangée jusqu'aux revenus 2026).
 - Rendu : cache `_freeze` de `_impots_indirects` purgé (la chronologie lit `tva.yml`, que le gel
-  ne suit pas), `socle-assembler` avec le modèle (`--with-editable ../openfisca-senegal`), golden
+  ne suit pas), `socle-assembler` avec le modèle (`--with-editable ../../openfisca-senegal`), golden
   recapturé (2 empreintes changées : `_impot_revenu`, `_impots_indirects`), `socle-recette` OK,
   `pytest` 4/4, `socle-deployer verifier --rendu` OK.
 

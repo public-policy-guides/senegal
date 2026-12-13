@@ -34,17 +34,17 @@ packages = ["src/reperes_senegal"]
 
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
-# { path = "../socle-socio-fiscal", editable = true }.
+# { path = "../../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = "main" }
 # Le modèle OpenFisca du Sénégal n'est PAS une dépendance du site : les barèmes et valeurs
 # qu'il lit sont figés dans data/instantanes.yml (volet A, socle.instantanes), lui-même versionné
 # et couvert par _freeze. Pour régénérer l'instantané après un changement du modèle :
-#   uv run --with-editable ../openfisca-senegal socle-instantanes \
+#   uv run --with-editable ../../openfisca-senegal socle-instantanes \
 #       --module openfisca_senegal:CountryTaxBenefitSystem \
 #       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
 #       --sortie data/instantanes.yml
-# puis un rendu normal (sans --with-editable ../openfisca-senegal) :
+# puis un rendu normal (sans --with-editable ../../openfisca-senegal) :
 #   uv run socle-rendre --racine . --site site
 
 [tool.ruff]

@@ -1,7 +1,7 @@
 # Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
-# Contrôle : uv run --project ../socle-socio-fiscal socle-pivots --etat
+# Contrôle : uv run --project ../../socle-socio-fiscal socle-pivots --etat
 # Dépôt de données régional : sources-afrique-ouest (pivots/pivots.yml, docs/chaines/pivots.md).
-depot_donnees: ../sources-afrique-ouest
+depot_donnees: ../../sources-afrique-ouest
 exclure: [local_site]
 pivots:
   pib-courant-ansd:

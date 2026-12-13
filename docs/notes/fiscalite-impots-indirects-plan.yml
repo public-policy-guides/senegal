@@ -8,7 +8,7 @@
 # ruptures, base législative. Les valeurs viennent des dispositifs (saisies d'après la loi, elles
 # font foi) et de l'instantané figé data/instantanes.yml ; le modèle n'est jamais importé.
 # Régénérer l'instantané après un changement du modèle :
-#   uv run --with-editable ../openfisca-senegal socle-instantanes --module \
+#   uv run --with-editable ../../openfisca-senegal socle-instantanes --module \
 #     openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
 #     --depuis-dispositifs dispositifs --sortie data/instantanes.yml
 # Page à deux dispositifs (question 4 du plan : on garde la page, une section par dispositif) :

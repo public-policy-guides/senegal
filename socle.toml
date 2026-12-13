@@ -2,12 +2,12 @@
 # Les agents génériques viennent du socle, sans copie ni lien ; ce dépôt ajoute ou surcharge
 # les siens dans .pi/agents/. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
-socles = ["../socle-socio-fiscal", "../socle-uemoa"]   # du plus général au plus particulier
+socles = ["../../socle-socio-fiscal", "../../socle-uemoa"]   # du plus général au plus particulier
 ecartes = []                          # agents du socle à ne pas charger ici
 
 # Démarrage de session (lu par `socle-session demarrer`).
 [session]
-voisins = ["../socle-socio-fiscal", "../socle-uemoa", "../sources-afrique-ouest"]
+voisins = ["../../socle-socio-fiscal", "../../socle-uemoa", "../../sources-afrique-ouest"]
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 10
@@ -20,5 +20,5 @@ editorial_bloquant = true
 # Besoins documentaires (lu par `socle-besoins` et `socle-verifier-tout`) : index du corpus
 # construit par `socle-index` dans sources-afrique-ouest (scripts/session.sh index).
 [besoins]
-index = "../sources-afrique-ouest/corpus/index.db"
+index = "../../sources-afrique-ouest/corpus/index.db"
 pays = ["senegal", "uemoa", "bceao"]

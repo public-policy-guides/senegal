@@ -5,7 +5,7 @@ model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
 ---
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es l'analyste du modèle OpenFisca d'un pays (ex. `openfisca-senegal`).
 
@@ -91,7 +91,7 @@ variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossie
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
 
-## Propre à reperes-socio-fiscaux-senegal (complète ce qui précède et prime en cas de conflit)
+## Propre à senegal (complète ce qui précède et prime en cas de conflit)
 
 Modèle : `~/projets/openfisca-senegal` (paquet `openfisca_senegal`), montants en francs CFA.
 

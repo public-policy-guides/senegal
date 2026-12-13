@@ -12,7 +12,7 @@ from socle.quarto import racine
 
 fr.set_cache_dir(".figcache")  # vues riches (liens de base législative, etc.)
 # Barèmes figés (volet A, instantanés OpenFisca) : pas d'import du modèle au rendu. Régénération :
-# uv run --with-editable ../openfisca-senegal socle-instantanes --module \
+# uv run --with-editable ../../openfisca-senegal socle-instantanes --module \
 #   openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
 #   --sortie data/instantanes.yml
 _inst = instantanes.lire(racine() / "data" / "instantanes.yml")

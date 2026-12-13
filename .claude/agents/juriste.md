@@ -7,7 +7,7 @@ model: sonnet
 
 <!-- généré par socle-agents depuis .pi/agents/juriste.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../socle-uemoa/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-uemoa/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 
@@ -143,7 +143,7 @@ d'origine de 02/98, origine du 20 % ivoirien, acte additionnel CEDEAO, directive
 règlements CIPRES de contrôle, Bulletins officiels UEMOA depuis 2023. uemoa.int : certificat TLS
 incomplet (`curl -k`).
 
-## Propre à reperes-socio-fiscaux-senegal (complète ce qui précède et prime en cas de conflit)
+## Propre à senegal (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-senegal`. Les faits (numéros, dates, statuts) vivent dans les
 fichiers cités ci-dessous : lis-les, ne les recopie pas.
