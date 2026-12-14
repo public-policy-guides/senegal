@@ -57,7 +57,7 @@ Markdown(pib_nominal_long("sn", "du Sénégal"))
 
 ## Les dispositifs replacés par catégorie
 
-Les dispositifs documentés dans ces repères se relient au cadre de la **comptabilité nationale** :
+Les dispositifs documentés dans ce guide se relient au cadre de la **comptabilité nationale** :
 à quelle catégorie de recette ils appartiennent, et sur quelle ligne du
 [Tableau des opérations financières de l'État (TOFE)](_glossaire.html#g-tofe) ils s'imputent. Les chiffres sont ceux des séries publiées par la BCEAO à la date de consultation indiquée en source, et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
 

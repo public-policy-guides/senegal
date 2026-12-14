@@ -1,30 +1,38 @@
 ---
-title: Repères socio-fiscaux — Sénégal
-subtitle: Sources, comptes nationaux et fiscalité
+title: Guide des politiques publiques — Sénégal
+subtitle: Histoire, textes, données et analyse des politiques publiques
 format:
   html:
     include-in-header: _socle_accueil.html
 ---
 
 ::: {.objet-precis}
-Ces repères documentent, dispositif par dispositif, la fiscalité et les grandes grandeurs économiques du Sénégal : leur histoire, les textes qui les régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
+Ce guide documente, dispositif par dispositif, la fiscalité et les grandes grandeurs économiques du Sénégal : leur histoire, les textes qui les régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
 :::
 
 ## Les parties
 
 ::: {.sommaire-parties}
 
-### I. Les prélèvements {#partie-1}
+### I. Les revenus du travail et de l'activité {#partie-1}
 
-Ce que l'État prélève : l'impôt sur le revenu des personnes physiques et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial, leurs réformes et leur rendement dans le cadre des comptes nationaux.
+[Formation et affectation primaire des revenus]{.etiquette-compte}
+
+Le salaire minimum interprofessionnel garanti : montants successifs et textes qui les fixent.
+
+- [Le marché du travail](./marche-travail/)
+
+  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+
+### II. Impôts, cotisations et prestations {#partie-2}
+
+[Distribution secondaire du revenu]{.etiquette-compte}
+
+Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménages : impôt sur le revenu et impôts indirects, cotisations à l'IPRES et à la Caisse de sécurité sociale, prestations familiales et pensions de retraite.
 
 - [Fiscalité](./fiscalite/)
 
   L'impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe, les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives.
-
-### II. La protection sociale {#partie-2}
-
-Les cotisations sociales assises sur les salaires : la retraite gérée par l'IPRES et les prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail), dans le cadre du Code de la sécurité sociale (1973, refondu en 2026).
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
@@ -33,13 +41,5 @@ Les cotisations sociales assises sur les salaires : la retraite gérée par l'IP
 - [Les retraites](./retraites/)
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
-
-### III. Le marché du travail {#partie-3}
-
-Le salaire minimum : montants successifs et textes qui les fixent.
-
-- [Le marché du travail](./marche-travail/)
-
-  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
 :::

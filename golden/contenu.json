@@ -3,12 +3,12 @@
  "n_pages": 24,
  "pages": {
   "fr/comment-constitue.html": {
-   "empreinte": "7a6ad05f2c297b51b10c022c5f434f2a4fbac557",
+   "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
    "figures": 0,
    "mots_prose": 218,
    "n_cellules": 0,
    "titres": [
-    "Comment ces repères sont constitués",
+    "Comment ce guide est constitué",
     "Les sources",
     "La datation : continuités et ruptures",
     "Les séries chiffrées"
@@ -17,7 +17,7 @@
   "fr/cotisations-sociales/_css.html": {
    "empreinte": "ad9d651fae984ec4603af5ead4c04063242abfe3",
    "figures": 0,
-   "mots_prose": 988,
+   "mots_prose": 991,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -31,7 +31,7 @@
   "fr/cotisations-sociales/_glossaire.html": {
    "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
    "figures": 0,
-   "mots_prose": 905,
+   "mots_prose": 908,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -61,7 +61,7 @@
   "fr/cotisations-sociales/_ipres.html": {
    "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
    "figures": 1,
-   "mots_prose": 869,
+   "mots_prose": 872,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -75,7 +75,7 @@
   "fr/cotisations-sociales/_prestations_familiales.html": {
    "empreinte": "21280d7caf352704c7ec58cd76ce26de59adcc19",
    "figures": 0,
-   "mots_prose": 221,
+   "mots_prose": 224,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -87,7 +87,7 @@
   "fr/cotisations-sociales/index.html": {
    "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
    "figures": 0,
-   "mots_prose": 313,
+   "mots_prose": 316,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -98,7 +98,7 @@
   "fr/fiscalite/_annexe_comptes_nation.html": {
    "empreinte": "9b95f8a5b51d2074ec125a396d6efd6b9b2fa385",
    "figures": 2,
-   "mots_prose": 1303,
+   "mots_prose": 1307,
    "n_cellules": 415,
    "titres": [
     "Table des matières",
@@ -114,7 +114,7 @@
   "fr/fiscalite/_annexe_pib.html": {
    "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
    "figures": 2,
-   "mots_prose": 507,
+   "mots_prose": 511,
    "n_cellules": 104,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
@@ -123,7 +123,7 @@
   "fr/fiscalite/_droits_accises.html": {
    "empreinte": "4254d618e30fc15178f2fd970c6a557067190a35",
    "figures": 0,
-   "mots_prose": 650,
+   "mots_prose": 654,
    "n_cellules": 214,
    "titres": [
     "Table des matières",
@@ -136,7 +136,7 @@
   "fr/fiscalite/_droits_enregistrement.html": {
    "empreinte": "6d74d988771ad96017400adb5eaea56280fb123c",
    "figures": 0,
-   "mots_prose": 364,
+   "mots_prose": 368,
    "n_cellules": 140,
    "titres": [
     "Table des matières",
@@ -149,7 +149,7 @@
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
    "figures": 0,
-   "mots_prose": 902,
+   "mots_prose": 906,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -179,7 +179,7 @@
   "fr/fiscalite/_impot_revenu.html": {
    "empreinte": "9676be736b972cb7b336113cc4803eba1db7e60a",
    "figures": 3,
-   "mots_prose": 5792,
+   "mots_prose": 5796,
    "n_cellules": 617,
    "titres": [
     "Table des matières",
@@ -207,7 +207,7 @@
   "fr/fiscalite/_impot_societes.html": {
    "empreinte": "8b1e865d1f423d5692b36f2aebcafb877c664b17",
    "figures": 0,
-   "mots_prose": 411,
+   "mots_prose": 415,
    "n_cellules": 46,
    "titres": [
     "Table des matières",
@@ -220,7 +220,7 @@
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "b30634f8b6e936258f9d9ef228949a3dc8d0ec7f",
    "figures": 1,
-   "mots_prose": 1140,
+   "mots_prose": 1144,
    "n_cellules": 129,
    "titres": [
     "Table des matières",
@@ -237,7 +237,7 @@
   "fr/fiscalite/_quotient_familial.html": {
    "empreinte": "420c12c9475d386e7b58118e069bbe4eee2942bc",
    "figures": 0,
-   "mots_prose": 410,
+   "mots_prose": 414,
    "n_cellules": 48,
    "titres": [
     "Table des matières",
@@ -251,7 +251,7 @@
   "fr/fiscalite/_taxe_fonciere.html": {
    "empreinte": "4effa54cc39f865c6903d0646e4d37e49c954fa7",
    "figures": 0,
-   "mots_prose": 298,
+   "mots_prose": 302,
    "n_cellules": 42,
    "titres": [
     "Table des matières",
@@ -264,7 +264,7 @@
   "fr/fiscalite/index.html": {
    "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
    "figures": 0,
-   "mots_prose": 171,
+   "mots_prose": 175,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -273,22 +273,21 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "821292c76421af86a95b4ec0b2813c566ba4c305",
+   "empreinte": "7e605f32626ac46bd042a071b72c17ef6fab7f74",
    "figures": 0,
-   "mots_prose": 298,
+   "mots_prose": 273,
    "n_cellules": 0,
    "titres": [
-    "Repères socio-fiscaux — Sénégal",
+    "Guide des politiques publiques — Sénégal",
     "Les parties",
-    "I. Les prélèvements",
-    "II. La protection sociale",
-    "III. Le marché du travail"
+    "I. Les revenus du travail et de l'activité",
+    "II. Impôts, cotisations et prestations"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
    "empreinte": "da9187983834cc97f5adb9d495bc04d0539c2ac0",
    "figures": 1,
-   "mots_prose": 364,
+   "mots_prose": 369,
    "n_cellules": 56,
    "titres": [
     "Table des matières",
@@ -301,7 +300,7 @@
   "fr/marche-travail/index.html": {
    "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
    "figures": 0,
-   "mots_prose": 45,
+   "mots_prose": 50,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -312,7 +311,7 @@
   "fr/retraites/_retraites_agents_publics.html": {
    "empreinte": "4eb2a8d7753f75f9a4acf26aeb46cfc3a59a6580",
    "figures": 0,
-   "mots_prose": 325,
+   "mots_prose": 328,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -324,7 +323,7 @@
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
    "empreinte": "587e20ffcf94ee3b94e72ee2ebd888e141fbc315",
    "figures": 0,
-   "mots_prose": 327,
+   "mots_prose": 330,
    "n_cellules": 24,
    "titres": [
     "Table des matières",
@@ -336,7 +335,7 @@
   "fr/retraites/index.html": {
    "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
    "figures": 0,
-   "mots_prose": 68,
+   "mots_prose": 71,
    "n_cellules": 0,
    "titres": [
     "Table des matières",

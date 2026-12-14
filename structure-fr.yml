@@ -1,31 +1,27 @@
 # Manifeste multi-book (schéma socle.structure) — Sénégal, édition française.
 # Engendre les _quarto.yml des volumes + l'accueil : socle-structurer --manifeste structure-fr.yml --racine site
 site:
-  titre: Repères socio-fiscaux — Sénégal
-  sous_titre: Sources, comptes nationaux et fiscalité
+  titre: Guide des politiques publiques — Sénégal
+  sous_titre: Histoire, textes, données et analyse des politiques publiques
   auteur: Mahdi Ben Jelloul
   langue: fr
   langues:
   - fr
   langue_defaut: fr
-  csl: precis.csl
   glossaire: ../glossaire.yml  # régénère les _glossaire.qmd des volumes à l'assemblage (socle)
-  theme:
-  - cosmo
-  - legendes.scss
-  crossref:
-    fig: Figure
-    tbl: Tableau
+  couleur_principale: '#1b6b4f'  # thème du socle (CSL, thème, filtres : défauts du socle par langue)
   include_after_body:
   - _glossaire.infobulles.html
-  pied_de_page: '[Accueil](../index.html) · [Comment ces repères sont constitués](../comment-constitue.html)
+  pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
     · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:
   - references.json
-  objet: 'Ces repères documentent, dispositif par dispositif, la fiscalité et les grandes grandeurs
+  objet: 'Ce guide documente, dispositif par dispositif, la fiscalité et les grandes grandeurs
     économiques du Sénégal : leur histoire, les textes qui les régissent — chacun rattaché à sa source
     au *Journal officiel* —, et les chiffres quand des séries existent. Chaque affirmation renvoie au
     texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.'
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
   pages_generales:
   - index
   - comment-constitue
@@ -33,10 +29,22 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-- titre: I. Les prélèvements
-  resume: 'Ce que l''État prélève : l''impôt sur le revenu des personnes physiques et les impôts
-    indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial, leurs réformes
-    et leur rendement dans le cadre des comptes nationaux.'
+- titre: I. Les revenus du travail et de l'activité
+  compte: revenus_primaires
+  resume: 'Le salaire minimum interprofessionnel garanti : montants successifs et textes qui les
+    fixent.'
+  volumes:
+  - slug: marche-travail
+    titre: Le marché du travail
+    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
+    chapitres:
+    - index.qmd
+    - _salaire_minimum.qmd
+- titre: II. Impôts, cotisations et prestations
+  compte: distribution_secondaire
+  resume: 'Ce que l''État et les caisses prélèvent sur les revenus et servent aux ménages : impôt
+    sur le revenu et impôts indirects, cotisations à l''IPRES et à la Caisse de sécurité sociale,
+    prestations familiales et pensions de retraite.'
   volumes:
   - slug: fiscalite
     titre: Fiscalité
@@ -57,11 +65,6 @@ parties:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
     - _glossaire.qmd
-- titre: II. La protection sociale
-  resume: 'Les cotisations sociales assises sur les salaires : la retraite gérée par l''IPRES et les
-    prestations de la Caisse de sécurité sociale (prestations familiales, accidents du travail),
-    dans le cadre du Code de la sécurité sociale (1973, refondu en 2026).'
-  volumes:
   - slug: cotisations-sociales
     titre: Les cotisations sociales
     resume: 'Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et
@@ -82,12 +85,3 @@ parties:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
     - _retraites_agents_publics.qmd
-- titre: III. Le marché du travail
-  resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
-  volumes:
-  - slug: marche-travail
-    titre: Le marché du travail
-    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
-    chapitres:
-    - index.qmd
-    - _salaire_minimum.qmd

@@ -3,23 +3,26 @@ project:
   type: book
   output-dir: _site
 lang: fr
+filters:
+- _socle_insecables.lua
 book:
   title: Le marché du travail
   author: Mahdi Ben Jelloul
   page-footer:
-    center: '[Accueil](../index.html) · [Comment ces repères sont constitués](../comment-constitue.html)
-      · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+    center: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
+      · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) · [Tous
+      les pays](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
   - _salaire_minimum.qmd
 bibliography:
 - references.json
-csl: precis.csl
+csl: _socle_guide.csl
 format:
   html:
     theme:
     - cosmo
-    - legendes.scss
+    - _socle_theme.scss
     include-after-body:
     - _glossaire.infobulles.html
     - _socle_infobulles.html

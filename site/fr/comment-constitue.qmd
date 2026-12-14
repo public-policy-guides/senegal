@@ -1,4 +1,4 @@
-# Comment ces repères sont constitués {.unnumbered}
+# Comment ce guide est constitué {.unnumbered}
 
 ## Les sources
 
