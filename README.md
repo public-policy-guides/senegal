@@ -1,4 +1,4 @@
-# Senegal — tax and benefit guide
+# Public Policy Guide — Senegal
 
 **Site: <https://public-policy-guides.github.io/senegal/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 
@@ -22,7 +22,7 @@ Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
 
 ## For maintainers (notes in French)
 
-Repères socio-fiscaux du **Sénégal** : registre des sources, séries macro (comptes nationaux, TOFE,
+Guide des politiques publiques — dépôt du **Sénégal** : registre des sources, séries macro (comptes nationaux, TOFE,
 prix), Journal officiel. Bâti sur le cœur réutilisable
 `socle-socio-fiscal` (shared core, private) — ce dépôt ne contient que le
 spécifique Sénégal.
