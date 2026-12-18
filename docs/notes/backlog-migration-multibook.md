@@ -1,8 +1,8 @@
 # Backlog — migration multi-book (socle.structure)
 
 Migration du site vers l'arborescence multi-book du socle (`structure-fr.yml`, `site/fr/<slug>/`).
-Fait : 2 parties / 2 volumes (`fiscalite`, `comptes-nationaux`), `socle-structurer` + `socle-assembler`
-OK, `_freeze` peuplé avec le modèle, `socle-deployer verifier --rendu` finit par `OK` sans le modèle.
+Fait : 2 parties / 2 volumes (`fiscalite`, `comptes-nationaux`), `ppg-structure` + `ppg-assemble`
+OK, `_freeze` peuplé avec le modèle, `ppg-deploy verify --render` finit par `OK` sans le modèle.
 Git laissé prêt (non committé).
 
 ## Reports / points ouverts
@@ -19,7 +19,7 @@ Git laissé prêt (non committé).
   pas côté Sénégal — les infobulles ne s'affichent pas. À fournir au socle (asset JS générique)
   plutôt que par un `legendes.html` recopié par pays.
 
-- **`socle-assembler` ne nettoie pas la sortie.** Un `site/_site/` préexistant (ancien monolithe)
+- **`ppg-assemble` ne nettoie pas la sortie.** Un `site/_site/` préexistant (ancien monolithe)
   n'est pas purgé avant assemblage : des fichiers obsolètes subsistent à la racine de la sortie.
   Contourné ici en supprimant `site/_site` avant le ré-assemblage. Piste socle : vider
   `sortie/<lang>/` (voire la racine) en début d'`assembler`, ou option `--propre`.

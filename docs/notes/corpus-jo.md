@@ -10,7 +10,7 @@ Inventaire des citations : `sources/citations-jo.yml`. Corpus : `~/projets/jo-se
   dans le payload Nuxt), extrait la page de chaque numéro (slug `JO-NNNN-du-…`), puis le lien
   PDF `/docs/<uuid>/…pdf` via `jo_sn.lien_pdf_depuis_page`. Délai 3 s entre requêtes,
   séquentiel, User-Agent du socle, cache de session (aucune page ouverte deux fois).
-- `socle-corpus sonder` sur les 3 années citées UNIQUEMENT (1992, 2012, 2022) ;
+- `ppg-corpus probe` sur les 3 années citées UNIQUEMENT (1992, 2012, 2022) ;
   `telecharger --liste` restreint aux 2 fascicules cités disponibles ; `indexer` ;
   `verifier --citations sources/citations-jo.yml`.
 

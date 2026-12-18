@@ -40,12 +40,12 @@ socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = 
 # Le modèle OpenFisca du Sénégal n'est PAS une dépendance du site : les barèmes et valeurs
 # qu'il lit sont figés dans data/instantanes.yml (volet A, socle.instantanes), lui-même versionné
 # et couvert par _freeze. Pour régénérer l'instantané après un changement du modèle :
-#   uv run --with-editable ../../openfisca-senegal socle-instantanes \
+#   uv run --with-editable ../../openfisca-senegal ppg-snapshots \
 #       --module openfisca_senegal:CountryTaxBenefitSystem \
 #       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
 #       --sortie data/instantanes.yml
 # puis un rendu normal (sans --with-editable ../../openfisca-senegal) :
-#   uv run socle-rendre --racine . --site site
+#   uv run ppg-render --root . --site site
 
 [tool.ruff]
 line-length = 100

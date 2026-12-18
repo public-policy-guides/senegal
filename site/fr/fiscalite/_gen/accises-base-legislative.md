@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)

@@ -4,7 +4,7 @@ Travail du 2026-12-03, selon `socle-socio-fiscal/docs/conventions/du-corpus-au-r
 local d'abord, OCR vérifié visuellement) et `sources-citations-datation.md` (sources nationales).
 Livrables : `dispositifs/prestations-familiales.yml`, `dispositifs/droits-enregistrement.yml`,
 `dispositifs/taxe-fonciere.yml` (validés par `socle.dispositif.charger`), entrées ajoutées en fin
-de `sources/citations-jo.yml` (YAML valide ; `socle-corpus verifier` non lancé). Aucun PDF
+de `sources/citations-jo.yml` (YAML valide ; `ppg-corpus verify` non lancé). Aucun PDF
 modifié ; pas de qmd.
 
 ## 1. Hors ligne (corpus local)

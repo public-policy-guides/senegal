@@ -15,7 +15,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 1. **Ce dépôt** : `dispositifs/*.yml` (lignées datées : `impot-revenu.yml` pour le CGI de 1992 et
    2012 et ses révisions), `sources/citations-jo.yml` (chaque JO cité, `statut_corpus`, fichiers
    citants), `sources/registre.yml`, `glossaire.yml`.
-2. **Corpus JO local** `~/projets/jo-senegal` : `corpus.yml` du dépôt + `socle-corpus
+2. **Corpus JO local** `~/projets/jo-senegal` : `corpus.yml` du dépôt + `ppg-corpus
    sonder|telecharger|indexer|verifier` ; connecteur `src/reperes_senegal/jo_corpus.py`
    (balayage du listing annuel de vie-publique.sn : pas d'URL devinable). Méthode, bilan, anomalies :
    `docs/notes/corpus-jo.md`.

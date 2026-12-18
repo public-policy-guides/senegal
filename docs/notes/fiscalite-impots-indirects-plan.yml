@@ -2,13 +2,13 @@
 #
 # Premier plan du dépôt (étape 6 du plan du helper de section, socle
 # docs/notes/plan-helper-section-dispositif.md). Il ne sert pas à écrire le squelette : la page
-# existe et sa prose est rédigée. Il déclare les blocs que `socle-engendrer` (lancé par
-# `socle-verifier-tout`) écrit en Markdown statique dans site/fr/fiscalite/_gen/, et que la page
+# existe et sa prose est rédigée. Il déclare les blocs que `ppg-generate` (lancé par
+# `ppg-verify-all`) écrit en Markdown statique dans site/fr/fiscalite/_gen/, et que la page
 # inclut par {{< include _gen/… >}} : valeurs en vigueur, historique replié, continuités et
 # ruptures, base législative. Les valeurs viennent des dispositifs (saisies d'après la loi, elles
 # font foi) et de l'instantané figé data/instantanes.yml ; le modèle n'est jamais importé.
 # Régénérer l'instantané après un changement du modèle :
-#   uv run --with-editable ../../openfisca-senegal socle-instantanes --module \
+#   uv run --with-editable ../../openfisca-senegal ppg-snapshots --module \
 #     openfisca_senegal:CountryTaxBenefitSystem --demandes data/instantanes_demandes.yml \
 #     --depuis-dispositifs dispositifs --sortie data/instantanes.yml
 # Page à deux dispositifs (question 4 du plan : on garde la page, une section par dispositif) :

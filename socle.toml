@@ -1,24 +1,24 @@
-# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 # Les agents génériques viennent du socle, sans copie ni lien ; ce dépôt ajoute ou surcharge
 # les siens dans .pi/agents/. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
 socles = ["../../socle-socio-fiscal", "../../socle-uemoa"]   # du plus général au plus particulier
 ecartes = []                          # agents du socle à ne pas charger ici
 
-# Démarrage de session (lu par `socle-session demarrer`).
+# Démarrage de session (lu par `ppg-session start`).
 [session]
 voisins = ["../../socle-socio-fiscal", "../../socle-uemoa", "${POLICY_GUIDES_SOURCES}/west-africa"]
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 10
 
-# Vérification groupée (lue par `socle-verifier-tout`) : écarts éditoriaux résorbés le 2026-12-07,
+# Vérification groupée (lue par `ppg-verify-all`) : écarts éditoriaux résorbés le 2026-12-07,
 # le contrôle editorial (socle.editorial) devient bloquant.
 [verifier]
 editorial_bloquant = true
 
-# Besoins documentaires (lu par `socle-besoins` et `socle-verifier-tout`) : index du corpus
-# construit par `socle-index` dans sources-afrique-ouest (scripts/session.sh index).
+# Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du corpus
+# construit par `ppg-index` dans sources-afrique-ouest (scripts/session.sh index).
 [besoins]
 index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
 pays = ["senegal", "uemoa", "bceao"]

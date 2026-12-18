@@ -4,7 +4,7 @@ Les principaux impôts indirects du Sénégal sont la **taxe sur la valeur ajout
 **droits de douane**, ces derniers encadrés par le tarif extérieur commun de la CEDEAO.
 
 <!-- Valeurs, historiques, continuités et base législative : blocs _gen/ écrits par
-socle-engendrer (lancé par socle-verifier-tout) d'après docs/notes/fiscalite-impots-indirects-plan.yml
+ppg-generate (lancé par ppg-verify-all) d'après docs/notes/fiscalite-impots-indirects-plan.yml
 (recette de régénération de l'instantané figé : voir ce plan). -->
 
 ```{python}

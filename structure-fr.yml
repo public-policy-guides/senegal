@@ -1,5 +1,5 @@
 # Manifeste multi-book (schéma socle.structure) — Sénégal, édition française.
-# Engendre les _quarto.yml des volumes + l'accueil : socle-structurer --manifeste structure-fr.yml --racine site
+# Engendre les _quarto.yml des volumes + l'accueil : ppg-structure --manifest structure-fr.yml --root site
 site:
   titre: Guide des politiques publiques — Sénégal
   sous_titre: Histoire, textes, données et analyse des politiques publiques

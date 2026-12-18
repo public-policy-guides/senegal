@@ -79,7 +79,7 @@ présentaient encore la loi 73-37 comme base en vigueur : corrigé (`index.qmd`,
 
 ## Outillage : avertissement
 
-`socle-corpus verifier --citations sources/citations-jo.yml` **réécrit tout le fichier** : perte des
+`ppg-corpus verify --citations sources/citations-jo.yml` **réécrit tout le fichier** : perte des
 commentaires, `page_constatee` ramenée à 1 pour des citations vérifiées à la main, n° 6706 passé à
 tort de `scan_sans_texte` à `verifie`. Lancé une fois par erreur, le fichier a été **restauré** depuis
 `HEAD` puis complété à la main. À signaler au socle (le vérificateur ne devrait pas écraser des

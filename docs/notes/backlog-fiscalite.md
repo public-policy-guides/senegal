@@ -30,7 +30,7 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   (script qui transforme `div.chronologie-repliable` en `<details>`) ; les quatre blocs s'affichent
   dépliés. Correctif proposé : copier l'asset dans chaque volume et l'ajouter à
   `include_after_body` de `structure-fr.yml` (plus `infobulles.scss` au thème), ou le faire
-  engendrer par `socle-structurer` (besoin socle).
+  engendrer par `ppg-structure` (besoin socle).
 - **Vérification à l'œil** (pages relues sur OCR seulement, outil d'image indisponible) : JO 6706,
   art. 47-55 (p. 1462-1464), 131-137 (p. 1475-1476), 164-172 (p. 1482-1485), 180-183, exposé des
   motifs p. 1445-1448 ; JO 7800 p. 36-37 (déjà vérifié par le dépouillement du 2026-12-03).
@@ -82,13 +82,13 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   1999-2023, ANSD ; identique à EDEN sur 2018-2022) et `sn-pib-nominal-base2021` (2014-2025).
   Annexe PIB à deux séries non raccordées (révision année par année), ratio recettes/PIB par base
   (2015-2023) dans l'annexe comptes nationaux, catalogue et `pib.yml` (note ANSD de rétropolation)
-  à jour ; golden recapturé, recette et `socle-deployer verifier --manifeste structure-fr.yml --rendu` OK.
+  à jour ; golden recapturé, recette et `ppg-deploy verify --manifest structure-fr.yml --render` OK.
   Reports : citations « ANSD 2026 » non désambiguïsées (2026a/b) par le style CSL ; ratios des
   chapitres impôts (rendement fiscal) restent en base 2014 seulement ; fichiers non suivis
   `site/_glossaire.qmd`, `site/_glossaire.infobulles.html`, `site/precis.csl` apparus au build
   (artefacts à ignorer dans `.gitignore` ?) ; les classeurs ANSD vivent dans
   `sources-afrique-ouest/corpus/` (non versionnés) : le script en dépend.
-- Socle (remonté au backlog du socle) : `--jobs` pour `socle-corpus ocr`, réocérisation des
+- Socle (remonté au backlog du socle) : `--jobs` pour `ppg-corpus ocr`, réocérisation des
   couches médiocres, `_freeze` Quarto qui ne suit pas `dispositifs/*.yml` (purge manuelle de
   `site/fr/fiscalite/_freeze/_impots_indirects`).
 - **PIB 2025 base 2021 (à surveiller, 2026-12-04)** : la page reprend 25 767 Md (classeur ANSD
@@ -137,10 +137,10 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 - `docs/notes/fiscalite-impots-indirects-plan.yml` : `_impots_indirects.qmd` inclut les blocs
   `_gen/indirects-*.md` (valeurs, historique, continuités TVA et douane, base législative) écrits
-  par `socle-engendrer`. Socle verrouillé à `1ee3ce0` ; `socle-verifier-tout` vert.
+  par `ppg-generate`. Socle verrouillé à `1ee3ce0` ; `ppg-verify-all` vert.
 - ~~Suite : pages minimales en blocs de plan~~ : fait (2026-12-07) — IS, accises, enregistrement, taxe foncière : un plan par page
   (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
-  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
+  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `ppg-verify-all` vert.
   IS sans bloc historique (paramètre à un seul état).
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
@@ -176,7 +176,7 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
 - Douane : taux 2000 du FMI (IMF Country Report 00/91), page non vérifiée ; RS et PCS toujours sans texte.
 - Après fusion des PR #112/#113 : recapturer `data/instantanes.yml`, ajouter `chemin:` aux accises,
   IS, foncier (30 paramètres « sans chemin ») ; `metadata.official_journal_date` (règle 4) absent des PR.
-- `socle-verifier-tout` : golden en écart attendu (non recapturé) ; pytest `test_catalogue_valide`
+- `ppg-verify-all` : golden en écart attendu (non recapturé) ; pytest `test_catalogue_valide`
   rouge (`sn.tofe_depenses` absent de `TABLEAUX_EDEN`, catalog.yml modifié hors de ce chantier) ;
   le rendu exige le socle ≥ 2f1363a (`socle.plan.figure_rendement_parts`).
 
@@ -196,7 +196,7 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   Données exportables, Sources détaillées tirées de `catalog.yml` par `figtools_riche.charger_catalogue`) :
   rendement (`plan.rendement_onglets`), annexes PIB/comptes, salaire minimum (`figure_escalier_csv`,
   FCFA courants et constants, IHPC BCEAO), IPRES. Include `_gen/*-rendement.md` retiré (même table dans
-  l'onglet Données). `_freeze` régénéré, golden recapturé, `socle-verifier-tout` vert (`figures_riches : 0`).
+  l'onglet Données). `_freeze` régénéré, golden recapturé, `ppg-verify-all` vert (`figures_riches : 0`).
 - [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
   --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
   éditable, `uv sync --extra site` le rétablit.

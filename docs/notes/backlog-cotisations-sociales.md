@@ -20,7 +20,7 @@ Ajouts (non committés, git laissé prêt pour relecture humaine) :
 - **Code de la sécurité sociale 2026 (loi n° 2026-19).** Abroge la loi 73-37 : pages du volume
   corrigées ; **glossaire** (`glossaire.yml` : entrées CSS, IPRES) cite encore la loi 73-37 comme
   cadre — à mettre à jour (glossaire partagé, non touché ici).
-- **`socle-corpus verifier` destructif** sur `sources/citations-jo.yml` (réécrit tout, perd
+- **`ppg-corpus verify` destructif** sur `sources/citations-jo.yml` (réécrit tout, perd
   commentaires et pages constatées) : à corriger dans le socle ; ne pas lancer sans relire le diff.
 - **Effectifs IPRES (`annonce`).** ≈567 000 cotisants, ≈111 000 pensionnés (2023) : chiffres de
   presse citant DST/ANSD, non vérifiés sur source primaire (l'ANSD refuse la lecture automatique).
@@ -33,8 +33,8 @@ Ajouts (non committés, git laissé prêt pour relecture humaine) :
 
 ## État build
 
-`socle-structurer` + render (fiscalite avec modèle, cotisations-sociales sans) + `socle-assembler`
-OK. Aucune mention « openfisca » dans `site/_site`. `socle-deployer verifier --rendu` → **OK**.
+`ppg-structure` + render (fiscalite avec modèle, cotisations-sociales sans) + `ppg-assemble`
+OK. Aucune mention « openfisca » dans `site/_site`. `ppg-deploy verify --render` → **OK**.
 
 ## Reports du dépouillement retraites et accises (2026-12-03)
 

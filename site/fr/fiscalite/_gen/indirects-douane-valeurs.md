@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 **Droit de douane** (depuis 2015 ; [Tarif extérieur commun de la CEDEAO](https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf) ; [Prélèvements communautaires (RS, PCS, PCC, PUA)](https://www.douanes.ci/node/42571))

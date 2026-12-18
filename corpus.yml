@@ -1,4 +1,4 @@
-# Manifeste du corpus JO Sénégal pour `socle-corpus` (socle.corpus).
+# Manifeste du corpus JO Sénégal pour `ppg-corpus` (socle.corpus).
 # Pas de schéma d'URL devinable sur vie-publique.sn : le connecteur balaye le listing paginé
 # de l'année puis extrait le lien PDF (/docs/<uuid>/…pdf) de la page de chaque numéro.
 # Un numéro en plusieurs parties (scans anciens) n'est inventorié que par sa première partie.

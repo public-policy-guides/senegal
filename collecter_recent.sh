@@ -21,9 +21,9 @@ while pgrep -f sn_calibrage >/dev/null; do log "calibration en cours — attente
 log "=== collecte 2020-2026 (garde-fou: ${MIN_GO_LIBRES} Go libres) ==="
 for an in $(seq $A -1 $DE); do
   disque_ok || { log "DISQUE < ${MIN_GO_LIBRES} Go — arrêt propre (reprenable)"; exit 2; }
-  etape "sonder $an"      uv run socle-corpus sonder      --manifeste corpus.yml --de $an --a $an || exit 1
-  etape "telecharger $an" uv run socle-corpus telecharger --manifeste corpus.yml --de $an --a $an || exit 1
+  etape "sonder $an"      uv run ppg-corpus probe      --manifest corpus.yml --from $an --to $an || exit 1
+  etape "telecharger $an" uv run ppg-corpus download --manifest corpus.yml --from $an --to $an || exit 1
   log "après $an : $(du -sh ~/projets/jo-senegal 2>/dev/null | cut -f1) ; libre $(df -h --output=avail / | tail -1 | tr -d ' ')"
 done
-etape "indexer" uv run socle-corpus indexer --manifeste corpus.yml
+etape "indexer" uv run ppg-corpus index --manifest corpus.yml
 log "=== terminé ==="

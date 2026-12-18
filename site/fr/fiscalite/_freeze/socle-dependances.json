@@ -2,8 +2,8 @@
  "#resultats": {
   "_annexe_comptes_nation.qmd": "f373709504d2ca6e0fad70b9f9b80a595af2cd4d",
   "_annexe_pib.qmd": "7e34c22cba5f86ee642f73e6388d8165e103f074",
-  "_impot_revenu.qmd": "991221d3dd8de07f54ac80b9ea6a6835673f4eff",
-  "_impots_indirects.qmd": "1c289a24b28481c07161944caa25b67555a275b4"
+  "_impot_revenu.qmd": "4624e326912542322b9ddd93b2820dd9efdcb055",
+  "_impots_indirects.qmd": "74d9eda4d937edbda6af049d1c6788c3b6243c36"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
@@ -12,42 +12,42 @@
   "data/seriescache/sn-tofe-recettes.csv": "2c172685287c7cca61f6c371914ad7bfce83b612",
   "dispositifs/pib.yml": "86cb6e2ac52597f9664a77f9ec6010e3a1ae219b",
   "plan-macro.yml": "3dbcb4e93c3491c7ec470a04bba790bcbc489165",
-  "site/fr/fiscalite/figdata/recettes-pib.csv": "19f72804700890e4daef5332732db8b8f073f3f7",
-  "site/fr/fiscalite/figdata/recettes-pib.csv.yml": "114497b174d17ea3d93eed58a5263aca4f3e790b"
+  "site/fr/fiscalite/figdata/recettes-pib.csv": "s1:e54831def8616a6deb651ff37d176f6a1d128f84",
+  "site/fr/fiscalite/figdata/recettes-pib.csv.yml": "s1:b8767b1052a9e679bc5c9f4cf2b5ece5af49115a"
  },
  "_annexe_pib.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
   "data/seriescache/sn-pib-nominal-base2021.csv": "278cfd2903152f618e0d8a042a59af411e245074",
   "data/seriescache/sn-pib-nominal.csv": "15f5b25d3e6f522ffce7b42a444f678b3ea2cf8c",
-  "site/fr/fiscalite/figdata/pib-nominal-base2021.csv": "c58169679a2a74036ce0e212ced86f21300a22e4",
-  "site/fr/fiscalite/figdata/pib-nominal-base2021.csv.yml": "7d1aa07461a4f3f3d88b2ec969cab152b464c9ae",
-  "site/fr/fiscalite/figdata/pib-nominal.csv": "ad9c3b2970bfe050af984133f16b5b8b6690379f",
-  "site/fr/fiscalite/figdata/pib-nominal.csv.yml": "789c6839ab0cdf5af921de7e32e81b2a80ced0ab"
+  "site/fr/fiscalite/figdata/pib-nominal-base2021.csv": "s1:51d0688da278ee64b34ec981d8d76b58b8762ab9",
+  "site/fr/fiscalite/figdata/pib-nominal-base2021.csv.yml": "s1:bbafca29cd42a736dd31598faa41fcf4f5af6ba7",
+  "site/fr/fiscalite/figdata/pib-nominal.csv": "s1:68d8029d25ecc2306f692cfbbfdc3f0486a9e9a6",
+  "site/fr/fiscalite/figdata/pib-nominal.csv.yml": "s1:550fa79e3ef6d9b5142a7e46b0476e91829d0311"
  },
  "_impot_revenu.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
   "data/instantanes.yml": "930a2af28c5f8c324e6fd7b430b8ea49d543abe0",
   "data/seriescache/sn-ipc.csv": "6d9746e7a6cc11acf12c3547aab9c1c54e104a2c",
   "dispositifs/impot-revenu.yml": "d1cefcff1b0683faa3999aaa473cc416d293d25f",
-  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv": "743eda0ec417680c18d766e18f5adf6604b2b7b3",
-  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv.yml": "e20ca340b8d29f32ee94f2f76a3187c26933812f",
-  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv": "44559ef1d6ae4db5ec0ee207cf073a2c4603d7b8",
-  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv.yml": "c84fa8a234076c218adf2f0be6c0e58f0ee2a1e4",
-  "site/fr/fiscalite/figdata/ir-tms.csv": "1e7f949832d7c19cebc5113fd3918b5ed7cba25c",
-  "site/fr/fiscalite/figdata/ir-tms.csv.yml": "a5021913c648937e51f17f88e1ca75d1cee60007"
+  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv": "s1:89d45389b9cbcbdf21d3e9d7dc5e493d12d65548",
+  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv.yml": "s1:25382283003dc9869e6fe766baf5cc6a9110d7af",
+  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv": "s1:508e999ecfcf0a7382da027d98bac3c4f1dda1ca",
+  "site/fr/fiscalite/figdata/ir-bareme-evolution.csv.yml": "s1:bcd82c2574a2a003aa320e7f86838239b46804bf",
+  "site/fr/fiscalite/figdata/ir-tms.csv": "s1:99935905a755f9e8dc4f2360f74c447b9fec624a",
+  "site/fr/fiscalite/figdata/ir-tms.csv.yml": "s1:44ad2555364732a56169d5909b0af8e80f494219"
  },
  "_impots_indirects.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
   "dispositifs/tva.yml": "321a78fca74509aa3b7b8ee5ddc8af172dff9314",
   "plan-macro.yml": "3dbcb4e93c3491c7ec470a04bba790bcbc489165",
-  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "9bd2ad91f7993500910d51e64a2c37c0dfb6e990",
-  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "353669d27e0d9c6e975cd31cead66d221299c4a0",
-  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "d5f978e1ed917cfee15a3aa6871a009ff0206ec7",
-  "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "badd875c4b3348590c48dd5899c41482c6bd6afe",
-  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "cbfa162811ba2ccac53b8a574c1576d68813c0d6",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "1179aa7b180c11be6e5424a2dd2482a95583a013",
-  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "0e2d966122c9bb25cdfed70061b28bd9a30c7981",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv": "fec7e900aa7fac92c0b06592038e4a7481ac55b4",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv.yml": "69a0586b5d95872db6b3ca8fdf181b5575f2091d"
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "bb731e5e3ef85bb5a27b81e63dc5e12438f8f7f9",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "271442437d7f1abe6bd340e69855870efacf1e50",
+  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "f24dee0518f9e1f689fae254f4a16d19239710d3",
+  "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "59f03eaa73ffc1d73bb2eafe2c9fd221d9f0fda8",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "19a14b8edb33e21690ea34c90ede92ad2ae409b3",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "53c7becf45fec011ff543fd963d0f116e27a6cd7",
+  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "685a58d664611b16b7f08022f355d89ec1ad854d",
+  "site/fr/fiscalite/figdata/rendement-fiscal.csv": "s1:51ed2b5a8eac45d72cfe640cc2f3c7edc27ca9fa",
+  "site/fr/fiscalite/figdata/rendement-fiscal.csv.yml": "s1:6d59274361ceea5a0634acbf5edbe1eaf1e74e28"
  }
 }

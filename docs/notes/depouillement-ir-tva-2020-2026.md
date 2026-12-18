@@ -111,7 +111,7 @@ Le listing de vie-publique.sn ne publie pour 2025 que les n°7797-7856 et, pour 
 **absents de la source en ligne**, pas du moissonnage (sondage rafraîchi : 0 nouveau fascicule).
 
 ## Complément — relecture sur textes complets (OCR ciblé, 2026-12-03)
-Repérage par sommaires des 115 scans 2020-2026 (`socle-corpus ocr --sommaires 2`), puis OCR
+Repérage par sommaires des 115 scans 2020-2026 (`ppg-corpus ocr --toc-pages 2`), puis OCR
 complet de 14 fascicules fiscaux. Confirmations : aucun changement du barème (art. 173) ni des
 taux de TVA (art. 369) dans les fascicules 2023-2024 ; la LF 2025 (JO 7800) institue l'art.
 212 ter (retenue libératoire de 10 % sur les honoraires médicaux, p. 37 — taux vérifié à l'œil).
@@ -121,7 +121,7 @@ Art. 369 du CGI 2012 (JO 6706, p. 1525) désormais lu sur le texte : 18 %, rédu
 
 **OCR.** Au point de départ, 20 fascicules seulement étaient océrisés en entier (`indexe_ocr`) ;
 96 n'avaient que leur sommaire (`indexe_sommaire` : 38 en 2024, 48 en 2025, 10 en 2026). OCR complet
-de ces 96 (1 735 pages) par `uv run socle-corpus ocr --manifeste corpus.yml --liste <lot>` en
+de ces 96 (1 735 pages) par `uv run ppg-corpus ocr --manifest corpus.yml --list <lot>` en
 6 lots parallèles (`OMP_THREAD_LIMIT=1`, ~45 min), textes dans `~/projets/jo-senegal/ocr/`,
 **aucun PDF modifié**. Résultat : **0 illisible** ; tous les scans 2020-2026 sont `indexe_ocr`
 (2020 : 1, 2023 : 4, 2024 : 45, 2025 : 55, 2026 : 10 ; plus le CGI 2012, n° 6706). Seule page
@@ -164,7 +164,7 @@ compter du 1er janvier 2013 ; le nouveau barème pourrait donc valoir dès les *
 - `sources/citations-jo.yml` : n° 6706 passé de `scan_sans_texte` à `verifie` (p. 1485 et 1525) ;
   n° 7305 : page erronée (pdf 3 / p. 601) corrigée en pdf 19 / **p. 891-892** ; 7800, 7835, 7853
   `statut_corpus` → `verifie` ; entrées du bas : pages pdf/JO distinguées (6706 : pdf 82 = p. 1525 ;
-  7800 : pdf 7 = p. 37) ; ajout du n° 7717. (`socle-corpus verifier` **non lancé** sur ce fichier.)
+  7800 : pdf 7 = p. 37) ; ajout du n° 7717. (`ppg-corpus verify` **non lancé** sur ce fichier.)
 - `dispositifs/tva.yml` : étape 2013 (champ exact du taux réduit, date d'effet conventionnelle,
   antériorité non vérifiée) ; étape « depuis 2023 » + arrêté 034269 (18 %) ; étape 2020-2026
   (absence du 10 % après OCR complet).
@@ -173,9 +173,9 @@ compter du 1er janvier 2013 ; le nouveau barème pourrait donc valoir dès les *
 - `site/fr/fiscalite/_impot_revenu.qmd` : la tranche à 43 % était dite « propre aux revenus 2022 » ;
   elle s'applique **à compter** des revenus 2022 (inchangée jusqu'aux revenus 2026).
 - Rendu : cache `_freeze` de `_impots_indirects` purgé (la chronologie lit `tva.yml`, que le gel
-  ne suit pas), `socle-assembler` avec le modèle (`--with-editable ../../openfisca-senegal`), golden
-  recapturé (2 empreintes changées : `_impot_revenu`, `_impots_indirects`), `socle-recette` OK,
-  `pytest` 4/4, `socle-deployer verifier --rendu` OK.
+  ne suit pas), `ppg-assemble` avec le modèle (`--with-editable ../../openfisca-senegal`), golden
+  recapturé (2 empreintes changées : `_impot_revenu`, `_impots_indirects`), `ppg-acceptance` OK,
+  `pytest` 4/4, `ppg-deploy verify --render` OK.
 
 **Reports et lacunes (suite).**
 - **Revenus 2012 ou 2013** pour l'entrée en vigueur du barème CGI 2012 (art. 718) : à trancher
@@ -188,10 +188,10 @@ compter du 1er janvier 2013 ; le nouveau barème pourrait donc valoir dès les *
   pourrait s'y trouver ; recherche hors vie-publique.sn (DGID, Assemblée nationale) à faire.
 - **Couche texte native de 2026** (41 fascicules) de mauvaise qualité : non réocérisée (le socle
   n'océrise que `scan_sans_texte`/`indexe_sommaire`) ; une recherche FTS 2026 peut manquer des textes.
-- **Améliorations socle souhaitables** (non faites, socle non modifié) : (1) `socle-corpus ocr`
+- **Améliorations socle souhaitables** (non faites, socle non modifié) : (1) `ppg-corpus ocr`
   séquentiel et sans `flush` des impressions — une option `--jobs N` (tesseract avec
   `OMP_THREAD_LIMIT=1`) diviserait le temps par ~6 ; (2) option pour réocériser des fascicules
-  `indexe` à couche texte médiocre ; (3) `socle-corpus verifier` qui préserve les commentaires et
+  `indexe` à couche texte médiocre ; (3) `ppg-corpus verify` qui préserve les commentaires et
   les champs manuels de `citations-jo.yml` ; (4) le gel Quarto (`freeze: auto`) ne suit pas les YAML
   de `dispositifs/` lus par les chapitres : changer un dispositif sans toucher au qmd laisse le site
-  périmé — prévoir une invalidation (empreinte des YAML lus) dans `socle-assembler`.
+  périmé — prévoir une invalidation (empreinte des YAML lus) dans `ppg-assemble`.

@@ -10,7 +10,7 @@
 # PDFs-*, vie-publique*) : seul fascicule sénégalais présent = JO n° 7932 du 18-09-2026
 # (corpus/senegal/jo/), non cité. Les Jo05476/Ja06706/Ja07533 de PDFs-legislation-tunisie
 # sont des JORT tunisiens homonymes, écartés.
-# 2026-12-02 : vérification outillée via `socle-corpus verifier` (champ `statut`, aligné ici sur
+# 2026-12-02 : vérification outillée via `ppg-corpus verify` (champ `statut`, aligné ici sur
 # `statut_corpus`). JO 5476 INTROUVABLE sur vie-publique.sn (absent du listing 1992 — 54 numéros,
 # 5448-5499 avec un trou au 5476 —, de la recherche par numéro et par date « 11 juillet 1992 ») :
 # statut passé à `bloque`.
@@ -45,7 +45,7 @@ citations:
   pages_ir_complementaires: 1445-1448 (exposé des motifs), 1462-1464 (art. 47-60), 1475-1476
     (art. 130-137, CGU), 1482-1487 (art. 164-183), 1602-1603 (art. 718-721)
   verifie_le: '2026-12-03'
-  note: "Scan sans couche texte, océrisé (socle-corpus ocr, statut indexe_ocr, texte dans
+  note: "Scan sans couche texte, océrisé (ppg-corpus ocr, statut indexe_ocr, texte dans
     ~/projets/jo-senegal/ocr/senegal-2012-6706.txt). Barème art. 173 (0/20/30/35/37/40 %), table
     de l'art. 174 (plafond 40 %) et art. 369 (18 %, réduit 10 %) vérifiés à l'œil sur l'image des
     pages pdf 41 et 82. Pages complémentaires de l'IR (pages_ir_complementaires) lues le 2026-12-04
@@ -268,7 +268,7 @@ citations:
 
 # --- 2026-12-03 : sources nationales des taux de cotisations sociales (remplacement du CLEISS),
 #     voir docs/notes/sources-nationales-cotisations.md. Statuts posés à la main après lecture.
-#     ATTENTION : `socle-corpus verifier` réécrit tout ce fichier (commentaires perdus,
+#     ATTENTION : `ppg-corpus verify` réécrit tout ce fichier (commentaires perdus,
 #     page_constatee ramenée à 1, n° 6706 passé à tort de scan_sans_texte à verifie) ; il
 #     classerait aussi le n° 7279 en absent_corpus (texte sans n° « AA-NN ») et le n° 4308 en
 #     a_telecharger (hors corpus moissonné). Ne pas le lancer sans relecture du diff.
@@ -336,7 +336,7 @@ citations:
     p. 23) vérifiés visuellement sur l''image.'
 
 # --- 2026-12-03 : dépouillement SMIG/SMAG et IS/IMF (docs/notes/depouillement-smig-is.md).
-#     Statuts posés à la main après lecture ; `socle-corpus verifier` non lancé.
+#     Statuts posés à la main après lecture ; `ppg-corpus verify` non lancé.
 - jo_numero: 7653
   jo_date: 2023-08-19
   url: https://www.vie-publique.sn/docs/415116f6-662a-470c-8d17-011222e59ac9/JO-7653-du-19-aout-2023.pdf
@@ -474,7 +474,7 @@ citations:
 # --- 2026-12-03 : dépouillement prestations familiales, droits d'enregistrement, contributions
 #     foncières (docs/notes/depouillement-pf-enregistrement-foncier.md). Statuts posés à la main
 #     après lecture ; scans lus par OCR (tesseract) et chiffres vérifiés visuellement sur l'image
-#     (pdftoppm 150 dpi). Ne pas lancer `socle-corpus verifier` sans relecture du diff.
+#     (pdftoppm 150 dpi). Ne pas lancer `ppg-corpus verify` sans relecture du diff.
 - jo_numero: 4308
   jo_date: 1973-08-04
   url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf

@@ -5,9 +5,9 @@ tools: Read, Grep, Glob, WebSearch, WebFetch, Bash
 model: sonnet
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/juriste.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/juriste.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-uemoa/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-uemoa/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 
@@ -153,7 +153,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 1. **Ce dépôt** : `dispositifs/*.yml` (lignées datées : `impot-revenu.yml` pour le CGI de 1992 et
    2012 et ses révisions), `sources/citations-jo.yml` (chaque JO cité, `statut_corpus`, fichiers
    citants), `sources/registre.yml`, `glossaire.yml`.
-2. **Corpus JO local** `~/projets/jo-senegal` : `corpus.yml` du dépôt + `socle-corpus
+2. **Corpus JO local** `~/projets/jo-senegal` : `corpus.yml` du dépôt + `ppg-corpus
    sonder|telecharger|indexer|verifier` ; connecteur `src/reperes_senegal/jo_corpus.py`
    (balayage du listing annuel de vie-publique.sn : pas d'URL devinable). Méthode, bilan, anomalies :
    `docs/notes/corpus-jo.md`.

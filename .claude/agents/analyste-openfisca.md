@@ -5,9 +5,9 @@ tools: Read, Grep, Glob, LS, Bash
 model: haiku
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/analyste-openfisca.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/analyste-openfisca.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es l'analyste du modèle OpenFisca d'un pays (ex. `openfisca-senegal`).
 

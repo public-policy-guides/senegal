@@ -6,8 +6,8 @@
  },
  "_css.qmd": {},
  "_ipres.qmd": {
-  "site/fr/cotisations-sociales/figdata/ipres-taux.csv": "3e19d10cb219a5964365d3b51ffa7cfd557aa60e",
-  "site/fr/cotisations-sociales/figdata/ipres-taux.csv.yml": "c18834bafbf1924aac1ae581b0dada8f9671b8e6"
+  "site/fr/cotisations-sociales/figdata/ipres-taux.csv": "s1:5b054e5572e41e4a53ff24ab9eff623c989795a7",
+  "site/fr/cotisations-sociales/figdata/ipres-taux.csv.yml": "s1:fa7c69778132c7cfb0723af482562481eb704612"
  },
  "_prestations_familiales.qmd": {
   "dispositifs/prestations-familiales.yml": "97908e169193d3617f1d9df64b9298f1b1365f4e"

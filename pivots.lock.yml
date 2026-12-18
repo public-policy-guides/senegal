@@ -1,5 +1,5 @@
 # Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
-# Contrôle : uv run --project ../../socle-socio-fiscal socle-pivots --etat
+# Contrôle : uv run --project ../../socle-socio-fiscal ppg-pivots --status
 # Dépôt de données régional : sources-afrique-ouest (pivots/pivots.yml, docs/chaines/pivots.md).
 depot_donnees: ${POLICY_GUIDES_SOURCES}/west-africa
 exclure: [local_site]
