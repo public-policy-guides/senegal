@@ -465,6 +465,12 @@ fr.figure_tabs(
     generated="{{< meta date >}}")
 ```
 
+Lu année par année, le barème montre ce que l'inflation fait à des revenus constants en valeur
+réelle : faute d'indexation des seuils, leur taux moyen monte d'une année à l'autre, et le barème
+de 2022 ne relève que le haut de l'échelle (@fig-ir-bareme-reel).
+
+{{< include _gen/ir-ir-bareme-reel.md >}}
+
 - **Les seuils sont fixes en francs courants depuis 2013** : la première tranche imposée commence
   à 630 001 FCFA et la tranche à 40 % à 13 500 001 FCFA depuis les revenus 2013 ; seul le sommet a
   changé en 2022.

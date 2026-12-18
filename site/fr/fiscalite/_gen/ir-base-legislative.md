@@ -1,0 +1,22 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+- Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861
+- Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
+- Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 du 11 juillet 1992)
+- Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 104 et 112
+- Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 111
+- Loi n° 2004-12 du 6 février 2004 modifiant le CGI
+- [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174 (charges de famille, plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602)
+- Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 20 (CGI art. 54-III) (J.O. n° 7082 du 30-03-2018, p. 341)
+- Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux entreprises (COVID-19), art. 1er (CGI art. 185 bis, 634 bis, 634 ter, 706 bis) (J.O. n° 7305 du 25-04-2020, p. 891-892)
+- Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021, art. 37 (CGI art. 171, étalement des revenus exceptionnels) (J.O. n° 7383 du 24-12-2020, p. 2173)
+- Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025, art. 18 (abrogation de l'art. 185 bis) et 21 (abrogation de l'art. 634 ter) (J.O. n° 7800 du 13-01-2025, p. 35)
+- Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 52 (CGI art. 173, barème) et art. 42 (CGI art. 174-1, plafond 43 %) (J.O. n° 7533 du 27-05-2022, p. 597 (art. 42), 598-599 (art. 52 et barème))
+- Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023, art. 19 à 41 (CGI), sans art. 173-174 (J.O. n° 7585 du 31-12-2022, p. 1478-1482)
+- Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024, art. 19 à 46 (CGI), dont art. 39 (art. 258, taux de 43 %) (J.O. n° 7687 du 26-12-2023, p. 1504-1510 (art. 39 p. 1509))
+- Loi n° 2025-02 du 06 janvier 2025 portant loi de finances pour l'année 2025, art. 18 à 38 (CGI), dont art. 30 (art. 212 ter) (J.O. n° 7800 du 13-01-2025, p. 35-38)
+- Loi n° 2025-10 du 08 juillet 2025 portant loi de finances rectificative pour 2025, titre II, art. 41-43 (aucune disposition fiscale) (J.O. n° 7835 du 10-07-2025, p. 796)
+- Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI, art. 1er à 9 (jeux de hasard, transferts d'argent, alcools, tabacs, timbre) (J.O. n° 7853 du 02-10-2025, p. 1272-1274)
+- Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026, titre II, art. 19 à 26 (aucune modification du CGI) (J.O. n° 7873 du 08-01-2026, p. 19-20)

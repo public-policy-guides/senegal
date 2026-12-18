@@ -1,0 +1,15 @@
+# Plan du chapitre « L'impôt sur le revenu » (site/fr/fiscalite/_impot_revenu.qmd) : seul le bloc
+# `bareme_reel` est engendré (la page est rédigée). Barèmes datés : dispositifs/impot-revenu.yml
+# (`bareme_ir`, 2013 et 2022 ; avant 2013 hors valeurs, J.O. de la loi 98-52 non lu).
+chapitre: {titre: L'impôt sur le revenu, ancre: sec-ir, prefixe: ir}
+dispositif: dispositifs/impot-revenu.yml
+qmd: site/fr/fiscalite/_impot_revenu.qmd
+date_etat: "2026-01-01"
+sections:
+  - id: ir
+    titre: L'impôt sur le revenu
+    blocs:
+      - {type: bareme_reel, id: ir-bareme-reel, parametre: bareme_ir, label: fig-ir-bareme-reel,
+         revenus: [1000000, 3000000, 10000000, 30000000], prix: sn-ipc,
+         legende: "Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante",
+         note: "Revenus de référence par part, avant réduction pour charges de famille et plafonnement. Le barème de 2013 vaut jusqu'aux revenus 2021, celui de la loi n° 2022-19 depuis les revenus 2022."}

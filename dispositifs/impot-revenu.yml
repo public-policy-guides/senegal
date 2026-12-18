@@ -138,3 +138,19 @@ etapes:
       - titre: Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour l'année 2026
         article: titre II, art. 19 à 26 (aucune modification du CGI)
         jo: J.O. n° 7873 du 08-01-2026, p. 19-20
+parametres:
+  - id: bareme_ir
+    datation: revenus      # dates = années de revenu (convention du dispositif)
+    type: bareme
+    libelle: Barème progressif de l'impôt sur le revenu (art. 173 du CGI)
+    champ: revenu net imposable annuel, par part ; seuil = début de la tranche
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif
+    valeurs:
+      # 2013 : loi 2012-31, art. 173-1, J.O. 6706 du 31-12-2012, p. 1485 (lu sur l'image, juriste 19/12)
+      "2013-01-01": [[0, 0.0], [630000, 0.20], [1500000, 0.30], [4000000, 0.35],
+                     [8000000, 0.37], [13500000, 0.40]]
+      # 2022 : loi 2022-19, art. 52, J.O. 7533 du 27-05-2022, p. 598-599 (couche texte, juriste 19/12)
+      "2022-01-01": [[0, 0.0], [630000, 0.20], [1500000, 0.30], [4000000, 0.35],
+                     [8000000, 0.37], [13500000, 0.40], [50000000, 0.43]]
+      # Avant 2013 (loi 98-52, art. 112 ancien CGI) : J.O. non lu, hors valeurs (backlog).
