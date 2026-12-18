@@ -4,6 +4,8 @@
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7f25a98c26561e90f2114b86ccf53116b9c4c39e",
    "figures": 0,
    "mots_prose": 218,
    "n_cellules": 0,
@@ -16,6 +18,8 @@
   },
   "fr/cotisations-sociales/_css.html": {
    "empreinte": "ad9d651fae984ec4603af5ead4c04063242abfe3",
+   "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
+   "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
    "figures": 0,
    "mots_prose": 991,
    "n_cellules": 18,
@@ -30,6 +34,8 @@
   },
   "fr/cotisations-sociales/_glossaire.html": {
    "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
    "figures": 0,
    "mots_prose": 908,
    "n_cellules": 0,
@@ -60,6 +66,8 @@
   },
   "fr/cotisations-sociales/_ipres.html": {
    "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
+   "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
+   "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
    "figures": 1,
    "mots_prose": 872,
    "n_cellules": 12,
@@ -74,6 +82,8 @@
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
    "empreinte": "21280d7caf352704c7ec58cd76ce26de59adcc19",
+   "empreinte_cellules": "171957695dac71b017e8a61f88aa0af5aa4faa47",
+   "empreinte_titres": "19691617ce19b1956f3389f2a7e04e1689c3289e",
    "figures": 0,
    "mots_prose": 224,
    "n_cellules": 18,
@@ -86,6 +96,8 @@
   },
   "fr/cotisations-sociales/index.html": {
    "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "62a8bafb91ecdbb331b4d6ee0dc879049798f44d",
    "figures": 0,
    "mots_prose": 316,
    "n_cellules": 0,
@@ -97,6 +109,8 @@
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
    "empreinte": "9b95f8a5b51d2074ec125a396d6efd6b9b2fa385",
+   "empreinte_cellules": "88513429487be3b0753857298fd856182c2acb41",
+   "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
    "mots_prose": 1307,
    "n_cellules": 415,
@@ -113,6 +127,8 @@
   },
   "fr/fiscalite/_annexe_pib.html": {
    "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
+   "empreinte_cellules": "c1f34364f4b57f8f948d6a0ad0ae7523157ce868",
+   "empreinte_titres": "1489226a5f01c83e5d97f04c49c68200add86a46",
    "figures": 2,
    "mots_prose": 511,
    "n_cellules": 104,
@@ -122,6 +138,8 @@
   },
   "fr/fiscalite/_droits_accises.html": {
    "empreinte": "4254d618e30fc15178f2fd970c6a557067190a35",
+   "empreinte_cellules": "b6afbe8d42c112f336fc76168ee3adc864a66a49",
+   "empreinte_titres": "c51bdeafe66bb32d36119d6f9c31e7a351a4d03d",
    "figures": 0,
    "mots_prose": 654,
    "n_cellules": 214,
@@ -135,6 +153,8 @@
   },
   "fr/fiscalite/_droits_enregistrement.html": {
    "empreinte": "6d74d988771ad96017400adb5eaea56280fb123c",
+   "empreinte_cellules": "9e3c4afb76a61329b73fefef3334cbb51061bdf8",
+   "empreinte_titres": "75645511df27cbd0804c31cc086ff91d1f4be40f",
    "figures": 0,
    "mots_prose": 368,
    "n_cellules": 140,
@@ -148,6 +168,8 @@
   },
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
    "figures": 0,
    "mots_prose": 906,
    "n_cellules": 0,
@@ -177,10 +199,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "9676be736b972cb7b336113cc4803eba1db7e60a",
+   "empreinte": "04651f4639a5254a8721763e7a98c926658cf0d5",
+   "empreinte_cellules": "ff30e6e06d2e4a54970ca0479712908a1292682f",
+   "empreinte_titres": "66a8eab7cc62b777baae54974f8f9fb91e8108aa",
    "figures": 3,
-   "mots_prose": 5796,
-   "n_cellules": 617,
+   "mots_prose": 5615,
+   "n_cellules": 591,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -206,6 +230,8 @@
   },
   "fr/fiscalite/_impot_societes.html": {
    "empreinte": "8b1e865d1f423d5692b36f2aebcafb877c664b17",
+   "empreinte_cellules": "fb392be8f4d34c8662cd4e07834c00039f8ab09e",
+   "empreinte_titres": "26e449f475225020f8dc02022b171124c46cecf3",
    "figures": 0,
    "mots_prose": 415,
    "n_cellules": 46,
@@ -219,6 +245,8 @@
   },
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "b30634f8b6e936258f9d9ef228949a3dc8d0ec7f",
+   "empreinte_cellules": "b677c34593516c8f418406e3cdfd615a3e896f92",
+   "empreinte_titres": "9fa662e095c6ae2818ea7d8ddec43cc0f9f91ddd",
    "figures": 1,
    "mots_prose": 1144,
    "n_cellules": 129,
@@ -236,6 +264,8 @@
   },
   "fr/fiscalite/_quotient_familial.html": {
    "empreinte": "420c12c9475d386e7b58118e069bbe4eee2942bc",
+   "empreinte_cellules": "7e4950868b17b20c59b8719c539315ddf8359d49",
+   "empreinte_titres": "72309a07c6a2f7650c9236c23e06c17e82893296",
    "figures": 0,
    "mots_prose": 414,
    "n_cellules": 48,
@@ -250,6 +280,8 @@
   },
   "fr/fiscalite/_taxe_fonciere.html": {
    "empreinte": "4effa54cc39f865c6903d0646e4d37e49c954fa7",
+   "empreinte_cellules": "2738e10cc9f4ab7fa9020c1e06299423a9fab545",
+   "empreinte_titres": "4c7ebb2c8396f5e598b8b6b699c6cc358402d71b",
    "figures": 0,
    "mots_prose": 302,
    "n_cellules": 42,
@@ -263,6 +295,8 @@
   },
   "fr/fiscalite/index.html": {
    "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7e7fecc4c4d736792d86e99ed04050ddfaaddc3a",
    "figures": 0,
    "mots_prose": 175,
    "n_cellules": 0,
@@ -274,6 +308,8 @@
   },
   "fr/index.html": {
    "empreinte": "7e605f32626ac46bd042a071b72c17ef6fab7f74",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4723786857004f2b3d9b0a3a8d7482f7313d2305",
    "figures": 0,
    "mots_prose": 273,
    "n_cellules": 0,
@@ -286,6 +322,8 @@
   },
   "fr/marche-travail/_salaire_minimum.html": {
    "empreinte": "da9187983834cc97f5adb9d495bc04d0539c2ac0",
+   "empreinte_cellules": "9a4be2eb6b202cb25a6aaeb9779f7f84fdaebe0b",
+   "empreinte_titres": "a0c71e34de80f9eadfcaa5b046d07a1b11eb8760",
    "figures": 1,
    "mots_prose": 369,
    "n_cellules": 56,
@@ -299,6 +337,8 @@
   },
   "fr/marche-travail/index.html": {
    "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6ed857cc1e1d5d19444ef80a9669dc4f92aaa912",
    "figures": 0,
    "mots_prose": 50,
    "n_cellules": 0,
@@ -310,6 +350,8 @@
   },
   "fr/retraites/_retraites_agents_publics.html": {
    "empreinte": "4eb2a8d7753f75f9a4acf26aeb46cfc3a59a6580",
+   "empreinte_cellules": "5e7060554af6b170be0796947684b39b9d4bf48b",
+   "empreinte_titres": "982f7f3e3d7c65807cd7e728356598ec9c0094e9",
    "figures": 0,
    "mots_prose": 328,
    "n_cellules": 12,
@@ -322,6 +364,8 @@
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
    "empreinte": "587e20ffcf94ee3b94e72ee2ebd888e141fbc315",
+   "empreinte_cellules": "90002d52ef6803586277ded66927c55f7e8152bd",
+   "empreinte_titres": "1e5eb6b13d884c33801de591323c21d7e10173ae",
    "figures": 0,
    "mots_prose": 330,
    "n_cellules": 24,
@@ -334,6 +378,8 @@
   },
   "fr/retraites/index.html": {
    "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "180a4d44772ce508b796f2e42d8f6fcf33b0045c",
    "figures": 0,
    "mots_prose": 71,
    "n_cellules": 0,
@@ -345,6 +391,8 @@
   },
   "index.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "figures": 0,
    "mots_prose": 7,
    "n_cellules": 0,
