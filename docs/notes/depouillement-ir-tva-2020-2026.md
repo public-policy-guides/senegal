@@ -1,6 +1,6 @@
 # Dépouillement hors ligne : IR et TVA du Sénégal (2020-2026)
 
-Date : 2026-12-03. Travail entièrement hors ligne : PDF locaux `~/projets/jo-senegal/<année>/`
+Date : 2026-12-03. Travail entièrement hors ligne : PDF locaux `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/<année>/`
 et index FTS5 `corpus_cache.db` (`textes_fts(fascicule, texte)`, clés `senegal-<année>-<numéro>`).
 Pages localisées avec `pdftotext … | grep -n`, lues avec `pdftotext -f N -l N`. Fascicules
 scannés : rasterisation `pdftoppm` (200 dpi) et `tesseract -l fra` **dans /tmp, hors index et sans
@@ -122,7 +122,7 @@ Art. 369 du CGI 2012 (JO 6706, p. 1525) désormais lu sur le texte : 18 %, rédu
 **OCR.** Au point de départ, 20 fascicules seulement étaient océrisés en entier (`indexe_ocr`) ;
 96 n'avaient que leur sommaire (`indexe_sommaire` : 38 en 2024, 48 en 2025, 10 en 2026). OCR complet
 de ces 96 (1 735 pages) par `uv run ppg-corpus ocr --manifest corpus.yml --list <lot>` en
-6 lots parallèles (`OMP_THREAD_LIMIT=1`, ~45 min), textes dans `~/projets/jo-senegal/ocr/`,
+6 lots parallèles (`OMP_THREAD_LIMIT=1`, ~45 min), textes dans `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/ocr/`,
 **aucun PDF modifié**. Résultat : **0 illisible** ; tous les scans 2020-2026 sont `indexe_ocr`
 (2020 : 1, 2023 : 4, 2024 : 45, 2025 : 55, 2026 : 10 ; plus le CGI 2012, n° 6706). Seule page
 quasi vide par fascicule : la dernière (4e de couverture). Reste `scan_sans_texte` hors périmètre :

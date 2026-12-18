@@ -1,6 +1,6 @@
 # Corpus des Journaux officiels cités — état au 2026-12-02
 
-Inventaire des citations : `sources/citations-jo.yml`. Corpus : `~/projets/jo-senegal`
+Inventaire des citations : `sources/citations-jo.yml`. Corpus : `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal`
 (cache `corpus_cache.db`), piloté par `corpus.yml` + moteur générique `socle.corpus`.
 
 ## Méthode

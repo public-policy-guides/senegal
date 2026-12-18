@@ -8,7 +8,7 @@ aucun chiffre du volume « cotisations sociales » ne repose sur le CLEISS** ; l
 ## Fait majeur : nouveau Code de la sécurité sociale (2026)
 
 **Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale**, JO n° 7932 (numéro
-spécial) du 18 septembre 2026, p. 1675-1719 (texte natif, `~/projets/jo-senegal/2026/`). Elle
+spécial) du 18 septembre 2026, p. 1675-1719 (texte natif, `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/`). Elle
 **abroge et remplace la loi n° 73-37 et la loi n° 75-50** (art. 326, p. 1719). Les pages du volume
 présentaient encore la loi 73-37 comme base en vigueur : corrigé (`index.qmd`, `_ipres.qmd`,
 `_css.qmd`, résumé de `structure-fr.yml`). Le Code **ne chiffre aucun taux** :
@@ -38,7 +38,7 @@ présentaient encore la loi 73-37 comme base en vigueur : corrigé (`index.qmd`,
 
 ## Sources consultées
 
-1. **Corpus local, hors ligne** (FTS `~/projets/jo-senegal/corpus_cache.db`, 645 fascicules
+1. **Corpus local, hors ligne** (FTS `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/corpus_cache.db`, 645 fascicules
    indexés ; balayage regex de 432 000, 1 296 000, 63 000, 8,4 %, 5,6 %, « taux de cotisation »,
    « prestations familiales », « accidents du travail », 73-37, « régime complémentaire », 2 600) :
    - **JO n° 7932** (18-09-2026) : Code 2026 ci-dessus. Texte natif.

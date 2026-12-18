@@ -37,7 +37,7 @@ citations:
   - site/fr/fiscalite/_impot_revenu.qmd:111,140,147
   - site/fr/fiscalite/_quotient_familial.qmd:7,65
   - site/fr/fiscalite/references.json:17
-  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 41
@@ -46,7 +46,7 @@ citations:
     (art. 130-137, CGU), 1482-1487 (art. 164-183), 1602-1603 (art. 718-721)
   verifie_le: '2026-12-03'
   note: "Scan sans couche texte, océrisé (ppg-corpus ocr, statut indexe_ocr, texte dans
-    ~/projets/jo-senegal/ocr/senegal-2012-6706.txt). Barème art. 173 (0/20/30/35/37/40 %), table
+    ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/ocr/senegal-2012-6706.txt). Barème art. 173 (0/20/30/35/37/40 %), table
     de l'art. 174 (plafond 40 %) et art. 369 (18 %, réduit 10 %) vérifiés à l'œil sur l'image des
     pages pdf 41 et 82. Pages complémentaires de l'IR (pages_ir_complementaires) lues le 2026-12-04
     sur la couche OCR seulement (exposé des motifs p. 1448 confirmé par OCR de l'image pdf 4) :
@@ -63,7 +63,7 @@ citations:
   - dispositifs/impot-revenu.yml:82
   - site/fr/fiscalite/_impot_revenu.qmd:112,142,148
   - site/fr/fiscalite/_quotient_familial.qmd:68
-  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7533-du-27-mai-2022.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 1
@@ -82,7 +82,7 @@ citations:
     entreprises dans le cadre de la pandémie du COVID-19 (CGI art. 185 bis, 634 bis, 634 ter, 706 bis)
   cite_par:
   - dispositifs/impot-revenu.yml:65
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7305-du-25-avril-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7305-du-25-avril-2020.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 19
@@ -95,7 +95,7 @@ citations:
     (TVA non recherchée, hébergement touristique et presse) et art. 37 (CGI art. 171)
   cite_par:
   - dispositifs/tva.yml:46
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7383-du-24-decembre-2020.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 7
@@ -108,7 +108,7 @@ citations:
     modifié (abrogation de l'art. 25 de la loi n° 2020-33)
   cite_par:
   - dispositifs/tva.yml:49
-  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7437-du-09-juillet-2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7437-du-09-juillet-2021.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 5
@@ -120,7 +120,7 @@ citations:
   texte_cite: Décret n° 2022-86 du 17 janvier 2022 (biocarburants), art. 42-43 « TVA de 18 % »
   cite_par:
   - dispositifs/tva.yml:81
-  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7497-du-12-fevrier-2022.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7497-du-12-fevrier-2022.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 13
@@ -134,7 +134,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:98
   - dispositifs/tva.yml:61
-  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7585-du-31-decembre-2022.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7585-du-31-decembre-2022.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -147,7 +147,7 @@ citations:
     gaz naturel importé, art. 22 « taux de TVA de 18 % »
   cite_par:
   - dispositifs/tva.yml:84
-  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7626-du-12-mai-2023.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7626-du-12-mai-2023.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 19
@@ -163,7 +163,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:101
   - dispositifs/tva.yml:64
-  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7687-du-26-decembre-2023.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -176,7 +176,7 @@ citations:
     38 (CGI), dont art. 18 (abrogation art. 185 bis) et art. 30 (art. 212 ter)
   cite_par:
   - dispositifs/impot-revenu.yml:68,104
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7800-du-13-janvier-2025.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 5
@@ -191,7 +191,7 @@ citations:
     II, art. 41-43 ; aucune disposition fiscale)
   cite_par:
   - dispositifs/impot-revenu.yml:107
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7835-du-10-juillet-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7835-du-10-juillet-2025.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -206,7 +206,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:110
   - dispositifs/tva.yml:87
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7853-du-02-octobre-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7853-du-02-octobre-2025.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 14
@@ -222,7 +222,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:113
   - dispositifs/tva.yml:90
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 1
@@ -239,7 +239,7 @@ citations:
     numériques réalisées par les assujettis étrangers (art. 4 « Le taux applicable … est de 18 % »)
   cite_par:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2024/JO-7717-du-23-mars-2024.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2024/JO-7717-du-23-mars-2024.pdf
   statut_corpus: verifie
   statut: verifie
   page_constatee: 3
@@ -285,7 +285,7 @@ citations:
   - site/fr/cotisations-sociales/index.qmd:9
   - site/fr/cotisations-sociales/_ipres.qmd:17-22,58,83,113
   - site/fr/cotisations-sociales/_css.qmd:6,95
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7932-du-18-septembre-2026.pdf
   sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
   statut_corpus: verifie
   statut: verifie
@@ -306,7 +306,7 @@ citations:
   cite_par:
   - site/fr/cotisations-sociales/_ipres.qmd:55,86,121
   - site/fr/cotisations-sociales/_css.qmd:41,70,102
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7279-du-07-mars-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7279-du-07-mars-2020.pdf
   sha256: a47ae2da099989a9831f7e95f3fe8af28449552865e2f66e46c087b544624d4b
   statut_corpus: verifie
   statut: verifie
@@ -346,7 +346,7 @@ citations:
   cite_par:
   - dispositifs/smig.yml
   - data/smig.csv
-  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7653-du-19-aout-2023.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7653-du-19-aout-2023.pdf
   sha256: 228a9b1f111424e08470f228340e8466f53b3421442241aad85073ec2618ea40
   statut_corpus: verifie
   statut: verifie
@@ -382,7 +382,7 @@ citations:
     1re catégorie 296,082 F/h, 61 585 F par mois) du 25 avril 2025'
   cite_par:
   - dispositifs/smig.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7827-du-17-mai-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7827-du-17-mai-2025.pdf
   sha256: cb70e7614021c62da7ecfca0cf8928d74b10a4844cf7ea943855cab540bcdec8
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -398,7 +398,7 @@ citations:
     consultatif, éléments de détermination du salaire minimum), art. 195 (SMIG fixés par décret)'
   cite_par:
   - dispositifs/smig.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7931-du-17-septembre-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7931-du-17-septembre-2026.pdf
   sha256: 8ed8bdf8743a6abdbf6a148588e177bbc258b53c020244f6de4f703f911af25a
   statut_corpus: verifie
   statut: verifie
@@ -415,7 +415,7 @@ citations:
     exercices clos au 31 décembre 2012)'
   cite_par:
   - dispositifs/impot-societes.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
   sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -432,7 +432,7 @@ citations:
     1er octobre 2020 - 31 décembre 2021)
   cite_par:
   - dispositifs/impot-societes.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7383-du-24-decembre-2020.pdf
   sha256: 4d3aa8342196afbc1a64dd1e62d19d87e34febb069663587b7bbe64f17baa00f
   statut_corpus: verifie
   statut: verifie
@@ -447,7 +447,7 @@ citations:
     n° 2020-32 du 11 décembre 2020), art. 22 (IS fixé à 3,5 % du chiffre d'affaires)
   cite_par:
   - dispositifs/impot-societes.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7387-du-30-decembre-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7387-du-30-decembre-2020.pdf
   sha256: 7c2ff15b4dc60256ffd2558311ae41fe94906a7ecb5e01c7f1528e05a0a0ff1e
   statut_corpus: verifie
   statut: verifie
@@ -463,7 +463,7 @@ citations:
     quater ; aucune modification de l'IS ni de l'IMF)
   cite_par:
   - dispositifs/impot-societes.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7484-du-24-decembre-2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7484-du-24-decembre-2021.pdf
   sha256: 406d70874d1932dfca3eb16788dbe99c79fca02b4c32548b6eaa2cb354b40e97
   statut_corpus: verifie
   statut: verifie
@@ -505,7 +505,7 @@ citations:
     14 semaines)'
   cite_par:
   - dispositifs/prestations-familiales.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7279-du-07-mars-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7279-du-07-mars-2020.pdf
   sha256: a47ae2da099989a9831f7e95f3fe8af28449552865e2f66e46c087b544624d4b
   statut_corpus: verifie
   statut: verifie
@@ -523,7 +523,7 @@ citations:
     sanitaire et sociale)'
   cite_par:
   - dispositifs/prestations-familiales.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7932-du-18-septembre-2026.pdf
   sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
   statut_corpus: verifie
   statut: verifie
@@ -542,7 +542,7 @@ citations:
   cite_par:
   - dispositifs/droits-enregistrement.yml
   - dispositifs/taxe-fonciere.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
   sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -582,7 +582,7 @@ citations:
     locaux à usage d'habitation imposables à la CFPB (méthode cadastrale simplifiée, SU = SB × 0,78)
   cite_par:
   - dispositifs/taxe-fonciere.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7280-du-10-mars-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7280-du-10-mars-2020.pdf
   sha256: 9ec567a2bdcd47c504ff35e73f30dcf064e4be07510c9a3c09104fa7b658aa62
   statut_corpus: verifie
   statut: verifie
@@ -598,7 +598,7 @@ citations:
   cite_par:
   - dispositifs/droits-enregistrement.yml
   - dispositifs/taxe-fonciere.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7533-du-27-mai-2022.pdf
   sha256: ae874df6f0b1e7216fd9aa730b8d8f290db8478da26bf8cc09fc42608bac36a8
   statut_corpus: verifie
   statut: verifie
@@ -614,7 +614,7 @@ citations:
     42 (art. 472-V-9°)'
   cite_par:
   - dispositifs/droits-enregistrement.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7687-du-26-decembre-2023.pdf
   sha256: 44810df87baccdf99f3d4e7fc9905d165b66c613e5e29a0655eeb44743ba9609
   statut_corpus: verifie
   statut: verifie
@@ -628,7 +628,7 @@ citations:
     d'enregistrement de trente jours)
   cite_par:
   - dispositifs/droits-enregistrement.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7800-du-13-janvier-2025.pdf
   statut_corpus: scan_sans_texte
   statut: verifie
   page_constatee: 7
@@ -663,7 +663,7 @@ citations:
     véhicules, cosmétiques, produits pétroliers)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
   sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -698,7 +698,7 @@ citations:
     jusqu''à 65 ans)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7328-du-10-juin-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7328-du-10-juin-2020.pdf
   sha256: 4801a564c7b9a6f3dda105e20ae60ad84d9f5a272a5cb54b36ac044ba10df028
   statut_corpus: verifie
   statut: verifie
@@ -713,7 +713,7 @@ citations:
     de 65 ans des médecins, pharmaciens, chirurgiens-dentistes et vétérinaires fonctionnaires)
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7333-du-27-juin-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7333-du-27-juin-2020.pdf
   sha256: 5ded003282e5a7c5e147652ad5c3ba01174cdeefc2931829471a0ed9f3eb2259
   statut_corpus: verifie
   statut: verifie
@@ -730,7 +730,7 @@ citations:
     gratuits/an) ; arrêté n° 024335 (transfert des droits des fonctionnaires locaux IPRES -> FNR)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7372-du-07-novembre-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7372-du-07-novembre-2020.pdf
   sha256: 2dcf889920efb860ad0d8a1e7dd263aff0a44a73b08816d3fb332c3b0ed1f446
   statut_corpus: verifie
   statut: verifie
@@ -745,7 +745,7 @@ citations:
     mixte des militaires dès 10 % d'invalidité ; abrogation de la loi n° 2017-25)
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7438-du-10-juillet-2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7438-du-10-juillet-2021.pdf
   sha256: 599d218cc977822f0fb755c106a964683ac995fdc60cc55e2af3f2e4afc4c31d
   statut_corpus: verifie
   statut: verifie
@@ -762,7 +762,7 @@ citations:
   cite_par:
   - dispositifs/droits-accises.yml
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7687-du-26-decembre-2023.pdf
   sha256: 44810df87baccdf99f3d4e7fc9905d165b66c613e5e29a0655eeb44743ba9609
   statut_corpus: verifie
   statut: verifie
@@ -777,7 +777,7 @@ citations:
     (régime général de retraite), 229, 241-250 (régime complémentaire), 326 (abrogations)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7932-du-18-septembre-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7932-du-18-septembre-2026.pdf
   sha256: 089cb37449e47dbee2464a05d82e3e3ba47390dae0183a9eb015344acd560e0f
   statut_corpus: verifie
   statut: verifie
@@ -792,7 +792,7 @@ citations:
     fixé par décret ; anticipation et poursuite de 5 ans au plus)
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7931-du-17-septembre-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7931-du-17-septembre-2026.pdf
   sha256: 8ed8bdf8743a6abdbf6a148588e177bbc258b53c020244f6de4f703f911af25a
   statut_corpus: verifie
   statut: verifie
@@ -806,7 +806,7 @@ citations:
   texte_cite: Ordonnance n° 07-2020 du 17 juin 2020 (LFR 2020), art. 28 (art. 442 du CGI, cosmétiques 10 %)
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7337-du-08-juillet-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7337-du-08-juillet-2020.pdf
   sha256: a744a84dd7d66fab55c8ad9c8224d78aac557674427b85d0554e1aaa3d190112
   statut_corpus: verifie
   statut: verifie
@@ -821,7 +821,7 @@ citations:
     et emballages plastiques, taxe sur les produits textiles 5 %)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7383-du-24-decembre-2020.pdf
   sha256: 4d3aa8342196afbc1a64dd1e62d19d87e34febb069663587b7bbe64f17baa00f
   statut_corpus: verifie
   statut: verifie
@@ -836,7 +836,7 @@ citations:
     bouillons alimentaires 15 %)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7437-du-09-juillet-2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7437-du-09-juillet-2021.pdf
   sha256: 3d364966334494407aca2818378a36810030224226cadc9fde3a0b1fd9ad0a1b
   statut_corpus: verifie
   statut: verifie
@@ -851,7 +851,7 @@ citations:
     (art. 430, exonérations corps gras)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2021/JO-7484-du-24-decembre-2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7484-du-24-decembre-2021.pdf
   sha256: 406d70874d1932dfca3eb16788dbe99c79fca02b4c32548b6eaa2cb354b40e97
   statut_corpus: verifie
   statut: verifie
@@ -866,7 +866,7 @@ citations:
     d''alcool), 78 (art. 431), 79-80 (art. 444 bis-ter, taxe ad valorem sur les emballages)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2022/JO-7533-du-27-mai-2022.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7533-du-27-mai-2022.pdf
   sha256: ae874df6f0b1e7216fd9aa730b8d8f290db8478da26bf8cc09fc42608bac36a8
   statut_corpus: verifie
   statut: verifie
@@ -882,7 +882,7 @@ citations:
     quantité de liquide alcoolisé) et 36 (art. 434, tabacs 70 %)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7800-du-13-janvier-2025.pdf
   sha256: f1344f5d20cc4b8a2e00e0346b08e13f623b42e9105141cedff9240bba340a1c
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -897,7 +897,7 @@ citations:
     art. 6 (art. 413 : 65 %, 40 % local), 7 (art. 434 : 100 %), 8 (art. 439 : tous véhicules importés)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2025/JO-7853-du-02-octobre-2025.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7853-du-02-octobre-2025.pdf
   sha256: f46a7db5aa83f41955a6664cd395072e154c83e5fec997207be32328efd23f68
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -912,7 +912,7 @@ citations:
     modification des taxes spécifiques, art. 1-26)
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
   sha256: da84585837a1681072462bdeac515ad9d42d3c5279c86c39919c1a26e248d224
   statut_corpus: verifie
   statut: verifie
@@ -929,7 +929,7 @@ citations:
     — structures des prix (taxe spécifique 216 650 / 198 470 / 38 560 / 103 950 F par m3)
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2020/JO-7319-du-16-mai-2020.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7319-du-16-mai-2020.pdf
   sha256: b9c35ec91ac68215b6b4c7ebb9cb33a2f603933490e7370ce018427dff0c96ac
   statut_corpus: verifie
   statut: verifie
@@ -945,7 +945,7 @@ citations:
     103 950 F par m3)
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/jo-senegal/2026/JO-7883-du-31-janvier-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7883-du-31-janvier-2026.pdf
   sha256: 0df57c2d4d4436f921c136ef4c8eeef62bd6421defd3b1012117b4eb75054c9a
   statut_corpus: verifie
   statut: verifie

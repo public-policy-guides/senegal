@@ -9,7 +9,7 @@ modifié ; pas de qmd.
 
 ## 1. Hors ligne (corpus local)
 
-Requêtes FTS (`~/projets/jo-senegal/corpus_cache.db`, 645 fascicules) : « allocations
+Requêtes FTS (`${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/corpus_cache.db`, 645 fascicules) : « allocations
 familiales », « prestations familiales », « contribution foncière » / « propriétés bâties »,
 « article 464 / 468 / 471 / 472 », « article 293-304 » croisé avec foncière/locative/vénale,
 « loi de finances » ∧ CGI ∧ enregistrement. Fascicules et fichiers lus :

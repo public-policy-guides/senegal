@@ -2,7 +2,7 @@
 
 Travail du 2026-12-03, selon `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md` et
 `sources-citations-datation.md`. Ordre suivi : corpus local d'abord (FTS
-`~/projets/jo-senegal/corpus_cache.db`, OCR `~/projets/jo-senegal/ocr/`, copies déjà présentes dans
+`${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/corpus_cache.db`, OCR `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/ocr/`, copies déjà présentes dans
 `corpus/senegal/textes/`), puis web national seulement. Livrables : `dispositifs/retraites.yml`,
 `dispositifs/droits-accises.yml` (validés par `socle.dispositif.charger`), 20 entrées ajoutées à
 `sources/citations-jo.yml` (YAML relu ; `ppg-corpus verify` non lancé). Aucun PDF du corpus

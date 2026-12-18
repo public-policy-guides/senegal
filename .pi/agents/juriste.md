@@ -151,7 +151,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 1. **Ce dépôt** : `dispositifs/*.yml` (lignées datées : `impot-revenu.yml` pour le CGI de 1992 et
    2012 et ses révisions), `sources/citations-jo.yml` (chaque JO cité, `statut_corpus`, fichiers
    citants), `sources/registre.yml`, `glossaire.yml`.
-2. **Corpus JO local** `~/projets/jo-senegal` : `corpus.yml` du dépôt + `ppg-corpus
+2. **Corpus JO local** `${POLICY_GUIDES_SOURCES}/official-gazettes/senegal` : `corpus.yml` du dépôt + `ppg-corpus
    sonder|telecharger|indexer|verifier` ; connecteur `src/reperes_senegal/jo_corpus.py`
    (balayage du listing annuel de vie-publique.sn : pas d'URL devinable). Méthode, bilan, anomalies :
    `docs/notes/corpus-jo.md`.
@@ -162,7 +162,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 ## Pièges
 
 - Un numéro `bloque` ou `a_telecharger` dans `citations-jo.yml` n'est pas lu : n'en réaffirme pas
-  le contenu sans autre source (DGID, version consolidée). Un numéro absent de `jo-senegal` n'est
+  le contenu sans autre source (DGID, version consolidée). Un numéro absent du corpus (`official-gazettes/senegal`) n'est
   pas prouvé inexistant.
 - Numéros en plusieurs PDF (scans anciens) : le connecteur ne garde que la première partie ; slugs
   mal numérotés : `corpus-jo.md` § Limites.

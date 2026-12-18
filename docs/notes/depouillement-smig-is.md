@@ -55,7 +55,7 @@ dans `corpus/senegal/textes/` (non versionné).
   art. 39, p. 39) ; Code des investissements 2025 (loi 2025-16, JO 7853, art. 36 « avantages
   fiscaux ») non dépouillé.
 - OCR : `ppg-corpus ocr --list` lancé sur **2025 7853** (texte complet ajouté dans
-  `jo-senegal/ocr/`) ; la loi 2025-17 (art. 1-9) ne touche pas l'IS.
+  `official-gazettes/senegal/ocr/`) ; la loi 2025-17 (art. 1-9) ne touche pas l'IS.
 - Chiffres OCR vérifiés à l'œil : JO 6706 pdf p. 2, 17, 157 ; JO 7800 pdf p. 9 ; JO 7827 pdf p. 2.
 
 ## Sources web nationales utilisées

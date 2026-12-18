@@ -12,7 +12,7 @@ Fichier visé : `dispositifs/droits-accises.yml`, étape « 2020-2021 (nouvelles
 
 - Loi n° 2020-33 du 22 décembre 2020 (LF 2021), **art. 40** (chapitre XI, art. 444 quater — assiette —
   et 444 quinquies — « Le taux de la taxe est fixé à 5% »). J.O. n° 7383 du 24-12-2020, p. 2175.
-  Lu au JO (`jo-senegal/2020/JO-7383…`). L'étape cite « art. 38-40 » : seul l'art. 40 crée la taxe.
+  Lu au JO (`official-gazettes/senegal/2020/JO-7383…`). L'étape cite « art. 38-40 » : seul l'art. 40 crée la taxe.
 - Date d'effet : la loi n'en fixe pas (art. 41 évoque « la date d'entrée en vigueur de la présente
   loi » sans la donner). Retenu **2021-01-01** (année budgétaire ; même choix que la LF 2024 pour
   `alcools_locaux`), statut `annonce`. Alternative : publication 2020-12-24.

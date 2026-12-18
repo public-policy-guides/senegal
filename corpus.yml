@@ -12,4 +12,4 @@ couverture:
   annee_fin: 2026
 cadence_max_par_an: 60
 delai_s: 3
-destination: ~/projets/jo-senegal
+destination: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal

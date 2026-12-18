@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Inventaire thématique du corpus JO Sénégal par recherche plein-texte (étape 1 du pilote).
 
-Interroge la table FTS5 du corpus local (`~/projets/jo-senegal/corpus_cache.db`) sur les thèmes
+Interroge la table FTS5 du corpus local (`${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/corpus_cache.db`) sur les thèmes
 socio-fiscaux et écrit `sources/inventaire-jo-fts.md` : par thème, les fascicules (année, n°)
 contenant le motif, avec un court extrait. Zéro réseau, zéro token — matière brute pour le
 dépouillement ciblé (étape 2). Rejouable à volonté.
@@ -9,10 +9,11 @@ dépouillement ciblé (étape 2). Rejouable à volonté.
 from __future__ import annotations
 
 import re
+import os
 import sqlite3
 from pathlib import Path
 
-DB = Path.home() / "projets/jo-senegal/corpus_cache.db"
+DB = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser() / "official-gazettes/senegal/corpus_cache.db"
 SORTIE = Path(__file__).resolve().parent.parent / "sources" / "inventaire-jo-fts.md"
 
 THEMES: dict[str, list[str]] = {
