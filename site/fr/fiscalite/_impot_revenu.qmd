@@ -415,7 +415,7 @@ plafonné à 43 % du revenu imposable.**
 | de 13 500 001 à 50 000 000 | 40 |
 | au-delà de 50 000 000 | 43 |
 
-: Barème de l'impôt sur le revenu au 1er janvier 2026 (art. 173 du Code général des impôts) {#tbl-ir-bareme-2026}
+: Barème de l'impôt sur le revenu au 1er janvier 2026 (art. 173 du Code général des impôts) {#tbl-ir-bareme-2026 .tableau-prose}
 
 *Note de lecture* : barème de la loi n° 2022-19 [@lfr2022, art. 52, pp. 598-599], en francs CFA
 courants ; il s'applique au revenu imposable arrondi au millier de francs inférieur.
