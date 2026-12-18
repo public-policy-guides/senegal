@@ -120,13 +120,13 @@ Dépôt : `reperes-socio-fiscaux-senegal`. Ne modifie aucun fichier du site ; re
 ## Avant toute recherche web
 
 1. **Registres** : `sources/registre.yml` du dépôt, puis
-   `~/projets/sources-afrique-ouest/sources/registre.yml` (section `senegal` : sites, statuts,
+   `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section `senegal` : sites, statuts,
    accès, blocages ; `grep -n -A12 '<mot-clé>'`). Un statut `annonce` n'est pas une lecture.
 2. **Corpus** : JO `~/projets/jo-senegal` (`docs/notes/corpus-jo.md`, `sources/citations-jo.yml`) ;
-   autres PDF dans `~/projets/sources-afrique-ouest/corpus/senegal/` (lois de finances, dette,
+   autres PDF dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/` (lois de finances, dette,
    Cour des comptes, ANSD) : à consulter avant de retélécharger.
 3. **Notes** : `docs/notes/` du dépôt (dépouillements, plans, antécédent colonial de l'IR, comptes
-   nationaux, cotisations) et `~/projets/sources-afrique-ouest/docs/notes/ansd-*.md`. Lis la note
+   nationaux, cotisations) et `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/ansd-*.md`. Lis la note
    existante avant d'en écrire une sur le même sujet ; verse les reports dans le backlog du thème
    (`docs/notes/backlog-*.md`), pas dans un nouveau fichier.
 

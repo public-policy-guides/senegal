@@ -18,7 +18,7 @@
   aux prix de l'année précédente chaînés », ligne B.1 (référence 2021, millions convertis en milliards).
 
 Les classeurs sont lus dans un dossier local (par défaut
-`../../sources-afrique-ouest/corpus/senegal/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
+`${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
 empreintes SHA-256) ; source : https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
 
     uv run scripts/ansd_pib.py [--dossier CHEMIN]
@@ -27,13 +27,15 @@ empreintes SHA-256) ; source : https://www.ansd.sn/Indicateur/comptes-nationaux-
 import argparse
 import csv
 import re
+import os
 from pathlib import Path
 
 import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
-DEFAUT = RACINE.parent.parent / "sources-afrique-ouest" / "corpus" / "senegal" / "ansd"
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
+DEFAUT = SOURCES / "west-africa" / "corpus" / "senegal" / "ansd"
 
 
 def _annees(ligne) -> dict[int, int]:

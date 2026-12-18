@@ -7,7 +7,7 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
   `socle.toml`).
 - **Backlog** : `docs/notes/backlog-*.md` (un par chantier : fiscalité, cotisations sociales, comptes nationaux…). Tout report y va, jamais seulement dans la conversation.
 - **Présentation, installation, usage** : `README.md`.
-- Sources et corpus de la sous-région : `../../sources-afrique-ouest` (registre, notes) ; droit
+- Sources et corpus de la sous-région : `${POLICY_GUIDES_SOURCES}/west-africa` (registre, notes) ; droit
   communautaire : `../../socle-uemoa`.
 - **Agents** : génériques du socle + propres au dépôt (`.pi/agents/herites/`), câblés par `socle.toml`
   (`socle-agents --configurer .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors

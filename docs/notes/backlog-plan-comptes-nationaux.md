@@ -7,7 +7,7 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
 
 - **Grandeurs pivots** (2026-12-09) : `pivots.lock.yml` épingle `pib-courant-ansd` au millésime
   2026-09-22 (classeur lu par `scripts/ansd_pib.py`), `echelle: 0.001` ; dépôt de données
-  `../../sources-afrique-ouest` (`docs/chaines/pivots.md`, backlog `docs/notes/backlog-veille-pivots.md`).
+  `${POLICY_GUIDES_SOURCES}/west-africa` (`docs/chaines/pivots.md`, backlog `docs/notes/backlog-veille-pivots.md`).
   Contrôle : `uv run --project ../../socle-socio-fiscal socle-pivots --etat`. Verrou du socle relevé (suite 17) ; `ihpc-bceao` épinglé
   au 2025-03-19 (série `sn-ipc`, suite 14) ; `depenses-tofe-bceao` (ligne D1) épinglé au 2025-03-19
   (série `sn-tofe-depenses`, version post-audit, suite 17) ; `pib-volume-ansd` épinglé au 2026-09-22

@@ -155,7 +155,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
    sonder|telecharger|indexer|verifier` ; connecteur `src/reperes_senegal/jo_corpus.py`
    (balayage du listing annuel de vie-publique.sn : pas d'URL devinable). Méthode, bilan, anomalies :
    `docs/notes/corpus-jo.md`.
-3. **Registre régional** `~/projets/sources-afrique-ouest/sources/registre.yml` (section
+3. **Registre régional** `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section
    `senegal`) : sites, couverture, JO colonial (CRL, Saint-Louis, 1905-1959).
 4. **En ligne** : vie-publique.sn (codes, budget), DGID, portail CSS-IPRES.
 
