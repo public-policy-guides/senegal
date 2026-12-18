@@ -47,18 +47,7 @@ ce TOFE : leur rendement reste **à reconstituer** et aucune série n'est publi�
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
 Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD en base 2014 [@ansd2024cn] ; le montant observé, en prix courants, figure dans l'onglet Données.
 
-```{python}
-#| echo: false
-#| output: asis
-from socle import plan as socle_plan
-from socle import figtools_riche as fr
-fr.charger_catalogue(racine() / "catalog.yml")
-print(socle_plan.rendement_onglets(
-    socle_plan.charger(racine() / "plan-macro.yml"), "tva",
-    dossier=racine() / "data" / "seriescache", slug="rendement-fiscal",
-    caption="Recettes fiscales du Sénégal : en % du PIB (base 2014) et des recettes totales et dons du TOFE",
-    generated="{{< meta date >}}"))
-```
+{{< include _gen/indirects-tva-rendement.md >}}
 
 La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).

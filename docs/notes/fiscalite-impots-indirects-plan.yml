@@ -26,8 +26,8 @@ sections:
       - {type: chronologie, id: tva-chronologie}
       # Rendement : ligne « Recettes fiscales » du TOFE (approximation du bloc des impôts
       # indirects, rattachement `tva` de plan-macro.yml).
-      - {type: rendement, id: tva-rendement, ref: tva, label: tbl-rendement-fiscal,
-         legende: "Rendement des recettes fiscales, part dans les recettes et le PIB (base 2014)"}
+      - {type: rendement, id: tva-rendement, ref: tva, label: fig-rendement-fiscal, riche: true,
+         legende: "Recettes fiscales du Sénégal : en % du PIB (base 2014) et des recettes totales et dons du TOFE"}
   - id: douane
     titre: Les droits de douane
     blocs:

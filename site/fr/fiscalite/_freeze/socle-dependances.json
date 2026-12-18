@@ -3,7 +3,7 @@
   "_annexe_comptes_nation.qmd": "f373709504d2ca6e0fad70b9f9b80a595af2cd4d",
   "_annexe_pib.qmd": "7e34c22cba5f86ee642f73e6388d8165e103f074",
   "_impot_revenu.qmd": "4624e326912542322b9ddd93b2820dd9efdcb055",
-  "_impots_indirects.qmd": "74d9eda4d937edbda6af049d1c6788c3b6243c36"
+  "_impots_indirects.qmd": "3c7cb792c4cdca219e7d2872937fbb534072d1e4"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
@@ -37,17 +37,13 @@
   "site/fr/fiscalite/figdata/ir-tms.csv.yml": "s1:44ad2555364732a56169d5909b0af8e80f494219"
  },
  "_impots_indirects.qmd": {
-  "catalog.yml": "1cc32d3dea7c57575895d667780cabb124626df8",
-  "dispositifs/tva.yml": "321a78fca74509aa3b7b8ee5ddc8af172dff9314",
-  "plan-macro.yml": "3dbcb4e93c3491c7ec470a04bba790bcbc489165",
   "site/fr/fiscalite/_gen/indirects-base-legislative.md": "bb731e5e3ef85bb5a27b81e63dc5e12438f8f7f9",
   "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "271442437d7f1abe6bd340e69855870efacf1e50",
-  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "f24dee0518f9e1f689fae254f4a16d19239710d3",
+  "site/fr/fiscalite/_gen/indirects-douane-historique.md": "34a27fcbe42f45e8355f4f40fd72f8221f2a3fbb",
   "site/fr/fiscalite/_gen/indirects-douane-valeurs.md": "59f03eaa73ffc1d73bb2eafe2c9fd221d9f0fda8",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "19a14b8edb33e21690ea34c90ede92ad2ae409b3",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "53c7becf45fec011ff543fd963d0f116e27a6cd7",
-  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "685a58d664611b16b7f08022f355d89ec1ad854d",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv": "s1:51ed2b5a8eac45d72cfe640cc2f3c7edc27ca9fa",
-  "site/fr/fiscalite/figdata/rendement-fiscal.csv.yml": "s1:6d59274361ceea5a0634acbf5edbe1eaf1e74e28"
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "40566115ae09050a3b3e0862cba3d7944e8fa126",
+  "site/fr/fiscalite/_gen/indirects-tva-rendement.md": "6d8e0b6b727a0d89c6f8619af48e6a535924a777",
+  "site/fr/fiscalite/_gen/indirects-tva-valeurs.md": "685a58d664611b16b7f08022f355d89ec1ad854d"
  }
 }

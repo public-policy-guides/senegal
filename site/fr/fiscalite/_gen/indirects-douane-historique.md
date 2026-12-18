@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-::: {.callout-note collapse="true" title="Historique des valeurs"}
+::: {.callout-note .registre-textes collapse="true" title="Historique des valeurs"}
 
 | Catégorie de biens | depuis 2000 | depuis 2015 |
 |---|---|---|
