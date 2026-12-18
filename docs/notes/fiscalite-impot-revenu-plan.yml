@@ -10,6 +10,6 @@ sections:
     titre: L'impôt sur le revenu
     blocs:
       - {type: bareme_reel, id: ir-bareme-reel, parametre: bareme_ir, label: fig-ir-bareme-reel,
-         revenus: [1000000, 3000000, 10000000, 30000000], prix: sn-ipc,
-         legende: "Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante",
-         note: "Revenus de référence par part, avant réduction pour charges de famille et plafonnement. Le barème de 2013 vaut jusqu'aux revenus 2021, celui de la loi n° 2022-19 depuis les revenus 2022."}
+         revenus: [2000000, 8000000, 60000000], prix: sn-ipc,
+         legende: "Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante",
+         note: "Revenus imposables de référence de 2, 8 et 60 millions de FCFA de 2024, avant réduction pour charges de famille et plafonnement. Le barème de 2013 est tenu pour inchangé jusqu'aux revenus 2021 (lois de finances de 2014 à 2017 et de 2019 non examinées pour l'article 173) ; celui de la loi n° 2022-19 vaut depuis les revenus 2022. Valeurs calculées, non observées."}

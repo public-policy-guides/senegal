@@ -143,7 +143,7 @@ parametres:
     datation: revenus      # dates = années de revenu (convention du dispositif)
     type: bareme
     libelle: Barème progressif de l'impôt sur le revenu (art. 173 du CGI)
-    champ: revenu net imposable annuel, par part ; seuil = début de la tranche
+    champ: revenu net imposable annuel (pas de quotient familial depuis 2013) ; seuil = début de la tranche
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif
     valeurs:

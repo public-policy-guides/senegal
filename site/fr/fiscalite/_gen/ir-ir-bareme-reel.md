@@ -21,8 +21,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 .figure-svg g.infobulle { cursor: help; }
 .figure-svg g.infobulle:hover path, .figure-svg g.infobulle:hover use { fill-opacity: .12 !important; }
 </style>
-<div class="figure-svg" role="img" aria-label="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante — Taux d'un revenu réel constant">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 675.773438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<div class="figure-svg" role="img" aria-label="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante — Taux d'un revenu réel constant">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 676.643438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -42,8 +42,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
  <g id="figure_1">
   <g id="patch_1">
    <path d="M -0 366.175505 
-L 675.773438 366.175505 
-L 675.773438 0 
+L 676.643438 366.175505 
+L 676.643438 0 
 L -0 0 
 z
 " style="fill: #ffffff"/>
@@ -51,23 +51,23 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 41.325781 291.31881 
-L 668.573438 291.31881 
-L 668.573438 7.2 
+L 669.443437 291.31881 
+L 669.443437 7.2 
 L 41.325781 7.2 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 511.761523 291.31881 
-L 511.761523 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
+    <path d="M 512.414023 291.31881 
+L 512.414023 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_2">
-      <path d="M 119.731738 291.31881 
-L 119.731738 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 119.840488 291.31881 
+L 119.840488 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_3">
       <defs>
@@ -76,12 +76,12 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m6c36d5f09e" x="119.731738" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="119.840488" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 2014 -->
-      <g transform="translate(107.006738 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(107.115488 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
@@ -171,18 +171,18 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_4">
-      <path d="M 224.273014 291.31881 
-L 224.273014 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 224.526764 291.31881 
+L 224.526764 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="224.273014" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="224.526764" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2016 -->
-      <g transform="translate(211.548014 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(211.801764 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-19" d="M 2113 2584 
 Q 1688 2584 1439 2293 
@@ -224,18 +224,18 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_6">
-      <path d="M 328.81429 291.31881 
-L 328.81429 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 329.21304 291.31881 
+L 329.21304 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="328.81429" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="329.21304" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 2018 -->
-      <g transform="translate(316.08929 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(316.48804 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1b" d="M 2034 2216 
 Q 1584 2216 1326 1975 
@@ -286,18 +286,18 @@ z
     </g>
     <g id="xtick_4">
      <g id="line2d_8">
-      <path d="M 433.355566 291.31881 
-L 433.355566 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 433.899316 291.31881 
+L 433.899316 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="433.355566" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="433.899316" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 2020 -->
-      <g transform="translate(420.630566 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(421.174316 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -307,18 +307,18 @@ L 433.355566 7.2
     </g>
     <g id="xtick_5">
      <g id="line2d_10">
-      <path d="M 537.896842 291.31881 
-L 537.896842 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 538.585592 291.31881 
+L 538.585592 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="537.896842" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="538.585592" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 2022 -->
-      <g transform="translate(525.171842 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(525.860592 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -328,18 +328,18 @@ L 537.896842 7.2
     </g>
     <g id="xtick_6">
      <g id="line2d_12">
-      <path d="M 642.438118 291.31881 
-L 642.438118 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 643.271868 291.31881 
+L 643.271868 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_13">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="642.438118" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="643.271868" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 2024 -->
-      <g transform="translate(629.713118 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(630.546868 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -349,7 +349,7 @@ L 642.438118 7.2
     </g>
     <g id="text_7">
      <!-- Année de revenus -->
-     <g transform="translate(309.609766 320.317247) scale(0.1 -0.1)">
+     <g transform="translate(310.044766 320.317247) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-24" d="M 2188 4044 
 L 1331 1722 
@@ -573,8 +573,8 @@ z
     <g id="ytick_1">
      <g id="line2d_14">
       <path d="M 41.325781 291.31881 
-L 668.573438 291.31881 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+L 669.443437 291.31881 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_15">
       <defs>
@@ -595,18 +595,18 @@ L -3.5 0
     </g>
     <g id="ytick_2">
      <g id="line2d_16">
-      <path d="M 41.325781 230.644822 
-L 668.573438 230.644822 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 234.360069 
+L 669.443437 234.360069 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_17">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="230.644822" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="234.360069" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- 10 -->
-      <g transform="translate(21.600781 234.44365) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 238.158897) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-14"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -614,18 +614,18 @@ L 668.573438 230.644822
     </g>
     <g id="ytick_3">
      <g id="line2d_18">
-      <path d="M 41.325781 169.970833 
-L 668.573438 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 177.401328 
+L 669.443437 177.401328 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_19">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="169.970833" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="177.401328" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
       <!-- 20 -->
-      <g transform="translate(21.600781 173.769661) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 181.200156) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -633,18 +633,18 @@ L 668.573438 169.970833
     </g>
     <g id="ytick_4">
      <g id="line2d_20">
-      <path d="M 41.325781 109.296845 
-L 668.573438 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 120.442587 
+L 669.443437 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_21">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="109.296845" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="120.442587" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
       <!-- 30 -->
-      <g transform="translate(21.600781 113.095673) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 124.241415) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
@@ -686,18 +686,18 @@ z
     </g>
     <g id="ytick_5">
      <g id="line2d_22">
-      <path d="M 41.325781 48.622856 
-L 668.573438 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 63.483846 
+L 669.443437 63.483846 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_23">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="48.622856" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="63.483846" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
       <!-- 40 -->
-      <g transform="translate(21.600781 52.421684) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 67.282674) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-17"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -948,17 +948,17 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 267.184606 
-L 119.731738 268.253957 
-L 172.002376 268.155772 
-L 224.273014 267.280857 
-L 276.543652 265.178742 
-L 328.81429 264.747231 
-L 381.084928 263.797205 
-L 433.355566 261.482122 
-L 485.626204 259.563471 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-0" class="infobulle"><title>Revenu de 2 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 220.395206 
+L 119.840488 221.494684 
+L 172.183626 221.393733 
+L 224.526764 220.494169 
+L 276.869902 218.33283 
+L 329.21304 217.889161 
+L 381.556178 216.91237 
+L 433.899316 214.532063 
+L 486.242454 212.559358 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mc002757384" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -972,70 +972,70 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #bf8700"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mc002757384" x="67.4611" y="267.184606" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="119.731738" y="268.253957" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="172.002376" y="268.155772" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="224.273014" y="267.280857" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="276.543652" y="265.178742" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="328.81429" y="264.747231" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="381.084928" y="263.797205" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="433.355566" y="261.482122" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="485.626204" y="259.563471" style="fill: #bf8700; stroke: #bf8700"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mc002757384" x="67.49735" y="220.395206" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="119.840488" y="221.494684" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="172.183626" y="221.393733" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="224.526764" y="220.494169" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="276.869902" y="218.33283" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="329.21304" y="217.889161" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="381.556178" y="216.91237" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="433.899316" y="214.532063" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="486.242454" y="212.559358" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
    <g id="line2d_24">
-    <path d="M 67.4611 169.970833 
-L 93.596419 169.970833 
-L 93.596419 169.970833 
-L 145.867057 169.970833 
-L 145.867057 169.970833 
-L 198.137695 169.970833 
-L 198.137695 169.970833 
-L 250.408333 169.970833 
-L 250.408333 169.970833 
-L 302.678971 169.970833 
-L 302.678971 169.970833 
-L 354.949609 169.970833 
-L 354.949609 169.970833 
-L 407.220247 169.970833 
-L 407.220247 169.970833 
-L 459.490885 169.970833 
-L 459.490885 169.970833 
-L 485.626204 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 120.442587 
+L 93.668919 120.442587 
+L 93.668919 120.442587 
+L 146.012057 120.442587 
+L 146.012057 120.442587 
+L 198.355195 120.442587 
+L 198.355195 120.442587 
+L 250.698333 120.442587 
+L 250.698333 120.442587 
+L 303.041471 120.442587 
+L 303.041471 120.442587 
+L 355.384609 120.442587 
+L 355.384609 120.442587 
+L 407.727747 120.442587 
+L 407.727747 120.442587 
+L 460.070885 120.442587 
+L 460.070885 120.442587 
+L 486.242454 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 251.601335 
-L 590.16748 247.037503 
-L 642.438118 246.420059 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mc002757384" x="537.896842" y="251.601335" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="590.16748" y="247.037503" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="642.438118" y="246.420059" style="fill: #bf8700; stroke: #bf8700"/>
+   <g id="ib-1" class="infobulle"><title>Revenu de 2 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 204.3729 
+L 590.92873 199.68049 
+L 643.271868 199.04565 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mc002757384" x="538.585592" y="204.3729" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="590.92873" y="199.68049" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="643.271868" y="199.04565" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
    <g id="line2d_25">
-    <path d="M 537.896842 169.970833 
-L 564.032161 169.970833 
-L 564.032161 169.970833 
-L 616.302799 169.970833 
-L 616.302799 169.970833 
-L 642.438118 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 120.442587 
+L 564.757161 120.442587 
+L 564.757161 120.442587 
+L 617.100299 120.442587 
+L 617.100299 120.442587 
+L 643.271868 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 180.278329 
-L 119.731738 181.059126 
-L 172.002376 180.987435 
-L 224.273014 180.348608 
-L 276.543652 178.81373 
-L 328.81429 178.498659 
-L 381.084928 177.804989 
-L 433.355566 176.114611 
-L 485.626204 174.713692 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-2" class="infobulle"><title>Revenu de 8 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 135.05873 
+L 119.840488 135.53278 
+L 172.183626 135.489254 
+L 224.526764 135.101399 
+L 276.869902 134.169517 
+L 329.21304 133.978225 
+L 381.556178 133.557072 
+L 433.899316 132.530781 
+L 486.242454 131.68023 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="m756db7f04f" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -1049,70 +1049,70 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #0969da"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m756db7f04f" x="67.4611" y="180.278329" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="119.731738" y="181.059126" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="172.002376" y="180.987435" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="224.273014" y="180.348608" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="276.543652" y="178.81373" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="328.81429" y="178.498659" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="381.084928" y="177.804989" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="433.355566" y="176.114611" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="485.626204" y="174.713692" style="fill: #0969da; stroke: #0969da"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#m756db7f04f" x="67.49735" y="135.05873" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="119.840488" y="135.53278" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="172.183626" y="135.489254" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="224.526764" y="135.101399" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="276.869902" y="134.169517" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="329.21304" y="133.978225" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="381.556178" y="133.557072" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="433.899316" y="132.530781" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="486.242454" y="131.68023" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
    <g id="line2d_26">
-    <path d="M 67.4611 109.296845 
-L 93.596419 109.296845 
-L 93.596419 109.296845 
-L 145.867057 109.296845 
-L 145.867057 109.296845 
-L 198.137695 109.296845 
-L 198.137695 109.296845 
-L 250.408333 109.296845 
-L 250.408333 109.296845 
-L 302.678971 109.296845 
-L 302.678971 109.296845 
-L 354.949609 109.296845 
-L 354.949609 109.296845 
-L 407.220247 109.296845 
-L 407.220247 109.296845 
-L 459.490885 109.296845 
-L 459.490885 109.296845 
-L 485.626204 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 91.963217 
+L 93.668919 91.963217 
+L 93.668919 91.963217 
+L 146.012057 91.963217 
+L 146.012057 91.963217 
+L 198.355195 91.963217 
+L 198.355195 91.963217 
+L 250.698333 91.963217 
+L 250.698333 91.963217 
+L 303.041471 91.963217 
+L 303.041471 91.963217 
+L 355.384609 91.963217 
+L 355.384609 91.963217 
+L 407.727747 91.963217 
+L 407.727747 91.963217 
+L 460.070885 91.963217 
+L 460.070885 91.963217 
+L 486.242454 91.963217 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 168.900068 
-L 590.16748 165.567747 
-L 642.438118 165.116914 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m756db7f04f" x="537.896842" y="168.900068" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="590.16748" y="165.567747" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="642.438118" y="165.116914" style="fill: #0969da; stroke: #0969da"/>
+   <g id="ib-3" class="infobulle"><title>Revenu de 8 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 128.150562 
+L 590.92873 126.127385 
+L 643.271868 125.853668 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#m756db7f04f" x="538.585592" y="128.150562" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="590.92873" y="126.127385" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="643.271868" y="125.853668" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
    <g id="line2d_27">
-    <path d="M 537.896842 109.296845 
-L 564.032161 109.296845 
-L 564.032161 109.296845 
-L 616.302799 109.296845 
-L 616.302799 109.296845 
-L 642.438118 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 91.963217 
+L 564.757161 91.963217 
+L 564.757161 91.963217 
+L 617.100299 91.963217 
+L 617.100299 91.963217 
+L 643.271868 91.963217 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 10 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 115.685053 
-L 119.731738 116.089031 
-L 172.002376 116.051939 
-L 224.273014 115.721415 
-L 276.543652 114.882378 
-L 328.81429 114.664568 
-L 381.084928 114.185031 
-L 433.355566 113.016465 
-L 485.626204 112.048003 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-4" class="infobulle"><title>Revenu de 60 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 76.050353 
+L 119.840488 76.188585 
+L 172.183626 76.175893 
+L 224.526764 76.062795 
+L 276.869902 75.791062 
+L 329.21304 75.735282 
+L 381.556178 75.612475 
+L 433.899316 75.313212 
+L 486.242454 75.065194 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mdafbd9d5a0" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -1126,135 +1126,58 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #1a7f37"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mdafbd9d5a0" x="67.4611" y="115.685053" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="119.731738" y="116.089031" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="172.002376" y="116.051939" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="224.273014" y="115.721415" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="276.543652" y="114.882378" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="328.81429" y="114.664568" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="381.084928" y="114.185031" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="433.355566" y="113.016465" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="485.626204" y="112.048003" style="fill: #1a7f37; stroke: #1a7f37"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mdafbd9d5a0" x="67.49735" y="76.050353" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="119.840488" y="76.188585" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="172.183626" y="76.175893" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="224.526764" y="76.062795" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="276.869902" y="75.791062" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="329.21304" y="75.735282" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="381.556178" y="75.612475" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="433.899316" y="75.313212" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="486.242454" y="75.065194" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
    <g id="line2d_28">
-    <path d="M 67.4611 78.95985 
-L 93.596419 78.95985 
-L 93.596419 78.95985 
-L 145.867057 78.95985 
-L 145.867057 78.95985 
-L 198.137695 78.95985 
-L 198.137695 78.95985 
-L 250.408333 78.95985 
-L 250.408333 66.825053 
-L 302.678971 66.825053 
-L 302.678971 66.825053 
-L 354.949609 66.825053 
-L 354.949609 66.825053 
-L 407.220247 66.825053 
-L 407.220247 66.825053 
-L 459.490885 66.825053 
-L 459.490885 66.825053 
-L 485.626204 66.825053 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 63.483846 
+L 93.668919 63.483846 
+L 93.668919 63.483846 
+L 146.012057 63.483846 
+L 146.012057 63.483846 
+L 198.355195 63.483846 
+L 198.355195 63.483846 
+L 250.698333 63.483846 
+L 250.698333 63.483846 
+L 303.041471 63.483846 
+L 303.041471 63.483846 
+L 355.384609 63.483846 
+L 355.384609 63.483846 
+L 407.727747 63.483846 
+L 407.727747 63.483846 
+L 460.070885 63.483846 
+L 460.070885 63.483846 
+L 486.242454 63.483846 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 10 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 108.02902 
-L 590.16748 105.725372 
-L 642.438118 105.413709 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mdafbd9d5a0" x="537.896842" y="108.02902" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="590.16748" y="105.725372" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="642.438118" y="105.413709" style="fill: #1a7f37; stroke: #1a7f37"/>
+   <g id="ib-5" class="infobulle"><title>Revenu de 60 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 72.153099 
+L 590.92873 70.713073 
+L 643.271868 70.518251 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mdafbd9d5a0" x="538.585592" y="72.153099" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="590.92873" y="70.713073" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="643.271868" y="70.518251" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
    <g id="line2d_29">
-    <path d="M 537.896842 66.825053 
-L 564.032161 66.825053 
-L 564.032161 66.825053 
-L 616.302799 66.825053 
-L 616.302799 66.825053 
-L 642.438118 66.825053 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
-   </g>
-   <g id="ib-6" class="infobulle"><title>Revenu de 30 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 75.395221 
-L 119.731738 75.689717 
-L 172.002376 75.662677 
-L 224.273014 75.421728 
-L 276.543652 74.842812 
-L 328.81429 74.723975 
-L 381.084928 74.462341 
-L 433.355566 73.824775 
-L 485.626204 73.296384 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-    <defs>
-     <path id="m573cc47c79" d="M 0 1.4 
-C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
-C 1.252487 0.727412 1.4 0.371284 1.4 0 
-C 1.4 -0.371284 1.252487 -0.727412 0.989949 -0.989949 
-C 0.727412 -1.252487 0.371284 -1.4 0 -1.4 
-C -0.371284 -1.4 -0.727412 -1.252487 -0.989949 -0.989949 
-C -1.252487 -0.727412 -1.4 -0.371284 -1.4 0 
-C -1.4 0.371284 -1.252487 0.727412 -0.989949 0.989949 
-C -0.727412 1.252487 -0.371284 1.4 0 1.4 
-z
-" style="stroke: #8250df"/>
-    </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m573cc47c79" x="67.4611" y="75.395221" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="119.731738" y="75.689717" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="172.002376" y="75.662677" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="224.273014" y="75.421728" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="276.543652" y="74.842812" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="328.81429" y="74.723975" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="381.084928" y="74.462341" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="433.355566" y="73.824775" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="485.626204" y="73.296384" style="fill: #8250df; stroke: #8250df"/>
-    </g>
-   </g>
-   <g id="line2d_30">
-    <path d="M 67.4611 48.622856 
-L 93.596419 48.622856 
-L 93.596419 48.622856 
-L 145.867057 48.622856 
-L 145.867057 48.622856 
-L 198.137695 48.622856 
-L 198.137695 48.622856 
-L 250.408333 48.622856 
-L 250.408333 48.622856 
-L 302.678971 48.622856 
-L 302.678971 48.622856 
-L 354.949609 48.622856 
-L 354.949609 48.622856 
-L 407.220247 48.622856 
-L 407.220247 48.622856 
-L 459.490885 48.622856 
-L 459.490885 48.622856 
-L 485.626204 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #8250df; stroke-opacity: 0.9"/>
-   </g>
-   <g id="ib-7" class="infobulle"><title>Revenu de 30 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 71.103637 
-L 590.16748 69.846772 
-L 642.438118 69.67673 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m573cc47c79" x="537.896842" y="71.103637" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="590.16748" y="69.846772" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="642.438118" y="69.67673" style="fill: #8250df; stroke: #8250df"/>
-    </g>
-   </g>
-   <g id="line2d_31">
-    <path d="M 537.896842 48.622856 
-L 564.032161 48.622856 
-L 564.032161 48.622856 
-L 616.302799 48.622856 
-L 616.302799 48.622856 
-L 642.438118 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #8250df; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 46.396224 
+L 564.757161 46.396224 
+L 564.757161 46.396224 
+L 617.100299 46.396224 
+L 617.100299 46.396224 
+L 643.271868 46.396224 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
    <g id="patch_3">
     <path d="M 41.325781 291.31881 
@@ -1262,23 +1185,23 @@ L 41.325781 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 668.573438 291.31881 
-L 668.573438 7.2 
+    <path d="M 669.443437 291.31881 
+L 669.443437 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 41.325781 291.31881 
-L 668.573437 291.31881 
+L 669.443438 291.31881 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 41.325781 7.2 
-L 668.573437 7.2 
+L 669.443438 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_14">
     <!-- Réforme 2022 -->
-    <g style="fill: #57606a" transform="translate(515.761523 17.198828) scale(0.075 -0.075)">
+    <g style="fill: #57606a" transform="translate(516.414023 17.198828) scale(0.075 -0.075)">
      <defs>
       <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
@@ -1366,18 +1289,18 @@ z
     </g>
    </g>
    <g id="legend_1">
-    <g id="line2d_32">
-     <path d="M 95.877734 338.733005 
-L 103.877734 338.733005 
-L 111.877734 338.733005 
+    <g id="line2d_30">
+     <path d="M 100.996484 339.053005 
+L 108.996484 339.053005 
+L 116.996484 339.053005 
 " style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mc002757384" x="103.877734" y="338.733005" style="fill: #bf8700; stroke: #bf8700"/>
+      <use xlink:href="#mc002757384" x="108.996484" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
      </g>
     </g>
     <g id="text_15">
-     <!-- Revenu de 1 000 000 (valeurs de 2024) -->
-     <g transform="translate(118.277734 341.533005) scale(0.08 -0.08)">
+     <!-- Revenu de 2 000 000 (valeurs de 2024) -->
+     <g transform="translate(123.396484 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4f" d="M 603 4863 
 L 1178 4863 
@@ -1397,7 +1320,7 @@ z
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-14" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(657.984375 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -1426,18 +1349,18 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
      </g>
     </g>
-    <g id="line2d_33">
-     <path d="M 95.877734 350.73363 
-L 103.877734 350.73363 
-L 111.877734 350.73363 
+    <g id="line2d_31">
+     <path d="M 100.996484 351.05363 
+L 108.996484 351.05363 
+L 116.996484 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m756db7f04f" x="103.877734" y="350.73363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#m756db7f04f" x="108.996484" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
     <g id="text_16">
-     <!-- Revenu de 3 000 000 (valeurs de 2024) -->
-     <g transform="translate(118.277734 353.53363) scale(0.08 -0.08)">
+     <!-- Revenu de 8 000 000 (valeurs de 2024) -->
+     <g transform="translate(123.396484 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -1448,7 +1371,7 @@ L 111.877734 350.73363
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-16" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-1b" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(657.984375 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -1477,18 +1400,18 @@ L 111.877734 350.73363
       <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
      </g>
     </g>
-    <g id="line2d_34">
-     <path d="M 293.538984 338.733005 
-L 301.538984 338.733005 
-L 309.538984 338.733005 
+    <g id="line2d_32">
+     <path d="M 298.657734 339.053005 
+L 306.657734 339.053005 
+L 314.657734 339.053005 
 " style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mdafbd9d5a0" x="301.538984" y="338.733005" style="fill: #1a7f37; stroke: #1a7f37"/>
+      <use xlink:href="#mdafbd9d5a0" x="306.657734" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
      </g>
     </g>
     <g id="text_17">
-     <!-- Revenu de 10 000 000 (valeurs de 2024) -->
-     <g transform="translate(315.938984 341.533005) scale(0.08 -0.08)">
+     <!-- Revenu de 60 000 000 (valeurs de 2024) -->
+     <g transform="translate(321.057734 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -1499,7 +1422,7 @@ L 309.538984 338.733005
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-14" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-19" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(689.828125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -1529,67 +1452,15 @@ L 309.538984 338.733005
       <use xlink:href="#DejaVuSans-c" transform="translate(2015.375 0)"/>
      </g>
     </g>
-    <g id="line2d_35">
-     <path d="M 293.538984 350.73363 
-L 301.538984 350.73363 
-L 309.538984 350.73363 
-" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-     <g>
-      <use xlink:href="#m573cc47c79" x="301.538984" y="350.73363" style="fill: #8250df; stroke: #8250df"/>
-     </g>
-    </g>
-    <g id="text_18">
-     <!-- Revenu de 30 000 000 (valeurs de 2024) -->
-     <g transform="translate(315.938984 353.53363) scale(0.08 -0.08)">
-      <use xlink:href="#DejaVuSans-35"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(185.71875 0)"/>
-      <use xlink:href="#DejaVuSans-51" transform="translate(247.25 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(310.625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(374 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-16" transform="translate(562.578125 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(626.203125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(689.828125 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(785.234375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(848.859375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(912.484375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1135.140625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1166.921875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1205.9375 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1265.125 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1326.40625 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1354.1875 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1415.71875 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1479.09375 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1520.203125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1572.296875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1604.078125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1667.5625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1729.09375 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1951.75 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(2015.375 0)"/>
-     </g>
-    </g>
-    <g id="line2d_36">
-     <path d="M 496.290234 338.733005 
-L 504.290234 338.733005 
-L 512.290234 338.733005 
+    <g id="line2d_33">
+     <path d="M 298.657734 351.05363 
+L 306.657734 351.05363 
+L 314.657734 351.05363 
 " style="fill: none; stroke: #57606a; stroke-width: 1.9; stroke-linecap: square"/>
     </g>
-    <g id="text_19">
+    <g id="text_18">
      <!-- taux moyen (trait plein) -->
-     <g transform="translate(518.690234 341.533005) scale(0.08 -0.08)">
+     <g transform="translate(321.057734 353.85363) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-57" d="M 1172 4494 
 L 1172 3500 
@@ -1695,15 +1566,15 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1152.625 0)"/>
      </g>
     </g>
-    <g id="line2d_37">
-     <path d="M 496.290234 351.05363 
-L 504.290234 351.05363 
-L 512.290234 351.05363 
+    <g id="line2d_34">
+     <path d="M 501.408984 339.053005 
+L 509.408984 339.053005 
+L 517.408984 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
-    <g id="text_20">
+    <g id="text_19">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(518.690234 353.85363) scale(0.08 -0.08)">
+     <g transform="translate(523.808984 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -1768,8 +1639,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p2480eafc4b">
-   <rect x="41.325781" y="7.2" width="627.247656" height="284.11881"/>
+  <clipPath id="pf391f87db6">
+   <rect x="41.325781" y="7.2" width="628.117656" height="284.11881"/>
   </clipPath>
  </defs>
 </svg>
@@ -1781,13 +1652,13 @@ z
 
 ::: {.content-hidden when-format="html"}
 
-![](_gen/fig/ir-bareme-reel.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante — Taux d'un revenu réel constant"}
+![](_gen/fig/ir-bareme-reel.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante — Taux d'un revenu réel constant"}
 
 :::
 
 ### Seuils en valeurs de 2024
 
-![](_gen/fig/ir-bareme-reel-2.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante — Seuils en valeurs de 2024"}
+![](_gen/fig/ir-bareme-reel-2.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante — Seuils en valeurs de 2024"}
 
 :::
 
@@ -1802,8 +1673,8 @@ z
 .figure-svg g.infobulle { cursor: help; }
 .figure-svg g.infobulle:hover path, .figure-svg g.infobulle:hover use { fill-opacity: .12 !important; }
 </style>
-<div class="figure-svg" role="img" aria-label="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante — Taux d'un revenu réel constant">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 675.773438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<div class="figure-svg" role="img" aria-label="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante — Taux d'un revenu réel constant">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 676.643438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1823,8 +1694,8 @@ z
  <g id="figure_1">
   <g id="patch_1">
    <path d="M -0 366.175505 
-L 675.773438 366.175505 
-L 675.773438 0 
+L 676.643438 366.175505 
+L 676.643438 0 
 L -0 0 
 z
 " style="fill: #ffffff"/>
@@ -1832,23 +1703,23 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 41.325781 291.31881 
-L 668.573438 291.31881 
-L 668.573438 7.2 
+L 669.443437 291.31881 
+L 669.443437 7.2 
 L 41.325781 7.2 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 511.761523 291.31881 
-L 511.761523 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
+    <path d="M 512.414023 291.31881 
+L 512.414023 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_2">
-      <path d="M 119.731738 291.31881 
-L 119.731738 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 119.840488 291.31881 
+L 119.840488 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_3">
       <defs>
@@ -1857,12 +1728,12 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m6c36d5f09e" x="119.731738" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="119.840488" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 2014 -->
-      <g transform="translate(107.006738 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(107.115488 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
@@ -1952,18 +1823,18 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_4">
-      <path d="M 224.273014 291.31881 
-L 224.273014 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 224.526764 291.31881 
+L 224.526764 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="224.273014" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="224.526764" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2016 -->
-      <g transform="translate(211.548014 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(211.801764 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-19" d="M 2113 2584 
 Q 1688 2584 1439 2293 
@@ -2005,18 +1876,18 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_6">
-      <path d="M 328.81429 291.31881 
-L 328.81429 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 329.21304 291.31881 
+L 329.21304 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="328.81429" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="329.21304" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 2018 -->
-      <g transform="translate(316.08929 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(316.48804 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1b" d="M 2034 2216 
 Q 1584 2216 1326 1975 
@@ -2067,18 +1938,18 @@ z
     </g>
     <g id="xtick_4">
      <g id="line2d_8">
-      <path d="M 433.355566 291.31881 
-L 433.355566 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 433.899316 291.31881 
+L 433.899316 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="433.355566" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="433.899316" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 2020 -->
-      <g transform="translate(420.630566 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(421.174316 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -2088,18 +1959,18 @@ L 433.355566 7.2
     </g>
     <g id="xtick_5">
      <g id="line2d_10">
-      <path d="M 537.896842 291.31881 
-L 537.896842 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 538.585592 291.31881 
+L 538.585592 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="537.896842" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="538.585592" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 2022 -->
-      <g transform="translate(525.171842 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(525.860592 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -2109,18 +1980,18 @@ L 537.896842 7.2
     </g>
     <g id="xtick_6">
      <g id="line2d_12">
-      <path d="M 642.438118 291.31881 
-L 642.438118 7.2 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 643.271868 291.31881 
+L 643.271868 7.2 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_13">
       <g>
-       <use xlink:href="#m6c36d5f09e" x="642.438118" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6c36d5f09e" x="643.271868" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 2024 -->
-      <g transform="translate(629.713118 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(630.546868 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -2130,7 +2001,7 @@ L 642.438118 7.2
     </g>
     <g id="text_7">
      <!-- Année de revenus -->
-     <g transform="translate(309.609766 320.317247) scale(0.1 -0.1)">
+     <g transform="translate(310.044766 320.317247) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-24" d="M 2188 4044 
 L 1331 1722 
@@ -2354,8 +2225,8 @@ z
     <g id="ytick_1">
      <g id="line2d_14">
       <path d="M 41.325781 291.31881 
-L 668.573438 291.31881 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+L 669.443437 291.31881 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_15">
       <defs>
@@ -2376,18 +2247,18 @@ L -3.5 0
     </g>
     <g id="ytick_2">
      <g id="line2d_16">
-      <path d="M 41.325781 230.644822 
-L 668.573438 230.644822 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 234.360069 
+L 669.443437 234.360069 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_17">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="230.644822" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="234.360069" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- 10 -->
-      <g transform="translate(21.600781 234.44365) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 238.158897) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-14"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -2395,18 +2266,18 @@ L 668.573438 230.644822
     </g>
     <g id="ytick_3">
      <g id="line2d_18">
-      <path d="M 41.325781 169.970833 
-L 668.573438 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 177.401328 
+L 669.443437 177.401328 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_19">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="169.970833" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="177.401328" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
       <!-- 20 -->
-      <g transform="translate(21.600781 173.769661) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 181.200156) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -2414,18 +2285,18 @@ L 668.573438 169.970833
     </g>
     <g id="ytick_4">
      <g id="line2d_20">
-      <path d="M 41.325781 109.296845 
-L 668.573438 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 120.442587 
+L 669.443437 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_21">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="109.296845" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="120.442587" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
       <!-- 30 -->
-      <g transform="translate(21.600781 113.095673) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 124.241415) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
@@ -2467,18 +2338,18 @@ z
     </g>
     <g id="ytick_5">
      <g id="line2d_22">
-      <path d="M 41.325781 48.622856 
-L 668.573438 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 41.325781 63.483846 
+L 669.443437 63.483846 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_23">
       <g>
-       <use xlink:href="#mdccd2068ad" x="41.325781" y="48.622856" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mdccd2068ad" x="41.325781" y="63.483846" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
       <!-- 40 -->
-      <g transform="translate(21.600781 52.421684) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 67.282674) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-17"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
@@ -2729,17 +2600,17 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 267.184606 
-L 119.731738 268.253957 
-L 172.002376 268.155772 
-L 224.273014 267.280857 
-L 276.543652 265.178742 
-L 328.81429 264.747231 
-L 381.084928 263.797205 
-L 433.355566 261.482122 
-L 485.626204 259.563471 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-0" class="infobulle"><title>Revenu de 2 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 220.395206 
+L 119.840488 221.494684 
+L 172.183626 221.393733 
+L 224.526764 220.494169 
+L 276.869902 218.33283 
+L 329.21304 217.889161 
+L 381.556178 216.91237 
+L 433.899316 214.532063 
+L 486.242454 212.559358 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mc002757384" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -2753,70 +2624,70 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #bf8700"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mc002757384" x="67.4611" y="267.184606" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="119.731738" y="268.253957" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="172.002376" y="268.155772" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="224.273014" y="267.280857" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="276.543652" y="265.178742" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="328.81429" y="264.747231" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="381.084928" y="263.797205" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="433.355566" y="261.482122" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="485.626204" y="259.563471" style="fill: #bf8700; stroke: #bf8700"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mc002757384" x="67.49735" y="220.395206" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="119.840488" y="221.494684" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="172.183626" y="221.393733" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="224.526764" y="220.494169" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="276.869902" y="218.33283" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="329.21304" y="217.889161" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="381.556178" y="216.91237" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="433.899316" y="214.532063" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="486.242454" y="212.559358" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
    <g id="line2d_24">
-    <path d="M 67.4611 169.970833 
-L 93.596419 169.970833 
-L 93.596419 169.970833 
-L 145.867057 169.970833 
-L 145.867057 169.970833 
-L 198.137695 169.970833 
-L 198.137695 169.970833 
-L 250.408333 169.970833 
-L 250.408333 169.970833 
-L 302.678971 169.970833 
-L 302.678971 169.970833 
-L 354.949609 169.970833 
-L 354.949609 169.970833 
-L 407.220247 169.970833 
-L 407.220247 169.970833 
-L 459.490885 169.970833 
-L 459.490885 169.970833 
-L 485.626204 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 120.442587 
+L 93.668919 120.442587 
+L 93.668919 120.442587 
+L 146.012057 120.442587 
+L 146.012057 120.442587 
+L 198.355195 120.442587 
+L 198.355195 120.442587 
+L 250.698333 120.442587 
+L 250.698333 120.442587 
+L 303.041471 120.442587 
+L 303.041471 120.442587 
+L 355.384609 120.442587 
+L 355.384609 120.442587 
+L 407.727747 120.442587 
+L 407.727747 120.442587 
+L 460.070885 120.442587 
+L 460.070885 120.442587 
+L 486.242454 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 251.601335 
-L 590.16748 247.037503 
-L 642.438118 246.420059 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mc002757384" x="537.896842" y="251.601335" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="590.16748" y="247.037503" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mc002757384" x="642.438118" y="246.420059" style="fill: #bf8700; stroke: #bf8700"/>
+   <g id="ib-1" class="infobulle"><title>Revenu de 2 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 204.3729 
+L 590.92873 199.68049 
+L 643.271868 199.04565 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mc002757384" x="538.585592" y="204.3729" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="590.92873" y="199.68049" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mc002757384" x="643.271868" y="199.04565" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
    <g id="line2d_25">
-    <path d="M 537.896842 169.970833 
-L 564.032161 169.970833 
-L 564.032161 169.970833 
-L 616.302799 169.970833 
-L 616.302799 169.970833 
-L 642.438118 169.970833 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 120.442587 
+L 564.757161 120.442587 
+L 564.757161 120.442587 
+L 617.100299 120.442587 
+L 617.100299 120.442587 
+L 643.271868 120.442587 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 180.278329 
-L 119.731738 181.059126 
-L 172.002376 180.987435 
-L 224.273014 180.348608 
-L 276.543652 178.81373 
-L 328.81429 178.498659 
-L 381.084928 177.804989 
-L 433.355566 176.114611 
-L 485.626204 174.713692 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-2" class="infobulle"><title>Revenu de 8 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 135.05873 
+L 119.840488 135.53278 
+L 172.183626 135.489254 
+L 224.526764 135.101399 
+L 276.869902 134.169517 
+L 329.21304 133.978225 
+L 381.556178 133.557072 
+L 433.899316 132.530781 
+L 486.242454 131.68023 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="m756db7f04f" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -2830,70 +2701,70 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #0969da"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m756db7f04f" x="67.4611" y="180.278329" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="119.731738" y="181.059126" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="172.002376" y="180.987435" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="224.273014" y="180.348608" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="276.543652" y="178.81373" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="328.81429" y="178.498659" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="381.084928" y="177.804989" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="433.355566" y="176.114611" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="485.626204" y="174.713692" style="fill: #0969da; stroke: #0969da"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#m756db7f04f" x="67.49735" y="135.05873" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="119.840488" y="135.53278" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="172.183626" y="135.489254" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="224.526764" y="135.101399" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="276.869902" y="134.169517" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="329.21304" y="133.978225" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="381.556178" y="133.557072" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="433.899316" y="132.530781" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="486.242454" y="131.68023" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
    <g id="line2d_26">
-    <path d="M 67.4611 109.296845 
-L 93.596419 109.296845 
-L 93.596419 109.296845 
-L 145.867057 109.296845 
-L 145.867057 109.296845 
-L 198.137695 109.296845 
-L 198.137695 109.296845 
-L 250.408333 109.296845 
-L 250.408333 109.296845 
-L 302.678971 109.296845 
-L 302.678971 109.296845 
-L 354.949609 109.296845 
-L 354.949609 109.296845 
-L 407.220247 109.296845 
-L 407.220247 109.296845 
-L 459.490885 109.296845 
-L 459.490885 109.296845 
-L 485.626204 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 91.963217 
+L 93.668919 91.963217 
+L 93.668919 91.963217 
+L 146.012057 91.963217 
+L 146.012057 91.963217 
+L 198.355195 91.963217 
+L 198.355195 91.963217 
+L 250.698333 91.963217 
+L 250.698333 91.963217 
+L 303.041471 91.963217 
+L 303.041471 91.963217 
+L 355.384609 91.963217 
+L 355.384609 91.963217 
+L 407.727747 91.963217 
+L 407.727747 91.963217 
+L 460.070885 91.963217 
+L 460.070885 91.963217 
+L 486.242454 91.963217 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 168.900068 
-L 590.16748 165.567747 
-L 642.438118 165.116914 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m756db7f04f" x="537.896842" y="168.900068" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="590.16748" y="165.567747" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#m756db7f04f" x="642.438118" y="165.116914" style="fill: #0969da; stroke: #0969da"/>
+   <g id="ib-3" class="infobulle"><title>Revenu de 8 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 128.150562 
+L 590.92873 126.127385 
+L 643.271868 125.853668 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#m756db7f04f" x="538.585592" y="128.150562" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="590.92873" y="126.127385" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#m756db7f04f" x="643.271868" y="125.853668" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
    <g id="line2d_27">
-    <path d="M 537.896842 109.296845 
-L 564.032161 109.296845 
-L 564.032161 109.296845 
-L 616.302799 109.296845 
-L 616.302799 109.296845 
-L 642.438118 109.296845 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 91.963217 
+L 564.757161 91.963217 
+L 564.757161 91.963217 
+L 617.100299 91.963217 
+L 617.100299 91.963217 
+L 643.271868 91.963217 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 10 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 115.685053 
-L 119.731738 116.089031 
-L 172.002376 116.051939 
-L 224.273014 115.721415 
-L 276.543652 114.882378 
-L 328.81429 114.664568 
-L 381.084928 114.185031 
-L 433.355566 113.016465 
-L 485.626204 112.048003 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-4" class="infobulle"><title>Revenu de 60 000 000 (valeurs de 2024)</title>
+    <path d="M 67.49735 76.050353 
+L 119.840488 76.188585 
+L 172.183626 76.175893 
+L 224.526764 76.062795 
+L 276.869902 75.791062 
+L 329.21304 75.735282 
+L 381.556178 75.612475 
+L 433.899316 75.313212 
+L 486.242454 75.065194 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mdafbd9d5a0" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -2907,135 +2778,58 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #1a7f37"/>
     </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mdafbd9d5a0" x="67.4611" y="115.685053" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="119.731738" y="116.089031" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="172.002376" y="116.051939" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="224.273014" y="115.721415" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="276.543652" y="114.882378" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="328.81429" y="114.664568" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="381.084928" y="114.185031" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="433.355566" y="113.016465" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="485.626204" y="112.048003" style="fill: #1a7f37; stroke: #1a7f37"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mdafbd9d5a0" x="67.49735" y="76.050353" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="119.840488" y="76.188585" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="172.183626" y="76.175893" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="224.526764" y="76.062795" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="276.869902" y="75.791062" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="329.21304" y="75.735282" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="381.556178" y="75.612475" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="433.899316" y="75.313212" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="486.242454" y="75.065194" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
    <g id="line2d_28">
-    <path d="M 67.4611 78.95985 
-L 93.596419 78.95985 
-L 93.596419 78.95985 
-L 145.867057 78.95985 
-L 145.867057 78.95985 
-L 198.137695 78.95985 
-L 198.137695 78.95985 
-L 250.408333 78.95985 
-L 250.408333 66.825053 
-L 302.678971 66.825053 
-L 302.678971 66.825053 
-L 354.949609 66.825053 
-L 354.949609 66.825053 
-L 407.220247 66.825053 
-L 407.220247 66.825053 
-L 459.490885 66.825053 
-L 459.490885 66.825053 
-L 485.626204 66.825053 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+    <path d="M 67.49735 63.483846 
+L 93.668919 63.483846 
+L 93.668919 63.483846 
+L 146.012057 63.483846 
+L 146.012057 63.483846 
+L 198.355195 63.483846 
+L 198.355195 63.483846 
+L 250.698333 63.483846 
+L 250.698333 63.483846 
+L 303.041471 63.483846 
+L 303.041471 63.483846 
+L 355.384609 63.483846 
+L 355.384609 63.483846 
+L 407.727747 63.483846 
+L 407.727747 63.483846 
+L 460.070885 63.483846 
+L 460.070885 63.483846 
+L 486.242454 63.483846 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 10 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 108.02902 
-L 590.16748 105.725372 
-L 642.438118 105.413709 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#mdafbd9d5a0" x="537.896842" y="108.02902" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="590.16748" y="105.725372" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#mdafbd9d5a0" x="642.438118" y="105.413709" style="fill: #1a7f37; stroke: #1a7f37"/>
+   <g id="ib-5" class="infobulle"><title>Revenu de 60 000 000 (valeurs de 2024)</title>
+    <path d="M 538.585592 72.153099 
+L 590.92873 70.713073 
+L 643.271868 70.518251 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#pf391f87db6)">
+     <use xlink:href="#mdafbd9d5a0" x="538.585592" y="72.153099" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="590.92873" y="70.713073" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#mdafbd9d5a0" x="643.271868" y="70.518251" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
    <g id="line2d_29">
-    <path d="M 537.896842 66.825053 
-L 564.032161 66.825053 
-L 564.032161 66.825053 
-L 616.302799 66.825053 
-L 616.302799 66.825053 
-L 642.438118 66.825053 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
-   </g>
-   <g id="ib-6" class="infobulle"><title>Revenu de 30 000 000 (valeurs de 2024)</title>
-    <path d="M 67.4611 75.395221 
-L 119.731738 75.689717 
-L 172.002376 75.662677 
-L 224.273014 75.421728 
-L 276.543652 74.842812 
-L 328.81429 74.723975 
-L 381.084928 74.462341 
-L 433.355566 73.824775 
-L 485.626204 73.296384 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-    <defs>
-     <path id="m573cc47c79" d="M 0 1.4 
-C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
-C 1.252487 0.727412 1.4 0.371284 1.4 0 
-C 1.4 -0.371284 1.252487 -0.727412 0.989949 -0.989949 
-C 0.727412 -1.252487 0.371284 -1.4 0 -1.4 
-C -0.371284 -1.4 -0.727412 -1.252487 -0.989949 -0.989949 
-C -1.252487 -0.727412 -1.4 -0.371284 -1.4 0 
-C -1.4 0.371284 -1.252487 0.727412 -0.989949 0.989949 
-C -0.727412 1.252487 -0.371284 1.4 0 1.4 
-z
-" style="stroke: #8250df"/>
-    </defs>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m573cc47c79" x="67.4611" y="75.395221" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="119.731738" y="75.689717" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="172.002376" y="75.662677" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="224.273014" y="75.421728" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="276.543652" y="74.842812" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="328.81429" y="74.723975" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="381.084928" y="74.462341" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="433.355566" y="73.824775" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="485.626204" y="73.296384" style="fill: #8250df; stroke: #8250df"/>
-    </g>
-   </g>
-   <g id="line2d_30">
-    <path d="M 67.4611 48.622856 
-L 93.596419 48.622856 
-L 93.596419 48.622856 
-L 145.867057 48.622856 
-L 145.867057 48.622856 
-L 198.137695 48.622856 
-L 198.137695 48.622856 
-L 250.408333 48.622856 
-L 250.408333 48.622856 
-L 302.678971 48.622856 
-L 302.678971 48.622856 
-L 354.949609 48.622856 
-L 354.949609 48.622856 
-L 407.220247 48.622856 
-L 407.220247 48.622856 
-L 459.490885 48.622856 
-L 459.490885 48.622856 
-L 485.626204 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #8250df; stroke-opacity: 0.9"/>
-   </g>
-   <g id="ib-7" class="infobulle"><title>Revenu de 30 000 000 (valeurs de 2024)</title>
-    <path d="M 537.896842 71.103637 
-L 590.16748 69.846772 
-L 642.438118 69.67673 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#p2480eafc4b)">
-     <use xlink:href="#m573cc47c79" x="537.896842" y="71.103637" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="590.16748" y="69.846772" style="fill: #8250df; stroke: #8250df"/>
-     <use xlink:href="#m573cc47c79" x="642.438118" y="69.67673" style="fill: #8250df; stroke: #8250df"/>
-    </g>
-   </g>
-   <g id="line2d_31">
-    <path d="M 537.896842 48.622856 
-L 564.032161 48.622856 
-L 564.032161 48.622856 
-L 616.302799 48.622856 
-L 616.302799 48.622856 
-L 642.438118 48.622856 
-" clip-path="url(#p2480eafc4b)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #8250df; stroke-opacity: 0.9"/>
+    <path d="M 538.585592 46.396224 
+L 564.757161 46.396224 
+L 564.757161 46.396224 
+L 617.100299 46.396224 
+L 617.100299 46.396224 
+L 643.271868 46.396224 
+" clip-path="url(#pf391f87db6)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
    <g id="patch_3">
     <path d="M 41.325781 291.31881 
@@ -3043,23 +2837,23 @@ L 41.325781 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 668.573438 291.31881 
-L 668.573438 7.2 
+    <path d="M 669.443437 291.31881 
+L 669.443437 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 41.325781 291.31881 
-L 668.573437 291.31881 
+L 669.443438 291.31881 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 41.325781 7.2 
-L 668.573437 7.2 
+L 669.443438 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_14">
     <!-- Réforme 2022 -->
-    <g style="fill: #57606a" transform="translate(515.761523 17.198828) scale(0.075 -0.075)">
+    <g style="fill: #57606a" transform="translate(516.414023 17.198828) scale(0.075 -0.075)">
      <defs>
       <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
@@ -3147,18 +2941,18 @@ z
     </g>
    </g>
    <g id="legend_1">
-    <g id="line2d_32">
-     <path d="M 95.877734 338.733005 
-L 103.877734 338.733005 
-L 111.877734 338.733005 
+    <g id="line2d_30">
+     <path d="M 100.996484 339.053005 
+L 108.996484 339.053005 
+L 116.996484 339.053005 
 " style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mc002757384" x="103.877734" y="338.733005" style="fill: #bf8700; stroke: #bf8700"/>
+      <use xlink:href="#mc002757384" x="108.996484" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
      </g>
     </g>
     <g id="text_15">
-     <!-- Revenu de 1 000 000 (valeurs de 2024) -->
-     <g transform="translate(118.277734 341.533005) scale(0.08 -0.08)">
+     <!-- Revenu de 2 000 000 (valeurs de 2024) -->
+     <g transform="translate(123.396484 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4f" d="M 603 4863 
 L 1178 4863 
@@ -3178,7 +2972,7 @@ z
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-14" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(657.984375 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -3207,18 +3001,18 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
      </g>
     </g>
-    <g id="line2d_33">
-     <path d="M 95.877734 350.73363 
-L 103.877734 350.73363 
-L 111.877734 350.73363 
+    <g id="line2d_31">
+     <path d="M 100.996484 351.05363 
+L 108.996484 351.05363 
+L 116.996484 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m756db7f04f" x="103.877734" y="350.73363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#m756db7f04f" x="108.996484" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
     <g id="text_16">
-     <!-- Revenu de 3 000 000 (valeurs de 2024) -->
-     <g transform="translate(118.277734 353.53363) scale(0.08 -0.08)">
+     <!-- Revenu de 8 000 000 (valeurs de 2024) -->
+     <g transform="translate(123.396484 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -3229,7 +3023,7 @@ L 111.877734 350.73363
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-16" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-1b" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(657.984375 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -3258,18 +3052,18 @@ L 111.877734 350.73363
       <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
      </g>
     </g>
-    <g id="line2d_34">
-     <path d="M 293.538984 338.733005 
-L 301.538984 338.733005 
-L 309.538984 338.733005 
+    <g id="line2d_32">
+     <path d="M 298.657734 339.053005 
+L 306.657734 339.053005 
+L 314.657734 339.053005 
 " style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mdafbd9d5a0" x="301.538984" y="338.733005" style="fill: #1a7f37; stroke: #1a7f37"/>
+      <use xlink:href="#mdafbd9d5a0" x="306.657734" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
      </g>
     </g>
     <g id="text_17">
-     <!-- Revenu de 10 000 000 (valeurs de 2024) -->
-     <g transform="translate(315.938984 341.533005) scale(0.08 -0.08)">
+     <!-- Revenu de 60 000 000 (valeurs de 2024) -->
+     <g transform="translate(321.057734 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -3280,7 +3074,7 @@ L 309.538984 338.733005
       <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-14" transform="translate(562.578125 0)"/>
+      <use xlink:href="#DejaVuSans-19" transform="translate(562.578125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(626.203125 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(689.828125 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
@@ -3310,67 +3104,15 @@ L 309.538984 338.733005
       <use xlink:href="#DejaVuSans-c" transform="translate(2015.375 0)"/>
      </g>
     </g>
-    <g id="line2d_35">
-     <path d="M 293.538984 350.73363 
-L 301.538984 350.73363 
-L 309.538984 350.73363 
-" style="fill: none; stroke: #8250df; stroke-width: 1.9; stroke-linecap: square"/>
-     <g>
-      <use xlink:href="#m573cc47c79" x="301.538984" y="350.73363" style="fill: #8250df; stroke: #8250df"/>
-     </g>
-    </g>
-    <g id="text_18">
-     <!-- Revenu de 30 000 000 (valeurs de 2024) -->
-     <g transform="translate(315.938984 353.53363) scale(0.08 -0.08)">
-      <use xlink:href="#DejaVuSans-35"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(185.71875 0)"/>
-      <use xlink:href="#DejaVuSans-51" transform="translate(247.25 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(310.625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(374 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(405.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(469.265625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(530.796875 0)"/>
-      <use xlink:href="#DejaVuSans-16" transform="translate(562.578125 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(626.203125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(689.828125 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(721.609375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(785.234375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(848.859375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(912.484375 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1135.140625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1166.921875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1205.9375 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1265.125 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1326.40625 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1354.1875 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1415.71875 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1479.09375 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1520.203125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1572.296875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1604.078125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1667.5625 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1729.09375 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1951.75 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(2015.375 0)"/>
-     </g>
-    </g>
-    <g id="line2d_36">
-     <path d="M 496.290234 338.733005 
-L 504.290234 338.733005 
-L 512.290234 338.733005 
+    <g id="line2d_33">
+     <path d="M 298.657734 351.05363 
+L 306.657734 351.05363 
+L 314.657734 351.05363 
 " style="fill: none; stroke: #57606a; stroke-width: 1.9; stroke-linecap: square"/>
     </g>
-    <g id="text_19">
+    <g id="text_18">
      <!-- taux moyen (trait plein) -->
-     <g transform="translate(518.690234 341.533005) scale(0.08 -0.08)">
+     <g transform="translate(321.057734 353.85363) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-57" d="M 1172 4494 
 L 1172 3500 
@@ -3476,15 +3218,15 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1152.625 0)"/>
      </g>
     </g>
-    <g id="line2d_37">
-     <path d="M 496.290234 351.05363 
-L 504.290234 351.05363 
-L 512.290234 351.05363 
+    <g id="line2d_34">
+     <path d="M 501.408984 339.053005 
+L 509.408984 339.053005 
+L 517.408984 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
-    <g id="text_20">
+    <g id="text_19">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(518.690234 353.85363) scale(0.08 -0.08)">
+     <g transform="translate(523.808984 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -3549,8 +3291,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p2480eafc4b">
-   <rect x="41.325781" y="7.2" width="627.247656" height="284.11881"/>
+  <clipPath id="pf391f87db6">
+   <rect x="41.325781" y="7.2" width="628.117656" height="284.11881"/>
   </clipPath>
  </defs>
 </svg>
@@ -3562,7 +3304,7 @@ z
 
 ::: {.content-hidden when-format="html"}
 
-![](_gen/fig/ir-bareme-reel.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante — Taux d'un revenu réel constant"}
+![](_gen/fig/ir-bareme-reel.png){fig-alt="Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante — Taux d'un revenu réel constant"}
 
 :::
 
@@ -3571,7 +3313,7 @@ z
 
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
-Revenus de référence par part, avant réduction pour charges de famille et plafonnement. Le barème de 2013 vaut jusqu'aux revenus 2021, celui de la loi n° 2022-19 depuis les revenus 2022.
+Revenus imposables de référence de 2, 8 et 60 millions de FCFA de 2024, avant réduction pour charges de famille et plafonnement. Le barème de 2013 est tenu pour inchangé jusqu'aux revenus 2021 (lois de finances de 2014 à 2017 et de 2019 non examinées pour l'article 173) ; celui de la loi n° 2022-19 vaut depuis les revenus 2022. Valeurs calculées, non observées.
 :::
 
 ## 📊 Données
@@ -3688,28 +3430,26 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (valeurs courantes)</th>
       <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (valeurs de 2024)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux marginal maximal (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 1 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 1 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 3 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 3 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 10 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 10 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 30 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 30 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 2 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 2 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 8 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 8 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 60 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 60 000 000 (valeurs de 2024) (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Indice des prix</th>
     </tr></thead><tbody>
-<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">801116</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17166766</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">3.98</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.30</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.95</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.59</td><td style="border:1px solid #ddd;padding:8px">101.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">809928</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17355600</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">3.80</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.17</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.88</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.54</td><td style="border:1px solid #ddd;padding:8px">100.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">809119</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17338262</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">3.82</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.18</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.89</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.54</td><td style="border:1px solid #ddd;padding:8px">100.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">801909</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17183762</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">3.96</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.29</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.94</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.58</td><td style="border:1px solid #ddd;padding:8px">101.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">784586</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16812554</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">4.31</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.54</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">29.08</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.68</td><td style="border:1px solid #ddd;padding:8px">103.2</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">781030</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16736355</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">4.38</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.59</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">29.12</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.70</td><td style="border:1px solid #ddd;padding:8px">103.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">773201</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16568592</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">4.54</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.71</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">29.19</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.74</td><td style="border:1px solid #ddd;padding:8px">104.8</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">754123</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16159777</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">4.92</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">18.99</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">29.39</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.85</td><td style="border:1px solid #ddd;padding:8px">107.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">738312</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">15820966</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">5.23</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">19.22</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">29.55</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">35.93</td><td style="border:1px solid #ddd;padding:8px">109.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">672698</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">53388704</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">6.55</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">20.18</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">30.21</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">36.29</td><td style="border:1px solid #ddd;padding:8px">120.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">635088</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">50403827</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">7.30</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">20.73</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">30.59</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">36.50</td><td style="border:1px solid #ddd;padding:8px">127.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">7.40</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">20.80</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">30.64</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">36.53</td><td style="border:1px solid #ddd;padding:8px">128.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">801116</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17166766</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.45</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.43</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.79</td><td style="border:1px solid #ddd;padding:8px">101.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">809928</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17355600</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.26</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.35</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.77</td><td style="border:1px solid #ddd;padding:8px">100.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">809119</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17338262</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.28</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.36</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.77</td><td style="border:1px solid #ddd;padding:8px">100.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">801909</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">17183762</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.43</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.43</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.79</td><td style="border:1px solid #ddd;padding:8px">101.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">784586</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16812554</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.81</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.59</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.84</td><td style="border:1px solid #ddd;padding:8px">103.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">781030</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16736355</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">12.89</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.62</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.85</td><td style="border:1px solid #ddd;padding:8px">103.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">773201</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16568592</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">13.06</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.70</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.87</td><td style="border:1px solid #ddd;padding:8px">104.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">754123</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">16159777</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">13.48</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">27.88</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.92</td><td style="border:1px solid #ddd;padding:8px">107.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">738312</td><td style="border:1px solid #ddd;padding:8px">13500000</td><td style="border:1px solid #ddd;padding:8px">15820966</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">13.83</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.03</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">37.97</td><td style="border:1px solid #ddd;padding:8px">109.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">672698</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">53388704</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">15.26</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">28.65</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">38.48</td><td style="border:1px solid #ddd;padding:8px">120.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">635088</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">50403827</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">16.09</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">29.00</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">38.73</td><td style="border:1px solid #ddd;padding:8px">127.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">630000</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">50000000</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">30.0</td><td style="border:1px solid #ddd;padding:8px">16.20</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">29.05</td><td style="border:1px solid #ddd;padding:8px">43.0</td><td style="border:1px solid #ddd;padding:8px">38.77</td><td style="border:1px solid #ddd;padding:8px">128.6</td></tr>
 </tbody></table></div><script>document.getElementById("itables_ir_bareme_reel")?.removeAttribute("hidden");document.getElementById("itables_ir_bareme_reel_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
@@ -3722,8 +3462,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         let dt_args = {
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
-          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}],
-          "data_json": "[[2013, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 801116, 13500000, 17166766, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"3.98\", 3.98], [\"30.0\", 30.0], [\"18.30\", 18.3], [\"35.0\", 35.0], [\"28.95\", 28.95], [\"40.0\", 40.0], [\"35.59\", 35.59], [\"101.1\", 101.1]], [2014, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 809928, 13500000, 17355600, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"3.80\", 3.8], [\"30.0\", 30.0], [\"18.17\", 18.17], [\"35.0\", 35.0], [\"28.88\", 28.88], [\"40.0\", 40.0], [\"35.54\", 35.54], [\"100.0\", 100.0]], [2015, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 809119, 13500000, 17338262, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"3.82\", 3.82], [\"30.0\", 30.0], [\"18.18\", 18.18], [\"35.0\", 35.0], [\"28.89\", 28.89], [\"40.0\", 40.0], [\"35.54\", 35.54], [\"100.1\", 100.1]], [2016, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 801909, 13500000, 17183762, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"3.96\", 3.96], [\"30.0\", 30.0], [\"18.29\", 18.29], [\"35.0\", 35.0], [\"28.94\", 28.94], [\"40.0\", 40.0], [\"35.58\", 35.58], [\"101.0\", 101.0]], [2017, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 784586, 13500000, 16812554, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"4.31\", 4.31], [\"30.0\", 30.0], [\"18.54\", 18.54], [\"37.0\", 37.0], [\"29.08\", 29.08], [\"40.0\", 40.0], [\"35.68\", 35.68], [\"103.2\", 103.2]], [2018, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 781030, 13500000, 16736355, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"4.38\", 4.38], [\"30.0\", 30.0], [\"18.59\", 18.59], [\"37.0\", 37.0], [\"29.12\", 29.12], [\"40.0\", 40.0], [\"35.70\", 35.7], [\"103.7\", 103.7]], [2019, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 773201, 13500000, 16568592, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"4.54\", 4.54], [\"30.0\", 30.0], [\"18.71\", 18.71], [\"37.0\", 37.0], [\"29.19\", 29.19], [\"40.0\", 40.0], [\"35.74\", 35.74], [\"104.8\", 104.8]], [2020, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 754123, 13500000, 16159777, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"4.92\", 4.92], [\"30.0\", 30.0], [\"18.99\", 18.99], [\"37.0\", 37.0], [\"29.39\", 29.39], [\"40.0\", 40.0], [\"35.85\", 35.85], [\"107.4\", 107.4]], [2021, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 738312, 13500000, 15820966, [\"40.0\", 40.0], [\"20.0\", 20.0], [\"5.23\", 5.23], [\"30.0\", 30.0], [\"19.22\", 19.22], [\"37.0\", 37.0], [\"29.55\", 29.55], [\"40.0\", 40.0], [\"35.93\", 35.93], [\"109.7\", 109.7]], [2022, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 672698, 50000000, 53388704, [\"43.0\", 43.0], [\"20.0\", 20.0], [\"6.55\", 6.55], [\"30.0\", 30.0], [\"20.18\", 20.18], [\"37.0\", 37.0], [\"30.21\", 30.21], [\"40.0\", 40.0], [\"36.29\", 36.29], [\"120.4\", 120.4]], [2023, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 635088, 50000000, 50403827, [\"43.0\", 43.0], [\"20.0\", 20.0], [\"7.30\", 7.3], [\"30.0\", 30.0], [\"20.73\", 20.73], [\"37.0\", 37.0], [\"30.59\", 30.59], [\"40.0\", 40.0], [\"36.50\", 36.5], [\"127.5\", 127.5]], [2024, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 630000, 50000000, 50000000, [\"43.0\", 43.0], [\"20.0\", 20.0], [\"7.40\", 7.4], [\"30.0\", 30.0], [\"20.80\", 20.8], [\"37.0\", 37.0], [\"30.64\", 30.64], [\"40.0\", 40.0], [\"36.53\", 36.53], [\"128.6\", 128.6]]]",
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [7, 8, 9, 10, 11, 12, 13, 14]}],
+          "data_json": "[[2013, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 801116, 13500000, 17166766, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.45\", 12.45], [\"35.0\", 35.0], [\"27.43\", 27.43], [\"40.0\", 40.0], [\"37.79\", 37.79], [\"101.1\", 101.1]], [2014, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 809928, 13500000, 17355600, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.26\", 12.26], [\"35.0\", 35.0], [\"27.35\", 27.35], [\"40.0\", 40.0], [\"37.77\", 37.77], [\"100.0\", 100.0]], [2015, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 809119, 13500000, 17338262, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.28\", 12.28], [\"35.0\", 35.0], [\"27.36\", 27.36], [\"40.0\", 40.0], [\"37.77\", 37.77], [\"100.1\", 100.1]], [2016, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 801909, 13500000, 17183762, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.43\", 12.43], [\"35.0\", 35.0], [\"27.43\", 27.43], [\"40.0\", 40.0], [\"37.79\", 37.79], [\"101.0\", 101.0]], [2017, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 784586, 13500000, 16812554, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.81\", 12.81], [\"35.0\", 35.0], [\"27.59\", 27.59], [\"40.0\", 40.0], [\"37.84\", 37.84], [\"103.2\", 103.2]], [2018, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 781030, 13500000, 16736355, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"12.89\", 12.89], [\"35.0\", 35.0], [\"27.62\", 27.62], [\"40.0\", 40.0], [\"37.85\", 37.85], [\"103.7\", 103.7]], [2019, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 773201, 13500000, 16568592, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"13.06\", 13.06], [\"35.0\", 35.0], [\"27.70\", 27.7], [\"40.0\", 40.0], [\"37.87\", 37.87], [\"104.8\", 104.8]], [2020, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 754123, 13500000, 16159777, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"13.48\", 13.48], [\"35.0\", 35.0], [\"27.88\", 27.88], [\"40.0\", 40.0], [\"37.92\", 37.92], [\"107.4\", 107.4]], [2021, \"Loi n\\u00b0 2012-31 du 31 d\\u00e9cembre 2012 portant Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 6, 630000, 738312, 13500000, 15820966, [\"40.0\", 40.0], [\"30.0\", 30.0], [\"13.83\", 13.83], [\"35.0\", 35.0], [\"28.03\", 28.03], [\"40.0\", 40.0], [\"37.97\", 37.97], [\"109.7\", 109.7]], [2022, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 672698, 50000000, 53388704, [\"43.0\", 43.0], [\"30.0\", 30.0], [\"15.26\", 15.26], [\"35.0\", 35.0], [\"28.65\", 28.65], [\"43.0\", 43.0], [\"38.48\", 38.48], [\"120.4\", 120.4]], [2023, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 635088, 50000000, 50403827, [\"43.0\", 43.0], [\"30.0\", 30.0], [\"16.09\", 16.09], [\"35.0\", 35.0], [\"29.00\", 29.0], [\"43.0\", 43.0], [\"38.73\", 38.73], [\"127.5\", 127.5]], [2024, \"Loi n\\u00b0 2022-19 du 27 mai 2022 (loi de finances rectificative 2022)\", 7, 630000, 630000, 50000000, 50000000, [\"43.0\", 43.0], [\"30.0\", 30.0], [\"16.20\", 16.2], [\"35.0\", 35.0], [\"29.05\", 29.05], [\"43.0\", 43.0], [\"38.77\", 38.77], [\"128.6\", 128.6]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
           "order": [],
@@ -3732,7 +3472,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "scrollX": true,
           "scrollY": "420px",
           "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
-          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs courantes)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs de 2024)</th>\n      <th>Seuil du taux maximal (valeurs courantes)</th>\n      <th>Seuil du taux maximal (valeurs de 2024)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 1 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 1 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 3 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 3 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 10 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 10 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 30 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 30 000 000 (valeurs de 2024) (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs courantes)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs de 2024)</th>\n      <th>Seuil du taux maximal (valeurs courantes)</th>\n      <th>Seuil du taux maximal (valeurs de 2024)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 2 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 2 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 8 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 8 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 60 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 60 000 000 (valeurs de 2024) (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
           "text_in_header_can_be_selected": true
         };
         new ITable(table, dt_args);
@@ -3751,7 +3491,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 
 :::
 
-Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024, par part) et seuils en monnaie constante
+Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante
 
 :::
 
