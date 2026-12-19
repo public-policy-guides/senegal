@@ -7,6 +7,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 du 11 juillet 1992)
 - Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 104 et 112
 - Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 111
+- [CGI de 1992 annoté, version consolidée (DGID, 2008), art. 112, p. 111-112](http://www.fiduciasn.com/images/cgi_fondas.pdf) [@cgi-92-40-consolide]
 - Loi n° 2004-12 du 6 février 2004 modifiant le CGI
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174 (charges de famille, plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602)
 - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 20 (CGI art. 54-III) (J.O. n° 7082 du 30-03-2018, p. 341)
