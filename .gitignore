@@ -37,3 +37,4 @@ site/fr/**/.figcache/
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
 .pi/ghost-autocomplete/
+**/.render-times.json
