@@ -105,15 +105,17 @@ compréhensible » et remplace (@sec-ir-reforme-2013).
 | Texte | Article | Portée | Ce qu'il fixe |
 |---|---|---|---|
 | Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (*J.O.* n° 5476 du 11 juillet 1992) | art. 104, 111, 112 | **rupture** — premier régime identifié | droit proportionnel par catégorie (art. 111) ; droit progressif par part, cinq parts au plus (art. 112) ; impôt total plafonné (art. 104) [@senegal1992cgi ; @cgi-92-40-consolide] |
-| Loi n° 98-52 du 31 décembre 1998 | art. 104 et 112 | ajustement | barème du droit progressif : 0 % jusqu'à 600 000 FCFA, puis 18, 22, 25, 28, 30, 35, 40, 45 % et 50 % au-delà de 12 650 000 FCFA par part ; plafond de 50 % du revenu imposable [@cgi-92-40-consolide] |
+| Loi n° 98-52 du 31 décembre 1998 | art. 104 et 112 | ajustement | barème du droit progressif par part : 0 % jusqu'à 600 000 FCFA, 18 % jusqu'à 890 000, 22 % jusqu'à 1 010 000, 25 % jusqu'à 1 410 000, 28 % jusqu'à 2 475 000, 30 % jusqu'à 3 540 000, 35 % jusqu'à 7 650 000, 40 % jusqu'à 9 650 000, 45 % jusqu'à 12 650 000 et 50 % au-delà ; plafond de 50 % du revenu imposable [@cgi-92-40-consolide] |
 | Loi n° 2004-12 du 6 février 2004 modifiant le Code général des impôts | — | objet non relevé | — |
 | Loi n° 2004-39 du 28 décembre 2004 (loi de finances pour 2005) | art. 111 | ajustement | droit proportionnel sur les salaires [@cgi-92-40-consolide] |
 
 : Le Code de 1992 et ses modifications identifiées, revenus 1992 à 2012 {#tbl-ir-cgi-1992}
 
-Les seuils intermédiaires du barème de 1998 et le barème appliqué aux revenus 1992 à 1997 ne
-figurent pas dans la version consolidée consultée.
-<!-- TODO (documentaliste) : seuils complets du barème de l'art. 112 (loi 98-52) et barème initial de 1992 ; taux du droit proportionnel (art. 111) ; objet de la loi 2004-12. -->
+Les seuils du barème de 1998 sont lus dans la version consolidée annotée du Code (art. 112,
+p. 111-112) [@cgi-92-40-consolide], source secondaire : le *Journal officiel* de la loi n° 98-52
+n'a pas été consulté, et sa date d'effet (revenus 1999) n'est pas vérifiée. Le barème appliqué aux
+revenus 1992 à 1997 n'y figure pas.
+<!-- TODO (juriste) : J.O. de la loi 98-52 (Juridoc : n° 5838 du 02-01-1999) et clause d'effet ; lois 2009-2012 touchant l'art. 112 ; barème initial de 1992 ; taux du droit proportionnel (art. 111) ; objet de la loi 2004-12. Barème saisi au dispositif : `bareme_ir_par_part`. -->
 :::
 
 ## Comment se calcule l'impôt {#sec-ir-calcul}

@@ -19,6 +19,7 @@ etapes:
       - loi: Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
 
   - periode: revenus 1992-2012
+    id: cgi-1992
     nature: >
       Sous le CGI de 1992, l'IR combine un droit proportionnel (cédulaire, art. 111) et un droit
       progressif par part (art. 112, quotient familial, 5 parts au maximum) ; l'impôt total est
@@ -33,6 +34,13 @@ etapes:
         article: art. 104 et 112
       - titre: Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires)
         article: art. 111
+      # Source SECONDAIRE (J.O. de la loi 98-52 non lu ; Juridoc : J.O. n° 5838 du 02-01-1999,
+      # non vérifié). Le titre ne commence pas par « Code » : niveau « secondaire paginé ».
+      - titre: CGI de 1992 annoté, version consolidée (DGID, 2008)
+        article: art. 112, p. 111-112
+        cle: cgi-92-40-consolide
+        url: http://www.fiduciasn.com/images/cgi_fondas.pdf
+        lecture: PDF lu le 19/12/2026 (juriste), p. PDF 111-112 ; corroboré par le wiki openfisca-senegal et maketaxfair
 
   - periode: revenus 2004
     nature: Modifications du CGI, dont l'institution de la contribution globale unique (CGU)
@@ -153,4 +161,22 @@ parametres:
       # 2022 : loi 2022-19, art. 52, J.O. 7533 du 27-05-2022, p. 598-599 (couche texte, juriste 19/12)
       "2022-01-01": [[0, 0.0], [630000, 0.20], [1500000, 0.30], [4000000, 0.35],
                      [8000000, 0.37], [13500000, 0.40], [50000000, 0.43]]
-      # Avant 2013 (loi 98-52, art. 112 ancien CGI) : J.O. non lu, hors valeurs (backlog).
+      # Avant 2013 : barème PAR PART de l'ancien CGI, paramètre distinct `bareme_ir_par_part`.
+
+  - id: bareme_ir_par_part
+    datation: revenus
+    type: bareme
+    libelle: Barème du droit progressif par part (art. 112 du CGI de 1992)
+    champ: revenu imposable par part de quotient familial (cinq parts au plus) ; seuil = début de la tranche
+    unite: FCFA
+    valeurs:
+      # Version de la loi 98-52 du 31-12-1998, lue dans le CGI annoté DGID 2008 (source
+      # secondaire, texte #4 de l'étape). Date : revenus 1999 (clause d'effet non lue au J.O.).
+      # Barème 1992-1998 inconnu ; lois 2009-2012 sur l'art. 112 non vérifiées.
+      "1999-01-01": [[0, 0.0], [600000, 0.18], [890000, 0.22], [1010000, 0.25],
+                     [1410000, 0.28], [2475000, 0.30], [3540000, 0.35], [7650000, 0.40],
+                     [9650000, 0.45], [12650000, 0.50]]
+      # Code de 2012 : plus de droit progressif par part (barème de l'art. 173, `bareme_ir`).
+      "2013-01-01": null
+    etapes:
+      "1999-01-01": "cgi-1992#4"
