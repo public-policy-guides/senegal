@@ -199,11 +199,11 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "04651f4639a5254a8721763e7a98c926658cf0d5",
-   "empreinte_cellules": "ff30e6e06d2e4a54970ca0479712908a1292682f",
+   "empreinte": "8bbf7d7c4ffb84b7a179d677fd6ca44d25a6949a",
+   "empreinte_cellules": "850652225dc77437c25644998e2b3e8c3860aa29",
    "empreinte_titres": "66a8eab7cc62b777baae54974f8f9fb91e8108aa",
    "figures": 3,
-   "mots_prose": 5615,
+   "mots_prose": 5684,
    "n_cellules": 591,
    "titres": [
     "Table des matières",
