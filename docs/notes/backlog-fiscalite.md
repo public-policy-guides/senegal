@@ -200,3 +200,11 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
 - [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
   --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
   éditable, `uv sync --extra site` le rétablit.
+
+## Contrôle CI non bloquant (signalé par la session policy-lab-deploy, 20/12/2026, chantier D11 du socle)
+
+- [ ] `editorial` : `jargon_depouillement` en échec dans l'étape « Contrôles du guide (ppg-verify-all --no-render) »
+  du CI (run 50606312233). Cause : « n'a pas été consulté » dans `site/fr/fiscalite/_impot_revenu.qmd:116`
+  (tournure de dépouillement interdite sur la page publiée). Reformuler (ou sortir l'aveu vers ce backlog), puis
+  `ppg-verify-all`. Bloque le passage de l'étape en bloquant dans les huit guides (gabarit du socle) : prévenir
+  la session policy-lab-deploy une fois vert.
