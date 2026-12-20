@@ -22,3 +22,7 @@ editorial_bloquant = true
 [besoins]
 index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
 pays = ["senegal", "uemoa", "bceao"]
+
+[publication]
+optimiser = true
+manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
