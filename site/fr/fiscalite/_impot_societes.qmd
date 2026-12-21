@@ -6,12 +6,7 @@ L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **
 
 {{< include _gen/is-valeurs.md >}}
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
-
-{{< include _gen/is-chronologie.md >}}
+{{< include _gen/is-registre.md >}}
 
 ## Base législative {.unnumbered}
 

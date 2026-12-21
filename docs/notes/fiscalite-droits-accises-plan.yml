@@ -19,9 +19,8 @@ sections:
     id: valeurs
   - type: historique
     id: historique
-- id: chronologie
-  titre: Continuités et ruptures
-  blocs:
-  - type: chronologie
-    id: chronologie
+  - type: registre
+    id: registre
+    titre: "Les droits d'accises : les textes, date par date"
+    ancres: all
 base_legislative: true

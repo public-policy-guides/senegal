@@ -9,15 +9,14 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**. Les étapes sont datées et rattachées à leur texte ;
-celles qui n'ont pas pu être établies sur un texte national sont signalées comme restant à
-reconstituer.
+Ce chapitre traite du régime des **salariés du secteur privé**.
 
-## Continuités et ruptures
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp, REGIME))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
+         + dispositif.registre_md(disp, "Les retraites — les salariés du secteur privé : les textes, date par date", regime=REGIME, ancres="all"))
 ```
 
 ## Base législative {.unnumbered}

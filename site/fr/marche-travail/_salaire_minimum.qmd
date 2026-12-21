@@ -36,14 +36,12 @@ fr.figure_escalier_csv(
     generated="{{< meta date >}}")
 ```
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Le salaire minimum : les textes, date par date", ancres="all"))
 ```
 
 ## Base législative {.unnumbered}

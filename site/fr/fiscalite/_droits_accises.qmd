@@ -8,12 +8,7 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 {{< include _gen/accises-historique.md >}}
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
-
-{{< include _gen/accises-chronologie.md >}}
+{{< include _gen/accises-registre.md >}}
 
 ## Base législative {.unnumbered}
 
