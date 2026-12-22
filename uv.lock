@@ -2829,7 +2829,7 @@ wheels = [
 [[package]]
 name = "socle-socio-fiscal"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#b20f47cfb37d5c0d77267fcc302cb6f693ce332a" }
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#9fb5ba766e57d8bcc6f2c6b71e4523839585fc3b" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
