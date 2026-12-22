@@ -69,6 +69,7 @@ parties:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
     - _glossaire.qmd
+    weight: {ref: tva, label: fig-fiscalite-weight, caption: 'Ce que pèse la fiscalité du Sénégal : recettes fiscales en % du PIB, des recettes totales et dons et des dépenses totales du TOFE'}
     adjacent_topics:
     - {topic: "Les cotisations sociales prélevées sur les salaires", volume: cotisations-sociales}
     - {topic: "Le salaire minimum (SMIG), seuil de plusieurs barèmes", volume: marche-travail}

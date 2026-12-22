@@ -16,7 +16,7 @@ successives, et le [produit intérieur brut](_annexe_pib.html) du Sénégal. Un
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+{{< include _gen/overview-weight.md >}}
 
 ## Le plan du volume {#sec-fiscalite-plan}
 
