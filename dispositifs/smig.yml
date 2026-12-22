@@ -21,11 +21,15 @@ etapes:
     nature: >
       Taux du SMIG et du SMAG fixés par le décret n° 96-154 du 19 février 1996 ; aucune
       revalorisation pendant plus de vingt-deux ans (rapport de présentation du décret 2019-103).
-      Montants horaires de 1996 non vérifiés sur source primaire (JO de 1996 non disponible
-      localement, absent des résultats de recherche vie-publique.sn).
+      Montants horaires de 1996 non vérifiés sur source primaire : du J.O. n° 5676, seul le
+      sommaire a été lu.
+    id: smig-1996
     date_effet: "1996-02-19"
     statut: a_reconstituer
     textes:
+      - titre: Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnel et agricole garantis
+        jo: J.O. n° 5676 du 24-02-1996, p. 99 (sommaire)
+        url: https://www.archives.sn/docs/journal-officiel/JO-5676-du-24-fevrier-1996
       - titre: Décret n° 96-154 du 19 février 1996 (cité et abrogé par le décret n° 2019-103, art. 5)
         jo: J.O. n° 7183 du 01-06-2019, p. 965-966 (mention seulement)
 

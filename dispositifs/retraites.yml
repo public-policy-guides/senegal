@@ -20,12 +20,13 @@ etapes:
       institutions de prévoyance sociale et décret n° 75-455 du 24 avril 1975 rendant obligatoire
       l'affiliation à l'IPRES. Chronologie connue par le portail national CSS-IPRES seulement :
       textes et paramètres (âge 55 ans, valeur du point, délai de stage) à reconstituer sur JO.
+    id: ipres-1975
     date_effet: "1975-04-03"
     statut: annonce
     textes:
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975 (JO non localisés)
       - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « L'IPRES et la CSS en quelques dates » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
         url: https://online.secusociale.sn
-      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975 (JO non localisés)
 
   - periode: 1975 - janvier 2015 (âge de 55 ans)
     regime: salariés du secteur privé

@@ -41,6 +41,7 @@ parties:
     - index.qmd
     - _salaire_minimum.qmd
     policies: [smig]
+    founding: {smig: smig-1996}
     adjacent_topics:
     - {topic: "L'impôt sur le revenu prélevé sur le salaire", volume: fiscalite, chapter: _impot_revenu.qmd}
     - {topic: "Les cotisations sociales assises sur le salaire (IPRES, CSS)", volume: cotisations-sociales}
@@ -70,6 +71,7 @@ parties:
     - _annexe_pib.qmd
     - _glossaire.qmd
     weight: {ref: tva, label: fig-fiscalite-weight, caption: 'Ce que pèse la fiscalité du Sénégal : recettes fiscales en % du PIB, des recettes totales et dons et des dépenses totales du TOFE'}
+    founding: {droits-accises: cgi-2012}
     adjacent_topics:
     - {topic: "Les cotisations sociales prélevées sur les salaires", volume: cotisations-sociales}
     - {topic: "Le salaire minimum (SMIG), seuil de plusieurs barèmes", volume: marche-travail}
@@ -104,5 +106,6 @@ parties:
     - _retraites_salaries_du_secteur_prive.qmd
     - _retraites_agents_publics.qmd
     policies: [retraites]
+    founding: {retraites: ipres-1975}
     adjacent_topics:
     - {topic: "Les cotisations de retraite à l'IPRES", volume: cotisations-sociales, chapter: _ipres.qmd}
