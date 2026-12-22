@@ -87,6 +87,12 @@ parties:
     annexes:
     - _glossaire.qmd
     policies: [prestations-familiales]
+    weight:
+      label: fig-cotisations-sociales-weight
+      caption: "Ce que pèsent les cotisations sociales : cotisations reçues par les administrations publiques (comptes des secteurs de l'ANSD, base 2014), en % du PIB"
+      note: "D'après l'ANSD (note d'analyse des comptes des secteurs 2014-2019, avril 2022, p. 15), ces cotisations sont celles que recouvrent la CSS, l'IPRES et le FNR. Comptabilité nationale, en droits constatés : ne pas rapprocher des chiffres budgétaires."
+      series:
+      - {id: sn-ansd-s13-base2014, code: D.61, side: ressources, label: "Cotisations sociales reçues par les administrations publiques"}
     adjacent_topics:
     - {topic: "Les pensions que financent les cotisations à l'IPRES", volume: retraites}
     - {topic: "L'impôt sur le revenu et son quotient familial", volume: fiscalite, chapter: _quotient_familial.qmd}
