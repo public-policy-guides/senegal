@@ -1,0 +1,26 @@
+---
+title: "Contribuer"
+subtitle: "Ce que le guide attend de ses lecteurs"
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+```{=comment}
+Socle template « contribute » (ppg-contributing --scaffold). The two _gen blocks are written by
+ppg-contributing from the issue forms and dispositifs/*.yml: do not edit them. Declare the page in
+the manifest: pages_generales: [{id: contribute, groupe: …}]. Text outside the blocks may be
+adapted by the country.
+```
+
+Ce guide s'améliore par ceux qui connaissent le terrain : agents des administrations et des
+caisses, chercheurs, juristes, journalistes, toute personne qui a sous la main un texte, un annuaire
+ou un rapport. **Aucune compétence technique n'est nécessaire.**
+
+## Comment contribuer
+
+{{< include _gen/contribute-forms.md >}}
+
+## Les textes recherchés
+
+{{< include _gen/contribute-needs.md >}}
