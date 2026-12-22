@@ -7,7 +7,7 @@
       "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
       "empreinte_titres": "7f25a98c26561e90f2114b86ccf53116b9c4c39e",
       "figures": 0,
-      "mots_prose": 218,
+      "mots_prose": 216,
       "n_cellules": 0,
       "titres": [
         "Comment ce guide est constitué",
@@ -21,7 +21,7 @@
       "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
       "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
       "figures": 0,
-      "mots_prose": 991,
+      "mots_prose": 994,
       "n_cellules": 18,
       "titres": [
         "Table des matières",
@@ -69,7 +69,7 @@
       "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
       "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
       "figures": 1,
-      "mots_prose": 872,
+      "mots_prose": 852,
       "n_cellules": 12,
       "titres": [
         "Table des matières",
@@ -81,11 +81,11 @@
       ]
     },
     "fr/cotisations-sociales/_prestations_familiales.html": {
-      "empreinte": "1985fd229dd42c57a92b020a427c314c8d0b09e6",
-      "empreinte_cellules": "def6b45c9bb6d975eb7d3ff3f430f7a514ca05f6",
+      "empreinte": "a49438c5848b1bdf6d4ba66d46911c1f59a951ed",
+      "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
       "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
       "figures": 0,
-      "mots_prose": 406,
+      "mots_prose": 493,
       "n_cellules": 30,
       "titres": [
         "Table des matières",
@@ -101,7 +101,7 @@
       "empreinte_cellules": "d6d2bea94fab0bc84e72acb848372bc3db66824d",
       "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
       "figures": 1,
-      "mots_prose": 639,
+      "mots_prose": 880,
       "n_cellules": 34,
       "titres": [
         "Table des matières",
@@ -113,8 +113,8 @@
       ]
     },
     "fr/fiscalite/_annexe_comptes_nation.html": {
-      "empreinte": "db3ecacd83182bb5a11a904111d2a90bf8fd7658",
-      "empreinte_cellules": "36ce11bec18e60b4a7c6dbe5db06577f79240877",
+      "empreinte": "1acaa35d7f741736b27f0e025824af8d601e6b5e",
+      "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
       "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
       "figures": 2,
       "mots_prose": 1307,
@@ -142,11 +142,11 @@
       ]
     },
     "fr/fiscalite/_droits_accises.html": {
-      "empreinte": "8916527cd63a46e144fb6681e114d0c225926b41",
-      "empreinte_cellules": "bce467a3a137a54310f5bf586e9287fffcf7da0c",
+      "empreinte": "12f28da739665638499a833476cca7dff4e14511",
+      "empreinte_cellules": "9aed7506e389c7dc75cc1a626a3a43ca2dc59209",
       "empreinte_titres": "392cd0abbaaa8649059caba167fe5b2d76514054",
       "figures": 0,
-      "mots_prose": 823,
+      "mots_prose": 822,
       "n_cellules": 225,
       "titres": [
         "Table des matières",
@@ -158,11 +158,11 @@
       ]
     },
     "fr/fiscalite/_droits_enregistrement.html": {
-      "empreinte": "c8a458b8243e0a8c637eb1fa0a1264eee415470b",
-      "empreinte_cellules": "f32bc6067dddd6aa20ffa2c8a5ba33af9ca50db8",
+      "empreinte": "61f000f3c5ec673b172211d5d1c44f683e8ce9d7",
+      "empreinte_cellules": "f47a0056edf81b998b5f1067f8147f39fd7a1d94",
       "empreinte_titres": "575df4ee2c87cc6e412428411c3f84625da11751",
       "figures": 0,
-      "mots_prose": 547,
+      "mots_prose": 539,
       "n_cellules": 146,
       "titres": [
         "Table des matières",
@@ -210,7 +210,7 @@
       "empreinte_cellules": "850652225dc77437c25644998e2b3e8c3860aa29",
       "empreinte_titres": "6f7d3bc04aee71915f342b927ac47bede1022158",
       "figures": 3,
-      "mots_prose": 5926,
+      "mots_prose": 5931,
       "n_cellules": 591,
       "titres": [
         "Table des matières",
@@ -238,11 +238,11 @@
       ]
     },
     "fr/fiscalite/_impot_societes.html": {
-      "empreinte": "312f9bc23510f4485e850cb9282a5ec4bbcee7c5",
-      "empreinte_cellules": "dab45cc3d72f80e8bdbd9210d9eb6825a3f9b27a",
+      "empreinte": "48ad18e52057b77a9f5de9541963fc21bf451c42",
+      "empreinte_cellules": "3bd84a21007409f8802c9309eb00a54cef332afb",
       "empreinte_titres": "a5ab00da5272d6f9e5007716076f6d6d85ce4f78",
       "figures": 0,
-      "mots_prose": 649,
+      "mots_prose": 648,
       "n_cellules": 53,
       "titres": [
         "Table des matières",
@@ -254,11 +254,11 @@
       ]
     },
     "fr/fiscalite/_impots_indirects.html": {
-      "empreinte": "c69fb63f9aa19af53c0bc61cc1506152b7a38d62",
-      "empreinte_cellules": "b677c34593516c8f418406e3cdfd615a3e896f92",
+      "empreinte": "da3eca9068d4a79f508d7d5ffca6afddf5a757a7",
+      "empreinte_cellules": "a15e4729c6dc60c2ffa55e9a7d2c58e53a19af5a",
       "empreinte_titres": "d8845e60b2d73935a34ac589576a19d7096bc936",
       "figures": 1,
-      "mots_prose": 1417,
+      "mots_prose": 1390,
       "n_cellules": 129,
       "titres": [
         "Table des matières",
@@ -291,11 +291,11 @@
       ]
     },
     "fr/fiscalite/_taxe_fonciere.html": {
-      "empreinte": "fe59ab72818d1f99132743ba52bd76f9e57160cd",
-      "empreinte_cellules": "fbe7d5c730e429075f22c2b0463fefc0f3ba9467",
+      "empreinte": "4170b04af0ba6d44849ff4aca51fa9990fe8cd1b",
+      "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
       "empreinte_titres": "bd61b1f922955512cc29cc137781eb93404ad827",
       "figures": 0,
-      "mots_prose": 527,
+      "mots_prose": 526,
       "n_cellules": 48,
       "titres": [
         "Table des matières",
@@ -337,12 +337,12 @@
       ]
     },
     "fr/marche-travail/_salaire_minimum.html": {
-      "empreinte": "4e87281ab665d2f5370b0c26bdee42f5417d7cb8",
-      "empreinte_cellules": "49424a2b133035bf05f8f3ea1726aab755d151b9",
+      "empreinte": "6cf365b4f85e802da8fc3c5b4bc5d1a880bf1e66",
+      "empreinte_cellules": "47277e33a90d45e5f7b6864bda833a804b4c80ee",
       "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
       "figures": 1,
-      "mots_prose": 395,
-      "n_cellules": 75,
+      "mots_prose": 411,
+      "n_cellules": 190,
       "titres": [
         "Table des matières",
         "1 Le salaire minimum",
@@ -352,8 +352,8 @@
       ]
     },
     "fr/marche-travail/index.html": {
-      "empreinte": "c92ebec6d8f49019bc426edf90f97f5ea787a373",
-      "empreinte_cellules": "77ed8133d961be77b848bc5b38b20270236a1b5e",
+      "empreinte": "9090442669c74695b71a3f5ef4fe45d1d2ede5f2",
+      "empreinte_cellules": "1f5b9eedd0474ab64070b918a9c64d916fdbf556",
       "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
       "figures": 0,
       "mots_prose": 242,
@@ -368,11 +368,11 @@
       ]
     },
     "fr/retraites/_retraites_agents_publics.html": {
-      "empreinte": "7c7f3a0e3d070037d0c4fad9b9f7d9550cc3dffe",
-      "empreinte_cellules": "bcf69c400a939d6ef6dccf1fd69535497b5ab4c6",
+      "empreinte": "a68a97bb49f5b1bb9cc295b20eaa2831fbdd33c7",
+      "empreinte_cellules": "20bba3a1e507543200cbfe26ae0825cff90ab6fd",
       "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
       "figures": 0,
-      "mots_prose": 331,
+      "mots_prose": 319,
       "n_cellules": 25,
       "titres": [
         "Table des matières",
@@ -382,11 +382,11 @@
       ]
     },
     "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-      "empreinte": "940f0c1e31ab625f21998b468bcb5c9971cc8f13",
-      "empreinte_cellules": "fecb77c593585e9b2d68129bf0bbd4fd5921e86d",
+      "empreinte": "9759a40d1e3c5a27360c38a960ec2e7e7e6f49bd",
+      "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
       "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
       "figures": 0,
-      "mots_prose": 629,
+      "mots_prose": 627,
       "n_cellules": 38,
       "titres": [
         "Table des matières",
@@ -398,8 +398,8 @@
       ]
     },
     "fr/retraites/index.html": {
-      "empreinte": "8d6d3c3db78b29a7a3916a153f1853b3ab9357b2",
-      "empreinte_cellules": "f0e9768b284b55c3f965d1cf084f579b0127a2ff",
+      "empreinte": "08b5852f4775ba5cc03b7d33aeed74681b401056",
+      "empreinte_cellules": "7b33670aa1d59afe8ebb750ee5baab977b33c89d",
       "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
       "figures": 0,
       "mots_prose": 379,
