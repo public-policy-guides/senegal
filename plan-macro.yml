@@ -19,7 +19,7 @@ serie_tofe: sn-tofe-recettes
 # millésime du 24/12/2024 (cache sn-ansd-s1…s2-base2014, catalogue sn.ansd_*). L'ANSD ne publie
 # que les totaux D.2 (D.21, D.29), D.5, D.61, D.62, D.63 : pas de D.211 (TVA), D.212 (droits
 # d'importation), D.214, D.51 isolés ; les rattachements portent l'opération publiée.
-# Encadrés « Dans les comptes » : scripts/encadres_comptes.py (site/fr/encadres-comptes/<ref>.md).
+# Encadrés « Dans les comptes » : `ppg-accounts-boxes` (clé accounts_boxes, en fin de fichier).
 # Écartés : pib (série statistique, pas un instrument), smig (norme de salaire : pas une
 # opération de répartition ; ses effets passent par D.11 sans en être un dispositif).
 # Caisses (IPRES, CSS) : rangées dans les administrations publiques (S13), LECTURE DU GUIDE (décision
@@ -194,3 +194,35 @@ rattachements:
     volume: cotisations-sociales
     chapitre: _prestations_familiales
     ancre: sec-pf-comptes
+# Encadrés « Dans les comptes » : `ppg-accounts-boxes` (socle.accounts_boxes) écrit
+# site/fr/encadres-comptes/<ref>.md ; `--check` échoue si un encadré n'est pas à jour.
+# ANSD, comptes des secteurs institutionnels (base 2014, SCN 2008), classeur
+# Synthese-compte-secteur_2022_24_12_2024_0.xlsx, lus par socle.cache (data/seriescache/
+# sn-ansd-<secteur>-base2014.csv). Année : la plus récente sans statut ; l'ANSD donne 2021 et 2022
+# pour « années de comptes définitifs » (note d'analyse 2021-2022, p. 3). La base 2021 ne publie pas
+# de comptes par secteur : jamais de raccord. Les impôts sur les produits (D.21) ne sont pas
+# répartis par secteur : l'encadré donne alors les emplois de l'économie totale (S1). Aucun chapitre
+# ne chiffre encore un dispositif seul : pas de `guide_amounts`.
+accounts_boxes:
+  output: site/fr/encadres-comptes
+  language: fr
+  data:
+    kind: cache_by_sector
+    cache: data/seriescache
+    series: sn-ansd-{sector}-base2014
+  sectors: {s11: snf, s12: sf, s13: apu, s14: menages, s15: isblsm, s2: rdm}
+  total: {code: s1, name: "l'ensemble de l'économie (non réparti par secteur)"}
+  edition:
+    label: "du 24 décembre 2024 des comptes des secteurs institutionnels de l'ANSD, base 2014"
+  unit_flows: en millions de francs CFA
+  unit: millions de francs CFA
+  decimals: 0
+  source: "Source : ANSD, comptes des secteurs institutionnels, classeur Synthese-compte-secteur_2022_24_12_2024_0.xlsx ({cells})."
+  links:
+    impot-revenu: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    impot-societes: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    tva: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    droits-douane: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    droits-accises: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    droits-enregistrement: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]
+    taxe-fonciere: [_annexe_comptes_nation.html, l'annexe sur les comptes nationaux]

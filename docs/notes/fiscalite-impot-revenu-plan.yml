@@ -17,4 +17,4 @@ sections:
     type: comptes
     titre: Dans les comptes
     blocs:
-      - {type: inclusion, chemin: ../encadres-comptes/impot-revenu.md}   # scripts/encadres_comptes.py
+      - {type: inclusion, chemin: ../encadres-comptes/impot-revenu.md}   # ppg-accounts-boxes
