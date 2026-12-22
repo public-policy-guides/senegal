@@ -14,10 +14,11 @@ etapes:
   - periode: avant 2013 (CGI de 1992)
     nature: >
       Contributions foncières du CGI de 1992 (abrogé par l'art. 720 du CGI 2012) : taux, assiette
-      et exonérations non consultés.
+      et exonérations ne sont pas établis ici.
+    # TODO : taux, assiette et exonérations du CGI de 1992 à lire (JO n° 5476 introuvable).
     statut: a_reconstituer
     textes:
-      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
 
   - periode: 2013 - 2017 (CGI 2012) — assiette, exonérations, surtaxe
     nature: >
@@ -51,8 +52,8 @@ etapes:
       CFPB : 5 % de la valeur locative pour les immeubles autres qu'usines, 7,5 % pour les usines
       et établissements industriels assimilés (art. 294). CFPNB : 5 % de la valeur vénale
       (art. 302), assise sur la valeur vénale au 1er janvier (art. 297). Surtaxe établie dans les
-      communes de la région de Dakar et les communes chefs-lieux de régions (art. 303). Pages du JO
-      absentes de la copie officielle consultée ; taux lus sur une copie
+      communes de la région de Dakar et les communes chefs-lieux de régions (art. 303). Les pages
+      correspondantes du J.O. ne sont pas citées ici ; taux tirés d'une copie
       du CGI 2012 diffusée par le comité national ITIE (janvier 2013) et corroborés par l'exposé
       des motifs de la loi n° 2018-10, qui « uniformise » le taux de la CFPB à 5 % « quelle que
       soit la nature des locaux ».

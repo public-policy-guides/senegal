@@ -16,10 +16,11 @@
 id: droits-accises
 titre: Droits d'accises (taxes spécifiques du Code général des impôts)
 etapes:
+  # TODO : taux et champ des taxes spécifiques du CGI de 1992 à établir (JO n° 5476 introuvable).
   - periode: avant 2013
     nature: >
-      Taxes spécifiques du CGI de 1992 (loi n° 92-40) et textes antérieurs : taux et champ non
-      reconstitués (JO n° 5476 introuvable). L'exposé des motifs du CGI 2012 indique seulement que
+      Taxes spécifiques du CGI de 1992 (loi n° 92-40) et textes antérieurs : taux et champ ne sont
+      pas établis ici sur le texte du Code. L'exposé des motifs du CGI 2012 indique seulement que
       la refonte étend « le champ des droits d'accises aux produits cosmétiques et aux véhicules à
       grosse cylindrée » — ces deux taxes sont donc nouvelles en 2013.
       Jalon connu : la loi n° 2001-07 (directive n° 03/98/CM/UEMOA) fond les taxes sur l'alcool et
@@ -29,7 +30,7 @@ etapes:
       30 % à 3,8 % (taux du thé).
     statut: a_reconstituer
     textes:
-      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
       - titre: Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du CGI
         article: art. 4 (art. 328-344), 5 (art. 353, 368) ; exposé des motifs
         jo: J.O. n° 6007 du 18-09-2001
@@ -162,8 +163,10 @@ etapes:
     nature: >
       Tabacs : taux de 70 % (art. 434). Taxe additionnelle sur les alcools liquidée sur la
       quantité de liquide alcoolisé contenue dans chaque boisson (et non plus sur la teneur en
-      alcool, art. 413 a). Taux de 50 % entre 2018 et 2024 présumé : aucune modification de
-      l'art. 434 dans le corpus 2020-2024 (LF 2019 et 2020 non contrôlées).
+      alcool, art. 413 a). Le taux de 50 % est présumé en vigueur de 2018 à 2024 : aucune
+      modification de l'art. 434 n'est identifiée dans les textes publiés au J.O. de 2020 à 2024 ;
+      les lois de finances pour 2019 et 2020 n'y sont pas comprises.
+    # TODO : contrôler les LF 2019 et 2020 (art. 434) ; recherche faite sur le corpus 2020-2024 seulement.
     date_effet: "2025-01-15"
     statut: verifie
     textes:

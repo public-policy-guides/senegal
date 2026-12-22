@@ -112,8 +112,8 @@ compréhensible » et remplace (@sec-ir-reforme-2013).
 : Le Code de 1992 et ses modifications identifiées, revenus 1992 à 2012 {#tbl-ir-cgi-1992}
 
 Les seuils du barème de 1998 sont lus dans la version consolidée annotée du Code (art. 112,
-p. 111-112) [@cgi-92-40-consolide], source secondaire ; leur date d'effet (revenus 1999) reste
-à confirmer au *Journal officiel* de la loi n° 98-52. Le barème appliqué aux
+p. 111-112) [@cgi-92-40-consolide], source secondaire ; leur date d'effet (revenus 1999) n'est
+pas établie sur le texte de la loi n° 98-52 publié au *Journal officiel*. Le barème appliqué aux
 revenus 1992 à 1997 n'y figure pas.
 <!-- TODO (juriste) : J.O. de la loi 98-52 (Juridoc : n° 5838 du 02-01-1999) et clause d'effet ; lois 2009-2012 touchant l'art. 112 ; barème initial de 1992 ; taux du droit proportionnel (art. 111) ; objet de la loi 2004-12. Barème saisi au dispositif : `bareme_ir_par_part`. -->
 :::

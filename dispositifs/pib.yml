@@ -7,8 +7,9 @@ etapes:
   - periode: avant 1987 (SCN 1968)
     nature: >
       Premières estimations des comptes nationaux sous le SCN 1968 (séries aux prix des années
-      1970) et bases intermédiaires, produites par la Direction de la statistique. Années de base
-      et textes précis à reconstituer.
+      1970) et bases intermédiaires, produites par la Direction de la statistique. Les années de
+      base de cette période ne sont pas établies ici.
+    # TODO : années de base et textes des comptes nationaux avant 1987 à établir.
     statut: a_reconstituer
     textes:
       - titre: Banque mondiale — The Economy of Senegal, Statistical Appendix (1973)

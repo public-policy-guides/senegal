@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Instauration de la TVA (1980) — texte à reconstituer
+- Instauration de la TVA (1980) — texte non identifié
 - [Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du Code général des impôts, art. 2 (art. 299 du CGI) ; exposé des motifs](http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695) (J.O. n° 6007 du 18-09-2001)
 - [Loi n° 2015-13 du 3 juillet 2015 portant statut fiscal spécial des entreprises touristiques installées dans le pôle touristique de la Casamance, exposé des motifs](http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403) (J.O. n° 6861 du 18-07-2015)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1525)

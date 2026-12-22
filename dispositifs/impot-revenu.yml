@@ -11,8 +11,9 @@ etapes:
   - periode: 1860-1960 (époque coloniale, AOF)
     nature: >
       Fiscalité directe coloniale : impôt de capitation (forfait par tête), puis apparition
-      d'impôts cédulaires sur le revenu dans les années 1930-1940. Barèmes et textes précis
-      à reconstituer dans les Journaux officiels de l'AOF.
+      d'impôts cédulaires sur le revenu dans les années 1930-1940. Les barèmes de la période ne
+      sont pas établis ici.
+    # TODO : barèmes et textes des impôts coloniaux à établir dans les Journaux officiels de l'AOF.
     statut: a_reconstituer
     textes:
       - loi: Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861

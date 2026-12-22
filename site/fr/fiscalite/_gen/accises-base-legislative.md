@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+- Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
 - [Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du CGI, art. 4 (art. 328-344), 5 (art. 353, 368) ; exposé des motifs](http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695) (J.O. n° 6007 du 18-09-2001)
 - Loi n° 2012-31 du 31 décembre 2012 portant CGI, exposé des motifs (J.O. n° 6706 du 31-12-2012, p. 1448)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1535-1539)

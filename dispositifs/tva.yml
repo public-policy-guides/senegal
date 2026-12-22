@@ -4,12 +4,13 @@ titre: Taxe sur la valeur ajoutée
 etapes:
   - periode: à partir de 1980
     nature: >
-      Instauration de la TVA au Sénégal (l'un des premiers pays de l'UEMOA à l'adopter).
-      Taux et textes d'origine à reconstituer sur source primaire.
+      Instauration de la TVA au Sénégal (l'un des premiers pays de l'UEMOA à l'adopter). Le texte
+      instituant et les taux d'origine ne sont pas identifiés ici.
+    # TODO : texte instituant la TVA (1980) et taux d'origine à établir sur source primaire.
     date_effet: "1980"
     statut: a_reconstituer
     textes:
-      - titre: Instauration de la TVA (1980) — texte à reconstituer
+      - titre: Instauration de la TVA (1980) — texte non identifié
 
   - periode: à partir de septembre 2001
     nature: >
@@ -34,8 +35,9 @@ etapes:
       Rétablissement d'un taux réduit de 10 % pour les prestations d'hébergement et de
       restauration des établissements d'hébergement touristique agréés, décidé par le
       gouvernement « en janvier 2011 » en transposition de la directive n° 02/2009/CM/UEMOA.
-      Texte instituant non retrouvé : la date (1er janvier 2011) est une convention, le mois
-      seul étant connu par l'exposé des motifs d'une loi de 2015.
+      Le texte instituant n'est pas identifié ici : la date (1er janvier 2011) est une convention,
+      le mois seul étant connu par l'exposé des motifs d'une loi de 2015.
+    # TODO : texte instituant le taux réduit de 2011 à rechercher.
     date_effet: "2011-01-01"
     statut: annonce
     textes:

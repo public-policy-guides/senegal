@@ -14,8 +14,9 @@ etapes:
       commission de l'Assemblée nationale sur la loi n° 2015-06 (« Les droits de mutation
       d'immeubles étaient passés de 15 % à 10 % ») ; l'exposé des motifs du CGI 2012 annonce une
       « baisse généralisée des droits d'enregistrement », dont « la plus importante est celle du
-      droit de mutation de la propriété immobilière ». Textes et barème de 1992 non consultés
-      (JO n° 5476 introuvable).
+      droit de mutation de la propriété immobilière ». Le barème de 1992 n'est pas établi ici sur le
+      texte du Code ; le taux de 15 % repose sur ce rapport.
+    # TODO : textes et barème de 1992 (CGI, loi 92-40) à lire au JO n° 5476 (introuvable à ce jour).
     statut: annonce
     textes:
       - titre: "Loi n° 2015-06 : dossier législatif (rapport de commission), vie-publique.sn, pdf p. 8"
@@ -92,14 +93,16 @@ etapes:
       sans droit proportionnel significatif) par la loi de finances pour 2020, donc au 1er janvier
       2020 ; la loi n° 2019-13 du 8 juillet 2019 retouche les points 6 (droits rattachés aux
       titres miniers) et 8 (cessions d'actions, de parts et d'obligations à 1 %) de l'art. 472.
-      Textes publiés au JO non consultés (JO 2019 non moissonnés).
+      Ces règles reposent sur le Code consolidé de la DGID ; le texte des deux lois au J.O. n'est
+      pas cité ici.
+    # TODO : lire les lois 2019-17 et 2019-13 au JO (JO 2019 non moissonnés).
     date_effet: "2020-01-01"
     statut: annonce
     textes:
       - titre: "Code général des impôts mis à jour (janvier 2025), Direction générale des Impôts et des Domaines, art. 471-472 (pdf p. 234-237)"
         url: https://www.dgid.sn/storage/docs/CGI-2025.pdf
-      - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020 (à consulter au JO)
-      - titre: Loi n° 2019-13 du 8 juillet 2019 portant loi de finances rectificative pour 2019 (à consulter au JO)
+      - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020
+      - titre: Loi n° 2019-13 du 8 juillet 2019 portant loi de finances rectificative pour 2019
 
   - periode: 2022 - 2026
     nature: >

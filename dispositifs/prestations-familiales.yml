@@ -17,8 +17,9 @@ etapes:
       l'intercommission sur le projet de loi 73-37 indique que la réforme relève le plafond des
       salaires soumis à cotisation de 45 000 à 60 000 F par mois, porte le taux de cotisation de
       5,2 % à 6 % et supprime « l'allocation de 7 800 F précédemment versée du chef des trois
-      premiers enfants issus du premier mariage du travailleur ». Textes antérieurs (Code du
-      travail d'outre-mer de 1952, décrets) et montants mensuels : à reconstituer.
+      premiers enfants issus du premier mariage du travailleur ». Les textes antérieurs (Code du
+      travail d'outre-mer de 1952, décrets) et les montants mensuels ne sont pas établis ici.
+    # TODO : textes antérieurs à 1973 (Code du travail d'outre-mer de 1952, décrets) et montants mensuels à établir.
     statut: a_reconstituer
     textes:
       - titre: "Loi n° 73-37 : dossier législatif (exposé des motifs, rapport de l'intercommission), vie-publique.sn, pdf p. 4"
@@ -86,7 +87,8 @@ etapes:
       (art. 203, au lieu de 15/18/21). Allocations de maternité étendues à « toute femme salariée
       ou conjointe d'un travailleur salarié » (art. 201). Le Code ne fixe ni montant ni limite du
       nombre d'enfants ; date d'entrée en vigueur non précisée (promulgation le 3 septembre 2026).
-      Décrets d'application non publiés dans le corpus.
+      Les décrets d'application ne sont pas identifiés ici.
+    # TODO : décrets d'application du Code de 2026 (prestations familiales) absents du corpus ; à rechercher au JO.
     date_effet: "2026-09-18"
     rupture: true
     statut: verifie
@@ -101,8 +103,9 @@ etapes:
       Les fonctionnaires ne relèvent pas de la CSS pour les allocations familiales : elles sont
       payées par l'État (Direction de la Solde) « à partir du second enfant » ; les agents non
       fonctionnaires les perçoivent de la CSS (fiche de procédure de la Direction générale du
-      Budget). Montant, limite et texte (décret pris en application de l'art. 97 de la loi
-      n° 61-33 portant statut général des fonctionnaires) non consultés.
+      Budget). Le montant, la limite et le texte (décret pris en application de l'art. 97 de la loi
+      n° 61-33 portant statut général des fonctionnaires) ne sont pas établis ici.
+    # TODO : lire le décret d'application de l'art. 97 de la loi 61-33 (montant, limite) — non consulté.
     statut: annonce
     textes:
       - titre: "Direction générale du Budget, fiche « Demander la prise en compte d'un enfant » (consultée le 2026-12-03)"

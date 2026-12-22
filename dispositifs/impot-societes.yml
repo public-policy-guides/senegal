@@ -9,12 +9,13 @@ titre: Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)
 etapes:
   - periode: avant les années 2000
     nature: >
-      Sous le CGI de 1992 (et antérieurement), taux de l'IS de 35 % selon un rapport national
-      (non vérifié sur le texte de loi) ; IMF à montant forfaitaire progressif (exposé des motifs
-      du CGI 2012). Textes, taux et barèmes de l'IMF à reconstituer.
+      Sous le CGI de 1992 (et antérieurement), taux de l'IS de 35 % selon un rapport national,
+      sans texte de loi identifié ici ; IMF à montant forfaitaire progressif (exposé des motifs
+      du CGI 2012), dont le barème n'est pas établi ici.
+    # TODO : textes, taux de l'IS et barèmes de l'IMF sous le CGI de 1992 à établir (JO n° 5476 introuvable).
     statut: a_reconstituer
     textes:
-      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+      - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
       - titre: "Rapport des États généraux de l'industrie, du commerce et des PME-PMI (vie-publique.sn, PDF créé en octobre 2024), pdf p. 48 (« l'IS qui est passé de 35 % à 25 % » ; refonte de 2013 : « de 25 % à 30 % »)"
         url: https://www.vie-publique.sn/docs/ec395649-c56a-4352-bc59-ae04e1834e2d/rapport-etats-generaux-de-l-industrie-du-commerce-et-des-pme-pmi-555.pdf
 
@@ -49,8 +50,10 @@ etapes:
 
   - periode: exercices 2013-2019
     nature: >
-      Éventuelles modifications des art. 36-40 par les lois de finances 2013-2020 non
-      contrôlées (JO 2013-2019 non moissonnés).
+      Les modifications éventuelles des art. 36-40 par les lois de finances pour 2013 à 2020 ne
+      sont pas identifiées ici ; le taux de 30 % du CGI de 2012 est donc le seul établi pour ces
+      exercices.
+    # TODO : contrôler les lois de finances 2013-2020 sur les art. 36-40 (JO 2013-2019 non moissonnés).
     statut: a_reconstituer
     textes:
       - titre: Lois de finances et lois modifiant le CGI 2013-2019 (dont loi n° 2015-06)
@@ -83,9 +86,9 @@ etapes:
   - periode: exercices 2020-2026 (régime général)
     nature: >
       Aucune modification des art. 36 (taux 30 %) ni 38-40 (IMF) dans les lois de finances
-      pour 2021 à 2026, la LFR 2022, la LFR 2025 et la loi n° 2025-17 modifiant le CGI (corpus
-      local ; volets fiscaux lus ou balayés en plein texte). La LF 2020 (loi n° 2019-17,
-      JO de décembre 2019) n'est pas dans le corpus.
+      pour 2021 à 2026, la LFR 2022, la LFR 2025 et la loi n° 2025-17 modifiant le CGI. La LF 2020
+      (loi n° 2019-17, JO de décembre 2019) n'y est pas comprise.
+    # TODO : contrôler la LF 2020 (loi 2019-17) sur les art. 36-40 ; contrôle fait sur le corpus local (volets fiscaux lus ou balayés en plein texte).
     date_effet: "2021-01-01"
     statut: verifie
     textes:

@@ -57,7 +57,8 @@ sources = (
     "sécurité sociale, art. 212 et 245, **Journal officiel n° 7932 du 18 septembre 2026, "
     "p. 1706 et 1710** (statut *vérifié*).\n"
     "- Les **délibérations du conseil d'administration** de l'IPRES fixant ces taux ne sont pas "
-    "citées ici : *à reconstituer*.")
+    "identifiées ici.")
+# TODO (juriste) : délibérations du conseil d'administration de l'IPRES fixant les taux.
 Markdown(quarto.figure_tabs(
     fig, table, slug="ipres-taux", generated="{{< meta date >}}",
     caption="Cotisations de retraite IPRES : parts patronale et salariale, régime général et régime des cadres, Sénégal (état 2026)",
@@ -81,14 +82,15 @@ plafond de cotisations » [@ndamli2026] (statut *vérifié*, consulté le 3 déc
 de la sécurité sociale de 2026 pose le principe : les cotisations portent sur les rémunérations
 « dans la limite des plafonds réglementaires » (article 73, Journal officiel n° 7932, p. 1688).
 
-::: {.callout-note appearance="simple" title="Évolution des plafonds : décision à reconstituer"}
+::: {.callout-note appearance="simple" title="Évolution des plafonds de l'IPRES, 2016-2022"}
 La Convention collective nationale de l'enseignement privé, publiée au Journal officiel n° 7279
 du 7 mars 2020 (p. 473), indique des plafonds mensuels de **300 000 FCFA** (régime général) et
 **900 000 FCFA** (cadres) « depuis le 1^er^ janvier 2016 » (statut *vérifié*). Le passage à
 432 000 FCFA résulterait d'un **relèvement décidé par le conseil d'administration de l'IPRES le
 25 février 2022**, avec effet au **1^er^ juin 2022** : cette date est **annoncée** ; la **décision
-elle-même n'est pas citée ici** (*à reconstituer*), pas plus que les éventuels relèvements
-intervenus entre 2016 et 2022.
+elle-même n'est pas identifiée ici**, pas plus que les éventuels relèvements intervenus entre 2016
+et 2022.
+<!-- TODO (juriste) : délibération du CA de l'IPRES du 25 février 2022 et relèvements 2016-2022. -->
 :::
 
 ## Combien de cotisants ?
@@ -97,14 +99,15 @@ intervenus entre 2016 et 2022.
 Selon des articles de presse citant le rapport de la Direction des statistiques du travail (DST) et
 l'ANSD, l'IPRES compterait de l'ordre de **567 000 cotisants** et **111 000 pensionnés** en 2023.
 Ces chiffres sont de **statut annoncé** : ce sont des **chiffres de presse, non vérifiés sur source
-primaire** ; **l'ANSD refuse la lecture automatique** de ses publications. Ils sont cités à titre
+primaire**. Ils sont cités à titre
 indicatif et ne doivent pas être repris sans vérification.
 :::
 
-::: {.callout-note appearance="simple" title="Cotisations sociales en % du PIB : à reconstituer"}
-Le poids des cotisations sociales dans le PIB du Sénégal n'a **pas été trouvé** en source exploitable
-(*à reconstituer*). Aucune série n'est présentée ici.
+::: {.callout-note appearance="simple" title="Cotisations sociales en % du PIB"}
+Le poids des cotisations sociales dans le PIB du Sénégal, d'après les comptes des secteurs de
+l'ANSD, est présenté dans la [présentation du volume](index.html#fig-cotisations-sociales-weight).
 :::
+<!-- TODO (documentaliste) : source primaire des effectifs IPRES (rapport DST, ANSD) ; l'ANSD refuse la lecture automatique de ses publications. -->
 
 ## Base législative {.unnumbered}
 
@@ -118,5 +121,4 @@ Le poids des cotisations sociales dans le PIB du Sénégal n'a **pas été trouv
   26 juin 1991** réorganisant l'IPRES.
 - Taux et plafonds en vigueur : **portail officiel IPRES-CSS** [@ndamli2026] et Journal officiel
   n° 7279 du 7 mars 2020 [@ccnenseignementprive2018] ; les **délibérations du conseil
-  d'administration** et l'**arrêté ministériel** fixant les maxima ne sont pas cités ici (*à
-  reconstituer*).
+  d'administration** et l'**arrêté ministériel** fixant les maxima ne sont pas identifiés ici.

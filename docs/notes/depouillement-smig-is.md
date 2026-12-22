@@ -8,7 +8,7 @@ Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`. Livrabl
 
 | Date d'effet | SMIG (F/h, 40 h) | SMIG mensuel (×173,33, calculé) | SMAG (F/h) | Texte | JO, page | Statut |
 |---|---|---|---|---|---|---|
-| 1996-02 | ? | ? | ? | Décret n° 96-154 du 19-02-1996 | non disponible | a_reconstituer |
+| 1996-01-01 | 209,10 | 36 243 | 182,95 | Décret n° 96-154 du 19-02-1996, art. 1er, 2 et 6 (abroge le décret n° 89-850 du 29-07-1989) | 5676 du 24-02-1996, p. 99-100 | verifie (23/12/2026, PDF vie-publique.sn lu par OCR ; montants en lettres et en chiffres concordants) |
 | 2018-01-01 | — | — | 213,392 | Décret n° 2019-103, art. 2 | 7183, p. 966 | verifie |
 | 2018-06-01 | 302,890 | 52 500 | — | Décret n° 2019-103, art. 1er | 7183, p. 966 | verifie |
 | 2019-01-01 | 317,313 | 55 000 | — | idem | idem | verifie |
@@ -63,8 +63,8 @@ dans `corpus/senegal/textes/` (non versionné).
 - [Rapport des États généraux de l'industrie, du commerce et des PME-PMI (vie-publique.sn)](https://www.vie-publique.sn/docs/ec395649-c56a-4352-bc59-ae04e1834e2d/rapport-etats-generaux-de-l-industrie-du-commerce-et-des-pme-pmi-555.pdf) — lu dans /tmp, p. 48 ; source secondaire → `annonce`.
 
 ## Restes (backlog)
-1. Décret n° 96-154 du 19-02-1996 (montants SMIG/SMAG 1996) et décrets antérieurs : JO 1996 à
-   localiser sur vie-publique.sn (non trouvé par recherche).
+1. Décrets antérieurs au décret n° 96-154 (lu le 23/12/2026) : le décret n° 89-850 du 29-07-1989
+   (cité en visa et abrogé par le 96-154) est la prochaine piste (JO de 1989).
 2. IS avant 2013 : loi ayant abaissé l'IS de 35 % à 25 % (date et texte), barème de l'IMF
    forfaitaire progressif ; CGI 1992 (JO 5476 introuvable).
 3. IS/IMF 2013-2019 : dépouiller les LF 2014-2020 et la loi n° 2015-06 (JO non moissonnés).

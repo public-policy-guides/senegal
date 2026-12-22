@@ -30,8 +30,7 @@ La [TVA](#g-tva) frappe la consommation. Au Sénégal, elle comporte un taux nor
 L'**article 369** du Code général des impôts (loi n° 2012-31, J.O. n° 6706 du 31 décembre 2012,
 p. 1525) dispose : « Le taux de la TVA est fixé à 18 %. Ce taux est réduit à 10 % pour les
 prestations d'hébergement et de restauration fournies par les établissements d'hébergement
-touristique agréés. » La référence de la loi de 2001 instaurant le taux unique reste à
-reconstituer.
+touristique agréés. »
 :::
 
 ### Le rendement {#sec-tva-rendement}
@@ -43,7 +42,7 @@ est aujourd'hui chiffrée ; on la rattache à la **TVA**
 comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
 **« Impôts directs »** (rattachée à l'[impôt sur le revenu](_impot_revenu.html#sec-ir-rendement)) et
 **« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](#sec-douane-rendement)) sont **vides** (« - ») dans
-ce TOFE : leur rendement reste **à reconstituer** et aucune série n'est publiée ici tant qu'aucune valeur n'est sourcée. On présente le rendement des recettes fiscales et sa part dans les
+ce TOFE, qui ne chiffre donc pas leur rendement propre ; aucune série n'en est donnée ici. On présente le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
 Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD en base 2014 [@ansd2024cn] ; le montant observé, en prix courants, figure dans l'onglet Données.
 
@@ -73,9 +72,10 @@ CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes dou
 Dans le cadre macro-économique, les droits de douane sont une **recette fiscale**, imputée sur la
 ligne **« Impôts sur le commerce extérieur »** du [TOFE](_glossaire.html#g-tofe) du Sénégal. Cette
 ligne fine est **vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022
-[@bceaoeden] : le rendement propre des droits de douane reste **à reconstituer** à partir d'une
-source qui l'isole (annexes budgétaires, DGD), et aucune série n'est publiée ici tant qu'aucune
-valeur n'est sourcée. Seul l'agrégat des recettes fiscales est aujourd'hui chiffré (voir [le
+[@bceaoeden], qui ne chiffre donc pas le rendement propre des droits de douane ; aucune série
+n'en est donnée ici.
+<!-- TODO (documentaliste) : rendement propre des droits de douane à chercher dans une source qui l'isole (annexes budgétaires, DGD). -->
+Seul l'agrégat des recettes fiscales est aujourd'hui chiffré (voir [le
 rendement de la TVA](#sec-tva-rendement)).
 
 ### Continuités et ruptures

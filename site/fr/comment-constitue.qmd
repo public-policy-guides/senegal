@@ -6,16 +6,16 @@ Les textes de loi sont lus au *Journal officiel de la République du Sénégal* 
 et dans les éditions officielles du Code général des impôts. **Chaque affirmation renvoie au texte
 qui la fonde**, pour que le lecteur puisse la vérifier lui-même. Les chiffres viennent de
 publications officielles — l'Agence nationale de la statistique et de la démographie, la banque
-centrale, le ministère chargé des Finances —, citées avec leur source. On distingue toujours ce qui
-est **vérifié** de ce qui reste **à reconstituer**.
+centrale, le ministère chargé des Finances —, citées avec leur source. On distingue toujours ce qu'un
+texte **établit** de ce qui n'est **pas établi**.
 
 ## La datation : continuités et ruptures
 
 Chaque dispositif est présenté **dans sa durée**, et non comme un état figé. On y lit les périodes
 où la règle ne change pas (continuités) et les changements (ruptures), datés et rattachés au texte
 qui les introduit — loi, article, numéro et date du *Journal officiel*. On remonte aussi loin que
-les textes le permettent, l'époque coloniale comprise ; ce qui n'a pu être établi est signalé comme
-**à reconstituer**, jamais inventé.
+les textes le permettent, l'époque coloniale comprise ; ce qu'aucun texte identifié n'établit
+est marqué **non établi**, jamais inventé.
 
 ## Les séries chiffrées
 

@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 introuvable)
+- Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
 - [Rapport des États généraux de l'industrie, du commerce et des PME-PMI (vie-publique.sn, PDF créé en octobre 2024), pdf p. 48 (« l'IS qui est passé de 35 % à 25 % » ; refonte de 2013 : « de 25 % à 30 % »)](https://www.vie-publique.sn/docs/ec395649-c56a-4352-bc59-ae04e1834e2d/rapport-etats-generaux-de-l-industrie-du-commerce-et-des-pme-pmi-555.pdf)
 - [Rapport des États généraux de l'industrie, du commerce et des PME-PMI (vie-publique.sn), p. 48](https://www.vie-publique.sn/docs/ec395649-c56a-4352-bc59-ae04e1834e2d/rapport-etats-generaux-de-l-industrie-du-commerce-et-des-pme-pmi-555.pdf)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36 (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art. 718))

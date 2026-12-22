@@ -18,13 +18,15 @@ etapes:
       Régime conventionnel de retraite de l'IPRAO (27 mars 1958, AOF) ; mise en place du régime
       de retraite complémentaire des cadres en 1973 ; loi n° 75-50 du 3 avril 1975 relative aux
       institutions de prévoyance sociale et décret n° 75-455 du 24 avril 1975 rendant obligatoire
-      l'affiliation à l'IPRES. Chronologie connue par le portail national CSS-IPRES seulement :
-      textes et paramètres (âge 55 ans, valeur du point, délai de stage) à reconstituer sur JO.
+      l'affiliation à l'IPRES. Cette chronologie repose sur le portail national CSS-IPRES ; les
+      textes et les paramètres de la période (âge de 55 ans, valeur du point, délai de stage) ne
+      sont pas établis ici sur le Journal officiel.
+    # TODO : loi 75-50 et décret 75-455 à localiser au JO ; paramètres (âge 55 ans, valeur du point, délai de stage) à établir.
     id: ipres-1975
     date_effet: "1975-04-03"
     statut: annonce
     textes:
-      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975 (JO non localisés)
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975
       - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « L'IPRES et la CSS en quelques dates » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
         url: https://online.secusociale.sn
 
@@ -34,7 +36,8 @@ etapes:
       Âge d'admission à la retraite de 55 ans (attesté a contrario par l'exposé des motifs de la
       loi n° 2020-15 : « relèvement de l'âge d'admission à la retraite de cinquante-cinq (55) à
       soixante (60) ans intervenu en 2015 »). Système par points ; valeur du point, délai de stage
-      (un an selon le portail national) et pension minimale de la période à reconstituer.
+      (un an selon le portail national) et pension minimale de la période ne sont pas établis ici.
+    # TODO : valeur du point, délai de stage et pension minimale 1975-2015 à établir.
     statut: a_reconstituer
     textes:
       - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
@@ -120,16 +123,19 @@ etapes:
         jo: J.O. n° 7931 du 17-09-2026, p. 1625
         url: https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf
 
-  - periode: paramètres IPRES non reconstitués
+  # TODO : délibérations du CA de l'IPRES et décrets (valeur du point, pension minimale,
+  # coefficients d'anticipation, décret de l'âge de 60 ans) absents du corpus ; ipres.sn
+  # injoignable (DNS) le 2026-12-03.
+  - periode: paramètres IPRES sans texte identifié
     regime: salariés du secteur privé
     nature: >
       Valeurs historiques du point (régime général et cadres), pension minimale (montant annoncé
       par la presse : 35 000 FCFA, non retenu), coefficients d'anticipation, décret fixant l'âge
-      de 60 ans : délibérations du conseil d'administration et décrets absents du corpus ;
-      ipres.sn injoignable (DNS) le 2026-12-03.
+      de 60 ans : les délibérations du conseil d'administration et les décrets qui les fixent ne
+      sont pas identifiés ici ; ces paramètres n'ont donc pas de valeur établie.
     statut: a_reconstituer
     textes:
-      - titre: Délibérations du conseil d'administration de l'IPRES (valeur du point, taux d'appel) — à localiser
+      - titre: Délibérations du conseil d'administration de l'IPRES (valeur du point, taux d'appel ; références non identifiées)
 
   # ------------------------------------------------------------------ FNR (fonctionnaires)
   - periode: depuis 1981 (régime de base du Code des pensions civiles et militaires)
@@ -137,14 +143,15 @@ etapes:
     nature: >
       Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
       (régime de base à prestations définies, en répartition, géré par le FNR). Limites d'âge,
-      taux d'annuité et taux de retenue : à reconstituer sur le texte de la loi. Une page
-      ministérielle (drh.finances.gouv.sn, non ouverte : 503) annonce, pour la loi n° 2002-08,
-      des cotisations de 12 % (agent) et 23 % (employeur) — non vérifié.
+      taux d'annuité et taux de retenue ne sont pas établis ici sur le texte de la loi. Une page
+      ministérielle annonce, pour la loi n° 2002-08, des cotisations de 12 % (agent) et 23 %
+      (employeur), sans texte identifié ici.
+    # TODO : localiser au JO et lire la loi 81-52 (limites d'âge, annuité, retenue) ; page drh.finances.gouv.sn non ouverte (503) : vérifier 12 %/23 % sur la loi 2002-08.
     date_effet: "1981-07-10"
     statut: a_reconstituer
     textes:
-      - titre: Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite (JO non localisé)
-      - titre: "Loi n° 2002-08 du 22 février 2002 modifiant la loi n° 81-52 (art. 80, 81, 90 : 12 % / 23 % selon un extrait de moteur de recherche ; page non ouverte)"
+      - titre: Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
+      - titre: "Loi n° 2002-08 du 22 février 2002 modifiant la loi n° 81-52 (art. 80, 81, 90 : 12 % / 23 %, taux annoncés)"
         url: http://www.drh.finances.gouv.sn/textes/gpersonnels/loi200208.pdf
 
   - periode: depuis le 1er juillet 2018 (régime complémentaire des fonctionnaires)

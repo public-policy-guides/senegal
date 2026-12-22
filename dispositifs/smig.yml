@@ -8,28 +8,31 @@
 id: smig
 titre: Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)
 etapes:
+  # TODO : décrets SMIG/SMAG antérieurs à 1996 et leurs montants à établir (trace : aucun
+  # fascicule local utile ; sondes 1960-2015 = un scan par année ; JO 1996-2019 non moissonnés).
   - periode: avant février 1996
     nature: >
-      Salaires minima fixés par décret en application du Code du travail ; montants et textes
-      antérieurs à 1996 non reconstitués (aucun fascicule local utile : sondes 1960-2015 = un scan
-      par année, années 1996-2019 non moissonnées).
+      Salaires minima fixés par décret en application du Code du travail. Les décrets antérieurs
+      à 1996 ne sont pas identifiés ici ; la période n'a donc pas de montant établi.
     statut: a_reconstituer
     textes:
-      - titre: Décrets fixant le SMIG et le SMAG avant 1996 — à reconstituer
+      - titre: Décrets fixant le SMIG et le SMAG avant 1996 (références non identifiées)
 
-  - periode: février 1996 - mai 2018
+  - periode: janvier 1996 - mai 2018
     nature: >
-      Taux du SMIG et du SMAG fixés par le décret n° 96-154 du 19 février 1996 ; aucune
-      revalorisation pendant plus de vingt-deux ans (rapport de présentation du décret 2019-103).
-      Montants horaires de 1996 non vérifiés sur source primaire : du J.O. n° 5676, seul le
-      sommaire a été lu.
+      Le décret n° 96-154 du 19 février 1996, qui abroge le décret n° 89-850 du 29 juillet 1989,
+      fixe le SMIG à 209,10 F de l'heure pour les professions au régime de 40 heures hebdomadaires
+      (art. 1er), soit environ 36 243 F par mois à 173,33 h, et le SMAG à un taux forfaitaire de
+      182,95 F de l'heure (art. 2), avec effet au 1er janvier 1996 (art. 6). Aucune revalorisation
+      ne suit pendant plus de vingt-deux ans (rapport de présentation du décret 2019-103).
     id: smig-1996
-    date_effet: "1996-02-19"
-    statut: a_reconstituer
+    date_effet: "1996-01-01"
+    statut: verifie
     textes:
-      - titre: Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnel et agricole garantis
-        jo: J.O. n° 5676 du 24-02-1996, p. 99 (sommaire)
-        url: https://www.archives.sn/docs/journal-officiel/JO-5676-du-24-fevrier-1996
+      - titre: Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels et agricoles garantis
+        article: art. 1er (SMIG), 2 (SMAG), 5 (abrogation du décret n° 89-850), 6 (effet au 1er janvier 1996)
+        jo: J.O. n° 5676 du 24-02-1996, p. 99-100
+        url: https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf
       - titre: Décret n° 96-154 du 19 février 1996 (cité et abrogé par le décret n° 2019-103, art. 5)
         jo: J.O. n° 7183 du 01-06-2019, p. 965-966 (mention seulement)
 

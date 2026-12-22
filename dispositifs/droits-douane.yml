@@ -7,8 +7,9 @@ etapes:
       Tarif extérieur commun de l'UEMOA (union douanière), adopté par le règlement
       n° 02/97/CM/UEMOA du 28 novembre 1997 et entré en vigueur le 1er janvier 2000 : droit de
       douane en quatre catégories (0 %, 5 %, 10 %, 20 %), redevance statistique et prélèvement
-      communautaire de solidarité. Les quatre taux ne sont pas lus dans le règlement de 1997 :
-      ils viennent du FMI (rapport sur le Sénégal de 2000, page non vérifiée).
+      communautaire de solidarité. Les quatre taux ne sont pas établis ici sur le règlement de
+      1997 : ils viennent du FMI (rapport sur le Sénégal de 2000).
+    # TODO : lire les taux dans le règlement 02/97/CM/UEMOA ; page du rapport FMI 00/91 à noter (document scanné).
     date_effet: "2000-01-01"
     rupture: true
     statut: annonce
