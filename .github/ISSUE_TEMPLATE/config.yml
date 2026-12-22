@@ -1,0 +1,6 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
+blank_issues_enabled: true
+contact_links:
+- name: Lire le guide
+  url: https://tax-benefit.org/senegal/
+  about: Le site du guide.

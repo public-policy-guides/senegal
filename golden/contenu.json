@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "n_pages": 24,
+  "n_pages": 25,
   "pages": {
     "fr/comment-constitue.html": {
       "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
@@ -14,6 +14,30 @@
         "Les sources",
         "La datation : continuités et ruptures",
         "Les séries chiffrées"
+      ]
+    },
+    "fr/contribute.html": {
+      "empreinte": "fa2ce2898b8a26d66ebb503d65883201bf39fb62",
+      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "empreinte_titres": "91a3cc16139947a960df904e86e37fc55332700f",
+      "figures": 0,
+      "mots_prose": 1241,
+      "n_cellules": 0,
+      "titres": [
+        "Contribuer",
+        "Comment contribuer",
+        "Les textes recherchés",
+        "Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)",
+        "Impôt sur le revenu des personnes physiques",
+        "Taxe sur la valeur ajoutée",
+        "Droits de douane (tarif extérieur commun)",
+        "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
+        "Droits d'enregistrement (mutations immobilières, baux, actes de sociétés)",
+        "Contributions foncières des propriétés bâties et non bâties, surtaxe foncière",
+        "Droits d'accises (taxes spécifiques du Code général des impôts)",
+        "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
+        "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
+        "Produit intérieur brut et ses bases"
       ]
     },
     "fr/cotisations-sociales/_css.html": {
@@ -323,17 +347,18 @@
       ]
     },
     "fr/index.html": {
-      "empreinte": "042da1e4364bf66156bd7cf6d0e21887f6b3e88a",
+      "empreinte": "633fe972477fd2e579a39b661cd96e8f14505de0",
       "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "af36749f7bb57686ef1cb731a38fbbd96d0c12fc",
+      "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
       "figures": 0,
-      "mots_prose": 273,
+      "mots_prose": 274,
       "n_cellules": 0,
       "titres": [
         "Guide des politiques publiques — Sénégal",
         "Les parties",
         "III. Les revenus du travail et de l'activité",
-        "IV. Impôts, cotisations et prestations"
+        "IV. Impôts, cotisations et prestations",
+        "Autres pages"
       ]
     },
     "fr/marche-travail/_salaire_minimum.html": {

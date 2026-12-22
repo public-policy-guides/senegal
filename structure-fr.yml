@@ -12,7 +12,7 @@ site:
   couleur_principale: '#1b6b4f'  # thème du socle (CSL, thème, filtres : défauts du socle par langue)
   include_after_body:
   - _glossaire.infobulles.html
-  pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
+  pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html) · [Contribuer](../contribute.html)
     · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:
   - references.json
@@ -25,6 +25,7 @@ site:
   pages_generales:
   - index
   - comment-constitue
+  - {id: contribute, menu: true}
   number_depth: 4
   toc_depth: 4
   freeze: true

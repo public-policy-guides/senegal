@@ -10,8 +10,8 @@ book:
   author: Mahdi Ben Jelloul
   page-footer:
     center: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
-      · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) · [Tous
-      les pays](https://public-policy-guides.github.io/)'
+      · [Contribuer](../contribute.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+      · [Tous les pays](https://tax-benefit.org/)'
   chapters:
   - index.qmd
   - _ipres.qmd
