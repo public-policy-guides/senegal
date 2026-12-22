@@ -114,6 +114,8 @@ etapes:
         article: art. 52 (CGI art. 173, barème) et art. 42 (CGI art. 174-1, plafond 43 %)
         jo: J.O. n° 7533 du 27-05-2022, p. 597 (art. 42), 598-599 (art. 52 et barème)
 
+  # Lecture (interne) : fascicules 2024-2025 entièrement océrisés ; 8 numéros de 2024 et les
+  # n° 7857-7871 absents de la source.
   - periode: revenus 2023-2026
     nature: >
       Continuité : barème de l'art. 173 et réductions pour charges de famille / plafond de
@@ -123,8 +125,8 @@ etapes:
       source libératoire de 10 % sur les prestations médicales et paramédicales versées par
       les établissements de soins privés (art. 212 ter, LF 2025). Un comité de coordination
       de la réforme du CGI est créé en juin 2025 (arrêté n° 021868, J.O. n° 7849, p. 1188).
-      Aucune loi de finances rectificative pour 2024 ni autre loi fiscale de 2024 dans le corpus
-      (fascicules 2024-2025 entièrement océrisés ; 8 numéros 2024 et 7857-7871 absents de la source).
+      Aucune loi de finances rectificative pour 2024 ni autre loi fiscale de 2024 n'est relevée
+      au Journal officiel.
     date_effet: "2023-01-01"
     statut: verifie
     textes:
