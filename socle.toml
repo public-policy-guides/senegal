@@ -16,6 +16,8 @@ nb_fichiers = 10
 # le contrôle editorial (socle.editorial) devient bloquant.
 [verifier]
 editorial_bloquant = true
+# Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
+working_notes_blocking = true
 
 # Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du corpus
 # construit par `ppg-index` dans sources-afrique-ouest (scripts/session.sh index).
