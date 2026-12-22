@@ -97,16 +97,19 @@
       ]
     },
     "fr/cotisations-sociales/index.html": {
-      "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "62a8bafb91ecdbb331b4d6ee0dc879049798f44d",
+      "empreinte": "afd4c0957af61f481d0cdb84a52f85080dfbd274",
+      "empreinte_cellules": "d308fe059bb26b9d5e2eda8ae6a08fcfbb8e5672",
+      "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
       "figures": 0,
-      "mots_prose": 316,
-      "n_cellules": 0,
+      "mots_prose": 415,
+      "n_cellules": 14,
       "titres": [
         "Table des matières",
         "Les cotisations sociales",
-        "Présentation"
+        "Présentation",
+        "Les dispositifs et leurs textes",
+        "Le plan du volume",
+        "Les sujets limitrophes"
       ]
     },
     "fr/fiscalite/_annexe_comptes_nation.html": {
@@ -304,16 +307,19 @@
       ]
     },
     "fr/fiscalite/index.html": {
-      "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "7e7fecc4c4d736792d86e99ed04050ddfaaddc3a",
+      "empreinte": "7d65713a192276d382c6cb2133d723306547a373",
+      "empreinte_cellules": "1ae34798c17d38b6c93ff2b0fd89a049759bfe3f",
+      "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
       "figures": 0,
-      "mots_prose": 175,
-      "n_cellules": 0,
+      "mots_prose": 311,
+      "n_cellules": 38,
       "titres": [
         "Table des matières",
         "Fiscalité",
-        "Présentation"
+        "Présentation",
+        "Les dispositifs et leurs textes",
+        "Le plan du volume",
+        "Les sujets limitrophes"
       ]
     },
     "fr/index.html": {
@@ -346,16 +352,19 @@
       ]
     },
     "fr/marche-travail/index.html": {
-      "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "6ed857cc1e1d5d19444ef80a9669dc4f92aaa912",
+      "empreinte": "05e442ee3e3c9cbd054e7372b9bec39d601cc211",
+      "empreinte_cellules": "b6a001f481c5f98f245eddb8ff06d59d60b31ec7",
+      "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
       "figures": 0,
-      "mots_prose": 50,
-      "n_cellules": 0,
+      "mots_prose": 132,
+      "n_cellules": 14,
       "titres": [
         "Table des matières",
         "Le marché du travail",
-        "Présentation"
+        "Présentation",
+        "Les dispositifs et leurs textes",
+        "Le plan du volume",
+        "Les sujets limitrophes"
       ]
     },
     "fr/retraites/_retraites_agents_publics.html": {
@@ -389,16 +398,19 @@
       ]
     },
     "fr/retraites/index.html": {
-      "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "180a4d44772ce508b796f2e42d8f6fcf33b0045c",
+      "empreinte": "fcd8eed32309dc046bb0f540ff85292217eef4ca",
+      "empreinte_cellules": "f0bbea93beac245ef1eb5bd335b832fc2fdf3ce0",
+      "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
       "figures": 0,
-      "mots_prose": 71,
-      "n_cellules": 0,
+      "mots_prose": 166,
+      "n_cellules": 12,
       "titres": [
         "Table des matières",
         "Les retraites",
-        "Présentation"
+        "Présentation",
+        "Les dispositifs et leurs textes",
+        "Le plan du volume",
+        "Les sujets limitrophes"
       ]
     },
     "index.html": {
