@@ -1,6 +1,11 @@
 # Présentation {.unnumbered}
 
-Ce volume présente les **retraites** : conditions d'âge et de durée, mode de calcul des pensions, pension minimale et revalorisations, pour les salariés et pour les agents publics. Chaque règle est rattachée au texte officiel qui la fixe ; ce qui n'a pu être établi sur un texte national est signalé comme restant à reconstituer.
+Ce volume présente les **retraites** obligatoires du Sénégal, pour les salariés du secteur privé,
+affiliés à l'IPRES, et pour les fonctionnaires civils et militaires, dont les pensions relèvent du
+Fonds national de retraite : conditions d'âge et de durée d'assurance, mode de calcul des pensions,
+pension de réversion et cotisations. Il suit ces règles du régime de l'IPRAO de 1958 et du Code des
+pensions de 1981 jusqu'aux Codes de la sécurité sociale et du travail de 2026, et rattache chacune
+au texte qui la fixe.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -8,8 +13,8 @@ Ce volume présente les **retraites** : conditions d'âge et de durée, mode de 
 
 ## Le plan du volume {#sec-retraites-plan}
 
-- @sec-retraites-salaries_du_secteur_prive — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-retraites-agents_publics — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-retraites-salaries_du_secteur_prive — La retraite des salariés à l'IPRES, du régime de l'IPRAO créé en 1958 au Code de la sécurité sociale de 2026 : l'âge de la retraite passe de 55 à 60 ans en 2015, le délai de stage d'un an à 120 mois en 2017, et la loi n° 2020-15 permet de prolonger l'activité jusqu'à 65 ans. Le Code de 2026 consacre deux régimes par points en répartition, le régime général et le régime complémentaire, dont l'âge d'ouverture et la pension minimale sont renvoyés à des décrets.
+- @sec-retraites-agents_publics — Les pensions des fonctionnaires civils et militaires servies par le Fonds national de retraite : le régime de base à annuités du Code des pensions de 1981, et le régime complémentaire par points créé par la loi n° 2018-12, en vigueur au 1^er^ juillet 2018 (cotisation de 6 % des émoluments de base, 2,4 % pour l'agent et 3,6 % pour l'administration). Les lois de 2020 et 2021 portent la limite d'âge à 65 ans pour les médecins, pharmaciens, chirurgiens-dentistes et vétérinaires fonctionnaires et ouvrent la pension mixte des militaires dès 10 % d'invalidité.
 
 {{< include _gen/overview-families.md >}}
 

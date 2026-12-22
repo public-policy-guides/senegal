@@ -19,8 +19,8 @@ Les **taux et plafonds** présentés dans ce volume sont ceux **affichés par le
 commun de l'IPRES et de la CSS** (consulté le 3 décembre 2026), recoupés, chaque fois que possible,
 par des textes publiés au **Journal officiel** (Code de la sécurité sociale de 1973 et de 2026,
 convention collective publiée en 2020). Les **décrets, arrêtés et délibérations** qui fixent les
-valeurs actuelles (barèmes de cotisation, relèvements de plafond) **ne sont pas cités ici : ils
-restent à reconstituer**. Chaque chiffre porte la mention de sa source et de son statut.
+valeurs actuelles (barèmes de cotisation, relèvements de plafond) ne sont pas identifiés ici :
+ces valeurs reposent donc sur le portail officiel. Chaque chiffre porte la mention de sa source.
 :::
 
 Un [glossaire](_glossaire.html) réunit les notions employées (IPRES, CSS, régime complémentaire des
@@ -33,9 +33,9 @@ dans le [glossaire du volume Fiscalité](../fiscalite/_glossaire.html).
 
 ## Le plan du volume {#sec-cotisations-sociales-plan}
 
-- @sec-ipres — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-css — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-pf — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-ipres — La cotisation de retraite à l'IPRES : 14 % au régime général (8,4 % pour l'employeur, 5,6 % pour le salarié) dans la limite de 432 000 FCFA par mois, et 6 % au régime complémentaire des cadres sur la tranche de 432 000 à 1 296 000 FCFA, selon un partage de 60 % et 40 % que fixent les articles 212 et 245 du Code de 2026. Une figure décompose ces taux ; le chapitre situe aussi les plafonds antérieurs, de 300 000 et 900 000 FCFA à compter du 1^er^ janvier 2016.
+- @sec-css — Les cotisations dues à la CSS, à la seule charge de l'employeur : 7 % pour les prestations familiales (6 % dans le Code de 1973), dans la limite de 63 000 FCFA par mois, et 1 %, 3 % ou 5 % selon la classe de risque pour les accidents du travail et maladies professionnelles, barème inchangé depuis 1973. L'assiette ne peut être inférieure au SMIG.
+- @sec-pf — Les prestations familiales servies par la CSS — allocations prénatales, de maternité et familiales, indemnités journalières de maternité — telles que les organisent le Code de 1973 puis celui de 2026, qui porte la limite d'âge de l'allocation familiale de 15 à 18 ans (de 21 à 25 ans pour les enfants en études). L'allocation familiale est de 2 600 FCFA par mois et par enfant, dans la limite de six enfants ; les fonctionnaires la reçoivent de l'État.
 
 {{< include _gen/overview-families.md >}}
 
