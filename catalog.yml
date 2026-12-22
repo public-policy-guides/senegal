@@ -315,3 +315,23 @@
     - 'Consommation finale des ménages 2014-2020 : ménages et ISBLSM confondus (ligne ISBLSM absente avant 2021). Valeurs à prix courants seulement (volumes chaînés et croissances non versés).'
     - 'Jamais raccordée à la base 2014 : PIB 2021 de 17 316 Md contre 15 261 Md (+13,5 %). Ne pas comparer aux séries sn.ansd_s*_base2014.'
     - 'Contrôles : total ressources = PIB + importations, total emplois = somme des postes, ressources = emplois, FBCF = publique + privée, 2014-2025 : exacts.'
+
+- id: sn.colonial_budget_local
+  titre: Recettes du budget local de la colonie du Sénégal, comptes définitifs (années de référence)
+  unite: francs courants de l'époque
+  perimetre: Colonie du Sénégal, budget local (hors budget général de l'AOF et budgets annexes)
+  frequence: A
+  base: "colonne comptable : prevision, droits_constates, recouvrements"
+  famille: finances_coloniales
+  sources:
+    - nom: Colonie du Sénégal — Compte définitif des recettes et des dépenses du budget local, exercice 1937 (Gallica, ark bpt6k1192402q, vues 84-89)
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k1192402q
+      consulte_le: 2026-12-22
+    - nom: Idem, exercice 1926 (ark bpt6k5446463t, vues 9-13) et exercice 1913, service local (ark bpt6k5446961q, vues 6-9)
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k5446463t
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-colonial-budget-local.csv (format long : une ligne par poste imprimé et par colonne, avec section, chapitre, article, paragraphe, niveau, ark, vue, page imprimée), écrit par scripts/colonial_budget_local.py depuis la saisie paginée sources/transcriptions/colonial/senegal_budget_local_<exercice>.csv. Valeurs lues sur l''image, jamais calculées.'
+    - 'Exercices saisis : 1937 (complet) ; 1913 (service local : 4 articles, exposé narratif sans colonne des droits constatés) ; 1926 (chapitre I seulement, détail de l''article 4 non saisi) et totaux 1924-1926 du tableau rétrospectif. À venir : 1926 chapitres II-VI, 1949, 1954 (docs/notes/backlog-periode-coloniale.md). Pays de protectorat 1913 saisis à part (senegal_pays_protectorat_1913.csv), hors cache : périmètre non tranché.'
+    - 'Budget local seulement : la douane et les recettes fédérales vont au budget général de l''AOF ; aucune quote-part fédérale n''est imputée. Francs de l''époque, sans conversion.'
+    - 'Contrôles (data/controles/colonial-budget-local-controles.csv) : lignes = article, articles = chapitre, chapitre = récapitulation, récapitulations = total général, au centime. Exacts sauf cinq écarts de l''imprimé (quatre en 1937, un en 1926), vérifiés sur l''image (data/controles/colonial-budget-local-exceptions.csv).'

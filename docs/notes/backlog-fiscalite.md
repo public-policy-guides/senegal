@@ -53,11 +53,9 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   @fig-ir-annuel, IHPC `sn-ipc`, FCFA de 2024) ; reste les abattements (900 000, 1 800 000 FCFA)
   en FCFA constants ; population couverte (rôles d'IR — arrêté n° 036360, JO 7703 —, DGID) ; rendement
   budgétaire de l'IR (lois de règlement, annexes de recettes, DGID), puis ratio au PIB par base ;
-  série coloniale capitation / IR (Cogneau et al. 2018, annexe ; fichiers du papier JEH reçus des
-  auteurs le 07/12/2026, rangés hors dépôt en attendant la licence : `FrEmpirePubFin.xlsx` couvre
-  l'**AOF agrégée** 1905-1967, 27 années, pas le Sénégal seul ; capitation (« head taxes ») et
-  impôts directs modernes par tête, en F 1937 PPA ; à rapprocher des budgets locaux pour isoler le
-  Sénégal) ; montant de la subvention COVID
+  série coloniale capitation / IR → **chantier dédié : `backlog-periode-coloniale.md`** (licence
+  CC BY-SA 4.0 acquise le 08/12/2026 ; `FrEmpirePubFin.xlsx` = AOF agrégée seulement, la série
+  Sénégal se construit à partir des budgets locaux) ; montant de la subvention COVID
   (art. 185 bis). La figure du taux marginal supérieur pourrait remonter à 1998 (droit progressif).
 - **CGU** : naissance (2004), tarif et évolution 2013-2026.
 - **Glossaire** (non modifié pour ne pas toucher les autres pages) : entrées utiles — retenue à la
