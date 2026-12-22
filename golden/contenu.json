@@ -307,12 +307,12 @@
       ]
     },
     "fr/fiscalite/index.html": {
-      "empreinte": "7d65713a192276d382c6cb2133d723306547a373",
-      "empreinte_cellules": "1ae34798c17d38b6c93ff2b0fd89a049759bfe3f",
+      "empreinte": "6e1f99c43b8c4cfedb99ff4f32b817eda1913316",
+      "empreinte_cellules": "d99f39a7e4adeb6e786e502b636be91aca31ddf1",
       "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
-      "figures": 0,
-      "mots_prose": 311,
-      "n_cellules": 38,
+      "figures": 1,
+      "mots_prose": 508,
+      "n_cellules": 68,
       "titres": [
         "Table des matières",
         "Fiscalité",
