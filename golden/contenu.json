@@ -81,16 +81,18 @@
       ]
     },
     "fr/cotisations-sociales/_prestations_familiales.html": {
-      "empreinte": "41e7688c2b3b99abb8bc3d4fdfae6eca1983cc25",
+      "empreinte": "1985fd229dd42c57a92b020a427c314c8d0b09e6",
       "empreinte_cellules": "def6b45c9bb6d975eb7d3ff3f430f7a514ca05f6",
-      "empreinte_titres": "2c648d7c7f6401c32a2530b8daf7636d438ab495",
+      "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
       "figures": 0,
-      "mots_prose": 227,
+      "mots_prose": 406,
       "n_cellules": 30,
       "titres": [
         "Table des matières",
         "3 Les prestations familiales",
         "3.1 L'état du droit",
+        "3.2 Dans les comptes",
+        "3.3 Des prestations familiales au chiffre des comptes",
         "Base législative"
       ]
     },
@@ -108,12 +110,12 @@
       ]
     },
     "fr/fiscalite/_annexe_comptes_nation.html": {
-      "empreinte": "9b95f8a5b51d2074ec125a396d6efd6b9b2fa385",
-      "empreinte_cellules": "88513429487be3b0753857298fd856182c2acb41",
+      "empreinte": "db3ecacd83182bb5a11a904111d2a90bf8fd7658",
+      "empreinte_cellules": "36ce11bec18e60b4a7c6dbe5db06577f79240877",
       "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
       "figures": 2,
       "mots_prose": 1307,
-      "n_cellules": 415,
+      "n_cellules": 433,
       "titres": [
         "Table des matières",
         "Annexe A — Annexe — Les comptes nationaux",
@@ -137,30 +139,34 @@
       ]
     },
     "fr/fiscalite/_droits_accises.html": {
-      "empreinte": "4090da33f82291a7cc22fbe472b709d56eb4836d",
+      "empreinte": "8916527cd63a46e144fb6681e114d0c225926b41",
       "empreinte_cellules": "bce467a3a137a54310f5bf586e9287fffcf7da0c",
-      "empreinte_titres": "1d7255ee91763cb3883e228c418f21ad823b2472",
+      "empreinte_titres": "392cd0abbaaa8649059caba167fe5b2d76514054",
       "figures": 0,
-      "mots_prose": 657,
+      "mots_prose": 823,
       "n_cellules": 225,
       "titres": [
         "Table des matières",
         "7 Les droits d'accises",
         "7.1 Les taux et tarifs en vigueur",
+        "7.2 Dans les comptes",
+        "7.3 Des droits d'accises au chiffre des comptes",
         "Base législative"
       ]
     },
     "fr/fiscalite/_droits_enregistrement.html": {
-      "empreinte": "fb39533b74265c0edba4f605ded9ce8b5c77b4ab",
+      "empreinte": "c8a458b8243e0a8c637eb1fa0a1264eee415470b",
       "empreinte_cellules": "f32bc6067dddd6aa20ffa2c8a5ba33af9ca50db8",
-      "empreinte_titres": "c5d097199275fec9d5846e612583ca86d0f62839",
+      "empreinte_titres": "575df4ee2c87cc6e412428411c3f84625da11751",
       "figures": 0,
-      "mots_prose": 371,
+      "mots_prose": 547,
       "n_cellules": 146,
       "titres": [
         "Table des matières",
         "5 Les droits d'enregistrement",
         "5.1 Les droits en vigueur",
+        "5.2 Dans les comptes",
+        "5.3 Des droits d'enregistrement au chiffre des comptes",
         "Base législative"
       ]
     },
@@ -197,11 +203,11 @@
       ]
     },
     "fr/fiscalite/_impot_revenu.html": {
-      "empreinte": "8bbf7d7c4ffb84b7a179d677fd6ca44d25a6949a",
+      "empreinte": "9709a36920f941d57200f2304631c41ae5032c60",
       "empreinte_cellules": "850652225dc77437c25644998e2b3e8c3860aa29",
-      "empreinte_titres": "66a8eab7cc62b777baae54974f8f9fb91e8108aa",
+      "empreinte_titres": "6f7d3bc04aee71915f342b927ac47bede1022158",
       "figures": 3,
-      "mots_prose": 5684,
+      "mots_prose": 5926,
       "n_cellules": 591,
       "titres": [
         "Table des matières",
@@ -222,30 +228,34 @@
         "1.7.3 La contribution globale unique",
         "1.7.4 Les impositions particulières",
         "1.8 Le rendement",
+        "1.9 Dans les comptes",
+        "1.10 De l'impôt sur le revenu au chiffre des comptes",
         "Base législative",
         "Notations"
       ]
     },
     "fr/fiscalite/_impot_societes.html": {
-      "empreinte": "d3c27f5a7868484f6730afb6d7bef54b68e1a273",
+      "empreinte": "312f9bc23510f4485e850cb9282a5ec4bbcee7c5",
       "empreinte_cellules": "dab45cc3d72f80e8bdbd9210d9eb6825a3f9b27a",
-      "empreinte_titres": "afce934e9b932bb4f532274546e4eb0a40791ab6",
+      "empreinte_titres": "a5ab00da5272d6f9e5007716076f6d6d85ce4f78",
       "figures": 0,
-      "mots_prose": 418,
+      "mots_prose": 649,
       "n_cellules": 53,
       "titres": [
         "Table des matières",
         "4 L'impôt sur les sociétés",
         "4.1 Les taux en vigueur",
+        "4.2 Dans les comptes",
+        "4.3 De l'impôt sur les sociétés au chiffre des comptes",
         "Base législative"
       ]
     },
     "fr/fiscalite/_impots_indirects.html": {
-      "empreinte": "b30634f8b6e936258f9d9ef228949a3dc8d0ec7f",
+      "empreinte": "c69fb63f9aa19af53c0bc61cc1506152b7a38d62",
       "empreinte_cellules": "b677c34593516c8f418406e3cdfd615a3e896f92",
-      "empreinte_titres": "9fa662e095c6ae2818ea7d8ddec43cc0f9f91ddd",
+      "empreinte_titres": "d8845e60b2d73935a34ac589576a19d7096bc936",
       "figures": 1,
-      "mots_prose": 1144,
+      "mots_prose": 1417,
       "n_cellules": 129,
       "titres": [
         "Table des matières",
@@ -256,6 +266,8 @@
         "3.2 Les droits de douane",
         "3.2.1 Le rendement",
         "3.2.2 Continuités et ruptures",
+        "3.3 Dans les comptes",
+        "3.4 Des recettes fiscales au chiffre des comptes",
         "Base législative"
       ]
     },
@@ -276,16 +288,18 @@
       ]
     },
     "fr/fiscalite/_taxe_fonciere.html": {
-      "empreinte": "24d74411e9d481340694da44365f74b5f762dd19",
+      "empreinte": "fe59ab72818d1f99132743ba52bd76f9e57160cd",
       "empreinte_cellules": "fbe7d5c730e429075f22c2b0463fefc0f3ba9467",
-      "empreinte_titres": "69fd11da52546e6a4b92d982a84b23370561e6ed",
+      "empreinte_titres": "bd61b1f922955512cc29cc137781eb93404ad827",
       "figures": 0,
-      "mots_prose": 305,
+      "mots_prose": 527,
       "n_cellules": 48,
       "titres": [
         "Table des matières",
         "6 La taxe foncière",
         "6.1 Les taux en vigueur",
+        "6.2 Dans les comptes",
+        "6.3 Des contributions foncières au chiffre des comptes",
         "Base législative"
       ]
     },
@@ -359,16 +373,18 @@
       ]
     },
     "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-      "empreinte": "a92016bfb08dc68a81b0b81a5aca5bcbc476ef54",
+      "empreinte": "37846ab6cd1890e2bc8084b6212c8f923aaceffe",
       "empreinte_cellules": "1b74a5f088ea1540c71c8aef42a15a6b46f4a73f",
-      "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
+      "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
       "figures": 0,
-      "mots_prose": 333,
+      "mots_prose": 580,
       "n_cellules": 38,
       "titres": [
         "Table des matières",
         "1 Les retraites — les salariés du secteur privé",
         "1.1 L'état du droit",
+        "1.2 Dans les comptes",
+        "1.3 Des pensions au chiffre des comptes",
         "Base législative"
       ]
     },
