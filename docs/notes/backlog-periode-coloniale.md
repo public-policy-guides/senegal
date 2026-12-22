@@ -32,7 +32,7 @@ PDF lourd (cas tunisien : 4,5 Go). À confirmer par l'humain.
 - Lancés : inventaire des sources (documentaliste → `inventaire-budgets-coloniaux.md`), textes coloniaux
   (juriste → `textes-fiscaux-coloniaux.md`), série AOF dans `socle-uemoa` (`aof.py`, CSV empaqueté CC BY-SA ;
   pas de montants nominaux : unité FF/FCFA après 1945 non établie).
-- **Série AOF faite, non commitée** (`socle-uemoa`) : `scripts/construire_aof_cogneau.py`,
+- **Série AOF faite, commitée b2295e8** (`socle-uemoa`) : `scripts/construire_aof_cogneau.py`,
   `src/socle_uemoa/donnees/aof-cogneau.csv` (+ `.LICENCE.md`), `src/socle_uemoa/aof.py` (`structure`, `ecarts`,
   `figure_structure`, `finances_aof(pays_de)`), `tests/test_aof.py` (5 verts avec pandas + matplotlib ; relu,
   figure regardée). Reports : ~~(1) trou 1941-1945~~ fait (segments séparés, `MAX_PAS`) ;
@@ -145,13 +145,13 @@ Plan CI : `../cote-divoire/docs/notes/periode-coloniale-plan.md` (validé le 22/
   elle attend le commit de `socle-uemoa`. **Consigne de l'utilisateur : le Sénégal tient tout le fédéral AOF, la CI
   seulement la CI.** Inventaire commun `west-africa/docs/notes/aof-sources-federales.md` (ébauché par la CI, repris et
   relu ici) ; registre : budget général et Comité monétaire en `commun`, cb412697547, cb32744355r, cb344370734 en
-  `senegal` ; partie fédérale retirée de `inventaire-budgets-coloniaux.md` (renvoi). Non commité (west-africa) ; les
-  deux entrées CI du registre seront commitées par la session CI, à part.
+  `senegal` ; partie fédérale retirée de `inventaire-budgets-coloniaux.md` (renvoi). Commité (west-africa 828d876) ; les
+  deux entrées CI du registre restent à commiter par la session CI.
 - `socle-uemoa` : reports (2) et (3) **faits** (extra `quarto` = `socle-socio-fiscal[quarto]`, inclus dans `dev` ;
   `uv lock --upgrade-package socle-socio-fiscal` ; 26 tests verts dont `test_finances_aof`) ; (4) README : ligne
-  `socle_uemoa.aof` ajoutée. Commit isolé de l'AOF **préparé mais non indexé** (git bloqué dans la session) : index =
-  HEAD + seuls ajouts AOF de README et pyproject (copies /tmp/README.aof, /tmp/pyproject.aof), + uv.lock, aof.py,
-  donnees/, scripts/construire_aof_cogneau.py, tests/test_aof.py ; dbnomics dans un second commit.
+  `socle_uemoa.aof` ajoutée. **Commité** le 22/12 : `socle-uemoa` b2295e8 (AOF seule) puis 3d82817 (CLI dbnomics) ; `west-africa`
+  828d876 (inventaire commun, registre sans les entrées CI, laissées à la session CI) ; `senegal` 17b64ff.
+  **Non poussés** (accord de l'utilisateur requis) : la CI dépend du push de `socle-uemoa`.
 
 ## Saisie du budget local (étape 3) — état au 22/12
 
@@ -161,7 +161,7 @@ Plan CI : `../cote-divoire/docs/notes/periode-coloniale-plan.md` (validé le 22/
   coquille d'un million dans le total d'article des recouvrements, et sa répercussion au chapitre), consignés
   dans `data/controles/colonial-budget-local-exceptions.csv`.
 - Cache `data/seriescache/sn-colonial-budget-local.csv`, entrée `sn.colonial_budget_local` de `catalog.yml`,
-  test figé `tests/test_colonial_budget_local.py` (3 verts). Rien de commité.
+  test figé `tests/test_colonial_budget_local.py` (5 verts). Commité (17b64ff).
 - **1913 et 1926 (partiel) saisis** (agent `saisie-coloniale`, contrôlés ici ; 118 contrôles exacts, 5 exceptions) :
   1913 service local (4 articles, exposé narratif, pas de colonne des droits constatés) ; 1913 pays de
   protectorat vue 16 seulement (fichier à part, hors cache) ; 1926 chapitre I (art. 4 : total seul, lu sur
