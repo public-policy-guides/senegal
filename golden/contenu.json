@@ -97,12 +97,12 @@
       ]
     },
     "fr/cotisations-sociales/index.html": {
-      "empreinte": "afd4c0957af61f481d0cdb84a52f85080dfbd274",
-      "empreinte_cellules": "d308fe059bb26b9d5e2eda8ae6a08fcfbb8e5672",
+      "empreinte": "278ae2f3827218030720569d06a56c512e122d0a",
+      "empreinte_cellules": "d6d2bea94fab0bc84e72acb848372bc3db66824d",
       "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
-      "figures": 0,
-      "mots_prose": 415,
-      "n_cellules": 14,
+      "figures": 1,
+      "mots_prose": 639,
+      "n_cellules": 34,
       "titres": [
         "Table des matières",
         "Les cotisations sociales",
