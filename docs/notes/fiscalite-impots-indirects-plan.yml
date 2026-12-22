@@ -38,4 +38,11 @@ sections:
       - {type: historique, id: douane-historique, dispositif: dispositifs/droits-douane.yml,
          ids: [bandes]}
       - {type: chronologie, id: douane-chronologie, dispositif: dispositifs/droits-douane.yml}
+  - id: comptes
+    type: comptes
+    titre: Dans les comptes
+    blocs:
+      # Un seul encadré : TVA et droits de douane relèvent de la même opération publiée (D.21) ;
+      # encadres-comptes/droits-douane.md, identique, n'est pas inclus (le passage le dit).
+      - {type: inclusion, chemin: ../encadres-comptes/tva.md}   # scripts/encadres_comptes.py
 base_legislative: [dispositifs/tva.yml, dispositifs/droits-douane.yml]

@@ -18,6 +18,16 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
          + dispositif.registre_md(disp, "Les prestations familiales : les textes, date par date", ancres="all"))
 ```
 
+## Dans les comptes {#sec-pf-comptes}
+
+{{< include ../encadres-comptes/prestations-familiales.md >}}
+
+## Des prestations familiales au chiffre des comptes {#sec-pf-passage-comptes}
+
+Le guide ne chiffre pas encore les prestations familiales servies par la CSS. Les comptes ne les isolent pas : en 2022, les ménages reçoivent 475 677 millions de francs CFA de prestations sociales en espèces, dont 279 999 millions versés par les administrations publiques (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1004, ligne 43, et feuille 0S1003, ligne 50).
+
+<!-- TODO (documentaliste) : secteur de la CSS dans les comptes de l'ANSD (S13 ou S12), non écrit dans les notes lues (indice : note des comptes des secteurs 2014-2019, mars 2022, p. 15) ; montant des prestations familiales 2022 (rapport annuel de la CSS). -->
+
 ## Base législative {.unnumbered}
 
 ```{python}

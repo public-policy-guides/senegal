@@ -23,4 +23,9 @@ sections:
     id: registre
     titre: "Les droits d'enregistrement : les textes, date par date"
     ancres: all
+- id: comptes
+  type: comptes
+  titre: Dans les comptes
+  blocs:
+    - {type: inclusion, chemin: ../encadres-comptes/droits-enregistrement.md}   # scripts/encadres_comptes.py
 base_legislative: true

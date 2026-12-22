@@ -8,6 +8,16 @@ L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **
 
 {{< include _gen/is-registre.md >}}
 
+## Dans les comptes {#sec-is-comptes}
+
+{{< include ../encadres-comptes/impot-societes.md >}}
+
+## De l'impôt sur les sociétés au chiffre des comptes {#sec-is-passage-comptes}
+
+Le guide ne chiffre pas encore le produit de l'impôt sur les sociétés. Dans les comptes, l'impôt sur les sociétés se confond avec les autres impôts courants sur le revenu et le patrimoine : en 2022, les sociétés non financières en versent 449 288 millions de francs CFA et les sociétés financières 60 874 millions (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1001, ligne 45, et feuille 0S1002, ligne 44), soit 510 162 millions (calcul du guide), sur 1 080 828 millions reçus par les administrations publiques (même classeur, feuille 0S1003, ligne 46).
+
+<!-- TODO (documentaliste) : produit budgétaire de l'IS et de l'IMF en 2022 (loi de règlement, DGID) face aux 510 162 M FCFA de D.5 versés par les sociétés ; part des autres impôts courants (patrimoine, retenues sur revenus de capitaux) dans ce total : source ANSD à trouver. -->
+
 ## Base législative {.unnumbered}
 
 {{< include _gen/is-base-legislative.md >}}

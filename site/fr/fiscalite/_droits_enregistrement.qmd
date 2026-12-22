@@ -10,6 +10,16 @@ Les **droits d'enregistrement** frappent les actes et mutations : ventes d'immeu
 
 {{< include _gen/enregistrement-registre.md >}}
 
+## Dans les comptes {#sec-enregistrement-comptes}
+
+{{< include ../encadres-comptes/droits-enregistrement.md >}}
+
+## Des droits d'enregistrement au chiffre des comptes {#sec-enregistrement-passage-comptes}
+
+Le guide ne chiffre pas encore le produit des droits d'enregistrement. Ceux qui frappent les mutations à titre onéreux, les baux et les actes de sociétés sont rangés ici dans les impôts sur les produits, que l'ANSD publie sans détail par impôt : 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1003, ligne 27).
+
+<!-- TODO (documentaliste) : produit des droits d'enregistrement et de timbre en 2022 (loi de règlement, DGID) ; montant des impôts en capital (D.91) que l'ANSD inclut dans les transferts en capital reçus par S13 (600 447 M FCFA en 2022, feuille 0S1003, ligne 74, non détaillés). Source du classement des mutations à titre gratuit en D.91 : SCN 2008, à citer avec sa clé. -->
+
 ## Base législative {.unnumbered}
 
 {{< include _gen/enregistrement-base-legislative.md >}}

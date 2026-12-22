@@ -23,4 +23,9 @@ sections:
     id: registre
     titre: "La taxe foncière : les textes, date par date"
     ancres: all
+- id: comptes
+  type: comptes
+  titre: Dans les comptes
+  blocs:
+    - {type: inclusion, chemin: ../encadres-comptes/taxe-fonciere.md}   # scripts/encadres_comptes.py
 base_legislative: true

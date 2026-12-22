@@ -22,4 +22,9 @@ sections:
     id: registre
     titre: "L'impôt sur les sociétés : les textes, date par date"
     ancres: all
+- id: comptes
+  type: comptes
+  titre: Dans les comptes
+  blocs:
+    - {type: inclusion, chemin: ../encadres-comptes/impot-societes.md}   # scripts/encadres_comptes.py
 base_legislative: true

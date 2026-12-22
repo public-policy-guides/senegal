@@ -66,3 +66,24 @@ La section « Ce qui manque » de `site/fr/fiscalite/_annexe_comptes_nation.qmd`
   `tva`, socle `Rattachement.libelles`) ; golden re-capturé.
 - Reste : les citations [@bceaoeden] et [@ansd2024cn] sont passées dans la prose (les sources du
   bloc viennent de la colonne `source` du cache, sans clé bibliographique).
+
+## 2026-12-22 : « Dans les comptes » (P9, non commité)
+
+Fait : `plan-macro.yml` complété (opérations des 3 rattachements existants ; ajout impot-societes,
+droits-accises, droits-enregistrement, taxe-fonciere, retraites, prestations-familiales ; `secteurs`),
+`scripts/encadres_comptes.py` (ANSD secteurs base 2014, année 2022, `--verifier`), 9 encadrés
+`site/fr/encadres-comptes/`, sections `comptes` des 6 plans fiscalité, sections « Dans les comptes »
+et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
+- [ ] **Secteur de l'IPRES et de la CSS** (S13 ou S12) : à trancher (humain). Indice ANSD : note
+  « Les comptes des secteurs institutionnels et les TCEI du Sénégal 2014-2019 » (mars 2022, p. 15),
+  cotisations « recouvrées par la CSS, l'IPRES et le FNR » rattachées aux cotisations reçues par les
+  APU (298,1 Md en 2019 = D.61 S13 du classeur). Puis renseigner `secteur_verse` de retraites et
+  prestations-familiales.
+- [ ] Clés bibliographiques à créer : classeur ANSD des secteurs (déc. 2024) et note de mars 2022
+  (cités en clair dans les passages, faute de clé).
+- [ ] Écart 2022 de 121,4 Md entre D.2 + D.5 reçus par S13 et les recettes fiscales du TOFE : à expliquer.
+- [ ] Montants budgétaires par dispositif (IR, IS, TVA, douane, accises, enregistrement, foncier,
+  pensions IPRES/FNR, prestations CSS) : aucun chiffré, donc pas de `MONTANTS_GUIDE`.
+- [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
+  en D.21 (mutations à titre gratuit en D.91, exclues). `ppg-generate` réécrit les figures du barème IR et
+  du rendement (couleurs) sans changement de source : écarts du socle installé, non retenus.

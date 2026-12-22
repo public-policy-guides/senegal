@@ -19,6 +19,16 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
          + dispositif.registre_md(disp, "Les retraites — les salariés du secteur privé : les textes, date par date", regime=REGIME, ancres="all"))
 ```
 
+## Dans les comptes {#sec-retraites-salaries_du_secteur_prive-comptes}
+
+{{< include ../encadres-comptes/retraites.md >}}
+
+## Des pensions au chiffre des comptes {#sec-retraites-salaries_du_secteur_prive-passage-comptes}
+
+Le guide ne chiffre pas encore les pensions servies par l'IPRES et le Fonds national de retraite. Les comptes ne les isolent pas : en 2022, les ménages reçoivent 475 677 millions de francs CFA de prestations sociales en espèces, versées pour 279 999 millions par les administrations publiques, 111 189 millions par les sociétés non financières et 82 880 millions par les sociétés financières (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1004, ligne 43 ; feuilles 0S1001 à 0S1003). L'ANSD attribue la hausse des cotisations sociales reçues par les administrations publiques entre 2015 et 2019 aux cotisations « recouvrées par la CSS, l'IPRES et le FNR » (ANSD, Les comptes des secteurs institutionnels et les tableaux des comptes économiques intégrés du Sénégal 2014-2019, mars 2022, p. 15).
+
+<!-- TODO (documentaliste) : secteur de l'IPRES dans les comptes de l'ANSD (administrations publiques ou sociétés financières) : la note de mars 2022 (p. 15) est un indice, pas un classement écrit ; à trancher (humain) avant de renseigner le secteur qui verse dans plan-macro.yml. Montant des pensions IPRES et FNR en 2022 (rapports IPRES, loi de règlement pour le FNR). Clé bibliographique à créer pour la note de mars 2022 et le classeur. -->
+
 ## Base législative {.unnumbered}
 
 ```{python}
