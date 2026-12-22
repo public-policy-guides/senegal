@@ -303,17 +303,17 @@
       ]
     },
     "fr/index.html": {
-      "empreinte": "7e605f32626ac46bd042a071b72c17ef6fab7f74",
+      "empreinte": "042da1e4364bf66156bd7cf6d0e21887f6b3e88a",
       "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "4723786857004f2b3d9b0a3a8d7482f7313d2305",
+      "empreinte_titres": "af36749f7bb57686ef1cb731a38fbbd96d0c12fc",
       "figures": 0,
       "mots_prose": 273,
       "n_cellules": 0,
       "titres": [
         "Guide des politiques publiques — Sénégal",
         "Les parties",
-        "I. Les revenus du travail et de l'activité",
-        "II. Impôts, cotisations et prestations"
+        "III. Les revenus du travail et de l'activité",
+        "IV. Impôts, cotisations et prestations"
       ]
     },
     "fr/marche-travail/_salaire_minimum.html": {
