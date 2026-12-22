@@ -22,7 +22,8 @@ serie_tofe: sn-tofe-recettes
 # Encadrés « Dans les comptes » : scripts/encadres_comptes.py (site/fr/encadres-comptes/<ref>.md).
 # Écartés : pib (série statistique, pas un instrument), smig (norme de salaire : pas une
 # opération de répartition ; ses effets passent par D.11 sans en être un dispositif).
-# Caisses (IPRES, CSS) : S13 ou S12 non tranché (voir retraites, prestations-familiales).
+# Caisses (IPRES, CSS) : rangées dans les administrations publiques (S13), LECTURE DU GUIDE (décision
+# du 22/12) fondée sur la note ANSD de mars 2022, p. 15 ; aucun classement écrit de l'ANSD.
 secteurs:
   snf: sociétés non financières
   sf: sociétés financières
@@ -161,16 +162,16 @@ rattachements:
     categorie: prestation
     libelle: Retraites (IPRES et Fonds national de retraite)
     # Pensions en espèces : prestations sociales autres que transferts sociaux en nature (D.62).
-    # Secteur qui verse non renseigné : le FNR est un compte d'affectation spéciale du Trésor, mais
+    # Secteur qui verse : APU (S13). Le FNR est un compte d'affectation spéciale du Trésor, mais
     # le classement de l'IPRES (S13 ou S12) n'est pas écrit par l'ANSD (recherche « IPRES »,
     # « CSS », « sécurité sociale » dans Note-methodologique_Vf_17_05_2023.pdf : aucun résultat) ; la note d'analyse des comptes des secteurs 2014-2019 (avril 2022, p. 15) attribue
     # aux cotisations « recouvrées par la CSS, l'IPRES et le FNR » la hausse des cotisations
     # reçues par les administrations publiques (298,1 Md en 2019 = D.61 de S13 du classeur) :
-    # indice, non décision. À trancher (humain).
+    # lecture du guide retenue le 22/12 : S13 (à revoir si un document de l'ANSD dit autre chose).
     operation: D.62
     libelle_operation: Prestations sociales autres que transferts sociaux en nature
     cote: emplois
-    secteur_verse: []
+    secteur_verse: [apu]
     secteur_recoit: [menages]
     compte: distribution_secondaire
     serie_rendement:
@@ -181,12 +182,12 @@ rattachements:
   - ref: prestations-familiales
     categorie: prestation
     libelle: Prestations familiales de la CSS
-    # Allocations en espèces : D.62. Secteur qui verse non renseigné (CSS : S13 ou S12 non
-    # tranché, même indice que pour les retraites).
+    # Allocations en espèces : D.62. CSS rangée dans S13, lecture du guide (même indice que pour
+    # les retraites, décision du 22/12).
     operation: D.62
     libelle_operation: Prestations sociales autres que transferts sociaux en nature
     cote: emplois
-    secteur_verse: []
+    secteur_verse: [apu]
     secteur_recoit: [menages]
     compte: distribution_secondaire
     serie_rendement:

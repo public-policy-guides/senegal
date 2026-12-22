@@ -24,9 +24,9 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Des prestations familiales au chiffre des comptes {#sec-pf-passage-comptes}
 
-Le guide ne chiffre pas encore les prestations familiales servies par la CSS. Les comptes ne les isolent pas : en 2022, les ménages reçoivent 475 677 millions de francs CFA de prestations sociales en espèces, dont 279 999 millions versés par les administrations publiques (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1004, ligne 43, et feuille 0S1003, ligne 50).
+Le guide ne chiffre pas encore les prestations familiales servies par la CSS. Les comptes ne les isolent pas : en 2022, les ménages reçoivent 475 677 millions de francs CFA de prestations sociales en espèces, dont 279 999 millions versés par les administrations publiques (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1004, ligne 43, et feuille 0S1003, ligne 50). L'ANSD attribue la hausse des cotisations sociales reçues par les administrations publiques entre 2015 et 2019 aux cotisations « recouvrées par la CSS, l'IPRES et le FNR » (ANSD, Les comptes des secteurs institutionnels et les tableaux des comptes économiques intégrés du Sénégal 2014-2019, mars 2022, p. 15) ; le guide range donc la CSS parmi les administrations publiques, l'ANSD n'en publiant pas de classement écrit.
 
-<!-- TODO (documentaliste) : secteur de la CSS dans les comptes de l'ANSD (S13 ou S12), non écrit dans les notes lues (indice : note des comptes des secteurs 2014-2019, mars 2022, p. 15) ; montant des prestations familiales 2022 (rapport annuel de la CSS). -->
+<!-- TODO (documentaliste) : classement écrit de la CSS par l'ANSD à trouver (le guide la range dans S13 sur l'indice de la note de mars 2022, p. 15, décision du 22/12) ; montant des prestations familiales 2022 (rapport annuel de la CSS). -->
 
 ## Base législative {.unnumbered}
 
