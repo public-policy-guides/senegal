@@ -14,7 +14,7 @@ Ce guide documente, dispositif par dispositif, la fiscalité et les grandes gran
 
 ::: {.sommaire-parties}
 
-### I. Les revenus du travail et de l'activité {#partie-1}
+### III. Les revenus du travail et de l'activité {#partie-1}
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
@@ -24,7 +24,7 @@ Le salaire minimum interprofessionnel garanti : montants successifs et textes qu
 
   Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
-### II. Impôts, cotisations et prestations {#partie-2}
+### IV. Impôts, cotisations et prestations {#partie-2}
 
 [Distribution secondaire du revenu]{.etiquette-compte}
 
