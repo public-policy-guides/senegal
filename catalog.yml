@@ -178,3 +178,140 @@
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/sn-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). 1999-2023 = ANSD base 2014 ; avant 1999, rétropolation FMI (1990 : 1 927 contre 2 139 dans EDEN et 2 012 dans WDI).'
+
+- id: sn.ansd_s1_base2014
+  titre: Comptes non financiers, S1 Économie totale (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S1 Économie totale
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s1-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s11_base2014
+  titre: Comptes non financiers, S11 sociétés non financières (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S11 sociétés non financières
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1001 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s11-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s12_base2014
+  titre: Comptes non financiers, S12 sociétés financières (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S12 sociétés financières
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1002 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s12-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s13_base2014
+  titre: Comptes non financiers, S13 administrations publiques (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S13 administrations publiques
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1003 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s13-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s14_base2014
+  titre: Comptes non financiers, S14 ménages (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S14 ménages
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1004 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s14-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s15_base2014
+  titre: Comptes non financiers, S15 ISBLSM (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S15 ISBLSM
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S1005 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s15-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+- id: sn.ansd_s2_base2014
+  titre: Comptes non financiers, S2 reste du monde (base 2014, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal, S2 reste du monde
+  frequence: A
+  base: "2014 (SCN 2008), 2014-2022, millésime du 24/12/2024"
+  famille: comptes_secteurs
+  sources:
+    - nom: ANSD — Synthese-compte-secteur_2022_24_12_2024_0.xlsx, feuille « 0S2 »
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-s2-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
+    - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
+    - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
+    - 'Incohérence connue hors cache : le TEE de la note ANSD secteurs 2021-2022 donne D.61 504 812 en 2022 contre 494 109 dans le classeur (le classeur est retenu).'
+
+- id: sn.ansd_agregats_base2021
+  titre: Ressources et emplois de biens et services, agrégats (base 2021, SCN 2008)
+  unite: millions FCFA (prix courants)
+  perimetre: Sénégal
+  frequence: A
+  base: "2021 (SCN 2008) ; 2014-2020 rétropolés, 2021-2023 définitif, 2024 semi-définitif, 2025 provisoire"
+  famille: comptes_agregats
+  sources:
+    - nom: ANSD — Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx, feuille « Ressources et emplois de B&S »
+      url: https://www.ansd.sn/sites/default/files/2026-09/Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Instantané data/seriescache/sn-ansd-agregats-base2021.csv (PIB, PIB hors hydrocarbures, hors agriculture et hydrocarbures [2021-2025 seulement], importations, consommation finale ménages / APU / ISBLSM, FBCF publique et privée, stocks, objets de valeur, exportations), colonne statut = rétropolé / définitif / semi-définitif / provisoire.'
+    - 'Consommation finale des ménages 2014-2020 : ménages et ISBLSM confondus (ligne ISBLSM absente avant 2021). Valeurs à prix courants seulement (volumes chaînés et croissances non versés).'
+    - 'Jamais raccordée à la base 2014 : PIB 2021 de 17 316 Md contre 15 261 Md (+13,5 %). Ne pas comparer aux séries sn.ansd_s*_base2014.'
+    - 'Contrôles : total ressources = PIB + importations, total emplois = somme des postes, ressources = emplois, FBCF = publique + privée, 2014-2025 : exacts.'

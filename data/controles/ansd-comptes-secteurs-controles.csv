@@ -1,0 +1,1021 @@
+serie,controle,annee,ecart,tolerance,statut,detail
+S1,équilibre R-E : Compte de capital,2014,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2015,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2016,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2017,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2018,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2019,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2020,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2021,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de capital,2022,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2014,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2015,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2016,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2017,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2018,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2019,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2020,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2021,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution du revenu en nature,2022,0.0,2.0,ok,"R=['B.6', 'D.63'] E=['B.7', 'D.63']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,5.0,ok,"R=['B.5', 'D.5', 'D.61', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.62', 'D.7']"
+S1,équilibre R-E : Compte de production,2014,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2015,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2016,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2017,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2018,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2019,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2020,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2021,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte de production,2022,0.0,2.0,ok,"R=['D21-D31', 'P.1'] E=['B*.1', 'P.2']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,3.5,ok,"R=['B.2/B.3', 'D.1', 'D.2', 'D.3', 'D.4'] E=['B.5b', 'D.4']"
+S1,équilibre R-E : Compte d’exploitation,2014,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2015,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2016,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2017,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2018,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2019,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2020,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2021,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’exploitation,2022,0.0,2.5,ok,"R=['B*.1'] E=['B.2/B.3', 'D.1', 'D.2', 'D.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2014,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2015,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2016,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2017,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2018,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2019,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2020,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2021,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S1,équilibre R-E : Compte d’utilisation du revenu disponible,2022,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S11,équilibre R-E : Compte de capital,2014,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2015,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2016,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2017,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2018,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2019,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2020,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2021,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de capital,2022,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S11,équilibre R-E : Compte de production,2014,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2015,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2016,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2017,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2018,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2019,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2020,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2021,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte de production,2022,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S11,équilibre R-E : Compte d’exploitation,2014,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2015,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2016,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2017,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2018,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2019,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2020,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2021,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’exploitation,2022,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S11,équilibre R-E : Compte d’utilisation du revenu,2014,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2015,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2016,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2017,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2018,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2019,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2020,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2021,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S11,équilibre R-E : Compte d’utilisation du revenu,2022,0.0,1.0,ok,R=['B.6'] E=['B.8']
+S12,équilibre R-E : Compte de capital,2014,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2015,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2016,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2017,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2018,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2019,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2020,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2021,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de capital,2022,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,3.5,ok,"R=['B.5', 'D.61', 'D.7'] E=['B.6', 'D.5', 'D.62', 'D.7']"
+S12,équilibre R-E : Compte de production,2014,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2015,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2016,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2017,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2018,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2019,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2020,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2021,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte de production,2022,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S12,équilibre R-E : Compte d’exploitation,2014,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2015,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2016,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2017,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2018,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2019,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2020,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2021,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’exploitation,2022,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2014,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2015,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2016,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2017,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2018,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2019,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2020,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2021,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S12,équilibre R-E : Compte d’utilisation du revenu,2022,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'D.8']"
+S13,équilibre R-E : Compte de capital,2014,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2015,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2016,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2017,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2018,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2019,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2020,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2021,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de capital,2022,0.0,3.5,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2014,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2015,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2016,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2017,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2018,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2019,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2020,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2021,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution du revenu en nature,2022,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,3.5,ok,"R=['B.5', 'D.5', 'D.61', 'D.7'] E=['B.6', 'D.62', 'D.7']"
+S13,équilibre R-E : Compte de production,2014,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2015,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2016,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2017,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2018,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2019,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2020,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2021,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte de production,2022,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,3.0,ok,"R=['B.2', 'D.2', 'D.3', 'D.4'] E=['B.5', 'D.4']"
+S13,équilibre R-E : Compte d’exploitation,2014,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2015,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2016,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2017,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2018,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2019,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2020,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2021,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’exploitation,2022,0.0,2.5,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29', 'D.39']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2014,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2015,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2016,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2017,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2018,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2019,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2020,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2021,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu  disponible ajusté,2022,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.4']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2014,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2015,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2016,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2017,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2018,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2019,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2020,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2021,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S13,équilibre R-E : Compte d’utilisation du revenu disponible,2022,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte de capital,2014,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2015,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2016,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2017,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2018,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2019,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2020,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2021,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de capital,2022,0.0,4.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51', 'P.52', 'P.53']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2014,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2015,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2016,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2017,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2018,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2019,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2020,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2021,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu disponible ajusté,2022,0.0,2.0,ok,"R=['B.7', 'D.8'] E=['B.8', 'P.4']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2014,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2015,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2016,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2017,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2018,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2019,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2020,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2021,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution du revenu en nature,2022,0.0,1.5,ok,"R=['B.6', 'D.63'] E=['B.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,3.5,ok,"R=['B.5', 'D.62', 'D.7'] E=['B.6', 'D.5', 'D.61', 'D.7']"
+S14,équilibre R-E : Compte de production,2014,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2015,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2016,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2017,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2018,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2019,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2020,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2021,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte de production,2022,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,2.5,ok,"R=['B.2/B.3', 'D.1', 'D.4'] E=['B.5', 'D.4']"
+S14,équilibre R-E : Compte d’exploitation,2014,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2015,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2016,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2017,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2018,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2019,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2020,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2021,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’exploitation,2022,0.0,2.5,ok,"R=['B.1'] E=['B.2/B.3', 'D.1', 'D.29', 'D.39']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2014,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2015,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2016,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2017,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2018,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2019,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2020,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2021,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S14,équilibre R-E : Compte d’utilisation du revenu disponible,2022,0.0,2.0,ok,"R=['B.6', 'D.8'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte de capital,2014,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2015,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2016,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2017,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2018,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2019,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2020,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2021,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de capital,2022,0.0,3.0,ok,"R=['B.8', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2', 'P.51']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2014,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2015,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2016,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2017,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2018,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2019,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2020,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2021,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution du revenu en nature,2022,0.0,1.5,ok,"R=['B.6'] E=['B.7', 'D.63']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2014,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2015,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2016,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2017,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2018,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2019,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2020,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2021,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de distribution secondaire du revenu,2022,0.0,2.0,ok,"R=['B.5', 'D.7'] E=['B.6', 'D.7']"
+S15,équilibre R-E : Compte de production,2014,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2015,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2016,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2017,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2018,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2019,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2020,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2021,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte de production,2022,0.0,1.5,ok,"R=['P.1'] E=['B.1', 'P.2']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2014,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2015,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2016,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2017,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2018,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2019,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2020,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2021,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’affectation des revenus primaires,2022,0.0,2.0,ok,"R=['B.2', 'D.4'] E=['B.5', 'D.4']"
+S15,équilibre R-E : Compte d’exploitation,2014,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2015,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2016,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2017,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2018,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2019,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2020,-174.0,2.0,ECART,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2021,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’exploitation,2022,0.0,2.0,ok,"R=['B.1'] E=['B.2', 'D.1', 'D.29']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2014,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2015,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2016,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2017,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2018,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2019,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2020,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2021,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S15,équilibre R-E : Compte d’utilisation du revenu disponible,2022,0.0,1.5,ok,"R=['B.6'] E=['B.8', 'P.3']"
+S2,équilibre R-E : Compte de capital,2014,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2015,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2016,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2017,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2018,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2019,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2020,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2021,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte de capital,2022,0.0,2.5,ok,"R=['B.12', 'D.9', 'D.9|Transferts en capital à payer'] E=['B.9', 'K.2']"
+S2,équilibre R-E : Compte extérieur des biens et services,2014,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2015,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2016,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2017,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2018,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2019,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2020,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2021,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des biens et services,2022,0.0,1.5,ok,"R=['P.7'] E=['B.11', 'P.6']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2014,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2015,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2016,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2017,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2018,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2019,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2020,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2021,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S2,équilibre R-E : Compte extérieur des revenus primaires et des transferts courants,2022,0.0,6.0,ok,"R=['B.11', 'D.1', 'D.2', 'D.4', 'D.62', 'D.7'] E=['B.12', 'D.1', 'D.4', 'D.5', 'D.62', 'D.7']"
+S1,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S1,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,3.0,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S1,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S1,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S1,"sous-total D.2 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S1,"sous-total D.3 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S11,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,2.5,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S11,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S11,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S12,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,2.5,ok,
+S12,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,2.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S12,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S13,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,2.0,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,2.0,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S13,"sous-total D.2 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S13,"sous-total D.3 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,2.5,ok,
+S13,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,2.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S13,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S14,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,1.5,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S14,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S14,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2014,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2015,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2016,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2017,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2018,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2019,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2020,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2021,0.0,1.5,ok,
+S15,"sous-total P.1 : Compte de production, Ressources",2022,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2014,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2015,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2016,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2017,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2018,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2019,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2020,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2021,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Emplois",2022,0.0,1.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2014,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2015,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2016,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2017,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2018,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2019,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2020,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2021,0.0,2.5,ok,
+S15,"sous-total D.4 : Compte d’affectation des revenus primaires, Ressources",2022,0.0,2.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2014,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2015,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2016,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2017,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2018,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2019,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2020,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2021,0.0,1.5,ok,
+S15,"sous-total D.1 : Compte d’exploitation, Emplois",2022,0.0,1.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2014,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2015,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2016,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2017,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2018,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2019,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2020,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2021,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Emplois",2022,0.0,2.5,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2014,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2015,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2016,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2017,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2018,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2019,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2020,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2021,0.0,3.0,ok,
+S2,"sous-total D.4 : Compte extérieur des revenus primaires et des transferts courants, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.9, Compte de capital, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : K.2, Compte de capital, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.51, Compte de capital, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.8, Compte de capital, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.9, Compte de capital, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.6, Compte de distribution secondaire du revenu, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.5, Compte de distribution secondaire du revenu, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.7, Compte de distribution secondaire du revenu, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : B.1, Compte de production, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.2, Compte de production, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.1, Compte de production, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : P.11, Compte de production, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.4, Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.41, Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.42, Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.44, Compte d’affectation des revenus primaires, Ressources",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.1, Compte d’exploitation, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.11, Compte d’exploitation, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2015,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.12, Compte d’exploitation, Emplois",2022,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2014,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2015,-1.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2016,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2017,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2018,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2019,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2020,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2021,0.0,3.0,ok,
+S1,"S1 = S11+…+S15 : D.29, Compte d’exploitation, Emplois",2022,0.0,3.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2014,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2015,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2016,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2017,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2018,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2019,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2020,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2021,0.0,7.0,ok,
+S13,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2022,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2014,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2015,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2016,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2017,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2018,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2019,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2020,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2021,0.0,7.0,ok,
+S14,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2022,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2014,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2015,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2016,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2017,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2018,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2019,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2020,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2021,0.0,7.0,ok,
+S11,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2022,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2014,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2015,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2016,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2017,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2018,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2019,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2020,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2021,0.0,7.0,ok,
+S12,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2022,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2014,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2015,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2016,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2017,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2018,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2019,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2020,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2021,0.0,7.0,ok,
+S15,"B.6 = B.5 + reçus − versés (D.5, D.61, D.62, D.7)",2022,0.0,7.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2014,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2015,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2016,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2017,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2018,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2019,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2020,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2021,0.0,1.0,ok,
+S2,B.9 S1 + B.9 S2 = 0,2022,0.0,1.0,ok,
+agrégats 2021,total ressources = PIB + importations,2014,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2014,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2014,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2014,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2015,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2015,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2015,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2015,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2016,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2016,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2016,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2016,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2017,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2017,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2017,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2017,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2018,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2018,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2018,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2018,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2019,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2019,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2019,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2019,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2020,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2020,0.0,3.5,ok,
+agrégats 2021,total ressources = total emplois,2020,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2020,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2021,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2021,0.0,4.0,ok,
+agrégats 2021,total ressources = total emplois,2021,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2021,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2022,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2022,0.0,4.0,ok,
+agrégats 2021,total ressources = total emplois,2022,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2022,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2023,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2023,0.0,4.0,ok,
+agrégats 2021,total ressources = total emplois,2023,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2023,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2024,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2024,0.0,4.0,ok,
+agrégats 2021,total ressources = total emplois,2024,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2024,0.0,1.5,ok,
+agrégats 2021,total ressources = PIB + importations,2025,0.0,1.5,ok,
+agrégats 2021,total emplois = CF + FBCF + stocks + objets + X,2025,0.0,4.0,ok,
+agrégats 2021,total ressources = total emplois,2025,0.0,1.0,ok,
+agrégats 2021,FBCF = publique + privée,2025,0.0,1.5,ok,
