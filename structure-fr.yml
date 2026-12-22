@@ -40,6 +40,10 @@ parties:
     chapitres:
     - index.qmd
     - _salaire_minimum.qmd
+    policies: [smig]
+    adjacent_topics:
+    - {topic: "L'impôt sur le revenu prélevé sur le salaire", volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: "Les cotisations sociales assises sur le salaire (IPRES, CSS)", volume: cotisations-sociales}
 - titre: IV. Impôts, cotisations et prestations
   compte: distribution_secondaire
   resume: 'Ce que l''État et les caisses prélèvent sur les revenus et servent aux ménages : impôt
@@ -65,6 +69,9 @@ parties:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Les cotisations sociales prélevées sur les salaires", volume: cotisations-sociales}
+    - {topic: "Le salaire minimum (SMIG), seuil de plusieurs barèmes", volume: marche-travail}
   - slug: cotisations-sociales
     titre: Les cotisations sociales
     resume: 'Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et
@@ -78,6 +85,10 @@ parties:
     - _prestations_familiales.qmd
     annexes:
     - _glossaire.qmd
+    policies: [prestations-familiales]
+    adjacent_topics:
+    - {topic: "Les pensions que financent les cotisations à l'IPRES", volume: retraites}
+    - {topic: "L'impôt sur le revenu et son quotient familial", volume: fiscalite, chapter: _quotient_familial.qmd}
   - slug: retraites
     titre: Les retraites
     resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
@@ -85,3 +96,6 @@ parties:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
     - _retraites_agents_publics.qmd
+    policies: [retraites]
+    adjacent_topics:
+    - {topic: "Les cotisations de retraite à l'IPRES", volume: cotisations-sociales, chapter: _ipres.qmd}

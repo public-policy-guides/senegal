@@ -13,3 +13,23 @@ recette, ligne du TOFE, rendement rapporté au PIB — dans une section « Le re
 complètent cette perspective : les [comptes nationaux](_annexe_comptes_nation.html) et leurs bases
 successives, et le [produit intérieur brut](_annexe_pib.html) du Sénégal. Un
 [glossaire](_glossaire.html) réunit les notions employées.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-fiscalite-plan}
+
+- @sec-ir — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-quotient-familial — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-indirects — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-is — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-enregistrement — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-foncier — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-accises — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-comptes-nation — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-pib — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

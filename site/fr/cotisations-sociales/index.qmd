@@ -26,3 +26,17 @@ restent à reconstituer**. Chaque chiffre porte la mention de sa source et de so
 Un [glossaire](_glossaire.html) réunit les notions employées (IPRES, CSS, régime complémentaire des
 cadres, SMIG). Les notions fiscales partagées (quotient familial, charge de famille) sont définies
 dans le [glossaire du volume Fiscalité](../fiscalite/_glossaire.html).
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-cotisations-sociales-plan}
+
+- @sec-ipres — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-css — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-pf — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
