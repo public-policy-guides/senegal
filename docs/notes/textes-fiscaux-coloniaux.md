@@ -192,12 +192,29 @@ Preuves (volume `bpt6k1422831m`, comptes définitifs 1947-1950) :
 - **1950** (vue 326, p. 9) : la taxe locale passe à 222 MF pour 420 MF prévus ; vue 363 : ordres de recettes
   « Trésorier général — Part Budget sur produit taxe chiffre affaires » (partage du produit encaissé par le
   Trésor ; `indice`, OCR) ; 1954 : 734,7 MF (21 %) : la taxe locale a monté en puissance.
-- **Cadre juridique** (`indice`, source secondaire) : la loi du 29 août 1947 (Grands Conseils) valide l'art. 7 du
-  décret organique du 18 avril 1904, modifié par celui du 8 janvier 1942, qui attribue au budget général « le
-  produit de tous les impôts, taxes, contributions et droits indirects » ; le Grand Conseil institue les taxes au
-  profit du budget général, les Conseils généraux pour les budgets locaux ; ristournes réparties par le Grand
-  Conseil (Th. Diouf, mémoire EBAD 2011, memoireonline.com, « Le Grand Conseil de l'AOF ») — **texte de la loi non
-  lu**. La loi 47-1629 est citée par d'autres sources comme loi du 29 août 1947.
+- **Cadre juridique (`verifie`, texte primaire lu le 23/12 sur l'OCR ALTO)** : loi n° 47-1629 du 29 août 1947
+  fixant le régime électoral, la composition, le fonctionnement et la compétence des Grands Conseils de l'AOF et de
+  l'AEF, JORF du 31 août 1947, `bpt6k1582282r` (titre vue 2, p. 8654 ; art. 38 vues 4-5, p. 8656-8657 ; art. 39
+  vue 5, p. 8657). La référence imprimée aux comptes 1948 « articles 38, 24 dernier alinéa » se lit **art. 38,
+  24°, dernier alinéa** (et non art. 24 de la loi, qui porte sur le contentieux électoral). Art. 38 : le Grand
+  Conseil délibère sur « 24° a) Mode d'assiette, règles de perception et tarifs des impôts et contributions de toute
+  nature perçus au profit du budget général, y compris les droits fiscaux frappant les marchandises à l'importation
+  et à l'exportation » ; « b) Mode de répartition entre les budgets locaux du produit des taxes, impôts et
+  contributions perçus au profit du budget général après qu'il aura été pourvu » à la dette et aux dépenses communes
+  ; dernier alinéa : « Les ressources disponibles après l'acquittement de ces dépenses […] doivent être réemployées
+  dans les territoires du groupe en proportion des activités réelles de production et de consommation qui ont, dans
+  chacun de ces territoires, motivé la perception des différentes taxes » (= les **ristournes**) ; « 25° Mode
+  d'assiette, règles de perception des impôts, taxes et contributions directs basés sur le revenu ou le chiffre
+  d'affaires des contribuables perçus directement dans chaque territoire pour le compte du budget local ». Art. 39 :
+  « Sous réserve des exceptions prévues au paragraphe 25° de l'article 38, dans chaque territoire, il appartient à
+  l'assemblée territoriale de délibérer sur le mode d'assiette, les tarifs et les règles de perception et de
+  répartition des impôts, taxes et contributions de toute nature, directs ou indirects, nécessaires à l'acquittement
+  des dépenses du budget local, à l'exception des droits d'entrée et de sortie […], lesquels constituent l'élément
+  essentiel des ressources du budget général ». Conséquence : l'assiette de la taxe locale sur le chiffre d'affaires
+  relève du Grand Conseil (25°), ses tarifs et son produit du budget local ; les ristournes du budget général
+  (art. 38, 24°) sont la contrepartie, hors série fiscale. Sources secondaires concordantes : Th. Diouf (mémoire EBAD
+  2011) ; K. Engone (thèse Limoges 2019, note 79). Restent non lus : texte instituant la taxe locale sur le CA au
+  Sénégal (1948-49) et clé de répartition des ristournes (Bourcart, *Le Grand Conseil de l'AOF*, 1956, Titre II).
 
 **Hypothèses écartées** : dévaluation (1945, 1948) : explique en partie le niveau nominal mais pas un
 rapport 46 % → 6 % ; non nécessaire. Création tardive : vraie au sens où la taxe locale n'apparaît qu'en 1949 au
@@ -208,7 +225,7 @@ et assiette ; clé de partage des ristournes ; le texte de l'art. 38-24 de la lo
 (hors Gallica). La loi métropolitaine 49-1642 du 31 déc. 1949 (taxe locale additionnelle) est un homonyme : ne pas
 l'assimiler à l'AOF sans texte. Rien lu non plus sur la **période 1951-1953** (ristournes vs taxe locale).
 
-**Reports** : (1) Légifrance/Gallica : loi 47-1629 art. 38-39 ; (2) PV Conseil général du Sénégal 1948-49 et
+**Reports** : (1) Légifrance/Gallica (accès navigateur, 403 en script) : loi 47-1629 art. 24 et 38-39, JORF 30-31/08/1947 ; ouvrage Bourcart 1956 (ristournes) ; taxe locale CA Sénégal : aucun acte repéré (non cherché au-delà d'une recherche web, sans résultat) ; (2) PV Conseil général du Sénégal 1948-49 et
 Grand Conseil (ANOM, archives.sn) ; (3) ajouter à la série une rubrique « ristournes du budget général » (1948-54)
 pour donner une série « chiffre d'affaires + ristournes » comparable à 1937 ; (4) relire à l'image vue 223/226
 (OCR de colonnes mêlées) ; (5) comptes 1951-1953 : transition.
