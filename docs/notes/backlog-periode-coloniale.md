@@ -289,6 +289,12 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   Pour une série homogène « exercice propre », retrancher les antérieurs de 1927-33 et 1936 (montants imprimés) ;
   choix à faire avec D3. Reports : narration 1927 (vue 21) et 1928 (vue 13) à relire sur l'image ; art. 5 et
   chap. VI ; 1925.
+- **Relectures sur l'image (24/12)** : 1927 vue 21 et 1928 vue 13 `verifie` (périmètre CSV mis à jour ; 1928 total
+  antérieur lu 904.512,27, somme 904.542,27 retenue). **1950** vues 325-326 et 343-344 `verifie` : rapport 805,13 MF
+  (impôts personnels) et 420 MF (taxe locale CA, moins-value 198 MF) ; détail 682,13 MF et 210 MF (plus-value 11,9 MF,
+  en francs). Pas une coquille : deux versions des prévisions (rapport = crédits primitifs 2 867 MF ; détail ≈ 2 534 MF,
+  OCR vue 347). Report : vue 347 sur l'image ; budget primitif 1950 / budgets supplémentaires. Remboursement de
+  l'avance 1951 non trouvé (compte 1952, chapitre « Avances remboursables » vers vue 206 à lire).
 
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
