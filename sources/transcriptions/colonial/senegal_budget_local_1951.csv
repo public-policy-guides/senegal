@@ -374,9 +374,9 @@ exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_fran
 1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,prevision,200000,bpt6k14228321,37,32,
 1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,droits_constates,91177.60,bpt6k14228321,37,32,
 1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,recouvrements,91177.60,bpt6k14228321,37,32,
-1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,prevision,20000000,bpt6k14228321,37,32,
-1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,droits_constates,700315926.80,bpt6k14228321,37,32,
-1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,recouvrements,697468885.80,bpt6k14228321,37,32,
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,prevision,20000000,bpt6k14228321,37,32,"dont 668.408.542 F prélevés sur l'avance de trésorerie de 700 MF consentie au Territoire pour combler le déficit 1951 (rapport, vue 17, p. 9, lu sur l'image) : emprunt, non fiscal ; explique la correction manuscrite des totaux (vue 40)"
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,droits_constates,700315926.80,bpt6k14228321,37,32,"dont 668.408.542 F prélevés sur l'avance de trésorerie de 700 MF consentie au Territoire pour combler le déficit 1951 (rapport, vue 17, p. 9, lu sur l'image) : emprunt, non fiscal ; explique la correction manuscrite des totaux (vue 40)"
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,recouvrements,697468885.80,bpt6k14228321,37,32,"dont 668.408.542 F prélevés sur l'avance de trésorerie de 700 MF consentie au Territoire pour combler le déficit 1951 (rapport, vue 17, p. 9, lu sur l'image) : emprunt, non fiscal ; explique la correction manuscrite des totaux (vue 40)"
 1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,prevision,2000000,bpt6k14228321,37,32,
 1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,droits_constates,101277,bpt6k14228321,37,32,
 1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,recouvrements,101277,bpt6k14228321,37,32,
