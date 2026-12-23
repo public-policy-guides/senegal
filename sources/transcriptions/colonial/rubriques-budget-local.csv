@@ -1,0 +1,104 @@
+exercice,section,chapitre,article,paragraphe,rubrique,note
+1913,I,,1,,impots_directs_non_ventiles,"« Contributions directes » : impôt personnel, foncier, patentes, non détaillés dans l'exposé des motifs"
+1913,I,,2,,enregistrement_timbre,"titre imprimé « Contributions directes », texte : timbre, enregistrement, hypothèques"
+1913,I,,3,a,enregistrement_timbre,taxes sur les transmissions de valeurs
+1913,I,,3,b,domaine_forets,
+1913,I,,3,,autres_recettes,"autres produits (droits de place, hôpitaux, amendes, Caisse de réserve…)"
+1913,I,,4,,autres_recettes,subventions et exercices antérieurs
+1926,I,I,1,1-2-3,cote_mobiliere,cote personnelle-mobilière (non-indigènes)
+1926,I,I,1,4,impot_personnel,cote personnelle des habitants de statut indigène (capitation)
+1926,I,I,1,5,impot_personnel,prestations (rachat)
+1926,I,I,2,,foncier,
+1926,I,I,3,,patentes_licences,
+1926,I,I,4,,taxes_assimilees,"armes, véhicules, bétail, poids et mesures"
+1926,I,II,1,amendes,autres_recettes,
+1926,I,II,1,frais-justice,autres_recettes,
+1926,I,II,1,topographique,autres_recettes,
+1926,I,II,1,,enregistrement_timbre,"enregistrement, hypothèques, immatriculation"
+1926,I,II,2,,enregistrement_timbre,timbre
+1926,I,II,3,,domaine_forets,
+1926,I,II,4,,domaine_forets,forêts
+1937,I,I,1,1-2,cote_mobiliere,"cote personnelle des non-indigènes et cote mobilière (accolade commune des recouvrements)"
+1937,I,I,1,2,impot_personnel,cote personnelle des habitants de statut indigène (capitation)
+1937,I,I,1,3,impot_revenu,impôt personnel sur le revenu (délibération du 15/12/1932)
+1937,I,I,1,4,impot_revenu,contribution exceptionnelle sur les revenus de plus de 80 000 F
+1937,I,I,1,5,impot_personnel,prestations (rachat)
+1937,I,I,1,6,impot_personnel,impôt sur la population flottante
+1937,I,I,2,,foncier,
+1937,I,I,3,,patentes_licences,
+1937,I,I,4,,taxes_assimilees,"armes, circulation, animaux"
+1937,I,I,5,,impot_personnel,taxe d'hygiène et d'assistance médicale indigène (taxe personnelle additionnelle)
+1937,I,II,1,4,autres_recettes,frais de justice
+1937,I,II,1,5,autres_recettes,service topographique
+1937,I,II,1,6,autres_recettes,amendes et frais de justice
+1937,I,II,1,,enregistrement_timbre,"enregistrement, hypothèques, immatriculation"
+1937,I,II,2,2,autres_recettes,ristourne du Gouvernement général (billets de la BAO)
+1937,I,II,2,,enregistrement_timbre,timbre
+1937,I,II,3,,domaine_forets,
+1937,I,II,4,,domaine_forets,forêts
+1937,I,II,5,,chiffre_affaires,taxe sur le chiffre d'affaires et surtaxe sur les essences
+1937,I,II,6,,chiffre_affaires,taxe compensatrice
+1937,I,III,,,exploitations,
+1937,I,V,,,ordre_reserve,Caisse de réserve
+1937,I,VII,,,ordre_reserve,
+1937,II,IX,,,ordre_reserve,Caisse de réserve
+1937,I,IIbis,,,autres_recettes,produits de la loi du 6 août 1933
+1937,I,IV,,,autres_recettes,produits perçus sur ordres de recette
+1937,I,VI,,,autres_recettes,recettes des exercices antérieurs
+1937,II,VIII,,,autres_recettes,recettes diverses (section II)
+1949,I,1,1,1,impot_personnel,minimum fiscal (successeur de l'impôt personnel)
+1949,I,1,1,2,impot_revenu,impôts cédulaires
+1949,I,1,1,3,impot_revenu,impôt général sur le revenu
+1949,I,1,1,4,impots_directs_non_ventiles,amendes et pénalités
+1949,I,1,2,,foncier,"contribution foncière, biens de mainmorte, propriétés non mises en valeur"
+1949,I,1,3,,cote_mobiliere,contribution mobilière
+1949,I,1,4,,patentes_licences,
+1949,I,1,5,,taxes_assimilees,
+1949,I,1,6,,impot_personnel,taxe vicinale (successeur des prestations)
+1949,I,1,7,,impots_directs_non_ventiles,recettes d'exercices antérieurs (toutes catégories sous accolade)
+1949,I,2,,,impots_indirects_domaine_non_ventiles,"impôts indirects, taxes assimilées et produits du Domaine (détail à saisir)"
+1949,I,3,,,exploitations,
+1949,I,6,,,ordre_reserve,Caisse de réserve
+1949,I,7,,,ordre_reserve,
+1949,III,8,,,ordre_reserve,Caisse de réserve
+1949,III,10,,,ordre_reserve,Caisse de réserve
+1949,I,4,,,autres_recettes,recettes diverses
+1949,I,5,,,autres_recettes,magasins des services administratifs
+1949,II,7bis,,,autres_recettes,fonds de concours du budget général
+1949,III,9,,,autres_recettes,subventions ou fonds de concours extraordinaires
+1949,III,11,,,autres_recettes,recettes extraordinaires diverses
+1954,I,I,1,,impot_personnel,"minimum fiscal, population flottante, taxes de cercle, vicinale et médicale (accolade commune)"
+1954,I,I,2,,taxes_assimilees,taxe sur le bétail
+1954,I,I,3,,impot_personnel,exercices antérieurs du chapitre
+1954,I,II,,,impot_revenu,"cédulaires, IGR, impôts spéciaux sur les sociétés"
+1954,I,III,,,cote_mobiliere,contribution mobilière
+1954,I,IV,,,foncier,
+1954,I,V,,,patentes_licences,
+1954,I,VI,,,chiffre_affaires,taxes sur les transactions et taxes à la production
+1954,I,XIII,,,enregistrement_timbre,droits d'enregistrement
+1954,I,XV,,,autres_recettes,taxes diverses et taxes pour services rendus
+1954,I,XVI,,,domaine_forets,
+1954,I,XVII,,,domaine_forets,
+1954,I,XVIII,,,domaine_forets,
+1954,I,XIX,,,domaine_forets,
+1954,I,XX,,,ordre_reserve,revenus de la Caisse de réserve
+1954,I,XXII,,,exploitations,
+1954,I,XXXIII,,,ordre_reserve,
+1954,II,VIII,,,ordre_reserve,Caisse de réserve
+1954,I,XXIII,,,autres_recettes,recettes diverses des autres services
+1954,I,XXIV,,,autres_recettes,produits divers et accidentels
+1954,I,XXVI,,,autres_recettes,contributions et fonds de concours des budgets généraux et locaux
+1954,I,XXVII,,,autres_recettes,contributions de collectivités et établissements privés
+1954,I,XXIX,,,autres_recettes,remboursements de prêts et avances
+1954,I,XXXII,,,autres_recettes,magasins d'approvisionnement
+1954,I,HS,,,autres_recettes,recettes hors série
+1954,II,I,,,ordre_reserve,participation du budget ordinaire (transfert interne)
+1954,II,III,,,autres_recettes,équipement : contributions et fonds de concours
+1954,II,IV,,,autres_recettes,équipement : contributions du budget général ou des budgets locaux
+1926,I,III,,,exploitations,"postes, usines, ports"
+1926,I,IV,,,autres_recettes,produits perçus sur ordre de recette
+1926,I,V,,,ordre_reserve,prélèvements ordinaires sur la Caisse de réserve (à confirmer à la saisie)
+1926,I,VI,,,autres_recettes,recettes des exercices antérieurs
+1926,I,VII,,,ordre_reserve,recettes d'ordre (à confirmer à la saisie)
+1926,II,VIII,,,autres_recettes,recettes diverses (section II)
+1926,II,IX,,,ordre_reserve,prélèvements extraordinaires sur la Caisse de réserve

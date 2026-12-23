@@ -1,0 +1,376 @@
+exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_francs,ark,vue,page_imprimee,note
+1924,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),prevision,30559261,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1924,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),recouvrements,41253369.48,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1925,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),prevision,48215328,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1925,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),recouvrements,70280188.82,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1926,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),prevision,85801324,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1926,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),recouvrements,126101599.46,bpt6k5446463t,9,7,tableau rétrospectif 1924-1925-1926 du compte 1926 (« Budget local »)
+1926,RECETTES,,,,RG,Total des recettes du budget local (tableau rétrospectif),droits_constates,,bpt6k5446463t,9,7,colonne non imprimée dans ce volume (vide)
+1924-1926,RECETTES,,,,RG,Total 3 exercices (tableau rétrospectif),prevision,164575913,bpt6k5446463t,9,7,somme des 3 lignes concorde
+1924-1926,RECETTES,,,,RG,Total 3 exercices (tableau rétrospectif),recouvrements,237635157.76,bpt6k5446463t,9,7,somme des 3 lignes concorde
+1926,I,I,,,TC,Impôts perçus sur rôles (chapitre premier),prevision,65141000,bpt6k5446463t,10,8,"plus-value imprimée 35.800.801,09 concorde ; chapitre incomplet dans les vues saisies (article 4 Taxes assimilées, vues 13-14, non saisi) : les articles 1-3 saisis + article 4 lu à l'OCR (prév. 2.945.000 ; rec. 3.335.377,09) bouclent exactement le chapitre"
+1926,I,I,,,TC,Impôts perçus sur rôles (chapitre premier),recouvrements,100941801.09,bpt6k5446463t,10,8,"plus-value imprimée 35.800.801,09 concorde ; chapitre incomplet dans les vues saisies (article 4 Taxes assimilées, vues 13-14, non saisi) : les articles 1-3 saisis + article 4 lu à l'OCR (prév. 2.945.000 ; rec. 3.335.377,09) bouclent exactement le chapitre"
+1926,I,I,,,TC,Impôts perçus sur rôles (chapitre premier),droits_constates,,bpt6k5446463t,10,8,"plus-value imprimée 35.800.801,09 concorde ; chapitre incomplet dans les vues saisies (article 4 Taxes assimilées, vues 13-14, non saisi) : les articles 1-3 saisis + article 4 lu à l'OCR (prév. 2.945.000 ; rec. 3.335.377,09) bouclent exactement le chapitre; colonne non imprimée (vide)"
+1926,I,I,1,1-2-3,L,Cote personnelle-mobilière,prevision,1285000,bpt6k5446463t,10,8,"plus-value imprimée 33.906,85 concorde"
+1926,I,I,1,1-2-3,L,Cote personnelle-mobilière,recouvrements,1251093.15,bpt6k5446463t,10,8,"plus-value imprimée 33.906,85 concorde"
+1926,I,I,1,1-2-3,L,Cote personnelle-mobilière,droits_constates,,bpt6k5446463t,10,8,"plus-value imprimée 33.906,85 concorde; colonne non imprimée (vide)"
+1926,I,I,1,4,L,Cote personnelle des habitants de statut indigène,prevision,14650000,bpt6k5446463t,10,8,"« différence en plus » imprimée 671.181,97 concorde"
+1926,I,I,1,4,L,Cote personnelle des habitants de statut indigène,recouvrements,15321181.97,bpt6k5446463t,10,8,"« différence en plus » imprimée 671.181,97 concorde"
+1926,I,I,1,4,L,Cote personnelle des habitants de statut indigène,droits_constates,,bpt6k5446463t,10,8,"« différence en plus » imprimée 671.181,97 concorde; colonne non imprimée (vide)"
+1926,I,I,1,5,L,Prestations,prevision,150000,bpt6k5446463t,10,8,"« différence en plus » imprimée 38.754,28 concorde"
+1926,I,I,1,5,L,Prestations,recouvrements,188754.28,bpt6k5446463t,10,8,"« différence en plus » imprimée 38.754,28 concorde"
+1926,I,I,1,5,L,Prestations,droits_constates,,bpt6k5446463t,10,8,"« différence en plus » imprimée 38.754,28 concorde; colonne non imprimée (vide)"
+1926,I,I,1,,TA,Impôt personnel (article premier),prevision,,bpt6k5446463t,11,9,total par article non imprimé en prévisions ; recouvrements = « Totaux généraux » du tableau par circonscription (concorde avec la somme des 3 §)
+1926,I,I,1,,TA,Impôt personnel (article premier),recouvrements,16761029.40,bpt6k5446463t,11,9,total par article non imprimé en prévisions ; recouvrements = « Totaux généraux » du tableau par circonscription (concorde avec la somme des 3 §)
+1926,I,I,1,,TA,Impôt personnel (article premier),droits_constates,,bpt6k5446463t,11,9,total par article non imprimé en prévisions ; recouvrements = « Totaux généraux » du tableau par circonscription (concorde avec la somme des 3 §); colonne non imprimée (vide)
+1926,I,I,2,1,L,Propriété bâtie,prevision,1485000,bpt6k5446463t,11,9,"moins-value imprimée 24.492,21 concorde"
+1926,I,I,2,1,L,Propriété bâtie,recouvrements,1460507.79,bpt6k5446463t,11,9,"moins-value imprimée 24.492,21 concorde"
+1926,I,I,2,1,L,Propriété bâtie,droits_constates,,bpt6k5446463t,11,9,"moins-value imprimée 24.492,21 concorde; colonne non imprimée (vide)"
+1926,I,I,2,2,L,Propriété non bâtie,prevision,51000,bpt6k5446463t,11,9,"plus-value imprimée 23.058,08 concorde"
+1926,I,I,2,2,L,Propriété non bâtie,recouvrements,74058.08,bpt6k5446463t,11,9,"plus-value imprimée 23.058,08 concorde"
+1926,I,I,2,2,L,Propriété non bâtie,droits_constates,,bpt6k5446463t,11,9,"plus-value imprimée 23.058,08 concorde; colonne non imprimée (vide)"
+1926,I,I,2,,TA,Impôt foncier (article 2),prevision,1536000,bpt6k5446463t,11,9,"ÉCART IMPRIMÉ : moins-value imprimée 1.434,37 ; prévision - recouvrements = 1.434,13 (écart 0,24) ; prév. et rec. concordent avec la somme des § (1.485.000+51.000 ; 1.460.507,79+74.058,08)"
+1926,I,I,2,,TA,Impôt foncier (article 2),recouvrements,1534565.87,bpt6k5446463t,11,9,"ÉCART IMPRIMÉ : moins-value imprimée 1.434,37 ; prévision - recouvrements = 1.434,13 (écart 0,24) ; prév. et rec. concordent avec la somme des § (1.485.000+51.000 ; 1.460.507,79+74.058,08)"
+1926,I,I,2,,TA,Impôt foncier (article 2),droits_constates,,bpt6k5446463t,11,9,"ÉCART IMPRIMÉ : moins-value imprimée 1.434,37 ; prévision - recouvrements = 1.434,13 (écart 0,24) ; prév. et rec. concordent avec la somme des § (1.485.000+51.000 ; 1.460.507,79+74.058,08); colonne non imprimée (vide)"
+1926,I,I,3,1,L,Patentes,prevision,44440000,bpt6k5446463t,12,10,"ÉCART IMPRIMÉ : plus-value imprimée 33.980.663,97 ; rec. - prév. = 33.990.663,97 (écart 10.000) ; lu net sur l'image 44.440.000 ; l'article 3 imprime prév. 44.575.000 (= 44.450.000 + 125.000), donc la prévision des patentes serait 44.450.000 si la plus-value est juste"
+1926,I,I,3,1,L,Patentes,recouvrements,78430663.97,bpt6k5446463t,12,10,"ÉCART IMPRIMÉ : plus-value imprimée 33.980.663,97 ; rec. - prév. = 33.990.663,97 (écart 10.000) ; lu net sur l'image 44.440.000 ; l'article 3 imprime prév. 44.575.000 (= 44.450.000 + 125.000), donc la prévision des patentes serait 44.450.000 si la plus-value est juste"
+1926,I,I,3,1,L,Patentes,droits_constates,,bpt6k5446463t,12,10,"ÉCART IMPRIMÉ : plus-value imprimée 33.980.663,97 ; rec. - prév. = 33.990.663,97 (écart 10.000) ; lu net sur l'image 44.440.000 ; l'article 3 imprime prév. 44.575.000 (= 44.450.000 + 125.000), donc la prévision des patentes serait 44.450.000 si la plus-value est juste; colonne non imprimée (vide)"
+1926,I,I,3,2,L,Licences,prevision,125000,bpt6k5446463t,12,10,"plus-value imprimée 755.164,76 concorde"
+1926,I,I,3,2,L,Licences,recouvrements,880164.76,bpt6k5446463t,12,10,"plus-value imprimée 755.164,76 concorde"
+1926,I,I,3,2,L,Licences,droits_constates,,bpt6k5446463t,12,10,"plus-value imprimée 755.164,76 concorde; colonne non imprimée (vide)"
+1926,I,I,3,,TA,Patentes et licences (article 3),prevision,44575000,bpt6k5446463t,12,10,"plus-value imprimée 34.735.828,73 concorde ; ÉCART IMPRIMÉ : somme des prévisions des § = 44.565.000 (écart 10.000 avec la prévision imprimée 44.575.000, cf. ligne Patentes) ; recouvrements concordent"
+1926,I,I,3,,TA,Patentes et licences (article 3),recouvrements,79310828.73,bpt6k5446463t,12,10,"plus-value imprimée 34.735.828,73 concorde ; ÉCART IMPRIMÉ : somme des prévisions des § = 44.565.000 (écart 10.000 avec la prévision imprimée 44.575.000, cf. ligne Patentes) ; recouvrements concordent"
+1926,I,I,3,,TA,Patentes et licences (article 3),droits_constates,,bpt6k5446463t,12,10,"plus-value imprimée 34.735.828,73 concorde ; ÉCART IMPRIMÉ : somme des prévisions des § = 44.565.000 (écart 10.000 avec la prévision imprimée 44.575.000, cf. ligne Patentes) ; recouvrements concordent; colonne non imprimée (vide)"
+1926,I,I,4,,TA,Taxes assimilées (article 4),prevision,2945000,bpt6k5446463t,13,11,"lu sur l'image vue 13 (p. 11) ; plus-value imprimée 390.377,09 concorde ; détail des § (port d'armes, véhicules, suite vue 14) non saisi"
+1926,I,I,4,,TA,Taxes assimilées (article 4),recouvrements,3335377.09,bpt6k5446463t,13,11,"lu sur l'image vue 13 (p. 11) ; plus-value imprimée 390.377,09 concorde ; détail des § (port d'armes, véhicules, suite vue 14) non saisi"
+1926,I,I,4,,TA,Taxes assimilées (article 4),droits_constates,,bpt6k5446463t,13,11,"lu sur l'image vue 13 (p. 11) ; plus-value imprimée 390.377,09 concorde ; détail des § (port d'armes, véhicules, suite vue 14) non saisi; colonne non imprimée (vide)"
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Saint-Louis,recouvrements,118123.74,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Dakar,recouvrements,397732.66,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Rufisque,recouvrements,90277.45,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Ziguinchor,recouvrements,30764.60,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Kaolack,recouvrements,108520.78,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Diourbel,recouvrements,105907.70,bpt6k5446463t,11,9,"décomposition par circonscriptionÉCART IMPRIMÉ : lu net 105.907,70 (vérifié à fort agrandissement) ; la somme des cases de la colonne est inférieure de 0,09 au total imprimé 1.075.741,03 et la ligne Diourbel de 0,09 au total imprimé 2.472.233,69 : probable coquille (105.907,79) non corrigée"
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Thiès,recouvrements,87092.79,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Tivaouane,recouvrements,69582.05,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Louga,recouvrements,27145.07,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Podor,recouvrements,20531.40,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Dagana,recouvrements,18019.30,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Matam,recouvrements,78.40,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Bakel,recouvrements,688.10,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Kédougou,recouvrements,120.10,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,D,Cote personnelle-mobilière (§§ 1-3) — Tambacounda,recouvrements,1156.80,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,DT,Cote personnelle-mobilière (§§ 1-3) — Totaux,recouvrements,1075741.03,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,DT,Cote personnelle-mobilière (§§ 1-3) — Recouvrements sur exercices antérieurs,recouvrements,175352.12,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,1-2-3,DT,Cote personnelle-mobilière (§§ 1-3) — Totaux généraux,recouvrements,1251093.15,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Saint-Louis,recouvrements,38519,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Dakar,recouvrements,5646.77,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Rufisque,recouvrements,46932.90,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Ziguinchor,recouvrements,2581470.50,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Kaolack,recouvrements,3408900,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Diourbel,recouvrements,2359685,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Thiès,recouvrements,1261050,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Tivaouane,recouvrements,1642920,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Louga,recouvrements,1247460,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Podor,recouvrements,631136,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Dagana,recouvrements,367416,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Matam,recouvrements,851471,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Bakel,recouvrements,337443.50,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Kédougou,recouvrements,133672,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,D,Cote personnelle indigène (§ 4) — Tambacounda,recouvrements,379229,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,DT,Cote personnelle indigène (§ 4) — Totaux,recouvrements,15292951.67,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,DT,Cote personnelle indigène (§ 4) — Recouvrements sur exercices antérieurs,recouvrements,28230.30,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,4,DT,Cote personnelle indigène (§ 4) — Totaux généraux,recouvrements,15321181.97,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Saint-Louis,recouvrements,318,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Dakar,recouvrements,6551.54,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Rufisque,recouvrements,8452.60,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Ziguinchor,recouvrements,15340.20,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Kaolack,recouvrements,54102.30,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Diourbel,recouvrements,6640.90,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Thiès,recouvrements,23012.60,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Tivaouane,recouvrements,17802,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Louga,recouvrements,8200.86,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Podor,recouvrements,9585.40,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Dagana,recouvrements,6420.70,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Matam,recouvrements,2576.10,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Bakel,recouvrements,1126.20,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Kédougou,recouvrements,1593.90,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,D,Prestations (§ 5) — Tambacounda,recouvrements,3125.20,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,DT,Prestations (§ 5) — Totaux,recouvrements,164848.50,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,DT,Prestations (§ 5) — Recouvrements sur exercices antérieurs,recouvrements,23905.78,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,5,DT,Prestations (§ 5) — Totaux généraux,recouvrements,188754.28,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Saint-Louis,recouvrements,156960.74,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Dakar,recouvrements,409930.97,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Rufisque,recouvrements,145662.95,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Ziguinchor,recouvrements,2627575.30,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Kaolack,recouvrements,3571523.08,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Diourbel,recouvrements,2472233.69,bpt6k5446463t,11,9,"décomposition par circonscriptionÉCART IMPRIMÉ : 105.907,70 + 2.359.685 + 6.640,90 = 2.472.233,60 ; imprimé 2.472.233,69 (écart 0,09, cf. case mobilière), lu net sur l'image"
+1926,I,I,1,total,D,Totaux impôt personnel — Thiès,recouvrements,1371155.39,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Tivaouane,recouvrements,1730304.05,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Louga,recouvrements,1282805.93,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Podor,recouvrements,661252.80,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Dagana,recouvrements,391856,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Matam,recouvrements,854125.50,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Bakel,recouvrements,339257.80,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Kédougou,recouvrements,135386,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,D,Totaux impôt personnel — Tambacounda,recouvrements,383511,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,DT,Totaux impôt personnel — Totaux,recouvrements,16533541.20,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,DT,Totaux impôt personnel — Recouvrements sur exercices antérieurs,recouvrements,227488.20,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,1,total,DT,Totaux impôt personnel — Totaux généraux,recouvrements,16761029.40,bpt6k5446463t,11,9,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Saint-Louis,recouvrements,132804.55,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Dakar,recouvrements,470858.10,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Rufisque,recouvrements,127965.29,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Ziguinchor,recouvrements,26122.88,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Kaolack,recouvrements,170590.64,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Diourbel,recouvrements,162391.73,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Thiès,recouvrements,92455.91,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Tivaouane,recouvrements,107966.91,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Louga,recouvrements,46166.67,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Podor,recouvrements,6462,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Dagana,recouvrements,10516.60,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Matam,recouvrements,1109.40,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Bakel,recouvrements,2282,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,D,Propriété bâtie — Kédougou,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,bâtie,D,Propriété bâtie — Tambacounda,recouvrements,3153.20,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,DT,Propriété bâtie — Totaux,recouvrements,1360845.88,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,DT,Propriété bâtie — Recouvrements sur exercices antérieurs,recouvrements,99661.91,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,bâtie,DT,Propriété bâtie — Totaux généraux,recouvrements,1460507.79,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Saint-Louis,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Dakar,recouvrements,62888.78,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Rufisque,recouvrements,1060.50,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Ziguinchor,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Kaolack,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Diourbel,recouvrements,18.90,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Thiès,recouvrements,6207.85,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Tivaouane,recouvrements,455.70,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Louga,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Podor,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Dagana,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Matam,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Bakel,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Kédougou,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,non bâtie,D,Propriété non bâtie — Tambacounda,recouvrements,150.10,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,DT,Propriété non bâtie — Totaux,recouvrements,70781.83,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,DT,Propriété non bâtie — Recouvrements sur exercices antérieurs,recouvrements,3276.25,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,non bâtie,DT,Propriété non bâtie — Totaux généraux,recouvrements,74058.08,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Saint-Louis,recouvrements,132804.55,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Dakar,recouvrements,533746.88,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Rufisque,recouvrements,129025.79,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Ziguinchor,recouvrements,26122.88,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Kaolack,recouvrements,170590.64,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Diourbel,recouvrements,162410.63,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Thiès,recouvrements,98663.76,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Tivaouane,recouvrements,108422.61,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Louga,recouvrements,46166.67,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Podor,recouvrements,6462,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Dagana,recouvrements,10516.60,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Matam,recouvrements,1109.40,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Bakel,recouvrements,2282,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,D,Totaux impôt foncier — Kédougou,recouvrements,,bpt6k5446463t,12,10,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,2,total,D,Totaux impôt foncier — Tambacounda,recouvrements,3303.30,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,DT,Totaux impôt foncier — Totaux,recouvrements,1431627.71,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,DT,Totaux impôt foncier — Recouvrements sur exercices antérieurs,recouvrements,102938.16,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,2,total,DT,Totaux impôt foncier — Totaux généraux,recouvrements,1534565.87,bpt6k5446463t,12,10,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Saint-Louis,recouvrements,3070611.91,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Dakar,recouvrements,29905330.42,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Rufisque,recouvrements,16065781.20,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Ziguinchor,recouvrements,4476961.91,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Kaolack,recouvrements,20265045.36,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Diourbel,recouvrements,414305.92,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Thiès,recouvrements,2395220.49,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Tivaouane,recouvrements,339303.35,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Louga,recouvrements,181972.70,bpt6k5446463t,13,11,"décomposition par circonscription; ÉCART IMPRIMÉ : ligne Louga 181.972,70 + licences 12.000 = 193.972,70, imprimé « totaux » 193.972,79 (écart 0,09) ; lu net sur l'image"
+1926,I,I,3,1,D,Patentes (§ 1) — Podor,recouvrements,46426.74,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Dagana,recouvrements,35615.56,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Matam,recouvrements,14990.88,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Bakel,recouvrements,17608.90,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Kédougou,recouvrements,3986.10,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,D,Patentes (§ 1) — Tambacounda,recouvrements,26446.90,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,DT,Patentes (§ 1) — Totaux,recouvrements,77259608.34,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,DT,Patentes (§ 1) — Recouvrements sur exercices antérieurs,recouvrements,1171055.63,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,1,DT,Patentes (§ 1) — Totaux généraux,recouvrements,78430663.97,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Saint-Louis,recouvrements,47001.40,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Dakar,recouvrements,157595.38,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Rufisque,recouvrements,42968.50,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Ziguinchor,recouvrements,113028.60,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Kaolack,recouvrements,201594.32,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Diourbel,recouvrements,92658.80,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Thiès,recouvrements,117997.65,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Tivaouane,recouvrements,54516.70,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Louga,recouvrements,12000,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Podor,recouvrements,4000,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,D,Licences (§ 2) — Dagana,recouvrements,,bpt6k5446463t,13,11,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,3,2,D,Licences (§ 2) — Matam,recouvrements,,bpt6k5446463t,13,11,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,3,2,D,Licences (§ 2) — Bakel,recouvrements,,bpt6k5446463t,13,11,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,3,2,D,Licences (§ 2) — Kédougou,recouvrements,,bpt6k5446463t,13,11,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,3,2,D,Licences (§ 2) — Tambacounda,recouvrements,4000,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,DT,Licences (§ 2) — Totaux,recouvrements,847361.35,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,DT,Licences (§ 2) — Recouvrements sur exercices antérieurs,recouvrements,32803.41,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,3,2,DT,Licences (§ 2) — Totaux généraux,recouvrements,880164.76,bpt6k5446463t,13,11,décomposition par circonscription
+1926,I,I,4,1,L,Droits de port d'armes,prevision,50000,bpt6k5446463t,13,11,"moins-value imprimée 508,55 concorde"
+1926,I,I,4,1,L,Droits de port d'armes,recouvrements,49491.45,bpt6k5446463t,13,11,"moins-value imprimée 508,55 concorde"
+1926,I,I,4,1,L,Droits de port d'armes,droits_constates,,bpt6k5446463t,13,11,colonne non imprimée (vide)
+1926,I,I,4,2,L,Contributions sur les véhicules,prevision,270000,bpt6k5446463t,13,11,"ÉCART IMPRIMÉ : plus-value imprimée 92.604,59 au § (270.000+92.604,59=362.604,59) alors que le recouvrement imprimé du § est 362.504,59 (écart interne de 100 F au paragraphe) ; la décomposition par circonscription (vue 14) totalise 362.604,59, valeur reprise dans l'article (TA) ; lu net sur l'image"
+1926,I,I,4,2,L,Contributions sur les véhicules,recouvrements,362504.59,bpt6k5446463t,13,11,"ÉCART IMPRIMÉ : plus-value imprimée 92.604,59 au § (270.000+92.604,59=362.604,59) alors que le recouvrement imprimé du § est 362.504,59 (écart interne de 100 F au paragraphe) ; la décomposition par circonscription (vue 14) totalise 362.604,59, valeur reprise dans l'article (TA) ; lu net sur l'image"
+1926,I,I,4,2,L,Contributions sur les véhicules,droits_constates,,bpt6k5446463t,13,11,colonne non imprimée (vide)
+1926,I,I,4,3,L,Taxe sur le bétail,prevision,2625000,bpt6k5446463t,14,12,"plus-value imprimée 297.173,60 concorde"
+1926,I,I,4,3,L,Taxe sur le bétail,recouvrements,2922173.60,bpt6k5446463t,14,12,"plus-value imprimée 297.173,60 concorde"
+1926,I,I,4,3,L,Taxe sur le bétail,droits_constates,,bpt6k5446463t,14,12,colonne non imprimée (vide)
+1926,I,I,4,poids-mesures,L,Taxe sur les poids et mesures (sans § narratif ; colonne de la décomposition par circonscription),recouvrements,1107.45,bpt6k5446463t,14,12,non annoncée dans le texte narratif (§§ 1-3 seulement) ; lue dans la décomposition par circonscription (vue 14) ; permet de retrouver le total d'article
+1926,I,I,4,poids-mesures,L,Taxe sur les poids et mesures (sans § narratif ; colonne de la décomposition par circonscription),prevision,,bpt6k5446463t,14,12,colonne non imprimée pour cette ligne (vide)
+1926,I,I,4,poids-mesures,L,Taxe sur les poids et mesures (sans § narratif ; colonne de la décomposition par circonscription),droits_constates,,bpt6k5446463t,14,12,colonne non imprimée (vide)
+1926,I,I,4,1,D,Taxes assimilées — armes — Saint-Louis,recouvrements,1931.80,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Dakar,recouvrements,2433.20,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Rufisque,recouvrements,653.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Ziguinchor,recouvrements,8985.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Kaolack,recouvrements,5387.70,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Diourbel,recouvrements,1437.80,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Thiès,recouvrements,4428.90,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Tivaouane,recouvrements,3494.90,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Louga,recouvrements,3713.20,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Podor,recouvrements,1859.90,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Dagana,recouvrements,2512.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Matam,recouvrements,540.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Bakel,recouvrements,2096.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Kédougou,recouvrements,2455.60,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,D,Taxes assimilées — armes — Tambacounda,recouvrements,5276.90,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,DT,Taxes assimilées — armes — Totaux,recouvrements,47208.40,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,DT,Taxes assimilées — armes — Recouvrements sur exercices antérieurs,recouvrements,2283.05,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,1,DT,Taxes assimilées — armes — Totaux généraux,recouvrements,49491.45,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Saint-Louis,recouvrements,13661.53,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Dakar,recouvrements,129191.37,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Rufisque,recouvrements,16440.56,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Ziguinchor,recouvrements,6517.60,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Kaolack,recouvrements,77491.14,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Diourbel,recouvrements,38962.03,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Thiès,recouvrements,29092.69,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Tivaouane,recouvrements,9670.05,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Louga,recouvrements,11933.49,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Podor,recouvrements,216.10,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Dagana,recouvrements,494.30,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Matam,recouvrements,,bpt6k5446463t,14,12,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Bakel,recouvrements,680.20,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Kédougou,recouvrements,,bpt6k5446463t,14,12,décomposition par circonscription; « » » imprimé (case vide)
+1926,I,I,4,2,D,Taxes assimilées — véhicules — Tambacounda,recouvrements,9356,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,DT,Taxes assimilées — véhicules — Totaux,recouvrements,343707.06,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,DT,Taxes assimilées — véhicules — Recouvrements sur exercices antérieurs,recouvrements,18897.53,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,2,DT,Taxes assimilées — véhicules — Totaux généraux,recouvrements,362604.59,bpt6k5446463t,14,12,"décomposition par circonscription ; ÉCART IMPRIMÉ de 100 F avec le § narratif (recouvrements 362.504,59), cf. note de la ligne L correspondante"
+1926,I,I,4,3,D,Taxes assimilées — bétail — Saint-Louis,recouvrements,19653.90,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Dakar,recouvrements,4581.55,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Rufisque,recouvrements,6234.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Ziguinchor,recouvrements,226266.70,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Kaolack,recouvrements,427418,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Diourbel,recouvrements,341512.40,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Thiès,recouvrements,217604.40,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Tivaouane,recouvrements,341314.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Louga,recouvrements,582715.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Podor,recouvrements,289791.60,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Dagana,recouvrements,142688.10,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Matam,recouvrements,199782,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Bakel,recouvrements,59820.50,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Kédougou,recouvrements,7530.10,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,D,Taxes assimilées — bétail — Tambacounda,recouvrements,41203,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,DT,Taxes assimilées — bétail — Totaux,recouvrements,2908116.75,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,DT,Taxes assimilées — bétail — Recouvrements sur exercices antérieurs,recouvrements,14056.85,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,3,DT,Taxes assimilées — bétail — Totaux généraux,recouvrements,2922173.60,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,poids-mesures,D,Taxes assimilées — poids et mesures — Tambacounda,recouvrements,1107.45,bpt6k5446463t,14,12,décomposition par circonscription ; seule circonscription non vide de la colonne
+1926,I,I,4,poids-mesures,DT,Taxes assimilées — poids et mesures — Totaux,recouvrements,1107.45,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,I,4,poids-mesures,DT,Taxes assimilées — poids et mesures — Totaux généraux,recouvrements,1107.45,bpt6k5446463t,14,12,décomposition par circonscription
+1926,I,II,,,TC,Contributions perçues sur liquidations (chapitre II),prevision,6047200,bpt6k5446463t,14,12,"concorde avec la somme des 4 articles ; le texte signale que la prévision est supérieure de 2.493.000 F (recette de Dakar transférée à un receveur spécial depuis le 1er janvier 1926), excédent réel = plus-value 1.406.639,42 + 2.493.000 = 3.849.639,42"
+1926,I,II,,,TC,Contributions perçues sur liquidations (chapitre II),recouvrements,7453839.42,bpt6k5446463t,14,12,concorde avec la somme des 4 articles
+1926,I,II,,,TC,Contributions perçues sur liquidations (chapitre II),droits_constates,,bpt6k5446463t,14,12,colonne non imprimée (vide)
+1926,I,II,1,enregistrement,L,Droits d'enregistrement,prevision,2472000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,enregistrement,L,Droits d'enregistrement,recouvrements,1558842.70,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,enregistrement,L,Droits d'enregistrement,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,hypotheques,L,Droits hypothèques,prevision,28000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,hypotheques,L,Droits hypothèques,recouvrements,15365.84,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,hypotheques,L,Droits hypothèques,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,immatriculation,L,Droits d'immatriculation,prevision,80000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,immatriculation,L,Droits d'immatriculation,recouvrements,60636.58,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,immatriculation,L,Droits d'immatriculation,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,frais-justice,L,Recouvrement de frais de justice,prevision,1000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,frais-justice,L,Recouvrement de frais de justice,recouvrements,,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er); « » » imprimé (case vide)
+1926,I,II,1,frais-justice,L,Recouvrement de frais de justice,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,topographique,L,Recettes du service topographique,prevision,30000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,topographique,L,Recettes du service topographique,recouvrements,19389.67,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,topographique,L,Recettes du service topographique,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,amendes,L,Amendes,prevision,90000,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,amendes,L,Amendes,recouvrements,171509.95,bpt6k5446463t,15,13,décomposition par nature de recette (article 1er)
+1926,I,II,1,amendes,L,Amendes,droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,,TA,Enregistrement (article 1er),prevision,2701000,bpt6k5446463t,15,13,"moins-value apparente imprimée 875.255,26 concorde ; somme des lignes concorde"
+1926,I,II,1,,TA,Enregistrement (article 1er),recouvrements,1825744.74,bpt6k5446463t,15,13,"somme des lignes concorde ; plus-value réelle (après déduction des prévisions de Dakar 1.307.000) 431.744,74"
+1926,I,II,1,,TA,Enregistrement (article 1er),droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,1,,D,Enregistrement — Saint-Louis,recouvrements,552883.11,bpt6k5446463t,15,13,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,1,,D,Enregistrement — Dakar,recouvrements,665836.15,bpt6k5446463t,15,13,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,1,,D,Enregistrement — Kaolack,recouvrements,607025.48,bpt6k5446463t,15,13,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,1,,DT,Enregistrement — Totaux,recouvrements,1825744.74,bpt6k5446463t,15,13,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,2,,TA,Timbre (article 2),prevision,2288000,bpt6k5446463t,15,13,"moins-value apparente imprimée 19.493,98 concorde"
+1926,I,II,2,,TA,Timbre (article 2),recouvrements,2268506.02,bpt6k5446463t,15,13,"plus-value réelle (après déduction des prévisions de Dakar 1.144.000) 1.124.506,02"
+1926,I,II,2,,TA,Timbre (article 2),droits_constates,,bpt6k5446463t,15,13,colonne non imprimée (vide)
+1926,I,II,2,,D,Timbre — Saint-Louis,recouvrements,1039041.45,bpt6k5446463t,16,14,décomposition par circonscription
+1926,I,II,2,,D,Timbre — Dakar (2e bureau),recouvrements,937634.29,bpt6k5446463t,16,14,décomposition par circonscription
+1926,I,II,2,,D,Timbre — Kaolack,recouvrements,291830.28,bpt6k5446463t,16,14,décomposition par circonscription
+1926,I,II,2,,DT,Timbre — Totaux,recouvrements,2268506.02,bpt6k5446463t,16,14,décomposition par circonscription
+1926,I,II,3,domaine,L,Revenus du domaine,prevision,15000,bpt6k5446463t,16,14,"décomposition de la plus-value réelle (prévisions budgétaires, non rectifiées) ; vérifié à fort agrandissement"
+1926,I,II,3,domaine,L,Revenus du domaine,recouvrements,1101654.84,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,domaine,L,Revenus du domaine,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,mobiliers,L,Aliénation d'objets mobiliers,prevision,8000,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,mobiliers,L,Aliénation d'objets mobiliers,recouvrements,31297.86,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,mobiliers,L,Aliénation d'objets mobiliers,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,immeubles,L,Aliénation d'immeubles,prevision,800000,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,immeubles,L,Aliénation d'immeubles,recouvrements,2108378.79,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,immeubles,L,Aliénation d'immeubles,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,epaves,L,Épaves et biens vacants,prevision,100,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,epaves,L,Épaves et biens vacants,recouvrements,389.95,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,epaves,L,Épaves et biens vacants,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,minieres,L,Redevances minières,prevision,10000,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,minieres,L,Redevances minières,recouvrements,2084,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,minieres,L,Redevances minières,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,accessoires,L,Produits accessoires,prevision,100,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,accessoires,L,Produits accessoires,recouvrements,12.60,bpt6k5446463t,16,14,décomposition de la plus-value réelle
+1926,I,II,3,accessoires,L,Produits accessoires,droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,,TA,Domaine (article 3),prevision,968200,bpt6k5446463t,16,14,"ÉCART IMPRIMÉ : somme des 6 lignes « prévisions budgétaires » = 833.200 (écart 135.000 avec le total imprimé 968.200) ; vérifié à fort agrandissement, chiffres nets ; en revanche la colonne « prévisions rectifiées » (après déduction des 42.000 F de Dakar) totalise bien 926.200 comme imprimé, ce qui suggère une prévision budgétaire non imprimée correctement pour au moins une ligne (le poste « Revenus du domaine » notamment, 15.000 imprimé mais 150.000 attendu pour boucler 138.000 de rectifiée) ; non corrigé, valeur imprimée du total conservée"
+1926,I,II,3,,TA,Domaine (article 3),recouvrements,3243818.04,bpt6k5446463t,16,14,"somme des 6 lignes concorde exactement ; plus-value réelle (après déduction des prévisions de Dakar 42.000) 2.317.618,04"
+1926,I,II,3,,TA,Domaine (article 3),droits_constates,,bpt6k5446463t,16,14,colonne non imprimée (vide)
+1926,I,II,3,,D,Domaine — Saint-Louis,recouvrements,128214.80,bpt6k5446463t,16,14,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,3,,D,Domaine — Dakar,recouvrements,1055736.57,bpt6k5446463t,16,14,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,3,,D,Domaine — Kaolack,recouvrements,2059866.67,bpt6k5446463t,16,14,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,3,,DT,Domaine — Totaux,recouvrements,3243818.04,bpt6k5446463t,16,14,"décomposition par circonscription (total article, toutes natures)"
+1926,I,II,4,,TA,Forêts (article 4),prevision,90000,bpt6k5446463t,17,15,"plus-value imprimée 25.770,62 concorde ; article sans détail par paragraphe ni décomposition par circonscription"
+1926,I,II,4,,TA,Forêts (article 4),recouvrements,115770.62,bpt6k5446463t,17,15,"plus-value imprimée 25.770,62 concorde ; « plus-value de 29.715,62 due à une surveillance plus active des coupes, atténuée par une moins-value de 3.945 constatée au titre des contraventions en matière forestière »"
+1926,I,II,4,,TA,Forêts (article 4),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),prevision,4803000,bpt6k5446463t,17,15,"plus-value imprimée 4.514.193,42 concorde avec les totaux imprimés"
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),recouvrements,9317193.42,bpt6k5446463t,17,15,"plus-value imprimée 4.514.193,42 concorde avec les totaux imprimés"
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",prevision,2080000,bpt6k5446463t,17,15,"plus-value 2.218.157,18 concorde ; article sans détail"
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",recouvrements,4298157.18,bpt6k5446463t,17,15,"plus-value 2.218.157,18 concorde ; article sans détail"
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",prevision,2703000,bpt6k5446463t,17,15,"plus-value 2.312.303,74 concorde ; article sans détail"
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",recouvrements,5015303.74,bpt6k5446463t,17,15,"plus-value 2.312.303,74 concorde ; article sans détail"
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,4,,TA,Service des ports (article 4),prevision,20000,bpt6k5446463t,17,15,moins-value imprimée 16.267 concorde ; article sans détail
+1926,I,III,4,,TA,Service des ports (article 4),recouvrements,3733,bpt6k5446463t,17,15,moins-value imprimée 16.267 concorde ; article sans détail
+1926,I,III,4,,TA,Service des ports (article 4),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),prevision,4410124,bpt6k5446463t,18,16,"plus-value imprimée 1.416.201,92 concorde ; lu sur image recadrée (OCR : 5.826.525,92 erroné)"
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),recouvrements,5826325.92,bpt6k5446463t,18,16,"plus-value imprimée 1.416.201,92 concorde ; lu sur image recadrée (OCR : 5.826.525,92 erroné)"
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",prevision,1497425,bpt6k5446463t,18,16,"moins-value imprimée 44.827,45 concorde"
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",recouvrements,1452597.55,bpt6k5446463t,18,16,"moins-value imprimée 44.827,45 concorde"
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),prevision,478985,bpt6k5446463t,18,16,"plus-value imprimée 270.432,53 concorde"
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),recouvrements,749417.53,bpt6k5446463t,18,16,"plus-value imprimée 270.432,53 concorde"
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,4,,TA,Produits divers (article 4),prevision,1883264,bpt6k5446463t,19,17,"ÉCART IMPRIMÉ : recouvrements lus 1.948.660,71 (image recadrée) alors que la plus-value imprimée 66.396,71 et le total du chapitre imposent 1.949.660,71 ; valeur imprimée conservée"
+1926,I,IV,4,,TA,Produits divers (article 4),recouvrements,1948660.71,bpt6k5446463t,19,17,"ÉCART IMPRIMÉ : recouvrements lus 1.948.660,71 (image recadrée) alors que la plus-value imprimée 66.396,71 et le total du chapitre imposent 1.949.660,71 ; valeur imprimée conservée"
+1926,I,IV,4,,TA,Produits divers (article 4),droits_constates,,bpt6k5446463t,19,17,colonne non imprimée (vide)
+1926,I,IV,5,,TA,Recettes imprévues (article 5),prevision,550450,bpt6k5446463t,20,18,"plus-value imprimée 1.124.200,13 concorde"
+1926,I,IV,5,,TA,Recettes imprévues (article 5),recouvrements,1674650.13,bpt6k5446463t,20,18,"plus-value imprimée 1.124.200,13 concorde"
+1926,I,IV,5,,TA,Recettes imprévues (article 5),droits_constates,,bpt6k5446463t,20,18,colonne non imprimée (vide)
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),prevision,400000,bpt6k5446463t,20,18,"plus-value imprimée 558.074,38 concorde ; chapitre sans article"
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),recouvrements,958074.38,bpt6k5446463t,20,18,"plus-value imprimée 558.074,38 concorde ; chapitre sans article"
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),droits_constates,,bpt6k5446463t,20,18,colonne non imprimée (vide)
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),prevision,,bpt6k5446463t,21,19,"report de fonds de concours non employés ; total 445.085,82 imprimé sans plus-value ; prévision non imprimée (« » »)"
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),recouvrements,445085.82,bpt6k5446463t,21,19,"report de fonds de concours non employés ; total 445.085,82 imprimé sans plus-value"
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),droits_constates,,bpt6k5446463t,21,19,colonne non imprimée (vide)
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),prevision,5000000,bpt6k5446463t,21,19,"moins-value imprimée 3.840.720,59 concorde"
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),recouvrements,1159279.41,bpt6k5446463t,21,19,"moins-value imprimée 3.840.720,59 concorde"
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),droits_constates,,bpt6k5446463t,21,19,colonne non imprimée (vide)

@@ -1,0 +1,524 @@
+exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_francs,ark,vue,page_imprimee,note
+1937,I,I,1,1-2,L,Cote personnelle des habitants des communes et communes mixtes,prevision,829000,bpt6k1192402q,84,74,recouvrement sous accolade (groupe des 4 premières lignes)
+1937,I,I,1,1-2,L,Cote personnelle des habitants des communes et communes mixtes,droits_constates,1335628.11,bpt6k1192402q,84,74,recouvrement sous accolade (groupe des 4 premières lignes)
+1937,I,I,1,1-2,L,Cote personnelle des habitants des communes et communes mixtes,recouvrements,,bpt6k1192402q,84,74,recouvrement sous accolade (groupe des 4 premières lignes); « » » imprimé (case vide)
+1937,I,I,1,1-2,L,Cote personnelle des citoyens français des cercles,prevision,62700,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote personnelle des citoyens français des cercles,droits_constates,76581.20,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote personnelle des citoyens français des cercles,recouvrements,,bpt6k1192402q,84,74,recouvrement sous accolade; « » » imprimé (case vide)
+1937,I,I,1,1-2,L,Cote mobilière des habitants des communes et communes mixtes,prevision,1360000,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote mobilière des habitants des communes et communes mixtes,droits_constates,1482751.56,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote mobilière des habitants des communes et communes mixtes,recouvrements,,bpt6k1192402q,84,74,recouvrement sous accolade; « » » imprimé (case vide)
+1937,I,I,1,1-2,L,Cote mobilière des habitants des cercles,prevision,40000,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote mobilière des habitants des cercles,droits_constates,65352,bpt6k1192402q,84,74,recouvrement sous accolade
+1937,I,I,1,1-2,L,Cote mobilière des habitants des cercles,recouvrements,,bpt6k1192402q,84,74,recouvrement sous accolade; « » » imprimé (case vide)
+1937,I,I,1,1-2,G,Accolade recouvrements : cote personnelle citoyens/communes + cote mobilière communes/cercles (4 premières lignes),recouvrements,2671512.62,bpt6k1192402q,84,74,"ligne de groupe, pas une ligne imprimée seule"
+1937,I,I,1,2,L,Cote personnelle des habitants de statut indigène,prevision,22000000,bpt6k1192402q,84,74,
+1937,I,I,1,2,L,Cote personnelle des habitants de statut indigène,droits_constates,24068137.44,bpt6k1192402q,84,74,
+1937,I,I,1,2,L,Cote personnelle des habitants de statut indigène,recouvrements,24036472.74,bpt6k1192402q,84,74,
+1937,I,I,1,3,L,Impôt personnel sur le revenu,prevision,1200000,bpt6k1192402q,84,74,
+1937,I,I,1,3,L,Impôt personnel sur le revenu,droits_constates,1838641.88,bpt6k1192402q,84,74,
+1937,I,I,1,3,L,Impôt personnel sur le revenu,recouvrements,1704422.71,bpt6k1192402q,84,74,
+1937,I,I,1,4,L,Contribution exceptionnelle sur les revenus de plus de 80.000 francs,prevision,200000,bpt6k1192402q,84,74,
+1937,I,I,1,4,L,Contribution exceptionnelle sur les revenus de plus de 80.000 francs,droits_constates,35897.81,bpt6k1192402q,84,74,
+1937,I,I,1,4,L,Contribution exceptionnelle sur les revenus de plus de 80.000 francs,recouvrements,18287.93,bpt6k1192402q,84,74,
+1937,I,I,1,5,L,Prestations,prevision,8150000,bpt6k1192402q,84,74,
+1937,I,I,1,5,L,Prestations,droits_constates,3047158.76,bpt6k1192402q,84,74,
+1937,I,I,1,5,L,Prestations,recouvrements,3008811.50,bpt6k1192402q,84,74,
+1937,I,I,1,6,L,Impôt sur la population flottante,prevision,10000,bpt6k1192402q,84,74,
+1937,I,I,1,6,L,Impôt sur la population flottante,droits_constates,44225.70,bpt6k1192402q,84,74,
+1937,I,I,1,6,L,Impôt sur la population flottante,recouvrements,57362.70,bpt6k1192402q,84,74,
+1937,I,I,1,,TA,Total de l'article 1er,prevision,33851700,bpt6k1192402q,84,74,
+1937,I,I,1,,TA,Total de l'article 1er,droits_constates,31994274.46,bpt6k1192402q,84,74,"écart imprimé : somme des lignes 31.994.374,46 (100 F de plus) ; le total suit la colonne « restant à recouvrer » du groupe sous accolade (288.700,25 imprimé, 288.800,25 calculé) : erreur de 100 F dans l'une des 4 lignes du groupe, non localisable ; vérifié sur l'image"
+1937,I,I,1,,TA,Total de l'article 1er,recouvrements,31496870.20,bpt6k1192402q,84,74,
+1937,I,I,2,1,L,Propriété bâtie,prevision,2100000,bpt6k1192402q,84,74,
+1937,I,I,2,1,L,Propriété bâtie,droits_constates,2650996.99,bpt6k1192402q,84,74,
+1937,I,I,2,1,L,Propriété bâtie,recouvrements,2369803.73,bpt6k1192402q,84,74,
+1937,I,I,2,2,L,Propriété non bâtie,prevision,200000,bpt6k1192402q,84,74,
+1937,I,I,2,2,L,Propriété non bâtie,droits_constates,324636.68,bpt6k1192402q,84,74,
+1937,I,I,2,2,L,Propriété non bâtie,recouvrements,253700.93,bpt6k1192402q,84,74,
+1937,I,I,2,,TA,Total de l'article 2,prevision,2300000,bpt6k1192402q,84,74,
+1937,I,I,2,,TA,Total de l'article 2,droits_constates,2975633.67,bpt6k1192402q,84,74,
+1937,I,I,2,,TA,Total de l'article 2,recouvrements,2623504.66,bpt6k1192402q,84,74,
+1937,I,I,3,1,L,Patentes,prevision,4300000,bpt6k1192402q,84,74,
+1937,I,I,3,1,L,Patentes,droits_constates,5560470.21,bpt6k1192402q,84,74,
+1937,I,I,3,1,L,Patentes,recouvrements,4990846.32,bpt6k1192402q,84,74,
+1937,I,I,3,2,L,Licences,prevision,320000,bpt6k1192402q,84,74,
+1937,I,I,3,2,L,Licences,droits_constates,409638.76,bpt6k1192402q,84,74,
+1937,I,I,3,2,L,Licences,recouvrements,349221.68,bpt6k1192402q,84,74,
+1937,I,I,3,,TA,Total de l'article 3,prevision,4620000,bpt6k1192402q,84,74,
+1937,I,I,3,,TA,Total de l'article 3,droits_constates,5970068.57,bpt6k1192402q,84,74,"écart imprimé : somme des lignes 5.970.108,97 (40,40 F de plus) ; restes à recouvrer imprimés 569.583,89 (patentes, calculé 569.623,89) et 60.416,68 (licences, calculé 60.417,08) : le total suit des lignes différentes de celles imprimées ; vérifié sur l'image"
+1937,I,I,3,,TA,Total de l'article 3,recouvrements,5340068,bpt6k1192402q,84,74,
+1937,I,I,4,1,L,Droits de port d'armes,prevision,110000,bpt6k1192402q,84,74,
+1937,I,I,4,1,L,Droits de port d'armes,droits_constates,202827.63,bpt6k1192402q,84,74,
+1937,I,I,4,1,L,Droits de port d'armes,recouvrements,147808.59,bpt6k1192402q,84,74,
+1937,I,I,4,2,L,Taxe de circulation,prevision,,bpt6k1192402q,84,74,« » » imprimé (case vide)
+1937,I,I,4,2,L,Taxe de circulation,droits_constates,185,bpt6k1192402q,84,74,
+1937,I,I,4,2,L,Taxe de circulation,recouvrements,,bpt6k1192402q,84,74,« » » imprimé (case vide)
+1937,I,I,4,3,L,Taxe sur les animaux (chevaux et chameaux),prevision,,bpt6k1192402q,84,74,« » » imprimé (case vide)
+1937,I,I,4,3,L,Taxe sur les animaux (chevaux et chameaux),droits_constates,1919.44,bpt6k1192402q,84,74,
+1937,I,I,4,3,L,Taxe sur les animaux (chevaux et chameaux),recouvrements,1992.14,bpt6k1192402q,84,74,
+1937,I,I,4,,TA,Total de l'article 4,prevision,110000,bpt6k1192402q,84,74,
+1937,I,I,4,,TA,Total de l'article 4,droits_constates,204932.07,bpt6k1192402q,84,74,
+1937,I,I,4,,TA,Total de l'article 4,recouvrements,149800.73,bpt6k1192402q,84,74,
+1937,I,I,5,1,L,a) Communes et communes mixtes (Taxe d'hygiène et d'assistance médicale indigène),prevision,275800,bpt6k1192402q,84,74,
+1937,I,I,5,1,L,a) Communes et communes mixtes (Taxe d'hygiène et d'assistance médicale indigène),droits_constates,477997.88,bpt6k1192402q,84,74,
+1937,I,I,5,1,L,a) Communes et communes mixtes (Taxe d'hygiène et d'assistance médicale indigène),recouvrements,375153.21,bpt6k1192402q,84,74,
+1937,I,I,5,2,L,b) Cercles (Taxe d'hygiène et d'assistance médicale indigène),prevision,7850200,bpt6k1192402q,84,74,
+1937,I,I,5,2,L,b) Cercles (Taxe d'hygiène et d'assistance médicale indigène),droits_constates,8799579.95,bpt6k1192402q,84,74,
+1937,I,I,5,2,L,b) Cercles (Taxe d'hygiène et d'assistance médicale indigène),recouvrements,8706618.80,bpt6k1192402q,84,74,
+1937,I,I,5,,TA,Total de l'article 5,prevision,8126000,bpt6k1192402q,84,74,
+1937,I,I,5,,TA,Total de l'article 5,droits_constates,9277577.83,bpt6k1192402q,84,74,
+1937,I,I,5,,TA,Total de l'article 5,recouvrements,9081772.01,bpt6k1192402q,84,74,
+1937,I,I,,,TC,Total du chapitre Ier,prevision,49007700,bpt6k1192402q,84,74,
+1937,I,I,,,TC,Total du chapitre Ier,droits_constates,50422486.60,bpt6k1192402q,84,74,
+1937,I,I,,,TC,Total du chapitre Ier,recouvrements,48692015.60,bpt6k1192402q,84,74,
+1937,I,II,1,1,L,Droits d'enregistrement,prevision,730000,bpt6k1192402q,84,74,
+1937,I,II,1,1,L,Droits d'enregistrement,droits_constates,991479.85,bpt6k1192402q,84,74,
+1937,I,II,1,1,L,Droits d'enregistrement,recouvrements,991479.85,bpt6k1192402q,84,74,
+1937,I,II,1,2,L,Droits d'hypothèques,prevision,7500,bpt6k1192402q,84,74,
+1937,I,II,1,2,L,Droits d'hypothèques,droits_constates,4452.98,bpt6k1192402q,84,74,
+1937,I,II,1,2,L,Droits d'hypothèques,recouvrements,4452.98,bpt6k1192402q,84,74,
+1937,I,II,1,3,L,Droits d'immatriculation,prevision,50000,bpt6k1192402q,84,74,
+1937,I,II,1,3,L,Droits d'immatriculation,droits_constates,39875.90,bpt6k1192402q,84,74,
+1937,I,II,1,3,L,Droits d'immatriculation,recouvrements,39875.90,bpt6k1192402q,84,74,
+1937,I,II,1,4,L,Recouvrement des frais de justice en matière d'assistance judiciaire,prevision,500,bpt6k1192402q,84,74,
+1937,I,II,1,4,L,Recouvrement des frais de justice en matière d'assistance judiciaire,droits_constates,,bpt6k1192402q,84,74,« » » imprimé (case vide)
+1937,I,II,1,4,L,Recouvrement des frais de justice en matière d'assistance judiciaire,recouvrements,,bpt6k1192402q,84,74,« » » imprimé (case vide)
+1937,I,II,1,5,L,Recettes du Service topographique,prevision,30000,bpt6k1192402q,84,74,
+1937,I,II,1,5,L,Recettes du Service topographique,droits_constates,32624.50,bpt6k1192402q,84,74,
+1937,I,II,1,5,L,Recettes du Service topographique,recouvrements,32624.50,bpt6k1192402q,84,74,
+1937,I,II,1,6,L,Amendes et frais de justice des juridictions françaises,prevision,150000,bpt6k1192402q,84,74,
+1937,I,II,1,6,L,Amendes et frais de justice des juridictions françaises,droits_constates,257430.02,bpt6k1192402q,84,74,
+1937,I,II,1,6,L,Amendes et frais de justice des juridictions françaises,recouvrements,257430.02,bpt6k1192402q,84,74,
+1937,I,II,1,,TA,Total de l'article 1er,prevision,968000,bpt6k1192402q,84,74,"recouvrements imprimés 2.325.863 25 (somme des lignes = 1.325.863,25 ; total du chapitre calculé avec 1.325.863,25) : coquille de la publication, valeur imprimée conservée"
+1937,I,II,1,,TA,Total de l'article 1er,droits_constates,1325863.25,bpt6k1192402q,84,74,"recouvrements imprimés 2.325.863 25 (somme des lignes = 1.325.863,25 ; total du chapitre calculé avec 1.325.863,25) : coquille de la publication, valeur imprimée conservée"
+1937,I,II,1,,TA,Total de l'article 1er,recouvrements,2325863.25,bpt6k1192402q,84,74,"recouvrements imprimés 2.325.863 25 (somme des lignes = 1.325.863,25 ; total du chapitre calculé avec 1.325.863,25) : coquille de la publication, valeur imprimée conservée"
+1937,I,II,2,1,L,Droits de timbre,prevision,620000,bpt6k1192402q,85,76,
+1937,I,II,2,1,L,Droits de timbre,droits_constates,880336.61,bpt6k1192402q,85,76,
+1937,I,II,2,1,L,Droits de timbre,recouvrements,880336.61,bpt6k1192402q,85,76,
+1937,I,II,2,2,L,Ristourne du Gouvernement général sur le produit des droits sur les billets émis par la B. A. O.,prevision,40000,bpt6k1192402q,85,76,
+1937,I,II,2,2,L,Ristourne du Gouvernement général sur le produit des droits sur les billets émis par la B. A. O.,droits_constates,72625.55,bpt6k1192402q,85,76,
+1937,I,II,2,2,L,Ristourne du Gouvernement général sur le produit des droits sur les billets émis par la B. A. O.,recouvrements,72625.55,bpt6k1192402q,85,76,
+1937,I,II,2,,TA,Total de l'article 2,prevision,660000,bpt6k1192402q,85,76,
+1937,I,II,2,,TA,Total de l'article 2,droits_constates,952962.16,bpt6k1192402q,85,76,
+1937,I,II,2,,TA,Total de l'article 2,recouvrements,952962.16,bpt6k1192402q,85,76,
+1937,I,II,3,1,L,Revenus du Domaine,prevision,275000,bpt6k1192402q,85,76,
+1937,I,II,3,1,L,Revenus du Domaine,droits_constates,395002.64,bpt6k1192402q,85,76,
+1937,I,II,3,1,L,Revenus du Domaine,recouvrements,395002.64,bpt6k1192402q,85,76,
+1937,I,II,3,2,L,Aliénation d'objets mobiliers,prevision,20000,bpt6k1192402q,85,76,
+1937,I,II,3,2,L,Aliénation d'objets mobiliers,droits_constates,18537.75,bpt6k1192402q,85,76,
+1937,I,II,3,2,L,Aliénation d'objets mobiliers,recouvrements,18537.75,bpt6k1192402q,85,76,
+1937,I,II,3,3,L,Aliénation d'immeubles et de terrains domaniaux,prevision,320000,bpt6k1192402q,85,76,
+1937,I,II,3,3,L,Aliénation d'immeubles et de terrains domaniaux,droits_constates,1709242.20,bpt6k1192402q,85,76,
+1937,I,II,3,3,L,Aliénation d'immeubles et de terrains domaniaux,recouvrements,1709242.20,bpt6k1192402q,85,76,
+1937,I,II,3,4,L,Epaves et biens vacants,prevision,4500,bpt6k1192402q,85,76,
+1937,I,II,3,4,L,Epaves et biens vacants,droits_constates,7830.35,bpt6k1192402q,85,76,
+1937,I,II,3,4,L,Epaves et biens vacants,recouvrements,7830.35,bpt6k1192402q,85,76,
+1937,I,II,3,5,L,Redevances diverses,prevision,40000,bpt6k1192402q,85,76,
+1937,I,II,3,5,L,Redevances diverses,droits_constates,41172.06,bpt6k1192402q,85,76,
+1937,I,II,3,5,L,Redevances diverses,recouvrements,41172.06,bpt6k1192402q,85,76,
+1937,I,II,3,6,L,Produits accessoires,prevision,1000,bpt6k1192402q,85,76,
+1937,I,II,3,6,L,Produits accessoires,droits_constates,74.80,bpt6k1192402q,85,76,
+1937,I,II,3,6,L,Produits accessoires,recouvrements,74.80,bpt6k1192402q,85,76,
+1937,I,II,3,,TA,Total de l'article 3,prevision,660500,bpt6k1192402q,85,76,
+1937,I,II,3,,TA,Total de l'article 3,droits_constates,2171859.80,bpt6k1192402q,85,76,
+1937,I,II,3,,TA,Total de l'article 3,recouvrements,2171859.80,bpt6k1192402q,85,76,
+1937,I,II,4,1,L,Permis de coupe,prevision,240000,bpt6k1192402q,85,76,
+1937,I,II,4,1,L,Permis de coupe,droits_constates,315455.75,bpt6k1192402q,85,76,
+1937,I,II,4,1,L,Permis de coupe,recouvrements,315455.75,bpt6k1192402q,85,76,
+1937,I,II,4,2,L,Ventes après saisies,prevision,4000,bpt6k1192402q,85,76,
+1937,I,II,4,2,L,Ventes après saisies,droits_constates,6570.90,bpt6k1192402q,85,76,
+1937,I,II,4,2,L,Ventes après saisies,recouvrements,6570.90,bpt6k1192402q,85,76,
+1937,I,II,4,,TA,Total de l'article 4,prevision,244000,bpt6k1192402q,85,76,
+1937,I,II,4,,TA,Total de l'article 4,droits_constates,322026.65,bpt6k1192402q,85,76,
+1937,I,II,4,,TA,Total de l'article 4,recouvrements,322026.65,bpt6k1192402q,85,76,
+1937,I,II,5,1,L,Taxe sur le chiffre d'affaires,prevision,23351000,bpt6k1192402q,85,76,
+1937,I,II,5,1,L,Taxe sur le chiffre d'affaires,droits_constates,41589361.55,bpt6k1192402q,85,76,
+1937,I,II,5,1,L,Taxe sur le chiffre d'affaires,recouvrements,41553938.42,bpt6k1192402q,85,76,
+1937,I,II,5,2,L,Surtaxe sur les essences de pétrole,prevision,855000,bpt6k1192402q,85,76,
+1937,I,II,5,2,L,Surtaxe sur les essences de pétrole,droits_constates,1821029.40,bpt6k1192402q,85,76,
+1937,I,II,5,2,L,Surtaxe sur les essences de pétrole,recouvrements,1821029.40,bpt6k1192402q,85,76,
+1937,I,II,5,,TA,Total de l'article 5,prevision,24206000,bpt6k1192402q,85,76,
+1937,I,II,5,,TA,Total de l'article 5,droits_constates,43410390.95,bpt6k1192402q,85,76,
+1937,I,II,5,,TA,Total de l'article 5,recouvrements,43374967.82,bpt6k1192402q,85,76,
+1937,I,II,6,1,L,Taxe compensatrice,prevision,350000,bpt6k1192402q,85,76,
+1937,I,II,6,1,L,Taxe compensatrice,droits_constates,368339.25,bpt6k1192402q,85,76,
+1937,I,II,6,1,L,Taxe compensatrice,recouvrements,368339.25,bpt6k1192402q,85,76,
+1937,I,II,,,TC,Total du chapitre II,prevision,27088500,bpt6k1192402q,85,76,
+1937,I,II,,,TC,Total du chapitre II,droits_constates,48551442.06,bpt6k1192402q,85,76,
+1937,I,II,,,TC,Total du chapitre II,recouvrements,48516018.93,bpt6k1192402q,85,76,
+1937,I,IIbis,,,TC,"Produits résultant de la loi de protection des oléagineux du 6 août 1933 (total, ligne unique avec abattement de 10 %)",prevision,,bpt6k1192402q,85,76,"deux lignes de libellé (produits ; abattement de 10 %) sans montants séparés, un seul total; « » » imprimé (case vide)"
+1937,I,IIbis,,,TC,"Produits résultant de la loi de protection des oléagineux du 6 août 1933 (total, ligne unique avec abattement de 10 %)",droits_constates,266741.25,bpt6k1192402q,85,76,"deux lignes de libellé (produits ; abattement de 10 %) sans montants séparés, un seul total"
+1937,I,IIbis,,,TC,"Produits résultant de la loi de protection des oléagineux du 6 août 1933 (total, ligne unique avec abattement de 10 %)",recouvrements,266741.25,bpt6k1192402q,85,76,"deux lignes de libellé (produits ; abattement de 10 %) sans montants séparés, un seul total"
+1937,I,III,1,1,L,Produit de la taxe de correspondance et vente de timbres-poste,prevision,2450000,bpt6k1192402q,85,76,
+1937,I,III,1,1,L,Produit de la taxe de correspondance et vente de timbres-poste,droits_constates,3826109.05,bpt6k1192402q,85,76,
+1937,I,III,1,1,L,Produit de la taxe de correspondance et vente de timbres-poste,recouvrements,3826109.05,bpt6k1192402q,85,76,
+1937,I,III,1,2,L,Vente de figurines par l'Agence comptable de Paris,prevision,100000,bpt6k1192402q,85,76,
+1937,I,III,1,2,L,Vente de figurines par l'Agence comptable de Paris,droits_constates,38337.26,bpt6k1192402q,85,76,
+1937,I,III,1,2,L,Vente de figurines par l'Agence comptable de Paris,recouvrements,38337.26,bpt6k1192402q,85,76,
+1937,I,III,1,3,L,Taxe sur les colis postaux,prevision,350000,bpt6k1192402q,85,76,
+1937,I,III,1,3,L,Taxe sur les colis postaux,droits_constates,519388.37,bpt6k1192402q,85,76,
+1937,I,III,1,3,L,Taxe sur les colis postaux,recouvrements,519388.37,bpt6k1192402q,85,76,
+1937,I,III,1,4,L,"Produits de la télégraphie privée, officielle et parts terminales",prevision,880000,bpt6k1192402q,85,76,
+1937,I,III,1,4,L,"Produits de la télégraphie privée, officielle et parts terminales",droits_constates,1296030.25,bpt6k1192402q,85,76,
+1937,I,III,1,4,L,"Produits de la télégraphie privée, officielle et parts terminales",recouvrements,1296030.25,bpt6k1192402q,85,76,
+1937,I,III,1,5,L,Taxe sur les mandats d'articles d'argent,prevision,325000,bpt6k1192402q,85,76,
+1937,I,III,1,5,L,Taxe sur les mandats d'articles d'argent,droits_constates,529641.40,bpt6k1192402q,85,76,
+1937,I,III,1,5,L,Taxe sur les mandats d'articles d'argent,recouvrements,529641.40,bpt6k1192402q,85,76,
+1937,I,III,1,6,L,Produits des téléphones,prevision,1050000,bpt6k1192402q,85,76,
+1937,I,III,1,6,L,Produits des téléphones,droits_constates,1353228.63,bpt6k1192402q,85,76,
+1937,I,III,1,6,L,Produits des téléphones,recouvrements,1353228.63,bpt6k1192402q,85,76,
+1937,I,III,1,7,L,Cessions de matériel,prevision,75000,bpt6k1192402q,85,76,
+1937,I,III,1,7,L,Cessions de matériel,droits_constates,197657.15,bpt6k1192402q,85,76,
+1937,I,III,1,7,L,Cessions de matériel,recouvrements,197657.15,bpt6k1192402q,85,76,
+1937,I,III,1,8,L,Chèques postaux,prevision,30000,bpt6k1192402q,85,76,
+1937,I,III,1,8,L,Chèques postaux,droits_constates,64104.65,bpt6k1192402q,85,76,
+1937,I,III,1,8,L,Chèques postaux,recouvrements,64104.65,bpt6k1192402q,85,76,
+1937,I,III,1,9,L,Droits divers et recettes accessoires des Postes,prevision,130000,bpt6k1192402q,85,76,
+1937,I,III,1,9,L,Droits divers et recettes accessoires des Postes,droits_constates,145921.31,bpt6k1192402q,85,76,
+1937,I,III,1,9,L,Droits divers et recettes accessoires des Postes,recouvrements,145921.31,bpt6k1192402q,85,76,
+1937,I,III,1,10,L,Recettes postales des exercices antérieurs,prevision,170000,bpt6k1192402q,85,76,
+1937,I,III,1,10,L,Recettes postales des exercices antérieurs,droits_constates,298728.93,bpt6k1192402q,85,76,
+1937,I,III,1,10,L,Recettes postales des exercices antérieurs,recouvrements,298728.93,bpt6k1192402q,85,76,
+1937,I,III,1,11,L,Contributions de fonds de réserve de la Caisse d'épargne,prevision,25000,bpt6k1192402q,85,76,
+1937,I,III,1,11,L,Contributions de fonds de réserve de la Caisse d'épargne,droits_constates,,bpt6k1192402q,85,76,« » » imprimé (case vide)
+1937,I,III,1,11,L,Contributions de fonds de réserve de la Caisse d'épargne,recouvrements,,bpt6k1192402q,85,76,« » » imprimé (case vide)
+1937,I,III,1,,TA,Total de l'article 1er,prevision,5585000,bpt6k1192402q,85,76,
+1937,I,III,1,,TA,Total de l'article 1er,droits_constates,8269147,bpt6k1192402q,85,76,
+1937,I,III,1,,TA,Total de l'article 1er,recouvrements,8269147,bpt6k1192402q,85,76,
+1937,I,III,2,1,L,Produit de l'Imprimerie,prevision,699100,bpt6k1192402q,86,78,
+1937,I,III,2,1,L,Produit de l'Imprimerie,droits_constates,726810,bpt6k1192402q,86,78,
+1937,I,III,2,1,L,Produit de l'Imprimerie,recouvrements,725485,bpt6k1192402q,86,78,
+1937,I,III,2,2,L,Ateliers,prevision,443000,bpt6k1192402q,86,78,
+1937,I,III,2,2,L,Ateliers,droits_constates,507707.14,bpt6k1192402q,86,78,
+1937,I,III,2,2,L,Ateliers,recouvrements,507707.14,bpt6k1192402q,86,78,
+1937,I,III,2,3,L,Service automobile,prevision,213000,bpt6k1192402q,86,78,
+1937,I,III,2,3,L,Service automobile,droits_constates,272303.37,bpt6k1192402q,86,78,
+1937,I,III,2,3,L,Service automobile,recouvrements,272303.37,bpt6k1192402q,86,78,
+1937,I,III,2,4,L,Transports fluviaux,prevision,163900,bpt6k1192402q,86,78,
+1937,I,III,2,4,L,Transports fluviaux,droits_constates,99998.29,bpt6k1192402q,86,78,
+1937,I,III,2,4,L,Transports fluviaux,recouvrements,99948.86,bpt6k1192402q,86,78,
+1937,I,III,2,5,L,Matériaux,prevision,317000,bpt6k1192402q,86,78,
+1937,I,III,2,5,L,Matériaux,droits_constates,242305.77,bpt6k1192402q,86,78,
+1937,I,III,2,5,L,Matériaux,recouvrements,242305.77,bpt6k1192402q,86,78,
+1937,I,III,2,,TA,Total de l'article 2,prevision,1836000,bpt6k1192402q,86,78,
+1937,I,III,2,,TA,Total de l'article 2,droits_constates,1849124.57,bpt6k1192402q,86,78,
+1937,I,III,2,,TA,Total de l'article 2,recouvrements,1847750.14,bpt6k1192402q,86,78,
+1937,I,III,3,1,L,"Wharfs, remorquage",prevision,10000,bpt6k1192402q,86,78,
+1937,I,III,3,1,L,"Wharfs, remorquage",droits_constates,26437.20,bpt6k1192402q,86,78,
+1937,I,III,3,1,L,"Wharfs, remorquage",recouvrements,26437.20,bpt6k1192402q,86,78,
+1937,I,III,3,2,L,Produits de la location de l'outillage des quais de Saint-Louis,prevision,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,III,3,2,L,Produits de la location de l'outillage des quais de Saint-Louis,droits_constates,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,III,3,2,L,Produits de la location de l'outillage des quais de Saint-Louis,recouvrements,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,III,3,,TA,Total de l'article 3,prevision,10000,bpt6k1192402q,86,78,
+1937,I,III,3,,TA,Total de l'article 3,droits_constates,26437.20,bpt6k1192402q,86,78,
+1937,I,III,3,,TA,Total de l'article 3,recouvrements,26437.20,bpt6k1192402q,86,78,
+1937,I,III,,,TC,Total du chapitre III,prevision,7431000,bpt6k1192402q,86,78,
+1937,I,III,,,TC,Total du chapitre III,droits_constates,10144708.77,bpt6k1192402q,86,78,
+1937,I,III,,,TC,Total du chapitre III,recouvrements,10143334.34,bpt6k1192402q,86,78,
+1937,I,IV,1,1,L,Quote-part des communes dans les dépenses de personnel de la Police,prevision,2887300,bpt6k1192402q,86,78,
+1937,I,IV,1,1,L,Quote-part des communes dans les dépenses de personnel de la Police,droits_constates,3132017.31,bpt6k1192402q,86,78,
+1937,I,IV,1,1,L,Quote-part des communes dans les dépenses de personnel de la Police,recouvrements,2925928.24,bpt6k1192402q,86,78,
+1937,I,IV,1,2,L,Quote-part des communes dans les dépenses de personnel de l'Enseignement primaire,prevision,2401850,bpt6k1192402q,86,78,
+1937,I,IV,1,2,L,Quote-part des communes dans les dépenses de personnel de l'Enseignement primaire,droits_constates,2420150.29,bpt6k1192402q,86,78,
+1937,I,IV,1,2,L,Quote-part des communes dans les dépenses de personnel de l'Enseignement primaire,recouvrements,2395129.16,bpt6k1192402q,86,78,
+1937,I,IV,1,3,L,Quote-part de la Mauritanie dans la subvention à la société des « Messageries Africaines »,prevision,48000,bpt6k1192402q,86,78,
+1937,I,IV,1,3,L,Quote-part de la Mauritanie dans la subvention à la société des « Messageries Africaines »,droits_constates,76080,bpt6k1192402q,86,78,
+1937,I,IV,1,3,L,Quote-part de la Mauritanie dans la subvention à la société des « Messageries Africaines »,recouvrements,76080,bpt6k1192402q,86,78,
+1937,I,IV,1,4,L,Participation de la Colonie de la Mauritanie et de la Colonie du Soudan français aux dépenses de balisage du fleuve Sénégal,prevision,42000,bpt6k1192402q,86,78,
+1937,I,IV,1,4,L,Participation de la Colonie de la Mauritanie et de la Colonie du Soudan français aux dépenses de balisage du fleuve Sénégal,droits_constates,41836.32,bpt6k1192402q,86,78,
+1937,I,IV,1,4,L,Participation de la Colonie de la Mauritanie et de la Colonie du Soudan français aux dépenses de balisage du fleuve Sénégal,recouvrements,41836.32,bpt6k1192402q,86,78,
+1937,I,IV,1,5,L,Participation de la Colonie de la Mauritanie aux dépenses du service automobile Saint-Louis-Matam,prevision,5775,bpt6k1192402q,86,78,
+1937,I,IV,1,5,L,Participation de la Colonie de la Mauritanie aux dépenses du service automobile Saint-Louis-Matam,droits_constates,5775,bpt6k1192402q,86,78,
+1937,I,IV,1,5,L,Participation de la Colonie de la Mauritanie aux dépenses du service automobile Saint-Louis-Matam,recouvrements,5775,bpt6k1192402q,86,78,
+1937,I,IV,1,6,L,Remboursement des dépenses de Petite Voirie par la commune de Saint-Louis,prevision,800000,bpt6k1192402q,86,78,
+1937,I,IV,1,6,L,Remboursement des dépenses de Petite Voirie par la commune de Saint-Louis,droits_constates,1242877.23,bpt6k1192402q,86,78,
+1937,I,IV,1,6,L,Remboursement des dépenses de Petite Voirie par la commune de Saint-Louis,recouvrements,1184323.62,bpt6k1192402q,86,78,
+1937,I,IV,1,6bis,L,Remboursement par la commune de Saint-Louis des dépenses faites pour la réparation des bâtiments communaux,prevision,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,1,6bis,L,Remboursement par la commune de Saint-Louis des dépenses faites pour la réparation des bâtiments communaux,droits_constates,293366.20,bpt6k1192402q,86,78,
+1937,I,IV,1,6bis,L,Remboursement par la commune de Saint-Louis des dépenses faites pour la réparation des bâtiments communaux,recouvrements,293366.20,bpt6k1192402q,86,78,
+1937,I,IV,1,7,L,Remboursement des dépenses de Petite Voirie par la commune de Rufisque,prevision,1078000,bpt6k1192402q,86,78,
+1937,I,IV,1,7,L,Remboursement des dépenses de Petite Voirie par la commune de Rufisque,droits_constates,1081956.08,bpt6k1192402q,86,78,
+1937,I,IV,1,7,L,Remboursement des dépenses de Petite Voirie par la commune de Rufisque,recouvrements,936522.58,bpt6k1192402q,86,78,
+1937,I,IV,1,8,L,Participation de la Chambre de commerce de Dakar et de la Circonscription au fonctionnement du service de la Navigation Casamance-Dakar,prevision,27000,bpt6k1192402q,86,78,
+1937,I,IV,1,8,L,Participation de la Chambre de commerce de Dakar et de la Circonscription au fonctionnement du service de la Navigation Casamance-Dakar,droits_constates,2000,bpt6k1192402q,86,78,
+1937,I,IV,1,8,L,Participation de la Chambre de commerce de Dakar et de la Circonscription au fonctionnement du service de la Navigation Casamance-Dakar,recouvrements,2000,bpt6k1192402q,86,78,
+1937,I,IV,1,9,L,Quote-part de la Chambre de commerce de Kaolack aux dépenses de police du Port,prevision,50000,bpt6k1192402q,86,78,
+1937,I,IV,1,9,L,Quote-part de la Chambre de commerce de Kaolack aux dépenses de police du Port,droits_constates,50000,bpt6k1192402q,86,78,
+1937,I,IV,1,9,L,Quote-part de la Chambre de commerce de Kaolack aux dépenses de police du Port,recouvrements,50000,bpt6k1192402q,86,78,
+1937,I,IV,1,10,L,Quote-part des communes dans les dépenses des aliénés,prevision,2000,bpt6k1192402q,86,78,
+1937,I,IV,1,10,L,Quote-part des communes dans les dépenses des aliénés,droits_constates,2000,bpt6k1192402q,86,78,
+1937,I,IV,1,10,L,Quote-part des communes dans les dépenses des aliénés,recouvrements,2000,bpt6k1192402q,86,78,
+1937,I,IV,1,11,L,"Contributions des organismes autonomes (communes mixtes, sociétés de prévoyance) au traitement du personnel des services autres que la Police et l'Enseignement, rétribué sur le budget local et travaillant pour le compte de ces organismes",prevision,213000,bpt6k1192402q,86,78,
+1937,I,IV,1,11,L,"Contributions des organismes autonomes (communes mixtes, sociétés de prévoyance) au traitement du personnel des services autres que la Police et l'Enseignement, rétribué sur le budget local et travaillant pour le compte de ces organismes",droits_constates,118459.79,bpt6k1192402q,86,78,
+1937,I,IV,1,11,L,"Contributions des organismes autonomes (communes mixtes, sociétés de prévoyance) au traitement du personnel des services autres que la Police et l'Enseignement, rétribué sur le budget local et travaillant pour le compte de ces organismes",recouvrements,118459.79,bpt6k1192402q,86,78,
+1937,I,IV,1,12,L,Participation des Colonies aux frais d'entretien d'élèves internés à l'Ecole Professionnelle spéciale de Carabane,prevision,6850,bpt6k1192402q,86,78,
+1937,I,IV,1,12,L,Participation des Colonies aux frais d'entretien d'élèves internés à l'Ecole Professionnelle spéciale de Carabane,droits_constates,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,1,12,L,Participation des Colonies aux frais d'entretien d'élèves internés à l'Ecole Professionnelle spéciale de Carabane,recouvrements,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,1,13,L,Fonds de concours de la commune de Thiès (assainissement),prevision,150000,bpt6k1192402q,86,78,
+1937,I,IV,1,13,L,Fonds de concours de la commune de Thiès (assainissement),droits_constates,150000,bpt6k1192402q,86,78,
+1937,I,IV,1,13,L,Fonds de concours de la commune de Thiès (assainissement),recouvrements,150000,bpt6k1192402q,86,78,
+1937,I,IV,1,14,L,Participation de la Mauritanie aux dépenses des Travaux publics,prevision,14000,bpt6k1192402q,86,78,
+1937,I,IV,1,14,L,Participation de la Mauritanie aux dépenses des Travaux publics,droits_constates,14000,bpt6k1192402q,86,78,
+1937,I,IV,1,14,L,Participation de la Mauritanie aux dépenses des Travaux publics,recouvrements,14000,bpt6k1192402q,86,78,
+1937,I,IV,1,15,L,Participation de la commune mixte de Kaolack et des Chambres de commerce de Kaolack et de Saint-Louis aux dépenses de la liaison aérienne Dakar-Kaolack-Saint-Louis,prevision,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,1,15,L,Participation de la commune mixte de Kaolack et des Chambres de commerce de Kaolack et de Saint-Louis aux dépenses de la liaison aérienne Dakar-Kaolack-Saint-Louis,droits_constates,60000,bpt6k1192402q,86,78,
+1937,I,IV,1,15,L,Participation de la commune mixte de Kaolack et des Chambres de commerce de Kaolack et de Saint-Louis aux dépenses de la liaison aérienne Dakar-Kaolack-Saint-Louis,recouvrements,60000,bpt6k1192402q,86,78,
+1937,I,IV,1,,TA,Total de l'article 1er,prevision,7725775,bpt6k1192402q,86,78,
+1937,I,IV,1,,TA,Total de l'article 1er,droits_constates,8690518.22,bpt6k1192402q,86,78,
+1937,I,IV,1,,TA,Total de l'article 1er,recouvrements,8255420.91,bpt6k1192402q,86,78,
+1937,I,IV,2,1,L,Remboursement par la Compagnie Air France des frais de contrôle,prevision,2400,bpt6k1192402q,86,78,
+1937,I,IV,2,1,L,Remboursement par la Compagnie Air France des frais de contrôle,droits_constates,2400,bpt6k1192402q,86,78,
+1937,I,IV,2,1,L,Remboursement par la Compagnie Air France des frais de contrôle,recouvrements,2400,bpt6k1192402q,86,78,
+1937,I,IV,2,2,L,Remboursement des frais de contrôle des Etablissements insalubres,prevision,22000,bpt6k1192402q,86,78,
+1937,I,IV,2,2,L,Remboursement des frais de contrôle des Etablissements insalubres,droits_constates,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,2,L,Remboursement des frais de contrôle des Etablissements insalubres,recouvrements,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,3,L,Remboursement des frais de contrôle des installations électriques,prevision,9000,bpt6k1192402q,86,78,
+1937,I,IV,2,3,L,Remboursement des frais de contrôle des installations électriques,droits_constates,8996.18,bpt6k1192402q,86,78,
+1937,I,IV,2,3,L,Remboursement des frais de contrôle des installations électriques,recouvrements,8996.18,bpt6k1192402q,86,78,
+1937,I,IV,2,4,L,Ristourne des Messageries Africaines sur le prix des passages des voyageurs entre Saint-Louis et Podor,prevision,5000,bpt6k1192402q,86,78,
+1937,I,IV,2,4,L,Ristourne des Messageries Africaines sur le prix des passages des voyageurs entre Saint-Louis et Podor,droits_constates,5516.50,bpt6k1192402q,86,78,
+1937,I,IV,2,4,L,Ristourne des Messageries Africaines sur le prix des passages des voyageurs entre Saint-Louis et Podor,recouvrements,5516.50,bpt6k1192402q,86,78,
+1937,I,IV,2,5,L,Emmagasinage des poudres du commerce,prevision,500,bpt6k1192402q,86,78,
+1937,I,IV,2,5,L,Emmagasinage des poudres du commerce,droits_constates,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,5,L,Emmagasinage des poudres du commerce,recouvrements,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,6,L,Taxes pour la délivrance des passeports,prevision,7000,bpt6k1192402q,86,78,
+1937,I,IV,2,6,L,Taxes pour la délivrance des passeports,droits_constates,11429.25,bpt6k1192402q,86,78,
+1937,I,IV,2,6,L,Taxes pour la délivrance des passeports,recouvrements,11429.25,bpt6k1192402q,86,78,
+1937,I,IV,2,7,L,Taxes pour la délivrance des cartes d'identité,prevision,3500,bpt6k1192402q,86,78,
+1937,I,IV,2,7,L,Taxes pour la délivrance des cartes d'identité,droits_constates,13923.50,bpt6k1192402q,86,78,
+1937,I,IV,2,7,L,Taxes pour la délivrance des cartes d'identité,recouvrements,13923.50,bpt6k1192402q,86,78,
+1937,I,IV,2,8,L,Remboursement des frais de réparation d'immeubles dus par les locataires,prevision,1000,bpt6k1192402q,86,78,
+1937,I,IV,2,8,L,Remboursement des frais de réparation d'immeubles dus par les locataires,droits_constates,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,8,L,Remboursement des frais de réparation d'immeubles dus par les locataires,recouvrements,,bpt6k1192402q,86,78,« » » imprimé (case vide)
+1937,I,IV,2,9,L,Redevance de la commune mixte de Foundiougne pour l'exploitation du wharf de Foundiougne,prevision,3000,bpt6k1192402q,86,78,
+1937,I,IV,2,9,L,Redevance de la commune mixte de Foundiougne pour l'exploitation du wharf de Foundiougne,droits_constates,3000,bpt6k1192402q,86,78,
+1937,I,IV,2,9,L,Redevance de la commune mixte de Foundiougne pour l'exploitation du wharf de Foundiougne,recouvrements,3000,bpt6k1192402q,86,78,
+1937,I,IV,2,,TA,Total de l'article 2,prevision,53400,bpt6k1192402q,86,78,
+1937,I,IV,2,,TA,Total de l'article 2,droits_constates,45265.43,bpt6k1192402q,86,78,
+1937,I,IV,2,,TA,Total de l'article 2,recouvrements,45265.43,bpt6k1192402q,86,78,
+1937,I,IV,3,1,L,Arrérages de rente,prevision,30000,bpt6k1192402q,87,80,
+1937,I,IV,3,1,L,Arrérages de rente,droits_constates,27009,bpt6k1192402q,87,80,
+1937,I,IV,3,1,L,Arrérages de rente,recouvrements,27009,bpt6k1192402q,87,80,
+1937,I,IV,3,2,L,Cessions des hôpitaux,prevision,670000,bpt6k1192402q,87,80,
+1937,I,IV,3,2,L,Cessions des hôpitaux,droits_constates,895293.70,bpt6k1192402q,87,80,
+1937,I,IV,3,2,L,Cessions des hôpitaux,recouvrements,895293.70,bpt6k1192402q,87,80,
+1937,I,IV,3,3,L,Cessions et location de matériel et de main-d'œuvre,prevision,19000,bpt6k1192402q,87,80,lecture du dernier chiffre de la colonne recouvrements incertaine (59 ou 5?) ; valeur retenue = droits
+1937,I,IV,3,3,L,Cessions et location de matériel et de main-d'œuvre,droits_constates,1126.59,bpt6k1192402q,87,80,lecture du dernier chiffre de la colonne recouvrements incertaine (59 ou 5?) ; valeur retenue = droits
+1937,I,IV,3,3,L,Cessions et location de matériel et de main-d'œuvre,recouvrements,1126.59,bpt6k1192402q,87,80,lecture du dernier chiffre de la colonne recouvrements incertaine (59 ou 5?) ; valeur retenue = droits
+1937,I,IV,3,4,L,Droits sur les concessions d'eau à Saint-Louis,prevision,330000,bpt6k1192402q,87,80,
+1937,I,IV,3,4,L,Droits sur les concessions d'eau à Saint-Louis,droits_constates,133695.16,bpt6k1192402q,87,80,
+1937,I,IV,3,4,L,Droits sur les concessions d'eau à Saint-Louis,recouvrements,133693.50,bpt6k1192402q,87,80,
+1937,I,IV,3,5,L,Produits des jardins d'essais,prevision,45000,bpt6k1192402q,87,80,
+1937,I,IV,3,5,L,Produits des jardins d'essais,droits_constates,54656.20,bpt6k1192402q,87,80,
+1937,I,IV,3,5,L,Produits des jardins d'essais,recouvrements,54656.20,bpt6k1192402q,87,80,
+1937,I,IV,3,6,L,Produits du travail des condamnés,prevision,35000,bpt6k1192402q,87,80,
+1937,I,IV,3,6,L,Produits du travail des condamnés,droits_constates,51077.64,bpt6k1192402q,87,80,
+1937,I,IV,3,6,L,Produits du travail des condamnés,recouvrements,51077.64,bpt6k1192402q,87,80,
+1937,I,IV,3,7,L,Produits des lazarets et fourrières,prevision,20000,bpt6k1192402q,87,80,
+1937,I,IV,3,7,L,Produits des lazarets et fourrières,droits_constates,37898.84,bpt6k1192402q,87,80,
+1937,I,IV,3,7,L,Produits des lazarets et fourrières,recouvrements,37898.84,bpt6k1192402q,87,80,
+1937,I,IV,3,8,L,Intérêt sur l'exploitation du sisal et du manioc,prevision,18000,bpt6k1192402q,87,80,
+1937,I,IV,3,8,L,Intérêt sur l'exploitation du sisal et du manioc,droits_constates,12165.11,bpt6k1192402q,87,80,
+1937,I,IV,3,8,L,Intérêt sur l'exploitation du sisal et du manioc,recouvrements,12165.11,bpt6k1192402q,87,80,
+1937,I,IV,3,,TA,Total de l'article 3,prevision,1167000,bpt6k1192402q,87,80,
+1937,I,IV,3,,TA,Total de l'article 3,droits_constates,1212922.24,bpt6k1192402q,87,80,
+1937,I,IV,3,,TA,Total de l'article 3,recouvrements,1212920.58,bpt6k1192402q,87,80,
+1937,I,IV,4,1,L,"Droits de place sur les marchés, abatage",prevision,440000,bpt6k1192402q,87,80,
+1937,I,IV,4,1,L,"Droits de place sur les marchés, abatage",droits_constates,512241.87,bpt6k1192402q,87,80,
+1937,I,IV,4,1,L,"Droits de place sur les marchés, abatage",recouvrements,512241.87,bpt6k1192402q,87,80,
+1937,I,IV,4,2,L,Retenue de logement sur la solde des fonctionnaires,prevision,100000,bpt6k1192402q,87,80,
+1937,I,IV,4,2,L,Retenue de logement sur la solde des fonctionnaires,droits_constates,99571.45,bpt6k1192402q,87,80,
+1937,I,IV,4,2,L,Retenue de logement sur la solde des fonctionnaires,recouvrements,99491.24,bpt6k1192402q,87,80,
+1937,I,IV,4,3,L,Amendes et frais de justice des juridictions indigènes,prevision,50000,bpt6k1192402q,87,80,
+1937,I,IV,4,3,L,Amendes et frais de justice des juridictions indigènes,droits_constates,148756.98,bpt6k1192402q,87,80,
+1937,I,IV,4,3,L,Amendes et frais de justice des juridictions indigènes,recouvrements,148756.98,bpt6k1192402q,87,80,
+1937,I,IV,4,4,L,Amendes arbitrées,prevision,126000,bpt6k1192402q,87,80,
+1937,I,IV,4,4,L,Amendes arbitrées,droits_constates,193332.75,bpt6k1192402q,87,80,
+1937,I,IV,4,4,L,Amendes arbitrées,recouvrements,193332.75,bpt6k1192402q,87,80,
+1937,I,IV,4,5,L,Amendes administratives,prevision,12000,bpt6k1192402q,87,80,
+1937,I,IV,4,5,L,Amendes administratives,droits_constates,706,bpt6k1192402q,87,80,
+1937,I,IV,4,5,L,Amendes administratives,recouvrements,706,bpt6k1192402q,87,80,
+1937,I,IV,4,6,L,Bénéfices sur le produit de la vente des valeurs appartenant à la Caisse de réserve,prevision,2000,bpt6k1192402q,87,80,
+1937,I,IV,4,6,L,Bénéfices sur le produit de la vente des valeurs appartenant à la Caisse de réserve,droits_constates,699.42,bpt6k1192402q,87,80,
+1937,I,IV,4,6,L,Bénéfices sur le produit de la vente des valeurs appartenant à la Caisse de réserve,recouvrements,699.42,bpt6k1192402q,87,80,
+1937,I,IV,4,7,L,Ristourne de 25 % sur les remises du Payeur,prevision,10000,bpt6k1192402q,87,80,
+1937,I,IV,4,7,L,Ristourne de 25 % sur les remises du Payeur,droits_constates,6499.92,bpt6k1192402q,87,80,
+1937,I,IV,4,7,L,Ristourne de 25 % sur les remises du Payeur,recouvrements,6499.92,bpt6k1192402q,87,80,
+1937,I,IV,4,8,L,Contraventions en matière forestière,prevision,8000,bpt6k1192402q,87,80,
+1937,I,IV,4,8,L,Contraventions en matière forestière,droits_constates,15660.65,bpt6k1192402q,87,80,
+1937,I,IV,4,8,L,Contraventions en matière forestière,recouvrements,15660.65,bpt6k1192402q,87,80,
+1937,I,IV,4,9,L,Droits sur les remises commerciales,prevision,8000,bpt6k1192402q,87,80,
+1937,I,IV,4,9,L,Droits sur les remises commerciales,droits_constates,4401,bpt6k1192402q,87,80,
+1937,I,IV,4,9,L,Droits sur les remises commerciales,recouvrements,4401,bpt6k1192402q,87,80,
+1937,I,IV,4,10,L,Rétributions scolaires (demi-pensionnat et internat Lycée Faidherbe),prevision,80000,bpt6k1192402q,87,80,
+1937,I,IV,4,10,L,Rétributions scolaires (demi-pensionnat et internat Lycée Faidherbe),droits_constates,69076.77,bpt6k1192402q,87,80,
+1937,I,IV,4,10,L,Rétributions scolaires (demi-pensionnat et internat Lycée Faidherbe),recouvrements,69076.77,bpt6k1192402q,87,80,
+1937,I,IV,4,11,L,Taxe pour les examens de conducteur d'automobiles,prevision,50000,bpt6k1192402q,87,80,
+1937,I,IV,4,11,L,Taxe pour les examens de conducteur d'automobiles,droits_constates,61510,bpt6k1192402q,87,80,
+1937,I,IV,4,11,L,Taxe pour les examens de conducteur d'automobiles,recouvrements,61510,bpt6k1192402q,87,80,
+1937,I,IV,4,12,L,Produit des permis de chasse,prevision,30000,bpt6k1192402q,87,80,
+1937,I,IV,4,12,L,Produit des permis de chasse,droits_constates,24150,bpt6k1192402q,87,80,
+1937,I,IV,4,12,L,Produit des permis de chasse,recouvrements,24150,bpt6k1192402q,87,80,
+1937,I,IV,4,13,L,Majoration de 10 % sur contributions versées en retard et remboursement des frais de poursuites,prevision,280000,bpt6k1192402q,87,80,"valeurs alignées en bas de libellé sur 2 lignes (alignement par comptage, confirmé par le total d'article)"
+1937,I,IV,4,13,L,Majoration de 10 % sur contributions versées en retard et remboursement des frais de poursuites,droits_constates,249406.81,bpt6k1192402q,87,80,"valeurs alignées en bas de libellé sur 2 lignes (alignement par comptage, confirmé par le total d'article)"
+1937,I,IV,4,13,L,Majoration de 10 % sur contributions versées en retard et remboursement des frais de poursuites,recouvrements,249406.81,bpt6k1192402q,87,80,"valeurs alignées en bas de libellé sur 2 lignes (alignement par comptage, confirmé par le total d'article)"
+1937,I,IV,4,14,L,Majoration de 25 % sur les cessions de matériel et de main-d'œuvre,prevision,10000,bpt6k1192402q,87,80,
+1937,I,IV,4,14,L,Majoration de 25 % sur les cessions de matériel et de main-d'œuvre,droits_constates,23143.75,bpt6k1192402q,87,80,
+1937,I,IV,4,14,L,Majoration de 25 % sur les cessions de matériel et de main-d'œuvre,recouvrements,22985.75,bpt6k1192402q,87,80,
+1937,I,IV,4,15,L,Taxe d'immatriculation sur le registre du commerce,prevision,1000,bpt6k1192402q,87,80,
+1937,I,IV,4,15,L,Taxe d'immatriculation sur le registre du commerce,droits_constates,4530,bpt6k1192402q,87,80,
+1937,I,IV,4,15,L,Taxe d'immatriculation sur le registre du commerce,recouvrements,4530,bpt6k1192402q,87,80,
+1937,I,IV,4,16,L,Cessions de dossiers d'études,prevision,1000,bpt6k1192402q,87,80,
+1937,I,IV,4,16,L,Cessions de dossiers d'études,droits_constates,1844.89,bpt6k1192402q,87,80,
+1937,I,IV,4,16,L,Cessions de dossiers d'études,recouvrements,1844.89,bpt6k1192402q,87,80,
+1937,I,IV,4,17,L,"Contribution obligatoire de la commune de Saint-Louis, pour l'aide accordée en 1930, pour son assainissement financier",prevision,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,4,17,L,"Contribution obligatoire de la commune de Saint-Louis, pour l'aide accordée en 1930, pour son assainissement financier",droits_constates,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,4,17,L,"Contribution obligatoire de la commune de Saint-Louis, pour l'aide accordée en 1930, pour son assainissement financier",recouvrements,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,4,18,L,Droits de parcage dans les localités pourvues d'un parc à bestiaux et d'un abreuvoir public,prevision,500,bpt6k1192402q,87,80,
+1937,I,IV,4,18,L,Droits de parcage dans les localités pourvues d'un parc à bestiaux et d'un abreuvoir public,droits_constates,925,bpt6k1192402q,87,80,
+1937,I,IV,4,18,L,Droits de parcage dans les localités pourvues d'un parc à bestiaux et d'un abreuvoir public,recouvrements,925,bpt6k1192402q,87,80,
+1937,I,IV,4,19,L,Intérêts sur traites cautionnées et intérêts de retard acquis à l'occasion de l'impôt sur le chiffre d'affaires,prevision,80000,bpt6k1192402q,87,80,
+1937,I,IV,4,19,L,Intérêts sur traites cautionnées et intérêts de retard acquis à l'occasion de l'impôt sur le chiffre d'affaires,droits_constates,164646.09,bpt6k1192402q,87,80,
+1937,I,IV,4,19,L,Intérêts sur traites cautionnées et intérêts de retard acquis à l'occasion de l'impôt sur le chiffre d'affaires,recouvrements,164646.09,bpt6k1192402q,87,80,
+1937,I,IV,4,20,L,Taxe sur les livrets domestiques,prevision,7000,bpt6k1192402q,87,80,
+1937,I,IV,4,20,L,Taxe sur les livrets domestiques,droits_constates,4176,bpt6k1192402q,87,80,
+1937,I,IV,4,20,L,Taxe sur les livrets domestiques,recouvrements,4176,bpt6k1192402q,87,80,
+1937,I,IV,4,21,L,Taxe pour duplicata des permis de port d'armes,prevision,250,bpt6k1192402q,87,80,
+1937,I,IV,4,21,L,Taxe pour duplicata des permis de port d'armes,droits_constates,645,bpt6k1192402q,87,80,
+1937,I,IV,4,21,L,Taxe pour duplicata des permis de port d'armes,recouvrements,645,bpt6k1192402q,87,80,
+1937,I,IV,4,22,L,Taxe pour duplicata de carte grise,prevision,1000,bpt6k1192402q,87,80,
+1937,I,IV,4,22,L,Taxe pour duplicata de carte grise,droits_constates,2115,bpt6k1192402q,87,80,
+1937,I,IV,4,22,L,Taxe pour duplicata de carte grise,recouvrements,2115,bpt6k1192402q,87,80,
+1937,I,IV,4,23,L,Cessions faites par le garage du Gouvernement,prevision,20000,bpt6k1192402q,87,80,
+1937,I,IV,4,23,L,Cessions faites par le garage du Gouvernement,droits_constates,118425.95,bpt6k1192402q,87,80,
+1937,I,IV,4,23,L,Cessions faites par le garage du Gouvernement,recouvrements,117793.95,bpt6k1192402q,87,80,
+1937,I,IV,4,24,L,Avances sur pension au personnel colonial,prevision,1000,bpt6k1192402q,87,80,
+1937,I,IV,4,24,L,Avances sur pension au personnel colonial,droits_constates,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,4,24,L,Avances sur pension au personnel colonial,recouvrements,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,4,,TA,Total de l'article 4,prevision,1317750,bpt6k1192402q,87,80,
+1937,I,IV,4,,TA,Total de l'article 4,droits_constates,1706465.30,bpt6k1192402q,87,80,
+1937,I,IV,4,,TA,Total de l'article 4,recouvrements,1705595.09,bpt6k1192402q,87,80,
+1937,I,IV,5,1,L,"Magasin des Postes, Télégraphes et Téléphones",prevision,1700000,bpt6k1192402q,87,80,
+1937,I,IV,5,1,L,"Magasin des Postes, Télégraphes et Téléphones",droits_constates,1497791.93,bpt6k1192402q,87,80,
+1937,I,IV,5,1,L,"Magasin des Postes, Télégraphes et Téléphones",recouvrements,1497791.93,bpt6k1192402q,87,80,
+1937,I,IV,5,2,L,Magasin des Travaux publics,prevision,980000,bpt6k1192402q,87,80,
+1937,I,IV,5,2,L,Magasin des Travaux publics,droits_constates,1174002.39,bpt6k1192402q,87,80,
+1937,I,IV,5,2,L,Magasin des Travaux publics,recouvrements,1158950.51,bpt6k1192402q,87,80,
+1937,I,IV,5,3,L,Magasin d'approvisionnement sanitaire,prevision,2961500,bpt6k1192402q,87,80,
+1937,I,IV,5,3,L,Magasin d'approvisionnement sanitaire,droits_constates,2812988.36,bpt6k1192402q,87,80,
+1937,I,IV,5,3,L,Magasin d'approvisionnement sanitaire,recouvrements,2805792.42,bpt6k1192402q,87,80,
+1937,I,IV,5,,TA,Total de l'article 5,prevision,5641500,bpt6k1192402q,87,80,
+1937,I,IV,5,,TA,Total de l'article 5,droits_constates,5484782.68,bpt6k1192402q,87,80,
+1937,I,IV,5,,TA,Total de l'article 5,recouvrements,5462534.86,bpt6k1192402q,87,80,
+1937,I,IV,6,1,L,Ressources créées par l'article 3 de la loi du 25 juin 1920,prevision,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,6,1,L,Ressources créées par l'article 3 de la loi du 25 juin 1920,droits_constates,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,6,1,L,Ressources créées par l'article 3 de la loi du 25 juin 1920,recouvrements,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,7,1,L,Successions en déshérence atteintes par la prescription,prevision,2375,bpt6k1192402q,87,80,
+1937,I,IV,7,1,L,Successions en déshérence atteintes par la prescription,droits_constates,944.88,bpt6k1192402q,87,80,
+1937,I,IV,7,1,L,Successions en déshérence atteintes par la prescription,recouvrements,,bpt6k1192402q,87,80,« » » imprimé (case vide)
+1937,I,IV,7,2,L,Recettes éventuelles et non classées,prevision,200000,bpt6k1192402q,87,80,
+1937,I,IV,7,2,L,Recettes éventuelles et non classées,droits_constates,169473.23,bpt6k1192402q,87,80,
+1937,I,IV,7,2,L,Recettes éventuelles et non classées,recouvrements,157675.68,bpt6k1192402q,87,80,
+1937,I,IV,7,,TA,Total de l'article 7,prevision,202375,bpt6k1192402q,87,80,
+1937,I,IV,7,,TA,Total de l'article 7,droits_constates,170418.11,bpt6k1192402q,87,80,
+1937,I,IV,7,,TA,Total de l'article 7,recouvrements,157675.68,bpt6k1192402q,87,80,
+1937,I,IV,,,TC,Total du chapitre IV,prevision,16107800,bpt6k1192402q,87,80,
+1937,I,IV,,,TC,Total du chapitre IV,droits_constates,17310371.98,bpt6k1192402q,87,80,
+1937,I,IV,,,TC,Total du chapitre IV,recouvrements,16839412.55,bpt6k1192402q,87,80,
+1937,I,V,1,1,L,Prélèvements ordinaires sur la Caisse de réserve,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,V,1,1,L,Prélèvements ordinaires sur la Caisse de réserve,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,V,1,1,L,Prélèvements ordinaires sur la Caisse de réserve,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VI,1,1,L,Recettes des exercices antérieurs,prevision,1900000,bpt6k1192402q,88,82,
+1937,I,VI,1,1,L,Recettes des exercices antérieurs,droits_constates,833211.24,bpt6k1192402q,88,82,
+1937,I,VI,1,1,L,Recettes des exercices antérieurs,recouvrements,635591.65,bpt6k1192402q,88,82,
+1937,I,VII,1,1,L,Remboursement de la valeur des approvisionnements généraux constitués pour les divers services,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,1,L,Remboursement de la valeur des approvisionnements généraux constitués pour les divers services,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,1,L,Remboursement de la valeur des approvisionnements généraux constitués pour les divers services,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,2,L,Réintégration des provisions aux régisseurs de caisses,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,2,L,Réintégration des provisions aux régisseurs de caisses,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,2,L,Réintégration des provisions aux régisseurs de caisses,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,3,L,Réintégration de provisions à divers,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,3,L,Réintégration de provisions à divers,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,3,L,Réintégration de provisions à divers,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,4,L,Réintégration des provisions constituées dans la Métropole,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,4,L,Réintégration des provisions constituées dans la Métropole,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,4,L,Réintégration des provisions constituées dans la Métropole,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,5,L,Réintégration des provisions constituées à Dakar,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,5,L,Réintégration des provisions constituées à Dakar,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,5,L,Réintégration des provisions constituées à Dakar,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,6,L,Réintégration des provisions consenties aux Agences spéciales,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,6,L,Réintégration des provisions consenties aux Agences spéciales,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,6,L,Réintégration des provisions consenties aux Agences spéciales,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,7,L,Reversement du trop payé pendant la durée de l'exercice,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,7,L,Reversement du trop payé pendant la durée de l'exercice,droits_constates,27232.89,bpt6k1192402q,88,82,
+1937,I,VII,1,7,L,Reversement du trop payé pendant la durée de l'exercice,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,,TA,Total de l'article 1er,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,1,,TA,Total de l'article 1er,droits_constates,27232.89,bpt6k1192402q,88,82,
+1937,I,VII,1,,TA,Total de l'article 1er,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,1,L,Recettes faites pour le compte des Chambres de Commerce et d'Agriculture,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,1,L,Recettes faites pour le compte des Chambres de Commerce et d'Agriculture,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,1,L,Recettes faites pour le compte des Chambres de Commerce et d'Agriculture,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,2,L,Autres recettes d'ordre,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,2,L,Autres recettes d'ordre,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,2,L,Autres recettes d'ordre,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,,TA,Total de l'article 2,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,,TA,Total de l'article 2,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,2,,TA,Total de l'article 2,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,,,TC,Total du chapitre VII,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,I,VII,,,TC,Total du chapitre VII,droits_constates,27232.89,bpt6k1192402q,88,82,
+1937,I,VII,,,TC,Total du chapitre VII,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,1,L,Contre-valeur des prestations en nature à utiliser au cours de l'exercice,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,1,L,Contre-valeur des prestations en nature à utiliser au cours de l'exercice,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,1,L,Contre-valeur des prestations en nature à utiliser au cours de l'exercice,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,2,L,Remboursement par le budget général ou le budget d'emprunt de la garantie offerte par le budget local pour les avances de semences faites aux Sociétés de Prévoyance,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,2,L,Remboursement par le budget général ou le budget d'emprunt de la garantie offerte par le budget local pour les avances de semences faites aux Sociétés de Prévoyance,droits_constates,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,2,L,Remboursement par le budget général ou le budget d'emprunt de la garantie offerte par le budget local pour les avances de semences faites aux Sociétés de Prévoyance,recouvrements,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,3,L,Produit du prélèvement temporaire sur les traitements,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,1,3,L,Produit du prélèvement temporaire sur les traitements,droits_constates,1060026.60,bpt6k1192402q,88,82,
+1937,II,VIII,1,3,L,Produit du prélèvement temporaire sur les traitements,recouvrements,1060026.60,bpt6k1192402q,88,82,
+1937,II,VIII,,,TC,Total du chapitre VIII,prevision,,bpt6k1192402q,88,82,« » » imprimé (case vide)
+1937,II,VIII,,,TC,Total du chapitre VIII,droits_constates,1060026.60,bpt6k1192402q,88,82,
+1937,II,VIII,,,TC,Total du chapitre VIII,recouvrements,1060026.60,bpt6k1192402q,88,82,
+1937,II,IX,1,1,L,Prélèvement exceptionnel sur la Caisse de réserve,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,II,IX,1,1,L,Prélèvement exceptionnel sur la Caisse de réserve,droits_constates,100000,bpt6k1192402q,89,84,
+1937,II,IX,1,1,L,Prélèvement exceptionnel sur la Caisse de réserve,recouvrements,100000,bpt6k1192402q,89,84,
+1937,II,IX,,,TC,Total du chapitre IX,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,II,IX,,,TC,Total du chapitre IX,droits_constates,100000,bpt6k1192402q,89,84,
+1937,II,IX,,,TC,Total du chapitre IX,recouvrements,100000,bpt6k1192402q,89,84,
+1937,I,I,,,R,Récapitulation : Chapitre Ier. — Impôts perçus sur rôles,prevision,49007700,bpt6k1192402q,89,84,
+1937,I,I,,,R,Récapitulation : Chapitre Ier. — Impôts perçus sur rôles,droits_constates,50422486.60,bpt6k1192402q,89,84,
+1937,I,I,,,R,Récapitulation : Chapitre Ier. — Impôts perçus sur rôles,recouvrements,48692015.60,bpt6k1192402q,89,84,
+1937,I,II,,,R,Récapitulation : Chapitre II. — Contributions perçues sur liquidations,prevision,27088500,bpt6k1192402q,89,84,
+1937,I,II,,,R,Récapitulation : Chapitre II. — Contributions perçues sur liquidations,droits_constates,48551442.06,bpt6k1192402q,89,84,
+1937,I,II,,,R,Récapitulation : Chapitre II. — Contributions perçues sur liquidations,recouvrements,48516018.93,bpt6k1192402q,89,84,
+1937,I,IIbis,,,R,Récapitulation : Chapitre IIbis. — Produits résultant de la loi du 6 août 1933 (Protection des oléagineux),prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,IIbis,,,R,Récapitulation : Chapitre IIbis. — Produits résultant de la loi du 6 août 1933 (Protection des oléagineux),droits_constates,266741.25,bpt6k1192402q,89,84,
+1937,I,IIbis,,,R,Récapitulation : Chapitre IIbis. — Produits résultant de la loi du 6 août 1933 (Protection des oléagineux),recouvrements,266741.25,bpt6k1192402q,89,84,
+1937,I,III,,,R,Récapitulation : Chapitre III. — Produits des exploitations industrielles,prevision,7431000,bpt6k1192402q,89,84,
+1937,I,III,,,R,Récapitulation : Chapitre III. — Produits des exploitations industrielles,droits_constates,10144708.77,bpt6k1192402q,89,84,
+1937,I,III,,,R,Récapitulation : Chapitre III. — Produits des exploitations industrielles,recouvrements,10143334.34,bpt6k1192402q,89,84,
+1937,I,IV,,,R,Récapitulation : Chapitre IV. — Produits perçus sur ordres de recette,prevision,16107800,bpt6k1192402q,89,84,
+1937,I,IV,,,R,Récapitulation : Chapitre IV. — Produits perçus sur ordres de recette,droits_constates,17310371.98,bpt6k1192402q,89,84,
+1937,I,IV,,,R,Récapitulation : Chapitre IV. — Produits perçus sur ordres de recette,recouvrements,16839412.55,bpt6k1192402q,89,84,
+1937,I,V,,,R,Récapitulation : Chapitre V. — Prélèvements ordinaires sur la Caisse de réserve,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,V,,,R,Récapitulation : Chapitre V. — Prélèvements ordinaires sur la Caisse de réserve,droits_constates,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,V,,,R,Récapitulation : Chapitre V. — Prélèvements ordinaires sur la Caisse de réserve,recouvrements,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,VI,,,R,Récapitulation : Chapitre VI. — Recettes des exercices antérieurs,prevision,1900000,bpt6k1192402q,89,84,"OCR donnait 833.211 21, image 833.211 24"
+1937,I,VI,,,R,Récapitulation : Chapitre VI. — Recettes des exercices antérieurs,droits_constates,833211.24,bpt6k1192402q,89,84,"OCR donnait 833.211 21, image 833.211 24"
+1937,I,VI,,,R,Récapitulation : Chapitre VI. — Recettes des exercices antérieurs,recouvrements,635591.65,bpt6k1192402q,89,84,"OCR donnait 833.211 21, image 833.211 24"
+1937,I,VII,,,R,Récapitulation : Chapitre VII. — Recettes d'ordre,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,VII,,,R,Récapitulation : Chapitre VII. — Recettes d'ordre,droits_constates,27232.89,bpt6k1192402q,89,84,
+1937,I,VII,,,R,Récapitulation : Chapitre VII. — Recettes d'ordre,recouvrements,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,I,ORD,,,RT,Récapitulation : Total des recettes ordinaires,prevision,101535000,bpt6k1192402q,89,84,
+1937,I,ORD,,,RT,Récapitulation : Total des recettes ordinaires,droits_constates,127556194.79,bpt6k1192402q,89,84,
+1937,I,ORD,,,RT,Récapitulation : Total des recettes ordinaires,recouvrements,125093114.32,bpt6k1192402q,89,84,
+1937,II,VIII,,,R,Récapitulation : Chapitre VIII. — Recettes diverses,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,II,VIII,,,R,Récapitulation : Chapitre VIII. — Recettes diverses,droits_constates,1060026.60,bpt6k1192402q,89,84,
+1937,II,VIII,,,R,Récapitulation : Chapitre VIII. — Recettes diverses,recouvrements,1060026.60,bpt6k1192402q,89,84,
+1937,II,IX,,,R,Récapitulation : Chapitre IX. — Prélèvements exceptionnels sur la Caisse de réserve,prevision,,bpt6k1192402q,89,84,« » » imprimé (case vide)
+1937,II,IX,,,R,Récapitulation : Chapitre IX. — Prélèvements exceptionnels sur la Caisse de réserve,droits_constates,100000,bpt6k1192402q,89,84,
+1937,II,IX,,,R,Récapitulation : Chapitre IX. — Prélèvements exceptionnels sur la Caisse de réserve,recouvrements,100000,bpt6k1192402q,89,84,
+1937,I,TOT,,,RG,Total général des recettes,prevision,101535000,bpt6k1192402q,89,84,
+1937,I,TOT,,,RG,Total général des recettes,droits_constates,128716221.39,bpt6k1192402q,89,84,
+1937,I,TOT,,,RG,Total général des recettes,recouvrements,126253140.92,bpt6k1192402q,89,84,

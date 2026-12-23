@@ -1,0 +1,217 @@
+# Backlog — période coloniale (avant 1960) dans les repères Sénégal
+
+Ouvert à partir du chantier tunisien (`../tunisia/docs/notes/backlog-periode-coloniale.md`) et de la note
+`~/projets/sources-afrique-ouest/docs/notes/cogneau-finances-coloniales.md`. **Plan validé par l'humain**
+(recommandations Q1-Q3 suivies) ; rien n'est encore engagé dans `site/`.
+
+## Décisions
+
+- Q1 : **(c)** — série AOF (Cogneau) dans `socle-uemoa` (commune SN/CI/ML) ; série Sénégal dans un
+  nouveau dépôt `senegal-data` sur le modèle `tunisia-data`.
+- Q2 : **années de référence d'abord** (1913, 1925, 1937, 1949, 1955, 1959), densifier ensuite.
+- Q3 : **budget local seul en figure** ; quote-part fédérale en encadré, présentée comme calcul.
+- Les « Questions en attente » plus bas sont donc tranchées, sauf Q1 bis.
+
+## Q1 bis — fait nouveau (constaté après la décision) — TRANCHÉE : (b)
+
+Décision de l'humain : **(b)**, la série coloniale vit dans ce dépôt (`sources/transcriptions/colonial/`,
+`scripts/colonial_*.py`, `catalog.yml`, `data/seriescache/`). L'humain saisit le socle d'une réflexion sur
+l'architecture dépôt-repères / dépôt-données (Sénégal sans dépôt de données, Tunisie avec) : se conformer à
+sa conclusion le moment venu (migration éventuelle).
+
+
+Le Sénégal n'a **pas** de dépôt de données : ses séries vivent dans le dépôt des repères (`catalog.yml`,
+`scripts/ansd_*.py`, `data/seriescache/`). Options : (a) créer `senegal-data` (décision initiale) ; (b) garder la
+série coloniale dans les repères, comme les séries ANSD, saisies dans `sources/transcriptions/colonial/`,
+script `scripts/colonial_*.py`, entrée `sn.colonial_*` du catalogue. Reco : **(b)** tant que la saisie se limite
+aux années de référence (quelques dizaines de lignes) ; passer à (a) si la série devient annuelle avec un corpus
+PDF lourd (cas tunisien : 4,5 Go). À confirmer par l'humain.
+
+## Avancement
+
+- Lancés : inventaire des sources (documentaliste → `inventaire-budgets-coloniaux.md`), textes coloniaux
+  (juriste → `textes-fiscaux-coloniaux.md`), série AOF dans `socle-uemoa` (`aof.py`, CSV empaqueté CC BY-SA ;
+  pas de montants nominaux : unité FF/FCFA après 1945 non établie).
+- **Série AOF faite, commitée b2295e8** (`socle-uemoa`) : `scripts/construire_aof_cogneau.py`,
+  `src/socle_uemoa/donnees/aof-cogneau.csv` (+ `.LICENCE.md`), `src/socle_uemoa/aof.py` (`structure`, `ecarts`,
+  `figure_structure`, `finances_aof(pays_de)`), `tests/test_aof.py` (5 verts avec pandas + matplotlib ; relu,
+  figure regardée). Reports : ~~(1) trou 1941-1945~~ fait (segments séparés, `MAX_PAS`) ;
+  (2) déclarer pandas/matplotlib dans `socle-uemoa` (sinon test ignoré) ; (3) `socle` du `.venv` de socle-uemoa
+  périmé (`figure_tabs` refuse un DataFrame) → `uv lock --upgrade-package socle-socio-fiscal`, puis test de
+  `finances_aof` ; (4) README et `migration-tunisie-vers-socle.md` à mettre à jour ; (5) appel depuis les
+  repères SN (`_impot_revenu.qmd` ou page séries longues) — étape 6, après la série Sénégal ; (6) le
+  commit de socle-uemoa doit isoler ces fichiers des modifications dbnomics déjà en cours.
+
+## Acquis (vérifiés dans les notes, à ne pas refaire)
+
+- Licence Cogneau : CC BY-SA 4.0 (mail du 08/12/2026), en citant JEH 2021 et openICPSR 133361.
+  ⚠ `backlog-fiscalite.md` (l. 56-60) dit encore « en attendant la licence » : à corriger.
+- `FrEmpirePubFin.xlsx` : **AOF fédérale seulement** (« West Africa »), 27 années (1905, 1907, tous les 3 ans
+  1910-1940, 1946-1958 tous les 3 ans, annuel 1958-1967) ; par tête, F 1937 PPA (PPA West Africa 0,92).
+  Aucune série par colonie : rien ne se chiffre pour le Sénégal à partir de l'agrégat.
+- WP PSE 2021-62 (Cogneau, Dupraz, Knebelmann, Mesplé-Somps) : Sénégal par pays 1949-2018, mais 1949-1959
+  **estimé** (douane fédérale répartie au prorata) et valeurs annuelles non publiées ; SN 1949-55 = 12,7 % du
+  PIB (16,2 % avec la référence 1962).
+- IR colonial au Sénégal : ni textes ni tabulations retrouvés par D. Cogneau (« années 1930 » dans le WP 2018).
+- Indice (non sondé) : Gallica et OldNews portent des fascicules de la colonie du Sénégal (« Budget local de
+  la colonie du Sénégal », comptes définitifs de budgets annexes, 1930…).
+
+## Différences avec la Tunisie (qui changent la méthode)
+
+1. Tunisie : série nationale chez Cogneau → travail de **recoupement**. Sénégal : agrégat fédéral → travail
+   de **construction** à partir des budgets publiés.
+2. Deux étages budgétaires : budget général de l'AOF (douane, recettes fédérales, à partir de 1904-1905) et
+   budget local du Sénégal (capitation/impôt personnel, patentes, IR). Une recette « sénégalaise » complète
+   exige une clé de répartition du fédéral → toujours présentée comme calcul.
+3. Communes de plein exercice (Dakar, Saint-Louis, Rufisque, Gorée) et territoires (pays de protectorat) :
+   périmètre à fixer.
+
+## Plan proposé
+
+0. **Cadrage** (court) : corriger `backlog-fiscalite.md` ; trancher où vivent les données (question Q1).
+1. **Inventaire des sources** (documentaliste, lots bornés) : Budget local du Sénégal (primitif, compte
+   définitif), Budget général de l'AOF, Annuaire statistique de l'AOF, JO du Sénégal / JO de l'AOF, rapports
+   du Comité monétaire de la zone franc 1949-1959 ; années disponibles par source, liens Gallica/ANOM.
+   Critère d'arrêt : une table année × source, sans dépouiller.
+2. **Série AOF Cogneau** (rapide, données déjà sous licence) : tranche « West Africa » extraite par
+   `cogneau_extraire.py`, retour en francs courants (formule des auteurs), structure capitation / commerce
+   extérieur / intermédiaires / modernes. Commune à SN, CI, ML → figure écrite une fois dans `socle-uemoa`.
+3. **Série Sénégal publiée** (le gros morceau, sur le modèle `tunisia-data/.../protectorat/`) : saisie
+   paginée des comptes définitifs du budget local, par chapitre puis article (capitation, impôt personnel,
+   patentes, IR, enregistrement…), années de référence d'abord (1913, 1925, 1937, 1949, 1955, 1959 —
+   celles de Cogneau), puis densification. Extracteur-tableaux + contrôles à l'arrondi + test figé.
+4. **Recoupement** : budget local du Sénégal + quote-part fédérale (calcul signalé) contre l'AOF de
+   Cogneau ; Sénégal 1949-1959 contre l'estimation du WP 2021 (ordre de grandeur seulement).
+5. **Textes** (juriste, en parallèle de 3) : impôt personnel / capitation (décret 1860, arrêtés AOF),
+   naissance de l'IR des années 1930 et des cédulaires d'après-guerre, taxe sur le chiffre d'affaires —
+   au JO de l'AOF. Comble la lacune de `ir-senegal-heritage-colonial.md` § 4.
+6. **Repères** (après validation) :
+   - A. antécédents dans `_impot_revenu.qmd` (`#sec-ir-mise-en-place`, déjà amorcé) : poids de la
+     capitation et de l'IR lus dans la série 3 ; puis `_droits_enregistrement.qmd`, `_taxe_fonciere.qmd`,
+     `_impots_indirects.qmd` (douane, chiffre d'affaires).
+   - B. nouvelle page ou section « séries longues » : figure AOF (2), figure Sénégal budget local (3),
+     encadré Cogneau (périmètre fédéral, retour en francs courants, ruptures), raccord avec les premières
+     lois de règlement / TOFE post-1960.
+   Chiffres lus par fonction depuis le catalogue, aucun nombre en dur ; `ppg-verify-all`.
+
+## Questions en attente (pour l'humain)
+
+- **Q1 — où vivent les données ?** (a) créer `senegal-data` sur le modèle `tunisia-data` : séparation
+  propre, catalogue, tests ; coût de mise en place. (b) les garder dans `sources-afrique-ouest` : rien à
+  créer, mais c'est ce qu'on a défait pour la Tunisie. (c) `socle-uemoa` pour l'AOF + `senegal-data` pour
+  le Sénégal. **Reco : (c)** — l'AOF sert trois pays ; change si le Mali/CI ne sont pas prévus à court terme
+  (alors a).
+- **Q2 — ambition de la série Sénégal** : années de référence seulement (≈ 6-8 exercices) ou annuelle
+  1905-1959. **Reco : années de référence d'abord**, densifier si les comptes définitifs sont bien sur Gallica.
+- **Q3 — quote-part fédérale** : la publier comme calcul, ou ne montrer que le budget local. **Reco :
+  budget local seul en figure, quote-part en encadré** (évite de présenter une estimation comme sénégalaise).
+
+- **Textes (juriste) faits** → `textes-fiscaux-coloniaux.md` (Gallica en 403 automatique : extraits OCR cités
+  par le moteur, statut `indice`). Pistes fortes : IR institué par délibération du Conseil colonial du Sénégal
+  du 15/12/1932 (approuvée 31/12/1932, modifiée 11/06/1935) ; impôt sur le chiffre d'affaires, délibération du
+  08/11/1932 (approuvée 24/11/1932) ; codification des impôts sur le revenu, délibération n° 57-084 du
+  27/12/1957 ; minimum fiscal, loi de déc. 1959 (JOS n° 3357, 05/02/1960, p. 109, `verifie`). Reports :
+  **ouvrir à la main** les arks Gallica `bpt6k54538854` et `bpt6k5454478x` (assiette IR/CA 1932) ; JOS fin
+  1932-début 1933 ; texte de 1905 (impôt personnel) ; texte 57-084 ; JO AOF 1946-1958 ; thèse Touré (1991).
+- **Lecture vérifiée (API IIIF BnF, `sources-afrique-ouest/scripts/gallica_openapi.py`, qui contourne le 403)** :
+  Conseil colonial du Sénégal, session de juin 1935, ark `bpt6k54538854`, vues 133-135 (p. 124-126) : délibération
+  du 17/06/1935 « modifiant la réglementation de l'impôt sur le revenu », visant « la délibération du 15 décembre
+  1932, instituant un impôt sur le revenu, approuvée le 31 décembre 1932 » (`verifie`) ; débat : exonération à la
+  base ramenée à 18 000 F l'année précédente, projet de réduction pour les contribuables chargés de famille
+  jusqu'à 40 000 F de revenu. → La date de 1932 passe de `indice` à `verifie`. Le texte de 1932 lui-même (assiette,
+  barème) reste à lire : session de décembre 1932 du Conseil colonial (notice cb344370734, à chercher par
+  `fascicules`). Les manques « ouvrir à la main » ci-dessus tombent : l'API suffit.
+- **Inventaire fait** → `inventaire-budgets-coloniaux.md` (comptes définitifs sur Gallica, OCR par l'API).
+  Fascicules à saisir : 1913 = *Service local* `bpt6k5446961q` (vues 6-9) + *Pays de protectorat*
+  `bpt6k5446989s` (vue 16), périmètre à fixer ; 1925 = pas de volume, passer par le compte 1926
+  `bpt6k5446463t` (rétrospective 1924-26, vues 9-12) ou 1924 `bpt6k54461809` ; 1937 = `bpt6k1192402q` vue 89
+  (récapitulation) et 83-88 ; 1949 = `bpt6k1422831m` vues 215-223 ; 1955 → 1954 `bpt6k14228321` (vues 345-461) ;
+  1959 : rien par impôt en ligne (zone franc : totaux prévus 1960 seulement). Hors ligne : budget local
+  1955-59, budget général AOF 1951-59, JO AOF et JO du Sénégal (ANOM, Archives nationales du Sénégal, CAEF).
+  Années de référence révisées : **1913, 1926 (pour 1925), 1937, 1949, 1954** ; 1959 reportée (hors ligne).
+
+## Coordination avec la Côte d'Ivoire (éviter les doublons)
+
+Plan CI : `../cote-divoire/docs/notes/periode-coloniale-plan.md` (validé le 22/12, session CI active). Partage :
+- **Commun, fait une fois** : série et figure AOF (`socle-uemoa/aof.py`, faite ici = étape 1 du plan CI, ne pas
+  la refaire là-bas) ; textes **fédéraux** AOF (impôt personnel, douane, budget général) ; méthode d'accès Gallica
+  (API IIIF BnF) ; références JEH 2021 + openICPSR (clés à aligner : SN `cogneau2018`, Tunisie
+  `cogneau-dupraz-mesple-somps-2021[-donnees]` → reprendre les clés tunisiennes) ; termes de glossaire AOF,
+  capitation, budget général / budget local (définitions SN existantes à copier, pas à réécrire).
+- **Propre à chaque pays** : budget local de la colonie (saisie), délibérations du Conseil colonial (IR 1932,
+  chiffre d'affaires 1932 = Sénégal seulement), estimation 1949-1959 du WP 2021-62 par pays.
+- ~~Divergence francs courants~~ levée le 22/12 : la CI adopte la règle SN (pas de francs courants pour l'AOF).
+- 22/12 (walky CI) : la CI appellera `finances_aof("de la Côte d'Ivoire")` (signature annoncée stable) ;
+  elle attend le commit de `socle-uemoa`. **Consigne de l'utilisateur : le Sénégal tient tout le fédéral AOF, la CI
+  seulement la CI.** Inventaire commun `west-africa/docs/notes/aof-sources-federales.md` (ébauché par la CI, repris et
+  relu ici) ; registre : budget général et Comité monétaire en `commun`, cb412697547, cb32744355r, cb344370734 en
+  `senegal` ; partie fédérale retirée de `inventaire-budgets-coloniaux.md` (renvoi). Commité (west-africa 828d876) ; les
+  deux entrées CI du registre restent à commiter par la session CI.
+- `socle-uemoa` : reports (2) et (3) **faits** (extra `quarto` = `socle-socio-fiscal[quarto]`, inclus dans `dev` ;
+  `uv lock --upgrade-package socle-socio-fiscal` ; 26 tests verts dont `test_finances_aof`) ; (4) README : ligne
+  `socle_uemoa.aof` ajoutée. **Commité** le 22/12 : `socle-uemoa` b2295e8 (AOF seule) puis 3d82817 (CLI dbnomics) ; `west-africa`
+  828d876 (inventaire commun, registre sans les entrées CI, laissées à la session CI) ; `senegal` 17b64ff.
+  **Non poussés** (accord de l'utilisateur requis) : la CI dépend du push de `socle-uemoa`.
+
+## Saisie du budget local (étape 3) — état au 22/12
+
+- **1937 fait et contrôlé** : `sources/transcriptions/colonial/senegal_budget_local_1937.csv` (523 lignes, vues
+  84-89). Contrôles par `scripts/colonial_budget_local.py` (lignes → article → chapitre → récap → total général,
+  au centime) : 106 exacts, 4 écarts **de l'imprimé** vérifiés sur l'image (I-1 : 100 F ; I-3 : 40,40 F ; II-1 :
+  coquille d'un million dans le total d'article des recouvrements, et sa répercussion au chapitre), consignés
+  dans `data/controles/colonial-budget-local-exceptions.csv`.
+- Cache `data/seriescache/sn-colonial-budget-local.csv`, entrée `sn.colonial_budget_local` de `catalog.yml`,
+  test figé `tests/test_colonial_budget_local.py` (5 verts). Commité (17b64ff).
+- **1913 et 1926 (partiel) saisis** (agent `saisie-coloniale`, contrôlés ici ; 118 contrôles exacts, 5 exceptions) :
+  1913 service local (4 articles, exposé narratif, pas de colonne des droits constatés) ; 1913 pays de
+  protectorat vue 16 seulement (fichier à part, hors cache) ; 1926 chapitre I (art. 4 : total seul, lu sur
+  l'image) + totaux 1924, 1925, 1926 du tableau rétrospectif ; coquille de 10 000 F dans la prévision des
+  patentes 1926 (vérifiée). Le script gère maintenant : total d'article non imprimé, article sans détail,
+  section sans récapitulation, tableau rétrospectif ; niveaux `D`/`DT` (décomposition par circonscription)
+  hors sommation et **non contrôlés par le script** (l'agent les a contrôlés à la main : écarts 0,09 Diourbel
+  1926, 0,60 et 56 F protectorat 1913 notés dans `note`).
+- Restes de saisie : 1926 art. 4 détail (vues 13-14) et chapitres II-VI ; 1913 protectorat vues 13-15 ; 1949 ;
+  1954. Scripts de génération de l'agent laissés dans `/tmp/w` (non versionnés, perdus au redémarrage).
+- Reports : **1954** (vues 345-461 : repérer d'abord la récapitulation) ; **table libellé → rubrique**
+  (capitation / impôt personnel indigène, IR, patentes, foncier, enregistrement…) commune aux exercices, une
+  fois plusieurs années saisies (cartographe-libelles) ; puis figure (budget local seul, Q3).
+
+## Prochaine action
+
+**22/12 soir (reprise handoff)** : saisies en vol par trois agents (1926 chap. II-VI + art. 4 détail ;
+1949 `bpt6k1422831m` 215-223 ; 1954 `bpt6k14228321` dès vue 345 — le volume réunit les comptes 1950-1954,
+comptes successifs vues 9, 128, 237, 345) ; juriste sur le texte IR du 15/12/1932 (cb344370734). Exceptions
+proposées par les agents, à vérifier et verser ici. `west-africa/scripts/gallica_openapi.py` : verrou
+inter-processus (`~/.cache/gallica/.verrou`) pour que plusieurs sessions respectent « une requête à la fois »
+— **non commité** (le dépôt porte aussi les deux entrées CI non commitées, à la session CI).
+- IR 1932 (juriste, fait) : projet du 8/11 rejeté ; texte adopté = Commission permanente 15/12/1932, arrêté GG
+  n° 3320 F du 31/12 (`verifie`) ; barème définitif non lu → report JO Sénégal janv. 1933 / JO AOF. Détail :
+  `textes-fiscaux-coloniaux.md` § Q2.
+- 1926 (agent, contrôlé ici) : chap. I complet (art. 3 décomposition, art. 4 détail vues 13-14) et chap. II
+  (enregistrement, timbre, domaine, forêts ; vues 14-16) ; 1926 : 14 exacts, 3 exceptions (dont domaine, coquille
+  15 000 pour 150 000, relue sur l'image vue 16). Le fichier a dû être reconstruit (virgules non protégées dans
+  `note` de 8 lignes, section « II » du chap. II ramenée à « I ») ; le script refuse désormais un nombre de champs
+  incorrect. **Reste 1926** : chap. III-VI (vues 17-20 et suivantes) ; détail nature × circonscription des art.
+  enregistrement et domaine non saisi (totaux par circonscription seulement).
+
+**23/12** : saisies relues et contrôlées (430 exacts, 22 exceptions de l'imprimé ; 1949 vue 216 et 1954 vue 378
+relues ici sur l'image, les autres exceptions vérifiées par l'agent sur image recadrée, deux recoupées ici sur l'OCR).
+Tests figés 1949, 1954, rubriques (9 verts). Couverture :
+- 1926 : chap. I-IV, VI, VIII, IX (vues 9-21) — complet sauf vérification que V et VII n'existent pas.
+- 1949 : récapitulation + détail chap. 1-7 (vues 216-226). **Report** : chap. 7 bis (bas de vue 226) et section
+  extraordinaire (chap. 8-11) ; relire à l'œil vue 224 chap. IV art. 1 (alignement des lignes b, 1 bis, 1 ter).
+- 1954 : complet (vues 371-378).
+- **Table des rubriques faite** : `sources/transcriptions/colonial/rubriques-budget-local.csv` (13 rubriques ;
+  clé exercice/section/chapitre/article/paragraphe, case vide = tout le niveau) ; agrégation dans
+  `scripts/colonial_budget_local.py` → cache `sn-colonial-budget-local-rubriques` (calcul, colonne `fiscale`),
+  postes sans rubrique dans `data/controles/colonial-budget-local-non-rubriques.csv` (vide, testé). Choix de
+  rubriques fait sans décision humaine, révisable (impôt personnel = capitation + prestations/taxe vicinale + taxes
+  personnelles additionnelles, inséparables sous l'accolade de 1954).
+- IR 1932 (juriste, 23/12) : barème définitif introuvable en ligne (JO Sénégal et JO AOF de 1933 hors Gallica) ;
+  indices de la délibération du 30/05/1933 et de 1935 versés dans `textes-fiscaux-coloniaux.md` § Q2.
+- **À expliquer avant toute figure** : patentes 1926 = 79,3 M F recouvrés (prévision 44,4 M) contre 5,3 M F en
+  1937 — périmètre (Circonscription de Dakar détachée en 1924 ?), part reversée au budget général, ou crise ;
+  chercher la source.
+
+Prochaine étape : figure budget local par rubrique (Q3 : budget local seul), à préparer hors `site/` puis à
+soumettre ; reste de saisie 1949 ; 1913 pays de protectorat (périmètre).
