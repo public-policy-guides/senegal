@@ -1,0 +1,535 @@
+exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_francs,ark,vue,page_imprimee,note
+1951,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,prevision,49450160,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,droits_constates,45111355,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,recouvrements,31215530,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,prevision,261963210,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,droits_constates,254505840,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,recouvrements,254505840,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : c) Population flottante,prevision,1340630,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : c) Population flottante,droits_constates,1156000,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : c) Population flottante,recouvrements,1124784,bpt6k14228321,34,28,
+1951,I,1,1,1,L,Minimum fiscal : d) Surtaxe à l'impôt du minimum fiscal,prevision,,bpt6k14228321,34,28,« » imprimé (case vide)
+1951,I,1,1,1,L,Minimum fiscal : d) Surtaxe à l'impôt du minimum fiscal,droits_constates,,bpt6k14228321,34,28,« » imprimé (case vide)
+1951,I,1,1,1,L,Minimum fiscal : d) Surtaxe à l'impôt du minimum fiscal,recouvrements,,bpt6k14228321,34,28,« » imprimé (case vide)
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : a) Bénéfices industriels et commerciaux,prevision,425000000,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : a) Bénéfices industriels et commerciaux,droits_constates,702747403,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : a) Bénéfices industriels et commerciaux,recouvrements,,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : b) Professions non commerciales,prevision,5000000,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : b) Professions non commerciales,droits_constates,12676684.50,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : b) Professions non commerciales,recouvrements,,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,"Impôts cédulaires sur les revenus : c) Traitements, salaires et pensions",prevision,50000000,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,"Impôts cédulaires sur les revenus : c) Traitements, salaires et pensions",droits_constates,55681415,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,L,"Impôts cédulaires sur les revenus : c) Traitements, salaires et pensions",recouvrements,,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) : sous-total imprimé 560.000.000 non repris ; recouvrements a-c sur la ligne de groupe"
+1951,I,1,1,2,G,"Impôts cédulaires sur les revenus : a) à c) (total sous accolade, recouvrements)",prevision,,bpt6k14228321,34,28,"total imprimé sous accolade, colonne recouvrements seulement (lignes a à c) ; l'imprimé donne 587.269.525,50 (relu sur l'image), alors que le « restant à recouvrer » imprimé 183.837.977 et le total d'article 1.135.685.890,50 supposent 587.267.525,50 : coquille de 2.000 F de l'imprimé, relue sur l'image"
+1951,I,1,1,2,G,"Impôts cédulaires sur les revenus : a) à c) (total sous accolade, recouvrements)",droits_constates,,bpt6k14228321,34,28,"total imprimé sous accolade, colonne recouvrements seulement (lignes a à c) ; l'imprimé donne 587.269.525,50 (relu sur l'image), alors que le « restant à recouvrer » imprimé 183.837.977 et le total d'article 1.135.685.890,50 supposent 587.267.525,50 : coquille de 2.000 F de l'imprimé, relue sur l'image"
+1951,I,1,1,2,G,"Impôts cédulaires sur les revenus : a) à c) (total sous accolade, recouvrements)",recouvrements,587269525.50,bpt6k14228321,34,28,"total imprimé sous accolade, colonne recouvrements seulement (lignes a à c) ; l'imprimé donne 587.269.525,50 (relu sur l'image), alors que le « restant à recouvrer » imprimé 183.837.977 et le total d'article 1.135.685.890,50 supposent 587.267.525,50 : coquille de 2.000 F de l'imprimé, relue sur l'image"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,prevision,80000000,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) ; ligne non groupée pour les recouvrements"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,droits_constates,89620467,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) ; ligne non groupée pour les recouvrements"
+1951,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,recouvrements,89620467,bpt6k14228321,34,28,"accolade sur la colonne prévisions (§2, a-d) ; ligne non groupée pour les recouvrements"
+1951,I,1,1,3,L,Impôt général sur le revenu,prevision,100000000,bpt6k14228321,34,28,
+1951,I,1,1,3,L,Impôt général sur le revenu,droits_constates,195032936,bpt6k14228321,34,28,
+1951,I,1,1,3,L,Impôt général sur le revenu,recouvrements,170957524,bpt6k14228321,34,28,
+1951,I,1,1,4,L,Amendes et pénalités,prevision,496000,bpt6k14228321,34,28,
+1951,I,1,1,4,L,Amendes et pénalités,droits_constates,6879006,bpt6k14228321,34,28,
+1951,I,1,1,4,L,Amendes et pénalités,recouvrements,994220,bpt6k14228321,34,28,
+1951,I,1,1,,TA,Total de l'article 1er,prevision,973250000,bpt6k14228321,34,28,"recouvrements : somme des lignes 1.135.687.890,50 (voir la coquille de 2.000 F du groupe cédulaires a-c)"
+1951,I,1,1,,TA,Total de l'article 1er,droits_constates,1363411106.50,bpt6k14228321,34,28,"recouvrements : somme des lignes 1.135.687.890,50 (voir la coquille de 2.000 F du groupe cédulaires a-c)"
+1951,I,1,1,,TA,Total de l'article 1er,recouvrements,1135685890.50,bpt6k14228321,34,28,"recouvrements : somme des lignes 1.135.687.890,50 (voir la coquille de 2.000 F du groupe cédulaires a-c)"
+1951,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,prevision,60000000,bpt6k14228321,34,28,
+1951,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,droits_constates,79193219,bpt6k14228321,34,28,
+1951,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,recouvrements,40106741,bpt6k14228321,34,28,
+1951,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,prevision,5500000,bpt6k14228321,34,28,
+1951,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,droits_constates,7275474,bpt6k14228321,34,28,
+1951,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,recouvrements,2925201,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : a) Missions religieuses,prevision,10000,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : a) Missions religieuses,droits_constates,3038,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : a) Missions religieuses,recouvrements,3038,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : b) Autres collectivités ou sociétés,prevision,6000000,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : b) Autres collectivités ou sociétés,droits_constates,10595059,bpt6k14228321,34,28,
+1951,I,1,2,2,L,Taxes des biens de mainmorte : b) Autres collectivités ou sociétés,recouvrements,6977537,bpt6k14228321,34,28,
+1951,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,prevision,1500000,bpt6k14228321,34,28,
+1951,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,droits_constates,3029773,bpt6k14228321,34,28,
+1951,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,recouvrements,3029773,bpt6k14228321,34,28,
+1951,I,1,2,,TA,Total de l'article 2,prevision,73010000,bpt6k14228321,34,28,
+1951,I,1,2,,TA,Total de l'article 2,droits_constates,100096563,bpt6k14228321,34,28,
+1951,I,1,2,,TA,Total de l'article 2,recouvrements,53042290,bpt6k14228321,34,28,
+1951,I,1,3,1,L,Contribution mobilière dans le périmètre des communes,prevision,36000000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,1,L,Contribution mobilière dans le périmètre des communes,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,1,L,Contribution mobilière dans le périmètre des communes,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,2,L,Contribution mobilière dans les cercles,prevision,400000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,2,L,Contribution mobilière dans les cercles,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,2,L,Contribution mobilière dans les cercles,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe
+1951,I,1,3,1-2,G,"Contribution mobilière : 2 lignes (total sous accolade, droits constatés et recouvrements)",prevision,,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,3,1-2,G,"Contribution mobilière : 2 lignes (total sous accolade, droits constatés et recouvrements)",droits_constates,46078792,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,3,1-2,G,"Contribution mobilière : 2 lignes (total sous accolade, droits constatés et recouvrements)",recouvrements,29819347,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,3,,TA,Total de l'article 3,prevision,36400000,bpt6k14228321,34,28,
+1951,I,1,3,,TA,Total de l'article 3,droits_constates,46078792,bpt6k14228321,34,28,
+1951,I,1,3,,TA,Total de l'article 3,recouvrements,29819347,bpt6k14228321,34,28,
+1951,I,1,4,1,L,Patentes : a) Dans le périmètre des communes,prevision,150000000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,L,Patentes : a) Dans le périmètre des communes,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,L,Patentes : a) Dans le périmètre des communes,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,L,Patentes : b) Dans les cercles,prevision,25000000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,L,Patentes : b) Dans les cercles,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,L,Patentes : b) Dans les cercles,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (patentes a-b)
+1951,I,1,4,1,G,"Patentes : a) à b) (total sous accolade, droits constatés et recouvrements)",prevision,,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,1,G,"Patentes : a) à b) (total sous accolade, droits constatés et recouvrements)",droits_constates,305780836,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,1,G,"Patentes : a) à b) (total sous accolade, droits constatés et recouvrements)",recouvrements,182648447,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,2,L,Licences : a) Dans le périmètre des communes,prevision,3850000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,L,Licences : a) Dans le périmètre des communes,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,L,Licences : a) Dans le périmètre des communes,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,L,Licences : b) Dans les cercles,prevision,150000,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,L,Licences : b) Dans les cercles,droits_constates,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,L,Licences : b) Dans les cercles,recouvrements,,bpt6k14228321,34,28,accolade : droits constatés et recouvrements sur la ligne de groupe (licences a-b)
+1951,I,1,4,2,G,"Licences : a) à b) (total sous accolade, droits constatés et recouvrements)",prevision,,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,2,G,"Licences : a) à b) (total sous accolade, droits constatés et recouvrements)",droits_constates,5363099,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,2,G,"Licences : a) à b) (total sous accolade, droits constatés et recouvrements)",recouvrements,3669504,bpt6k14228321,34,28,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,4,,TA,Total de l'article 4,prevision,179000000,bpt6k14228321,34,28,
+1951,I,1,4,,TA,Total de l'article 4,droits_constates,311143935,bpt6k14228321,34,28,
+1951,I,1,4,,TA,Total de l'article 4,recouvrements,186317951,bpt6k14228321,34,28,
+1951,I,1,5,1,L,Taxe sur le bétail,prevision,80250000,bpt6k14228321,34,28,
+1951,I,1,5,1,L,Taxe sur le bétail,droits_constates,72012745,bpt6k14228321,34,28,
+1951,I,1,5,1,L,Taxe sur le bétail,recouvrements,64589727,bpt6k14228321,34,28,
+1951,I,1,5,2,L,Taxe sur les armes à feu,prevision,1500000,bpt6k14228321,34,28,
+1951,I,1,5,2,L,Taxe sur les armes à feu,droits_constates,1746900,bpt6k14228321,34,28,
+1951,I,1,5,2,L,Taxe sur les armes à feu,recouvrements,1659585,bpt6k14228321,34,28,
+1951,I,1,5,3,L,Autres taxes assimilées,prevision,1000000,bpt6k14228321,34,28,
+1951,I,1,5,3,L,Autres taxes assimilées,droits_constates,1676975,bpt6k14228321,34,28,
+1951,I,1,5,3,L,Autres taxes assimilées,recouvrements,1676975,bpt6k14228321,34,28,
+1951,I,1,5,,TA,Total de l'article 5,prevision,82750000,bpt6k14228321,34,28,
+1951,I,1,5,,TA,Total de l'article 5,droits_constates,75436620,bpt6k14228321,34,28,
+1951,I,1,5,,TA,Total de l'article 5,recouvrements,67926287,bpt6k14228321,34,28,
+1951,I,1,6,1,L,Impôts personnels,prevision,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,1,L,Impôts personnels,droits_constates,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,1,L,Impôts personnels,recouvrements,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,2,L,Impôts fonciers,prevision,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,2,L,Impôts fonciers,droits_constates,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,2,L,Impôts fonciers,recouvrements,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,3,L,Contribution mobilière,prevision,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,3,L,Contribution mobilière,droits_constates,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,3,L,Contribution mobilière,recouvrements,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,4,L,Patentes et licences,prevision,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,4,L,Patentes et licences,droits_constates,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,4,L,Patentes et licences,recouvrements,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,5,L,Taxes assimilées aux impôts directs,prevision,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,5,L,Taxes assimilées aux impôts directs,droits_constates,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,5,L,Taxes assimilées aux impôts directs,recouvrements,,bpt6k14228321,35,30,accolade sur les 5 lignes de l'article 6 : valeurs sur la ligne de groupe
+1951,I,1,6,1-5,G,Recettes d'exercices antérieurs : 5 lignes (total sous accolade),prevision,300000000,bpt6k14228321,35,30,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,6,1-5,G,Recettes d'exercices antérieurs : 5 lignes (total sous accolade),droits_constates,380537157,bpt6k14228321,35,30,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,6,1-5,G,Recettes d'exercices antérieurs : 5 lignes (total sous accolade),recouvrements,187588954.40,bpt6k14228321,35,30,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,1,6,,TA,Total de l'article 6,prevision,300000000,bpt6k14228321,35,30,
+1951,I,1,6,,TA,Total de l'article 6,droits_constates,380537157,bpt6k14228321,35,30,
+1951,I,1,6,,TA,Total de l'article 6,recouvrements,187588954.40,bpt6k14228321,35,30,
+1951,I,1,,,TC,Total du chapitre Ier,prevision,1644410000,bpt6k14228321,35,30,"droits constatés : somme des articles 2.276.704.173,50, l'imprimé donne ,90 (relu sur l'image)"
+1951,I,1,,,TC,Total du chapitre Ier,droits_constates,2276704173.90,bpt6k14228321,35,30,"droits constatés : somme des articles 2.276.704.173,50, l'imprimé donne ,90 (relu sur l'image)"
+1951,I,1,,,TC,Total du chapitre Ier,recouvrements,1660380719.90,bpt6k14228321,35,30,"droits constatés : somme des articles 2.276.704.173,50, l'imprimé donne ,90 (relu sur l'image)"
+1951,I,2,1,1,L,Redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,prevision,3500000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,droits_constates,11310566,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,recouvrements,11310566,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : b) Redevances territoriales,prevision,600000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : b) Redevances territoriales,droits_constates,85000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : b) Redevances territoriales,recouvrements,85000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : c) Permis de coupe de bois de service,prevision,2100000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : c) Permis de coupe de bois de service,droits_constates,448563,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : c) Permis de coupe de bois de service,recouvrements,448563,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : d) Permis de coupe de bois de chauffage,prevision,8700000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : d) Permis de coupe de bois de chauffage,droits_constates,6344387,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : d) Permis de coupe de bois de chauffage,recouvrements,6344387,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : e) Ventes de coupes aux enchères,prevision,300000,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,1,L,Redevances et taxes forestières : e) Ventes de coupes aux enchères,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,1,L,Redevances et taxes forestières : e) Ventes de coupes aux enchères,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,1,L,Redevances et taxes forestières : f) Permis pour les produits de cueillette,prevision,300000,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : f) Permis pour les produits de cueillette,droits_constates,51102,bpt6k14228321,35,30,
+1951,I,2,1,1,L,Redevances et taxes forestières : f) Permis pour les produits de cueillette,recouvrements,51102,bpt6k14228321,35,30,
+1951,I,2,1,2,L,Produits d'exploitations en régie : a) Cessions de bois de feu,prevision,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : a) Cessions de bois de feu,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : a) Cessions de bois de feu,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : b) Cessions de charbons de bois,prevision,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : b) Cessions de charbons de bois,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : b) Cessions de charbons de bois,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,2,L,Produits d'exploitations en régie : c) Cessions diverses,prevision,800000,bpt6k14228321,35,30,
+1951,I,2,1,2,L,Produits d'exploitations en régie : c) Cessions diverses,droits_constates,122535,bpt6k14228321,35,30,
+1951,I,2,1,2,L,Produits d'exploitations en régie : c) Cessions diverses,recouvrements,122535,bpt6k14228321,35,30,
+1951,I,2,1,3,L,Produits des amendes et pénalités : a) Transactions et contraventions,prevision,1500000,bpt6k14228321,35,30,
+1951,I,2,1,3,L,Produits des amendes et pénalités : a) Transactions et contraventions,droits_constates,1468076,bpt6k14228321,35,30,
+1951,I,2,1,3,L,Produits des amendes et pénalités : a) Transactions et contraventions,recouvrements,1468076,bpt6k14228321,35,30,
+1951,I,2,1,3,L,Produits des amendes et pénalités : b) Ventes après saisies,prevision,100000,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 95.596 (relu sur l'image), supérieur aux droits constatés (85.596) ; le total d'article 21.450.025 suppose 85.596 : coquille de 10.000 F"
+1951,I,2,1,3,L,Produits des amendes et pénalités : b) Ventes après saisies,droits_constates,85596,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 95.596 (relu sur l'image), supérieur aux droits constatés (85.596) ; le total d'article 21.450.025 suppose 85.596 : coquille de 10.000 F"
+1951,I,2,1,3,L,Produits des amendes et pénalités : b) Ventes après saisies,recouvrements,95596,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 95.596 (relu sur l'image), supérieur aux droits constatés (85.596) ; le total d'article 21.450.025 suppose 85.596 : coquille de 10.000 F"
+1951,I,2,1,3,L,Produits des amendes et pénalités : c) Amendes et dommages intérêts,prevision,100000,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,3,L,Produits des amendes et pénalités : c) Amendes et dommages intérêts,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,3,L,Produits des amendes et pénalités : c) Amendes et dommages intérêts,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,4,L,Redevances en matière de chasse : a) Permis de petite chasse,prevision,1500000,bpt6k14228321,35,30,
+1951,I,2,1,4,L,Redevances en matière de chasse : a) Permis de petite chasse,droits_constates,1494200,bpt6k14228321,35,30,
+1951,I,2,1,4,L,Redevances en matière de chasse : a) Permis de petite chasse,recouvrements,1494200,bpt6k14228321,35,30,
+1951,I,2,1,4,L,"Redevances en matière de chasse : b) Autres permis, licences, taxes, etc.",prevision,200000,bpt6k14228321,35,30,
+1951,I,2,1,4,L,"Redevances en matière de chasse : b) Autres permis, licences, taxes, etc.",droits_constates,40000,bpt6k14228321,35,30,
+1951,I,2,1,4,L,"Redevances en matière de chasse : b) Autres permis, licences, taxes, etc.",recouvrements,40000,bpt6k14228321,35,30,
+1951,I,2,1,4,L,Redevances en matière de chasse : c) Contraventions en matière de chasse,prevision,300000,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,4,L,Redevances en matière de chasse : c) Contraventions en matière de chasse,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,4,L,Redevances en matière de chasse : c) Contraventions en matière de chasse,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,1,,TA,Total de l'article 1er,prevision,20000000,bpt6k14228321,35,30,recouvrements : somme des lignes 21.460.025 (voir ligne 3 b)
+1951,I,2,1,,TA,Total de l'article 1er,droits_constates,21450025,bpt6k14228321,35,30,recouvrements : somme des lignes 21.460.025 (voir ligne 3 b)
+1951,I,2,1,,TA,Total de l'article 1er,recouvrements,21450025,bpt6k14228321,35,30,recouvrements : somme des lignes 21.460.025 (voir ligne 3 b)
+1951,I,2,2,1,L,Redevances immobilières : a) Concessions ordinaires,prevision,50000,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : a) Concessions ordinaires,droits_constates,5950,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : a) Concessions ordinaires,recouvrements,5950,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : b) Redevances minières,prevision,5500000,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : b) Redevances minières,droits_constates,371856,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : b) Redevances minières,recouvrements,371856,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : c) Occupations du domaine,prevision,2500000,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : c) Occupations du domaine,droits_constates,11446588,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,1,L,Redevances immobilières : c) Occupations du domaine,recouvrements,11446588,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : a) Domaine immobilier,prevision,4000000,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : a) Domaine immobilier,droits_constates,7359173,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : a) Domaine immobilier,recouvrements,7359173,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : b) Domaine mobilier,prevision,1500000,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : b) Domaine mobilier,droits_constates,6178017,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,2,L,Aliénations : b) Domaine mobilier,recouvrements,6178017,bpt6k14228321,35,30,"sous-totaux de prévision imprimés 8.005.000 (§1 ; somme des lignes 8.050.000) et 4.500.000 (§2 ; somme 5.500.000) : coquilles de l'imprimé, non reprises ; le total d'article 19.650.000 suppose 8.050.000 et 5.500.000"
+1951,I,2,2,3,L,Droits d'immatriculation : a) Droits fiscaux,prevision,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,3,L,Droits d'immatriculation : a) Droits fiscaux,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,3,L,Droits d'immatriculation : a) Droits fiscaux,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,3,L,Droits d'immatriculation : b) Taxe de bornage,prevision,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,3,L,Droits d'immatriculation : b) Taxe de bornage,droits_constates,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,3,L,Droits d'immatriculation : b) Taxe de bornage,recouvrements,,bpt6k14228321,35,30,« » imprimé (case vide)
+1951,I,2,2,4,L,Produits divers : a) Produits d'extraction et de ramassage,prevision,5500000,bpt6k14228321,35,30,
+1951,I,2,2,4,L,Produits divers : a) Produits d'extraction et de ramassage,droits_constates,14311057,bpt6k14228321,35,30,
+1951,I,2,2,4,L,Produits divers : a) Produits d'extraction et de ramassage,recouvrements,14311057,bpt6k14228321,35,30,
+1951,I,2,2,4,L,"Produits divers : b) Épaves et biens vacants, ivoires",prevision,500000,bpt6k14228321,35,30,
+1951,I,2,2,4,L,"Produits divers : b) Épaves et biens vacants, ivoires",droits_constates,288658,bpt6k14228321,35,30,
+1951,I,2,2,4,L,"Produits divers : b) Épaves et biens vacants, ivoires",recouvrements,288658,bpt6k14228321,35,30,
+1951,I,2,2,4,L,Produits divers : c) Produits accessoires non classés,prevision,100000,bpt6k14228321,35,30,
+1951,I,2,2,4,L,Produits divers : c) Produits accessoires non classés,droits_constates,778000,bpt6k14228321,35,30,
+1951,I,2,2,4,L,Produits divers : c) Produits accessoires non classés,recouvrements,778000,bpt6k14228321,35,30,
+1951,I,2,2,,TA,Total de l'article 2,prevision,19650000,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 24.987.189,90 (relu sur l'image) ; somme des lignes imprimées 40.739.299 (écart de 15.752.109,10, non localisable)"
+1951,I,2,2,,TA,Total de l'article 2,droits_constates,40739299,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 24.987.189,90 (relu sur l'image) ; somme des lignes imprimées 40.739.299 (écart de 15.752.109,10, non localisable)"
+1951,I,2,2,,TA,Total de l'article 2,recouvrements,24987189.90,bpt6k14228321,35,30,"recouvrements : l'imprimé donne 24.987.189,90 (relu sur l'image) ; somme des lignes imprimées 40.739.299 (écart de 15.752.109,10, non localisable)"
+1951,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,prevision,300000000,bpt6k14228321,35,30,"recouvrements supérieurs de 100 F aux droits constatés, comme imprimé (relu sur l'image)"
+1951,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,droits_constates,274989286.50,bpt6k14228321,35,30,"recouvrements supérieurs de 100 F aux droits constatés, comme imprimé (relu sur l'image)"
+1951,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,recouvrements,274989386.50,bpt6k14228321,35,30,"recouvrements supérieurs de 100 F aux droits constatés, comme imprimé (relu sur l'image)"
+1951,I,2,4,1,L,Forêts et chasses,prevision,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,1,L,Forêts et chasses,droits_constates,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,1,L,Forêts et chasses,recouvrements,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,2,L,Autres produits du Domaine,prevision,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,2,L,Autres produits du Domaine,droits_constates,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,2,L,Autres produits du Domaine,recouvrements,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,3,L,Taxes indirectes,prevision,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,3,L,Taxes indirectes,droits_constates,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,3,L,Taxes indirectes,recouvrements,,bpt6k14228321,36,31 bis,accolade sur les 3 lignes de l'article 4 : valeurs sur la ligne de groupe
+1951,I,2,4,1-3,G,Recettes d'exercices antérieurs : 3 lignes (total sous accolade),prevision,8050000,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés et recouvrements « » imprimés"
+1951,I,2,4,1-3,G,Recettes d'exercices antérieurs : 3 lignes (total sous accolade),droits_constates,,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés et recouvrements « » imprimés"
+1951,I,2,4,1-3,G,Recettes d'exercices antérieurs : 3 lignes (total sous accolade),recouvrements,,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés et recouvrements « » imprimés"
+1951,I,2,4,,TA,Total de l'article 4,prevision,8050000,bpt6k14228321,36,31 bis,
+1951,I,2,4,,TA,Total de l'article 4,droits_constates,,bpt6k14228321,36,31 bis,
+1951,I,2,4,,TA,Total de l'article 4,recouvrements,,bpt6k14228321,36,31 bis,
+1951,I,2,,,TC,Total du chapitre II,prevision,347700000,bpt6k14228321,36,31 bis,"recouvrements : somme des totaux d'articles imprimés 321.426.601,40 ; l'imprimé 337.178.610,50 est la somme des lignes (art. 2 : 40.739.299 ; art. 3 : 274.989.286,50), ce qui montre que le total d'article 2 (24.987.189,90) et la ligne de l'article 3 (274.989.386,50) sont fautifs à l'imprimé"
+1951,I,2,,,TC,Total du chapitre II,droits_constates,337178610.50,bpt6k14228321,36,31 bis,"recouvrements : somme des totaux d'articles imprimés 321.426.601,40 ; l'imprimé 337.178.610,50 est la somme des lignes (art. 2 : 40.739.299 ; art. 3 : 274.989.286,50), ce qui montre que le total d'article 2 (24.987.189,90) et la ligne de l'article 3 (274.989.386,50) sont fautifs à l'imprimé"
+1951,I,2,,,TC,Total du chapitre II,recouvrements,337178610.50,bpt6k14228321,36,31 bis,"recouvrements : somme des totaux d'articles imprimés 321.426.601,40 ; l'imprimé 337.178.610,50 est la somme des lignes (art. 2 : 40.739.299 ; art. 3 : 274.989.286,50), ce qui montre que le total d'article 2 (24.987.189,90) et la ligne de l'article 3 (274.989.386,50) sont fautifs à l'imprimé"
+1951,I,3,1,1,L,Imprimerie : Recettes d'impression,prevision,23100000,bpt6k14228321,36,31 bis,
+1951,I,3,1,1,L,Imprimerie : Recettes d'impression,droits_constates,26297352,bpt6k14228321,36,31 bis,
+1951,I,3,1,1,L,Imprimerie : Recettes d'impression,recouvrements,26046737,bpt6k14228321,36,31 bis,
+1951,I,3,1,2,L,Imprimerie : Insertions au Journal officiel du Sénégal,prevision,200000,bpt6k14228321,36,31 bis,
+1951,I,3,1,2,L,Imprimerie : Insertions au Journal officiel du Sénégal,droits_constates,62892,bpt6k14228321,36,31 bis,
+1951,I,3,1,2,L,Imprimerie : Insertions au Journal officiel du Sénégal,recouvrements,62892,bpt6k14228321,36,31 bis,
+1951,I,3,1,3,L,Imprimerie : Abonnements au Journal officiel du Sénégal,prevision,1200000,bpt6k14228321,36,31 bis,
+1951,I,3,1,3,L,Imprimerie : Abonnements au Journal officiel du Sénégal,droits_constates,329863,bpt6k14228321,36,31 bis,
+1951,I,3,1,3,L,Imprimerie : Abonnements au Journal officiel du Sénégal,recouvrements,329863,bpt6k14228321,36,31 bis,
+1951,I,3,1,,TA,Total de l'article 1er,prevision,24500000,bpt6k14228321,36,31 bis,
+1951,I,3,1,,TA,Total de l'article 1er,droits_constates,26690107,bpt6k14228321,36,31 bis,
+1951,I,3,1,,TA,Total de l'article 1er,recouvrements,26439492,bpt6k14228321,36,31 bis,
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : a) Vente d'eau filtrée,prevision,6140000,bpt6k14228321,36,31 bis,accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris)
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : a) Vente d'eau filtrée,droits_constates,2072984.50,bpt6k14228321,36,31 bis,accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris)
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : a) Vente d'eau filtrée,recouvrements,2072984.50,bpt6k14228321,36,31 bis,accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris)
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : b) Divers,prevision,3860000,bpt6k14228321,36,31 bis,"accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris) ; recouvrements : l'imprimé donne 1.609.199 (relu sur l'image) ; le total d'article 35.041.483,50 suppose 1.659.199 : coquille de 50.000 F"
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : b) Divers,droits_constates,1659199,bpt6k14228321,36,31 bis,"accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris) ; recouvrements : l'imprimé donne 1.609.199 (relu sur l'image) ; le total d'article 35.041.483,50 suppose 1.659.199 : coquille de 50.000 F"
+1951,I,3,2,1,L,Usines des Eaux : Usine de Saint-Louis : b) Divers,recouvrements,1609199,bpt6k14228321,36,31 bis,"accolade sur la colonne prévisions (sous-total imprimé 10.000.000 non repris) ; recouvrements : l'imprimé donne 1.609.199 (relu sur l'image) ; le total d'article 35.041.483,50 suppose 1.659.199 : coquille de 50.000 F"
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : a) Alimentation en eau douce de Dakar,prevision,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : a) Alimentation en eau douce de Dakar,droits_constates,31784631.50,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : a) Alimentation en eau douce de Dakar,recouvrements,31309300,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : b) Vente de l'eau de mer,prevision,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : b) Vente de l'eau de mer,droits_constates,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : b) Vente de l'eau de mer,recouvrements,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : c) Assainissement,prevision,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : c) Assainissement,droits_constates,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : c) Assainissement,recouvrements,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : d) Cessions diverses,prevision,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : d) Cessions diverses,droits_constates,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,2,L,Usines des Eaux : Usine de Dakar : d) Cessions diverses,recouvrements,,bpt6k14228321,36,31 bis,prévisions : « » imprimé pour chaque ligne de l'usine de Dakar ; « » imprimé (case vide)
+1951,I,3,2,3,L,Usines des Eaux : Alimentation en eau Thiès,prevision,7500000,bpt6k14228321,36,31 bis,« » imprimé (droits constatés et recouvrements)
+1951,I,3,2,3,L,Usines des Eaux : Alimentation en eau Thiès,droits_constates,,bpt6k14228321,36,31 bis,« » imprimé (droits constatés et recouvrements)
+1951,I,3,2,3,L,Usines des Eaux : Alimentation en eau Thiès,recouvrements,,bpt6k14228321,36,31 bis,« » imprimé (droits constatés et recouvrements)
+1951,I,3,2,,TA,Total de l'article 2,prevision,17500000,bpt6k14228321,36,31 bis,"recouvrements : somme des lignes 34.991.483,50 (voir la ligne de Saint-Louis b)"
+1951,I,3,2,,TA,Total de l'article 2,droits_constates,35516815,bpt6k14228321,36,31 bis,"recouvrements : somme des lignes 34.991.483,50 (voir la ligne de Saint-Louis b)"
+1951,I,3,2,,TA,Total de l'article 2,recouvrements,35041483.50,bpt6k14228321,36,31 bis,"recouvrements : somme des lignes 34.991.483,50 (voir la ligne de Saint-Louis b)"
+1951,I,3,3,1,L,Transit de l'A. O. F. : Recettes diverses,prevision,10000000,bpt6k14228321,36,31 bis,
+1951,I,3,3,1,L,Transit de l'A. O. F. : Recettes diverses,droits_constates,5964289,bpt6k14228321,36,31 bis,
+1951,I,3,3,1,L,Transit de l'A. O. F. : Recettes diverses,recouvrements,5581736,bpt6k14228321,36,31 bis,
+1951,I,3,4,1,L,Garage central : Travaux et cessions,prevision,10000000,bpt6k14228321,36,31 bis,
+1951,I,3,4,1,L,Garage central : Travaux et cessions,droits_constates,3045472.60,bpt6k14228321,36,31 bis,
+1951,I,3,4,1,L,Garage central : Travaux et cessions,recouvrements,3031710.10,bpt6k14228321,36,31 bis,
+1951,I,3,5,1,L,Bloc de Kaffrine : Produits d'exploitation,prevision,8500000,bpt6k14228321,36,31 bis,
+1951,I,3,5,1,L,Bloc de Kaffrine : Produits d'exploitation,droits_constates,3158355,bpt6k14228321,36,31 bis,
+1951,I,3,5,1,L,Bloc de Kaffrine : Produits d'exploitation,recouvrements,3021355,bpt6k14228321,36,31 bis,
+1951,I,3,5,2,L,Bloc de Kaffrine : Fonds de concours du Compte Arachide,prevision,3600000,bpt6k14228321,36,31 bis,
+1951,I,3,5,2,L,Bloc de Kaffrine : Fonds de concours du Compte Arachide,droits_constates,19134354,bpt6k14228321,36,31 bis,
+1951,I,3,5,2,L,Bloc de Kaffrine : Fonds de concours du Compte Arachide,recouvrements,19134354,bpt6k14228321,36,31 bis,
+1951,I,3,5,,TA,Total de l'article 5,prevision,12100000,bpt6k14228321,36,31 bis,
+1951,I,3,5,,TA,Total de l'article 5,droits_constates,22292709,bpt6k14228321,36,31 bis,
+1951,I,3,5,,TA,Total de l'article 5,recouvrements,22155709,bpt6k14228321,36,31 bis,
+1951,I,3,5bis,1,L,Casier expérimentale de Richard-Toll,prevision,,bpt6k14228321,36,31 bis,« » imprimé (case vide)
+1951,I,3,5bis,1,L,Casier expérimentale de Richard-Toll,droits_constates,,bpt6k14228321,36,31 bis,« » imprimé (case vide)
+1951,I,3,5bis,1,L,Casier expérimentale de Richard-Toll,recouvrements,,bpt6k14228321,36,31 bis,« » imprimé (case vide)
+1951,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,prevision,,bpt6k14228321,36,31 bis,prévisions : « » imprimé
+1951,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,droits_constates,5284440,bpt6k14228321,36,31 bis,prévisions : « » imprimé
+1951,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,recouvrements,5284440,bpt6k14228321,36,31 bis,prévisions : « » imprimé
+1951,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,prevision,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,droits_constates,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,recouvrements,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,prevision,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,droits_constates,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,recouvrements,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,prevision,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,droits_constates,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,recouvrements,,bpt6k14228321,36,31 bis,"accolade sur les 3 lignes (usines des eaux, transit de l'A. O. F., garage central) : valeurs sur la ligne de groupe"
+1951,I,3,6,2-4,G,"Recettes d'exercices antérieurs : usines des eaux, transit de l'A. O. F., garage central (total sous accolade)",prevision,10500000,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés : chiffre des dizaines de mille mal venu à l'impression, lu 3 (40.232.290,50), confirmé par le total du chapitre III"
+1951,I,3,6,2-4,G,"Recettes d'exercices antérieurs : usines des eaux, transit de l'A. O. F., garage central (total sous accolade)",droits_constates,40232290.50,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés : chiffre des dizaines de mille mal venu à l'impression, lu 3 (40.232.290,50), confirmé par le total du chapitre III"
+1951,I,3,6,2-4,G,"Recettes d'exercices antérieurs : usines des eaux, transit de l'A. O. F., garage central (total sous accolade)",recouvrements,25771253.50,bpt6k14228321,36,31 bis,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule) ; droits constatés : chiffre des dizaines de mille mal venu à l'impression, lu 3 (40.232.290,50), confirmé par le total du chapitre III"
+1951,I,3,6,,TA,Total de l'article 6,prevision,10500000,bpt6k14228321,36,31 bis,"droits constatés : imprimé 48.237.250, somme des lignes 45.516.730,50 ; recouvrements : imprimé 25.771.253,50, somme des lignes 31.055.693,50 (la ligne Imprimerie, 5.284.440, n'est pas comptée dans le total d'article imprimé, mais l'est dans le total du chapitre) : exceptions de l'imprimé, relues sur l'image"
+1951,I,3,6,,TA,Total de l'article 6,droits_constates,48237250,bpt6k14228321,36,31 bis,"droits constatés : imprimé 48.237.250, somme des lignes 45.516.730,50 ; recouvrements : imprimé 25.771.253,50, somme des lignes 31.055.693,50 (la ligne Imprimerie, 5.284.440, n'est pas comptée dans le total d'article imprimé, mais l'est dans le total du chapitre) : exceptions de l'imprimé, relues sur l'image"
+1951,I,3,6,,TA,Total de l'article 6,recouvrements,25771253.50,bpt6k14228321,36,31 bis,"droits constatés : imprimé 48.237.250, somme des lignes 45.516.730,50 ; recouvrements : imprimé 25.771.253,50, somme des lignes 31.055.693,50 (la ligne Imprimerie, 5.284.440, n'est pas comptée dans le total d'article imprimé, mais l'est dans le total du chapitre) : exceptions de l'imprimé, relues sur l'image"
+1951,I,3,,,TC,Total du chapitre III,prevision,84600000,bpt6k14228321,36,31 bis,"total du chapitre calculé avec les lignes de l'article 6 (45.516.730,50 et 31.055.693,50), non avec les totaux d'article imprimés"
+1951,I,3,,,TC,Total du chapitre III,droits_constates,139026123.10,bpt6k14228321,36,31 bis,"total du chapitre calculé avec les lignes de l'article 6 (45.516.730,50 et 31.055.693,50), non avec les totaux d'article imprimés"
+1951,I,3,,,TC,Total du chapitre III,recouvrements,123305824.10,bpt6k14228321,36,31 bis,"total du chapitre calculé avec les lignes de l'article 6 (45.516.730,50 et 31.055.693,50), non avec les totaux d'article imprimés"
+1951,I,4,1,1,L,Participations : Participation des Territoires du Groupe du Togo et du Cameroun aux dépenses du Budget local,prevision,15000000,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,1,L,Participations : Participation des Territoires du Groupe du Togo et du Cameroun aux dépenses du Budget local,droits_constates,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,1,L,Participations : Participation des Territoires du Groupe du Togo et du Cameroun aux dépenses du Budget local,recouvrements,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,2,L,Participations : Remboursement par les Communes et le Port de Commerce des dépenses de lutte contre l'incendie,prevision,16200000,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,2,L,Participations : Remboursement par les Communes et le Port de Commerce des dépenses de lutte contre l'incendie,droits_constates,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,2,L,Participations : Remboursement par les Communes et le Port de Commerce des dépenses de lutte contre l'incendie,recouvrements,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,1,3,L,Participations : Participation des Sociétés de prévoyance au remboursement des dettes contractuelles,prevision,660000,bpt6k14228321,37,32,
+1951,I,4,1,3,L,Participations : Participation des Sociétés de prévoyance au remboursement des dettes contractuelles,droits_constates,3717556,bpt6k14228321,37,32,
+1951,I,4,1,3,L,Participations : Participation des Sociétés de prévoyance au remboursement des dettes contractuelles,recouvrements,3717556,bpt6k14228321,37,32,
+1951,I,4,1,4,L,Participations : Participations diverses,prevision,14600000,bpt6k14228321,37,32,
+1951,I,4,1,4,L,Participations : Participations diverses,droits_constates,13400440,bpt6k14228321,37,32,
+1951,I,4,1,4,L,Participations : Participations diverses,recouvrements,528700,bpt6k14228321,37,32,
+1951,I,4,1,,TA,Total de l'article 1er,prevision,46460000,bpt6k14228321,37,32,
+1951,I,4,1,,TA,Total de l'article 1er,droits_constates,17117996,bpt6k14228321,37,32,
+1951,I,4,1,,TA,Total de l'article 1er,recouvrements,4246256,bpt6k14228321,37,32,
+1951,I,4,2,1,L,Ristournes des droits et taxes : Quote-part sur la taxe de recherches et de conditionnement,prevision,42150000,bpt6k14228321,37,32,
+1951,I,4,2,1,L,Ristournes des droits et taxes : Quote-part sur la taxe de recherches et de conditionnement,droits_constates,32119032.20,bpt6k14228321,37,32,
+1951,I,4,2,1,L,Ristournes des droits et taxes : Quote-part sur la taxe de recherches et de conditionnement,recouvrements,32119032.20,bpt6k14228321,37,32,
+1951,I,4,2,2,L,Ristournes des droits et taxes : Ristournes diverses,prevision,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,2,2,L,Ristournes des droits et taxes : Ristournes diverses,droits_constates,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,2,2,L,Ristournes des droits et taxes : Ristournes diverses,recouvrements,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,2,,TA,Total de l'article 2,prevision,42150000,bpt6k14228321,37,32,
+1951,I,4,2,,TA,Total de l'article 2,droits_constates,32119032.20,bpt6k14228321,37,32,
+1951,I,4,2,,TA,Total de l'article 2,recouvrements,32119032.20,bpt6k14228321,37,32,
+1951,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,prevision,650000,bpt6k14228321,37,32,
+1951,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,droits_constates,794359.50,bpt6k14228321,37,32,
+1951,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,recouvrements,794358.50,bpt6k14228321,37,32,
+1951,I,4,3,2,L,Retenues : Retenues pour logement et ameublement,prevision,1000000,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,3,2,L,Retenues : Retenues pour logement et ameublement,droits_constates,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,3,2,L,Retenues : Retenues pour logement et ameublement,recouvrements,,bpt6k14228321,37,32,« » imprimé (droits constatés et recouvrements)
+1951,I,4,3,3,L,Retenues : Retenues diverses,prevision,450000,bpt6k14228321,37,32,
+1951,I,4,3,3,L,Retenues : Retenues diverses,droits_constates,926552,bpt6k14228321,37,32,
+1951,I,4,3,3,L,Retenues : Retenues diverses,recouvrements,926552,bpt6k14228321,37,32,
+1951,I,4,3,,TA,Total de l'article 3,prevision,2100000,bpt6k14228321,37,32,
+1951,I,4,3,,TA,Total de l'article 3,droits_constates,1720911.50,bpt6k14228321,37,32,
+1951,I,4,3,,TA,Total de l'article 3,recouvrements,1720910.50,bpt6k14228321,37,32,
+1951,I,4,4,1,L,Recettes des services divers : Services sanitaires et médicaux,prevision,30000000,bpt6k14228321,37,32,
+1951,I,4,4,1,L,Recettes des services divers : Services sanitaires et médicaux,droits_constates,16453675.90,bpt6k14228321,37,32,
+1951,I,4,4,1,L,Recettes des services divers : Services sanitaires et médicaux,recouvrements,16453675.90,bpt6k14228321,37,32,
+1951,I,4,4,2,L,Recettes des services divers : Instruction publique,prevision,15000000,bpt6k14228321,37,32,
+1951,I,4,4,2,L,Recettes des services divers : Instruction publique,droits_constates,7313900,bpt6k14228321,37,32,
+1951,I,4,4,2,L,Recettes des services divers : Instruction publique,recouvrements,7313900,bpt6k14228321,37,32,
+1951,I,4,4,3,L,Recettes des services divers : Travaux publics et services annexes,prevision,7500000,bpt6k14228321,37,32,
+1951,I,4,4,3,L,Recettes des services divers : Travaux publics et services annexes,droits_constates,11815291.10,bpt6k14228321,37,32,
+1951,I,4,4,3,L,Recettes des services divers : Travaux publics et services annexes,recouvrements,10580143.60,bpt6k14228321,37,32,
+1951,I,4,4,4,L,Recettes des services divers : Produits et travaux topographiques,prevision,3950000,bpt6k14228321,37,32,
+1951,I,4,4,4,L,Recettes des services divers : Produits et travaux topographiques,droits_constates,2202321,bpt6k14228321,37,32,
+1951,I,4,4,4,L,Recettes des services divers : Produits et travaux topographiques,recouvrements,2202321,bpt6k14228321,37,32,
+1951,I,4,4,5,L,Recettes des services divers : Service de l'Agriculture,prevision,1500000,bpt6k14228321,37,32,
+1951,I,4,4,5,L,Recettes des services divers : Service de l'Agriculture,droits_constates,1618270,bpt6k14228321,37,32,
+1951,I,4,4,5,L,Recettes des services divers : Service de l'Agriculture,recouvrements,1618270,bpt6k14228321,37,32,
+1951,I,4,4,6,L,Recettes des services divers : Service des Mines,prevision,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,4,6,L,Recettes des services divers : Service des Mines,droits_constates,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,4,6,L,Recettes des services divers : Service des Mines,recouvrements,,bpt6k14228321,37,32,« » imprimé (case vide)
+1951,I,4,4,,TA,Total de l'article 4,prevision,57950000,bpt6k14228321,37,32,
+1951,I,4,4,,TA,Total de l'article 4,droits_constates,39403458,bpt6k14228321,37,32,
+1951,I,4,4,,TA,Total de l'article 4,recouvrements,38168310.50,bpt6k14228321,37,32,
+1951,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance de passeports, cartes d'identité, livrets de domestiques, livrets de travail",prevision,4000000,bpt6k14228321,37,32,
+1951,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance de passeports, cartes d'identité, livrets de domestiques, livrets de travail",droits_constates,1588869,bpt6k14228321,37,32,
+1951,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance de passeports, cartes d'identité, livrets de domestiques, livrets de travail",recouvrements,1588869,bpt6k14228321,37,32,
+1951,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,prevision,5000000,bpt6k14228321,37,32,
+1951,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,droits_constates,16403924,bpt6k14228321,37,32,
+1951,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,recouvrements,16403794.50,bpt6k14228321,37,32,
+1951,I,4,5,,TA,Total de l'article 5,prevision,9000000,bpt6k14228321,37,32,
+1951,I,4,5,,TA,Total de l'article 5,droits_constates,17992793,bpt6k14228321,37,32,
+1951,I,4,5,,TA,Total de l'article 5,recouvrements,17992663.50,bpt6k14228321,37,32,
+1951,I,4,6,1,L,Amendes judiciaires ou arbitrées,prevision,,bpt6k14228321,37,32,prévisions : « » imprimé
+1951,I,4,6,1,L,Amendes judiciaires ou arbitrées,droits_constates,2000193.80,bpt6k14228321,37,32,prévisions : « » imprimé
+1951,I,4,6,1,L,Amendes judiciaires ou arbitrées,recouvrements,2000193.80,bpt6k14228321,37,32,prévisions : « » imprimé
+1951,I,4,7,1,L,Recettes éventuelles et non classées : Revenus sur valeurs de la Caisse de réserve,prevision,50000,bpt6k14228321,37,32,
+1951,I,4,7,1,L,Recettes éventuelles et non classées : Revenus sur valeurs de la Caisse de réserve,droits_constates,2036,bpt6k14228321,37,32,
+1951,I,4,7,1,L,Recettes éventuelles et non classées : Revenus sur valeurs de la Caisse de réserve,recouvrements,2036,bpt6k14228321,37,32,
+1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,prevision,200000,bpt6k14228321,37,32,
+1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,droits_constates,91177.60,bpt6k14228321,37,32,
+1951,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,recouvrements,91177.60,bpt6k14228321,37,32,
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,prevision,20000000,bpt6k14228321,37,32,
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,droits_constates,700315926.80,bpt6k14228321,37,32,
+1951,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,recouvrements,697468885.80,bpt6k14228321,37,32,
+1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,prevision,2000000,bpt6k14228321,37,32,
+1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,droits_constates,101277,bpt6k14228321,37,32,
+1951,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,recouvrements,101277,bpt6k14228321,37,32,
+1951,I,4,7,,TA,Total de l'article 7,prevision,22250000,bpt6k14228321,37,32,
+1951,I,4,7,,TA,Total de l'article 7,droits_constates,700510417.40,bpt6k14228321,37,32,
+1951,I,4,7,,TA,Total de l'article 7,recouvrements,697663376.40,bpt6k14228321,37,32,
+1951,I,4,8,1,L,Recettes d'exercices antérieurs : Participations,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,1,L,Recettes d'exercices antérieurs : Participations,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,1,L,Recettes d'exercices antérieurs : Participations,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,2,L,Recettes d'exercices antérieurs : Ristournes des droits et taxes,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,2,L,Recettes d'exercices antérieurs : Ristournes des droits et taxes,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,2,L,Recettes d'exercices antérieurs : Ristournes des droits et taxes,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,3,L,Recettes d'exercices antérieurs : Retenues,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,3,L,Recettes d'exercices antérieurs : Retenues,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,3,L,Recettes d'exercices antérieurs : Retenues,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,4,L,Recettes d'exercices antérieurs : Recettes des services divers,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,4,L,Recettes d'exercices antérieurs : Recettes des services divers,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,4,L,Recettes d'exercices antérieurs : Recettes des services divers,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,5,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,5,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,5,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,6,L,Recettes d'exercices antérieurs : Amendes judiciaires ou arbitrées,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,6,L,Recettes d'exercices antérieurs : Amendes judiciaires ou arbitrées,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,6,L,Recettes d'exercices antérieurs : Amendes judiciaires ou arbitrées,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,7,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,prevision,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,7,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,droits_constates,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,7,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,recouvrements,,bpt6k14228321,38,34,accolade sur les 7 lignes de l'article 8 : valeurs sur la ligne de groupe
+1951,I,4,8,1-7,G,Recettes d'exercices antérieurs : 7 lignes (total sous accolade),prevision,161880000,bpt6k14228321,38,34,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,4,8,1-7,G,Recettes d'exercices antérieurs : 7 lignes (total sous accolade),droits_constates,271602520.70,bpt6k14228321,38,34,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,4,8,1-7,G,Recettes d'exercices antérieurs : 7 lignes (total sous accolade),recouvrements,40821691.70,bpt6k14228321,38,34,"total imprimé sous accolade (ligne de groupe, pas une ligne imprimée seule)"
+1951,I,4,8,,TA,Total de l'article 8,prevision,161880000,bpt6k14228321,38,34,
+1951,I,4,8,,TA,Total de l'article 8,droits_constates,271602520.70,bpt6k14228321,38,34,
+1951,I,4,8,,TA,Total de l'article 8,recouvrements,40821691.70,bpt6k14228321,38,34,
+1951,I,4,,,TC,Total du chapitre IV,prevision,341790000,bpt6k14228321,38,34,
+1951,I,4,,,TC,Total du chapitre IV,droits_constates,1082467322.60,bpt6k14228321,38,34,
+1951,I,4,,,TC,Total du chapitre IV,recouvrements,166323892.60,bpt6k14228321,38,34,
+1951,I,5,1,1,L,Recettes des magasins des services administratifs,prevision,40000000,bpt6k14228321,38,34,
+1951,I,5,1,1,L,Recettes des magasins des services administratifs,droits_constates,9042839,bpt6k14228321,38,34,
+1951,I,5,1,1,L,Recettes des magasins des services administratifs,recouvrements,9042839,bpt6k14228321,38,34,
+1951,I,6,1,1,L,Prélèvement sur la caisse de réserve,prevision,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,1,1,L,Prélèvement sur la caisse de réserve,droits_constates,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,1,1,L,Prélèvement sur la caisse de réserve,recouvrements,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,2,1,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,prevision,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,2,1,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,droits_constates,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,2,1,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,recouvrements,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,3,1,L,Subventions et ristournes du budget général : Ristournes,prevision,1300000000,bpt6k14228321,38,34,
+1951,I,6,3,1,L,Subventions et ristournes du budget général : Ristournes,droits_constates,1300000000,bpt6k14228321,38,34,
+1951,I,6,3,1,L,Subventions et ristournes du budget général : Ristournes,recouvrements,1300000000,bpt6k14228321,38,34,
+1951,I,6,3,2,L,Subventions et ristournes du budget général : Subventions,prevision,,bpt6k14228321,38,34,prévisions : « » imprimé
+1951,I,6,3,2,L,Subventions et ristournes du budget général : Subventions,droits_constates,383750000,bpt6k14228321,38,34,prévisions : « » imprimé
+1951,I,6,3,2,L,Subventions et ristournes du budget général : Subventions,recouvrements,383750000,bpt6k14228321,38,34,prévisions : « » imprimé
+1951,I,6,3,3,L,Subventions et ristournes du budget général : Subventions spéciales,prevision,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,3,3,L,Subventions et ristournes du budget général : Subventions spéciales,droits_constates,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,3,3,L,Subventions et ristournes du budget général : Subventions spéciales,recouvrements,,bpt6k14228321,38,34,« » imprimé (case vide)
+1951,I,6,3,,TA,Total de l'article 3,prevision,1300000000,bpt6k14228321,38,34,
+1951,I,6,3,,TA,Total de l'article 3,droits_constates,1683750000,bpt6k14228321,38,34,
+1951,I,6,3,,TA,Total de l'article 3,recouvrements,1683750000,bpt6k14228321,38,34,
+1951,I,6,,,TC,Total du chapitre VI,prevision,1300000000,bpt6k14228321,38,34,
+1951,I,6,,,TC,Total du chapitre VI,droits_constates,1683750000,bpt6k14228321,38,34,
+1951,I,6,,,TC,Total du chapitre VI,recouvrements,1683750000,bpt6k14228321,38,34,
+1951,I,7,1,1,L,Recettes d'ordre,prevision,,bpt6k14228321,38,34,prévisions et recouvrements : « » imprimé
+1951,I,7,1,1,L,Recettes d'ordre,droits_constates,13090147.60,bpt6k14228321,38,34,prévisions et recouvrements : « » imprimé
+1951,I,7,1,1,L,Recettes d'ordre,recouvrements,,bpt6k14228321,38,34,prévisions et recouvrements : « » imprimé
+1951,II,7bis,1,1,L,Fonds de concours du Budget général,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,1,1,L,Fonds de concours du Budget général,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,1,1,L,Fonds de concours du Budget général,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,2,1,L,Fonds de concours de la Caisse de péréquation,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,2,1,L,Fonds de concours de la Caisse de péréquation,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,2,1,L,Fonds de concours de la Caisse de péréquation,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,3,1,L,Fonds de concours de la Caisse de rajustement des prix,prevision,,bpt6k14228321,39,36,"prévisions : « » imprimé ; droits constatés 87.225.759,90 et recouvrements 67.225.759,90 (relus sur l'image, répétés au total de la section)"
+1951,II,7bis,3,1,L,Fonds de concours de la Caisse de rajustement des prix,droits_constates,87225759.90,bpt6k14228321,39,36,"prévisions : « » imprimé ; droits constatés 87.225.759,90 et recouvrements 67.225.759,90 (relus sur l'image, répétés au total de la section)"
+1951,II,7bis,3,1,L,Fonds de concours de la Caisse de rajustement des prix,recouvrements,67225759.90,bpt6k14228321,39,36,"prévisions : « » imprimé ; droits constatés 87.225.759,90 et recouvrements 67.225.759,90 (relus sur l'image, répétés au total de la section)"
+1951,II,7bis,4,1,L,Fonds de concours divers,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,4,1,L,Fonds de concours divers,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,4,1,L,Fonds de concours divers,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,II,7bis,,,TC,Total du chapitre VII bis,prevision,,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,II,7bis,,,TC,Total du chapitre VII bis,droits_constates,87225759.90,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,II,7bis,,,TC,Total du chapitre VII bis,recouvrements,67225759.90,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,III,8,1,1,L,Prélèvements sur la Caisse de réserve,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,8,1,1,L,Prélèvements sur la Caisse de réserve,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,8,1,1,L,Prélèvements sur la Caisse de réserve,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,8,2,1,L,Fonds de concours du Budget général,prevision,150000000,bpt6k14228321,39,36,
+1951,III,8,2,1,L,Fonds de concours du Budget général,droits_constates,538206536,bpt6k14228321,39,36,
+1951,III,8,2,1,L,Fonds de concours du Budget général,recouvrements,538206536,bpt6k14228321,39,36,
+1951,III,8,2,2,L,Contribution de la Section ordinaire,prevision,420800000,bpt6k14228321,39,36,« » imprimé (droits constatés et recouvrements)
+1951,III,8,2,2,L,Contribution de la Section ordinaire,droits_constates,,bpt6k14228321,39,36,« » imprimé (droits constatés et recouvrements)
+1951,III,8,2,2,L,Contribution de la Section ordinaire,recouvrements,,bpt6k14228321,39,36,« » imprimé (droits constatés et recouvrements)
+1951,III,8,2,3,L,Fonds de concours compte arachides,prevision,,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,III,8,2,3,L,Fonds de concours compte arachides,droits_constates,14810509,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,III,8,2,3,L,Fonds de concours compte arachides,recouvrements,14810509,bpt6k14228321,39,36,prévisions : « » imprimé
+1951,III,8,,,TC,Total du chapitre VIII,prevision,570800000,bpt6k14228321,39,36,
+1951,III,8,,,TC,Total du chapitre VIII,droits_constates,553017045,bpt6k14228321,39,36,
+1951,III,8,,,TC,Total du chapitre VIII,recouvrements,553017045,bpt6k14228321,39,36,
+1951,III,9,1,1,L,Prélèvements,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,1,1,L,Prélèvements,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,1,1,L,Prélèvements,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,2,1,L,Avances remboursées,prevision,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,2,1,L,Avances remboursées,droits_constates,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,2,1,L,Avances remboursées,recouvrements,,bpt6k14228321,39,36,« » imprimé (case vide)
+1951,III,9,,,TC,Total du chapitre IX,prevision,,bpt6k14228321,39,36,« » imprimé (3 colonnes)
+1951,III,9,,,TC,Total du chapitre IX,droits_constates,,bpt6k14228321,39,36,« » imprimé (3 colonnes)
+1951,III,9,,,TC,Total du chapitre IX,recouvrements,,bpt6k14228321,39,36,« » imprimé (3 colonnes)
+1951,III,10,1,1,L,Prélèvements temporaires sur les excédents de bénéfices,prevision,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,1,1,L,Prélèvements temporaires sur les excédents de bénéfices,droits_constates,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,1,1,L,Prélèvements temporaires sur les excédents de bénéfices,recouvrements,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,2,1,L,Recettes extraordinaires diverses,prevision,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,2,1,L,Recettes extraordinaires diverses,droits_constates,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,2,1,L,Recettes extraordinaires diverses,recouvrements,,bpt6k14228321,40,38,« » imprimé (case vide)
+1951,III,10,,,TC,Total du chapitre X,prevision,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,10,,,TC,Total du chapitre X,droits_constates,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,10,,,TC,Total du chapitre X,recouvrements,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,I,1,,,R,Récapitulation (p. 38) : Chapitre Ier. Impôts directs et taxes assimilées,prevision,1644410000,bpt6k14228321,40,38,
+1951,I,1,,,R,Récapitulation (p. 38) : Chapitre Ier. Impôts directs et taxes assimilées,droits_constates,2276704173.90,bpt6k14228321,40,38,
+1951,I,1,,,R,Récapitulation (p. 38) : Chapitre Ier. Impôts directs et taxes assimilées,recouvrements,1660380719.90,bpt6k14228321,40,38,
+1951,I,2,,,R,Récapitulation (p. 38) : Chapitre II. Impôts indirects et taxes assimilées et produits du domaine,prevision,347700000,bpt6k14228321,40,38,
+1951,I,2,,,R,Récapitulation (p. 38) : Chapitre II. Impôts indirects et taxes assimilées et produits du domaine,droits_constates,337178610.50,bpt6k14228321,40,38,
+1951,I,2,,,R,Récapitulation (p. 38) : Chapitre II. Impôts indirects et taxes assimilées et produits du domaine,recouvrements,337178610.50,bpt6k14228321,40,38,
+1951,I,3,,,R,Récapitulation (p. 38) : Chapitre III. Produits des services et exploitations à caractère industriel,prevision,84600000,bpt6k14228321,40,38,
+1951,I,3,,,R,Récapitulation (p. 38) : Chapitre III. Produits des services et exploitations à caractère industriel,droits_constates,139026123.10,bpt6k14228321,40,38,
+1951,I,3,,,R,Récapitulation (p. 38) : Chapitre III. Produits des services et exploitations à caractère industriel,recouvrements,123305824.10,bpt6k14228321,40,38,
+1951,I,4,,,R,Récapitulation (p. 38) : Chapitre IV. Recettes diverses,prevision,341790000,bpt6k14228321,40,38,"récapitulation imprimée : droits constatés 414.058.780,60 pour 1.082.467.322,60 au détail (p. 32-34), soit 668.408.542 de moins ; recouvrements 166.323.892,60 comme au total de chapitre imprimé, alors que la somme des articles est 834.732.434,60 (même écart de 668.408.542, corrigé à la main au total de la section) : exceptions de l'imprimé, relues sur l'image"
+1951,I,4,,,R,Récapitulation (p. 38) : Chapitre IV. Recettes diverses,droits_constates,414058780.60,bpt6k14228321,40,38,"récapitulation imprimée : droits constatés 414.058.780,60 pour 1.082.467.322,60 au détail (p. 32-34), soit 668.408.542 de moins ; recouvrements 166.323.892,60 comme au total de chapitre imprimé, alors que la somme des articles est 834.732.434,60 (même écart de 668.408.542, corrigé à la main au total de la section) : exceptions de l'imprimé, relues sur l'image"
+1951,I,4,,,R,Récapitulation (p. 38) : Chapitre IV. Recettes diverses,recouvrements,166323892.60,bpt6k14228321,40,38,"récapitulation imprimée : droits constatés 414.058.780,60 pour 1.082.467.322,60 au détail (p. 32-34), soit 668.408.542 de moins ; recouvrements 166.323.892,60 comme au total de chapitre imprimé, alors que la somme des articles est 834.732.434,60 (même écart de 668.408.542, corrigé à la main au total de la section) : exceptions de l'imprimé, relues sur l'image"
+1951,I,5,,,R,Récapitulation (p. 38) : Chapitre V. Recettes des magasins des services administratifs,prevision,40000000,bpt6k14228321,40,38,
+1951,I,5,,,R,Récapitulation (p. 38) : Chapitre V. Recettes des magasins des services administratifs,droits_constates,9042839,bpt6k14228321,40,38,
+1951,I,5,,,R,Récapitulation (p. 38) : Chapitre V. Recettes des magasins des services administratifs,recouvrements,9042839,bpt6k14228321,40,38,
+1951,I,6,,,R,"Récapitulation (p. 38) : Chapitre VI. Prélèvements sur la Caisse de réserve, subventions et ristournes",prevision,1300000000,bpt6k14228321,40,38,
+1951,I,6,,,R,"Récapitulation (p. 38) : Chapitre VI. Prélèvements sur la Caisse de réserve, subventions et ristournes",droits_constates,1683750000,bpt6k14228321,40,38,
+1951,I,6,,,R,"Récapitulation (p. 38) : Chapitre VI. Prélèvements sur la Caisse de réserve, subventions et ristournes",recouvrements,1683750000,bpt6k14228321,40,38,
+1951,I,7,,,R,Récapitulation (p. 38) : Chapitre VII. Recettes d'ordre,prevision,,bpt6k14228321,40,38,prévisions et recouvrements : « » imprimé
+1951,I,7,,,R,Récapitulation (p. 38) : Chapitre VII. Recettes d'ordre,droits_constates,13090147.60,bpt6k14228321,40,38,prévisions et recouvrements : « » imprimé
+1951,I,7,,,R,Récapitulation (p. 38) : Chapitre VII. Recettes d'ordre,recouvrements,,bpt6k14228321,40,38,prévisions et recouvrements : « » imprimé
+1951,I,ORD,,,RT,Total de la section ordinaire,prevision,3758500000,bpt6k14228321,40,38,"récapitulation imprimée à la machine : 4.872.850.674,70 (droits constatés) et 3.979.981.886,10 (recouvrements), sommes des chapitres imprimés ; corrigée à la main de +668.408.542 (« plus-value réelle ») en 5.541.259.216,70 et 4.648.390.428,10, valeurs saisies ici, identiques au total imprimé du détail (p. 34) et à l'arrêté (recouvrements 4.648.390.428,10) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé, relue sur l'image"
+1951,I,ORD,,,RT,Total de la section ordinaire,droits_constates,5541259216.70,bpt6k14228321,40,38,"récapitulation imprimée à la machine : 4.872.850.674,70 (droits constatés) et 3.979.981.886,10 (recouvrements), sommes des chapitres imprimés ; corrigée à la main de +668.408.542 (« plus-value réelle ») en 5.541.259.216,70 et 4.648.390.428,10, valeurs saisies ici, identiques au total imprimé du détail (p. 34) et à l'arrêté (recouvrements 4.648.390.428,10) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé, relue sur l'image"
+1951,I,ORD,,,RT,Total de la section ordinaire,recouvrements,4648390428.10,bpt6k14228321,40,38,"récapitulation imprimée à la machine : 4.872.850.674,70 (droits constatés) et 3.979.981.886,10 (recouvrements), sommes des chapitres imprimés ; corrigée à la main de +668.408.542 (« plus-value réelle ») en 5.541.259.216,70 et 4.648.390.428,10, valeurs saisies ici, identiques au total imprimé du détail (p. 34) et à l'arrêté (recouvrements 4.648.390.428,10) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé, relue sur l'image"
+1951,II,7bis,,,R,Récapitulation (p. 38) : Chapitre VII bis. Fonds de concours,prevision,,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,II,7bis,,,R,Récapitulation (p. 38) : Chapitre VII bis. Fonds de concours,droits_constates,87225759.90,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,II,7bis,,,R,Récapitulation (p. 38) : Chapitre VII bis. Fonds de concours,recouvrements,67225759.90,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,II,SPEC,,,RT,Total de la section spéciale,prevision,,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,II,SPEC,,,RT,Total de la section spéciale,droits_constates,87225759.90,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,II,SPEC,,,RT,Total de la section spéciale,recouvrements,67225759.90,bpt6k14228321,40,38,prévisions : « » imprimé
+1951,III,8,,,R,Récapitulation (p. 38) : Chapitre VIII. Recettes extraordinaires,prevision,570800000,bpt6k14228321,40,38,
+1951,III,8,,,R,Récapitulation (p. 38) : Chapitre VIII. Recettes extraordinaires,droits_constates,553017045,bpt6k14228321,40,38,
+1951,III,8,,,R,Récapitulation (p. 38) : Chapitre VIII. Recettes extraordinaires,recouvrements,553017045,bpt6k14228321,40,38,
+1951,III,9,,,R,Récapitulation (p. 38) : Chapitre IX. Prélèvements sur la Caisse de réserve,prevision,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,9,,,R,Récapitulation (p. 38) : Chapitre IX. Prélèvements sur la Caisse de réserve,droits_constates,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,9,,,R,Récapitulation (p. 38) : Chapitre IX. Prélèvements sur la Caisse de réserve,recouvrements,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,10,,,R,Récapitulation (p. 38) : Chapitre X. Recettes extraordinaires diverses,prevision,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,10,,,R,Récapitulation (p. 38) : Chapitre X. Recettes extraordinaires diverses,droits_constates,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,10,,,R,Récapitulation (p. 38) : Chapitre X. Recettes extraordinaires diverses,recouvrements,,bpt6k14228321,40,38,« » imprimé (3 colonnes)
+1951,III,EXT,,,RT,Total de section extraordinaire,prevision,570800000,bpt6k14228321,40,38,
+1951,III,EXT,,,RT,Total de section extraordinaire,droits_constates,553017045,bpt6k14228321,40,38,
+1951,III,EXT,,,RT,Total de section extraordinaire,recouvrements,553017045,bpt6k14228321,40,38,
+1951,I,TOT,,,RG,Total général des recettes,prevision,4329300000,bpt6k14228321,40,38,"droits constatés et recouvrements : imprimé à la machine 5.513.093.479,60 et 4.600.224.691, corrigé à la main de +668.408.542 (« plus-value réelle ») en 6.181.502.021,60 et 5.268.633.233, valeurs saisies ici (relues sur l'image ; elles égalent le total imprimé + 668.408.542 et, pour les recouvrements, la somme des trois sections de l'arrêté) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé"
+1951,I,TOT,,,RG,Total général des recettes,droits_constates,6181502021.60,bpt6k14228321,40,38,"droits constatés et recouvrements : imprimé à la machine 5.513.093.479,60 et 4.600.224.691, corrigé à la main de +668.408.542 (« plus-value réelle ») en 6.181.502.021,60 et 5.268.633.233, valeurs saisies ici (relues sur l'image ; elles égalent le total imprimé + 668.408.542 et, pour les recouvrements, la somme des trois sections de l'arrêté) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé"
+1951,I,TOT,,,RG,Total général des recettes,recouvrements,5268633233,bpt6k14228321,40,38,"droits constatés et recouvrements : imprimé à la machine 5.513.093.479,60 et 4.600.224.691, corrigé à la main de +668.408.542 (« plus-value réelle ») en 6.181.502.021,60 et 5.268.633.233, valeurs saisies ici (relues sur l'image ; elles égalent le total imprimé + 668.408.542 et, pour les recouvrements, la somme des trois sections de l'arrêté) ; écart avec la somme des récapitulations imprimées : exception de l'imprimé"
