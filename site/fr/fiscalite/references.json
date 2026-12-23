@@ -568,6 +568,39 @@
       },
       "publisher": "Gallica, Bibliothèque nationale de France (notice cb344370734 ; volume bpt6k61802522)",
       "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k61802522"
+    },
+    {
+      "id": "cogneau2021taxation",
+      "type": "report",
+      "title": "Taxation in Africa from Colonial Times to Present: Evidence from former French colonies 1900-2018",
+      "author": [
+        {
+          "family": "Cogneau",
+          "given": "Denis"
+        },
+        {
+          "family": "Dupraz",
+          "given": "Yannick"
+        },
+        {
+          "family": "Knebelmann",
+          "given": "Justine"
+        },
+        {
+          "family": "Mesplé-Somps",
+          "given": "Sandrine"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "Paris School of Economics",
+      "number": "PSE Working Paper 2021-62 (halshs-03420664)",
+      "URL": "https://shs.hal.science/halshs-03420664"
     }
   ]
 }

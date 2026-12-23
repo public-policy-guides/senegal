@@ -80,6 +80,15 @@ rendement de la TVA](#sec-tva-rendement)).
 
 ### Continuités et ruptures
 
+Sous la colonie, les droits de douane sont une ressource de la fédération de l'[Afrique occidentale
+française](#g-aof) : ils sont perçus au niveau fédéral et alimentent le budget général de l'AOF, et
+non le budget local du Sénégal, dont l'annexe donne les séries (@sec-series-coloniales)
+[@cogneau2021taxation, p. 6]. Dans les anciennes colonies françaises d'Afrique qu'étudient Denis
+Cogneau, Yannick Dupraz, Justine Knebelmann et Sandrine Mesplé-Somps, les taxes sur le commerce
+extérieur fournissent en moyenne plus de 30 % des recettes publiques à la fin de la période
+coloniale. Elles restent à ce niveau jusqu'à la fin des années 1980, puis leur part est réduite de
+moitié [@cogneau2021taxation, p. 4].
+
 {{< include _gen/indirects-douane-chronologie.md >}}
 
 ## Dans les comptes {#sec-indirects-comptes}

@@ -206,3 +206,26 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   (tournure de dépouillement interdite sur la page publiée). Reformuler (ou sortir l'aveu vers ce backlog), puis
   `ppg-verify-all`. Bloque le passage de l'étape en bloquant dans les huit guides (gabarit du socle) : prévenir
   la session policy-lab-deploy une fois vert.
+
+## Période coloniale et 1960-1992 : ce que donnent les données de Cogneau (23/12)
+
+- **Fait** : deux phrases sur la douane fédérale de l'AOF dans `_impots_indirects.qmd` (« Continuités et
+  ruptures » des droits de douane), source `cogneau2021taxation` (WP PSE 2021-62, p. 4 et 6, `verifie` sur le PDF),
+  renvoi à l'annexe C. Figure `fig-ir-colonial-parts` passée en onglets riches (contrôle `figures_riches`).
+- [ ] **Encadré chiffré « douane de l'AOF »** (taxes sur le commerce extérieur de la fédération, série Cogneau
+  1905-1959) : **non retenu pour l'instant** (décision du 23/12). Raisons : le rendement actuel des droits de
+  douane n'est pas chiffré (TODO du chapitre : ligne TOFE vide) ; série AOF, pas Sénégal, en F de 1937 par habitant,
+  tous les 3 ans, non raccordable après 1960 ; le message tient en une phrase (fait). À rouvrir si l'on rédige
+  l'histoire de la douane (AOF → UDEAO 1966 → CEAO 1973 → UEMOA). Calcul indicatif non publié : commerce extérieur
+  ≈ 48 % des recettes fiscales de l'AOF en 1905, 43 % en 1955.
+- [ ] **Recettes du Sénégal 1960-1992** (lacune « régime de l'indépendance à 1992 ») : l'annexe des sources du WP
+  2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
+  1960 Zone franc ; 1961-1979 archives du FMI (archivescatalog.imf.org) ; 1980-2017 ICTD/UNU-WIDER GRD ; compléments
+  BCEAO (impôts sur le commerce 1980-90) et FERDI (indirects 1980-90, directs 1981-92). Les auteurs « prévoient de
+  publier » les séries (WP, p. 44 environ). Pistes publiques : **ICTD/UNU-WIDER GRD (1980+)** et **BCEAO EDEN
+  (1960-2017 annoncé)** pour une série de rendement 1980-1992 par grande catégorie ; 1960-1979 : rapports annuels de
+  la Zone franc (Comité monétaire) ou archives du FMI. Demander la série aux auteurs = envoi à un tiers (accord).
+- Rien pour les volumes cotisations sociales et retraites : transferts de sécurité sociale nuls dans la série AOF
+  jusqu'en 1959 ; antécédents à chercher dans les textes (Code du travail de l'outre-mer 1952, allocations
+  familiales, caisses de retraite de la fin des années 1950).
+
