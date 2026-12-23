@@ -178,4 +178,11 @@ anciennes colonies françaises d'Afrique, plus de 30 % des recettes jusqu'à la 
 [@cogneau2021taxation, p. 4]. La part des impôts directs passe d'environ un sixième en 1962 à
 près d'un tiers au début des années 1990. En 1994, la composition change de palier : la part du
 commerce extérieur tombe sous 30 % et celle des autres impôts approche la moitié des recettes
-fiscales, niveau qu'elle garde jusqu'en 1997.
+fiscales, niveau qu'elle garde jusqu'en 1997. C'est l'année de la dévaluation de 50 % du franc CFA.
+Selon la Banque mondiale, les recettes tirées des importations baissent alors plus que prévu, avec
+le volume des importations : une partie de la demande se reporte sur les produits locaux, des stocks
+ont été constitués à la fin de 1993 en prévision de la dévaluation, et les importations se
+déplacent vers des biens d'équipement moins taxés [@worldbank1996senegalicr, p. 3]. La dévaluation
+s'accompagne d'une réforme des droits de douane, ramenés d'une fourchette de 6 % à 124 % à une
+fourchette de 5 % à 45 %, et de la TVA, qui passe de cinq taux compris entre 7 % et 34 % à deux
+taux de 10 % et 20 % [@worldbank1996senegalicr, p. 4].

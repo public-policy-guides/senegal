@@ -243,7 +243,10 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   avant 1982 : **1973-1977 vérifiés** (BM 1720a-SE, 1979, Table 7 p. 58 : recettes courantes = R2 BCEAO à 0,1
   près) ; années 1960 : BM 212 vol. 3 (1973, Plasschaert, Table 6, exercices 1964/65-1971/72, détail par impôt) proche
   en ordre de grandeur mais alignement et nomenclature non établis (piste : détail des impôts 1965-1972) ; 1993 (première année civile : ventilation atypique non
-  expliquée), écart 1986, 1992 sur 18 mois (niveau non comparable ; parts seulement), rupture 1994.
+  expliquée), écart 1986, 1992 sur 18 mois (niveau non comparable ; parts seulement). Rupture 1994 **sourcée**
+  (BM ICR n° 15874, 26/06/1996, p. 3-4 : baisse des recettes d'importation, réforme tarifaire 6-124 % → 5-45 %, TVA
+  cinq taux 7-34 % → deux taux 10-20 %) ; à reporter aussi dans la chronologie TVA / douane (dispositifs) si un texte
+  daté est trouvé.
   Autres documents BM utiles non lus en détail : 11506-SE (sept. 1993), Public Expenditure Review (mai 1993).
 - [ ] Pistes restantes pour la période 1960-1992 (détail des impôts) : l'annexe des sources du WP
   2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
