@@ -16,8 +16,8 @@ citent dans leurs visas :
 
 | Texte local | Date délibération | Approbation | Source (ark) | Statut |
 |---|---|---|---|---|
-| Délibération du Conseil colonial **instituant un impôt sur le revenu** (« modifiée par les actes subséquents ») | **15 décembre 1932** | **31 décembre 1932** | `bpt6k54538854` et `bpt6k5454478x` (visas, OCR) | indice (fort) |
-| Délibération **instituant au Sénégal et dans la Circonscription de Dakar un impôt sur le chiffre d'affaires** | **8 novembre 1932** | **24 novembre 1932** | `bpt6k54538854` (visa, OCR) | indice (fort) |
+| Délibération **de la Commission permanente** du Conseil colonial **instituant un impôt sur le revenu** (« modifiée par les actes subséquents ») | **15 décembre 1932** | **31 décembre 1932, arrêté n° 3320 F du Gouverneur général** | `bpt6k54538854` et `bpt6k5454478x` (visas) ; `bpt6k5758414z` vue 60 (p. 53) | verifie (date, auteur, approbation) ; texte non lu |
+| Délibération **instituant au Sénégal et dans la Circonscription de Dakar un impôt sur le chiffre d'affaires** | **8 novembre 1932** | **24 novembre 1932** | `bpt6k54538854` (visa) ; texte adopté `bpt6k61802522` vues 57-70 | verifie (texte) ; approbation : indice |
 | Délibération portant réforme de l'IR | 11 juin 1935 (OCR du second fascicule : « 17 juin 1935 ») | non lu | `bpt6k5454478x` | indice |
 | Délibérations modifiant le taux de l'impôt sur le CA (et la part des chambres de commerce) | 1932 puis sessions ultérieures | non lu | les deux arks | indice |
 | Délibération du 9 novembre 1932 réglementant enregistrement, timbre, hypothèques | 9 nov. 1932 | non lu | `bpt6k5454478x` | indice |
@@ -82,6 +82,29 @@ fédéral. Aucune trace trouvée d'un IR fédéral de l'AOF avant la guerre. Mod
 retrouvée ; le JO Sénégal 1905-1959 est au CRL (catalogue du registre `sources-afrique-ouest`),
 mais les numéros de 1932-33 n'ont pas été ouverts. Ne pas confondre avec l'IR métropolitain
 (lois de 1914-1917), seul modèle attesté en note précédente.
+
+**Lu le 22/12 (API BnF, juriste, relu ici sur l'OCR)** — session extraordinaire de novembre 1932, ark
+`bpt6k61802522` (notice cb344370734) :
+- **Projet d'IR du 8/11/1932, rejeté** article par article (« Le Conseil n'adopte pas », vues 39-53), puis
+  délégation à la Commission permanente « pour étudier et voter, le cas échéant, le nouveau texte » (vue 53,
+  adopté). Contenu du projet (`verifie` comme projet, pas comme droit en vigueur) : établi à partir du
+  1/1/1933 ; exonération à la base de 30 000 F, déduction de 3 000 F pour les mariés (art. 4, vue 40) ; revenu de
+  l'année précédente (art. 6) ; déductions : intérêts, rentes, impôts directs, pertes (art. 7) ; revenus des
+  catégories foncier bâti et non bâti, valeurs mobilières, agriculture, mines, commerce, professions libérales,
+  traitements et pensions (art. 9, vue 42) ; taux 2 % jusqu'à 10 000 F, + 0,025 point par 1 000 F au-delà, plafond
+  5 % au-dessus de 100 000 F (art. 12, vue 43, image) ; majorations 25 % célibataires de plus de 30 ans sans
+  charge, 10 % mariés sans enfant depuis 2 ans (art. 13) ; réduction 5 % par personne à charge, plafond 1 500 F
+  (art. 14, vue 44).
+- **Texte adopté** : délibération de la **Commission permanente** du 15/12/1932, approuvée par arrêté n° 3320 F du
+  Gouverneur général du 31/12/1932 (note du trésorier-payeur Poësson, session de février 1933, `bpt6k5758414z`
+  vue 60, p. 53, `verifie`) ; art. 6 (déductions des traitements) et 25 (avis des Contributions directes)
+  cités. Barème et seuil définitifs **non lus** : le seuil de 30 000 F n'est qu'un indice (en 1934 il est « ramené à
+  18 000 F », session de juin 1935).
+- **CA** : délibération du 8/11/1932 adoptée (vues 57-69) ; taxe unique sur importations et exportations, taux
+  « 6,30 % », pétrole « 21,30 % » (délibération distincte, vues 69-70) ; exonérations transitoires jusqu'au
+  1/1/1935 (mil, riz, charbon, livres, engrais…).
+- Reports : texte du 15/12/1932 (JO du Sénégal de janvier 1933, ou arrêté 3320 F au JO AOF ; procès-verbal de la
+  Commission permanente) ; approbation de la délibération CA.
 
 ## Q3. Cédulaires et IGR d'après-guerre
 

@@ -1,0 +1,114 @@
+exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_francs,ark,vue,page_imprimee,note
+1949,I,1,,,R,Impôts directs et taxes assimilées,prevision,873700000,bpt6k1422831m,216,28,"Tableau n° 5 (Situation définitive des recettes et des dépenses de l'exercice 1949) : récapitulation par chapitre, 2 colonnes imprimées seulement (prévisions budgétaires, recouvrements effectués) ; pas de colonne droits constatés sur cette page. Montants en francs tels qu'imprimés ; aucune mention explicite « francs CFA » relevée sur les pages 215-223 consultées (monnaie non précisée dans l'imprimé)."
+1949,I,1,,,R,Impôts directs et taxes assimilées,recouvrements,1447928868.40,bpt6k1422831m,216,28,
+1949,I,2,,,R,"Impôts indirects et taxes assimilées et produits du Domaine",prevision,177475000,bpt6k1422831m,216,28,
+1949,I,2,,,R,"Impôts indirects et taxes assimilées et produits du Domaine",recouvrements,130746159.30,bpt6k1422831m,216,28,
+1949,I,3,,,R,Produits des services ou exploitation à caractère industriel,prevision,97650000,bpt6k1422831m,216,28,
+1949,I,3,,,R,Produits des services ou exploitation à caractère industriel,recouvrements,109044468.80,bpt6k1422831m,216,28,
+1949,I,4,,,R,Recettes diverses,prevision,190955000,bpt6k1422831m,216,28,
+1949,I,4,,,R,Recettes diverses,recouvrements,166183710.70,bpt6k1422831m,216,28,
+1949,I,5,,,R,Recettes des magasins des Services administratifs,prevision,10000000,bpt6k1422831m,216,28,
+1949,I,5,,,R,Recettes des magasins des Services administratifs,recouvrements,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,I,6,,,R,Prélèvements sur la Caisse de réserve,prevision,1314220000,bpt6k1422831m,216,28,
+1949,I,6,,,R,Prélèvements sur la Caisse de réserve,recouvrements,986770396.10,bpt6k1422831m,216,28,
+1949,I,7,,,R,Recettes d'ordre,prevision,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,I,7,,,R,Recettes d'ordre,recouvrements,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,I,ORD,,,RT,Total des recettes ordinaires,prevision,2664000000,bpt6k1422831m,216,28,
+1949,I,ORD,,,RT,Total des recettes ordinaires,recouvrements,2822673603.30,bpt6k1422831m,216,28,"écart imprimé : somme des 7 chapitres de la section (recouvrements) = 2.840.673.603,30, soit 18.000.000 F de plus que le total imprimé 2.822.673.603,30 ; chaque chapitre vérifié sur l'image (zoom) ; écart non localisable dans une ligne précise ; voir exception proposée (controle=section, colonne=recouvrements, cle=I)"
+1949,II,7bis,,,R,Fonds de concours du Budget général,prevision,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,II,7bis,,,R,Fonds de concours du Budget général,recouvrements,389030384,bpt6k1422831m,216,28,
+1949,II,SPEC,,,RT,Total de la section spéciale,prevision,,bpt6k1422831m,216,28,"ligne de total implicite (section à chapitre unique) : chiffre répété après la ligne du chapitre 7bis, non libellée dans l'imprimé; « » » imprimé (case vide)"
+1949,II,SPEC,,,RT,Total de la section spéciale,recouvrements,389030384,bpt6k1422831m,216,28,"ligne de total implicite (section à chapitre unique) : chiffre répété après la ligne du chapitre 7bis, non libellée dans l'imprimé"
+1949,III,8,,,R,Prélèvements à la Caisse de Réserve,prevision,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,8,,,R,Prélèvements à la Caisse de Réserve,recouvrements,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,9,,,R,Subventions ou fonds de concours extraordinaires,prevision,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,9,,,R,Subventions ou fonds de concours extraordinaires,recouvrements,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,10,,,R,Prélèvements sur la Caisse de réserve pour avances remboursables,prevision,900000,bpt6k1422831m,216,28,
+1949,III,10,,,R,Prélèvements sur la Caisse de réserve pour avances remboursables,recouvrements,900000,bpt6k1422831m,216,28,
+1949,III,11,,,R,Recettes extraordinaires diverses,prevision,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,11,,,R,Recettes extraordinaires diverses,recouvrements,,bpt6k1422831m,216,28,"« » » imprimé (case vide)"
+1949,III,EXT,,,RT,Total de la Section extraordinaire,prevision,900000,bpt6k1422831m,216,28,
+1949,III,EXT,,,RT,Total de la Section extraordinaire,recouvrements,900000,bpt6k1422831m,216,28,
+1949,I,TOT,,,RG,Totaux généraux des recettes,prevision,2664900000,bpt6k1422831m,216,28,
+1949,I,TOT,,,RG,Totaux généraux des recettes,recouvrements,3212603987.30,bpt6k1422831m,216,28,
+1949,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,prevision,36000000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§1, a-c)"
+1949,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,droits_constates,41376000,bpt6k1422831m,222,36,
+1949,I,1,1,1,L,Minimum fiscal : a) Habitants des communes et communes mixtes,recouvrements,25224689,bpt6k1422831m,222,36,
+1949,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,prevision,245600000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§1, a-c)"
+1949,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,droits_constates,250514445,bpt6k1422831m,222,36,
+1949,I,1,1,1,L,Minimum fiscal : b) Habitants des cercles,recouvrements,243643790,bpt6k1422831m,222,36,
+1949,I,1,1,1,L,Minimum fiscal : c) Population flottante,prevision,400000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§1, a-c)"
+1949,I,1,1,1,L,Minimum fiscal : c) Population flottante,droits_constates,685200,bpt6k1422831m,222,36,
+1949,I,1,1,1,L,Minimum fiscal : c) Population flottante,recouvrements,678800,bpt6k1422831m,222,36,
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : a) Bénéfices industriels et commerciaux,prevision,197000000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§2, a-d)"
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : a) Bénéfices industriels et commerciaux,droits_constates,454018630,bpt6k1422831m,222,36,
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : b) Professions non commerciales,prevision,3000000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§2, a-d)"
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : b) Professions non commerciales,droits_constates,4860948,bpt6k1422831m,222,36,
+1949,I,1,1,2,L,"Impôts cédulaires sur les revenus : c) Traitements, salaires et pensions",prevision,49500000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§2, a-d)"
+1949,I,1,1,2,L,"Impôts cédulaires sur les revenus : c) Traitements, salaires et pensions",droits_constates,101671258.90,bpt6k1422831m,222,36,
+1949,I,1,1,2,G,"Impôts cédulaires sur les revenus : a) à c) (total sous accolade, recouvrements)",recouvrements,447582218.20,bpt6k1422831m,222,36,"total imprimé sous accolade, colonne recouvrements seulement (lignes a à c)"
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,prevision,38500000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§2, a-d)"
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,droits_constates,68842008.70,bpt6k1422831m,222,36,
+1949,I,1,1,2,L,Impôts cédulaires sur les revenus : d) Revenus des valeurs mobilières,recouvrements,68842008.70,bpt6k1422831m,222,36,"ligne non groupée (hors accolade recouvrements a-c)"
+1949,I,1,1,3,L,Impôt général sur le revenu,prevision,75000000,bpt6k1422831m,222,36,
+1949,I,1,1,3,L,Impôt général sur le revenu,droits_constates,142909641,bpt6k1422831m,222,36,
+1949,I,1,1,3,L,Impôt général sur le revenu,recouvrements,113926282.50,bpt6k1422831m,222,36,
+1949,I,1,1,4,L,Amendes et pénalités,prevision,500000,bpt6k1422831m,222,36,
+1949,I,1,1,4,L,Amendes et pénalités,droits_constates,3492988,bpt6k1422831m,222,36,
+1949,I,1,1,4,L,Amendes et pénalités,recouvrements,,bpt6k1422831m,222,36,"« » » imprimé (case vide)"
+1949,I,1,1,,TA,Total de l'article 1er,prevision,645500000,bpt6k1422831m,222,36,
+1949,I,1,1,,TA,Total de l'article 1er,droits_constates,1068371119.60,bpt6k1422831m,222,36,
+1949,I,1,1,,TA,Total de l'article 1er,recouvrements,899897788.40,bpt6k1422831m,222,36,
+1949,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,prevision,20500000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§1, a-b)"
+1949,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,droits_constates,41019235,bpt6k1422831m,222,36,
+1949,I,1,2,1,L,Contribution foncière : a) Sur les propriétés bâties,recouvrements,32448056,bpt6k1422831m,222,36,
+1949,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,prevision,12500000,bpt6k1422831m,222,36,"accolade sur la colonne prévisions (§1, a-b)"
+1949,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,droits_constates,20591509,bpt6k1422831m,222,36,
+1949,I,1,2,1,L,Contribution foncière : b) Sur les propriétés non bâties,recouvrements,17153967.80,bpt6k1422831m,222,36,
+1949,I,1,2,2,L,Taxes des biens de main morte : a) Missions religieuses,prevision,10000,bpt6k1422831m,222,36,"accolade sur les colonnes prévisions et recouvrements (§2, a-b)"
+1949,I,1,2,2,L,Taxes des biens de main morte : a) Missions religieuses,droits_constates,3038,bpt6k1422831m,222,36,
+1949,I,1,2,2,L,Taxes des biens de main morte : b) Autres collectivités ou sociétés,prevision,4990000,bpt6k1422831m,222,36,"accolade sur les colonnes prévisions et recouvrements (§2, a-b)"
+1949,I,1,2,2,L,Taxes des biens de main morte : b) Autres collectivités ou sociétés,droits_constates,6603122,bpt6k1422831m,222,36,
+1949,I,1,2,2,G,"Taxes des biens de main morte (total sous accolade a-b, recouvrements)",recouvrements,4808205.50,bpt6k1422831m,222,36,"total imprimé sous accolade, colonne recouvrements"
+1949,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,prevision,2000000,bpt6k1422831m,222,36,
+1949,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,droits_constates,6353944,bpt6k1422831m,222,36,"voir note sur Total du chapitre I (TC) : ce montant n'apparaît pas retrouvé dans la somme imprimée du total du chapitre"
+1949,I,1,2,3,L,Taxe spéciale sur les propriétés non mises en valeur,recouvrements,,bpt6k1422831m,222,36,"« » » imprimé (case vide)"
+1949,I,1,2,,TA,Total de l'article 2,prevision,40000000,bpt6k1422831m,222,36,
+1949,I,1,2,,TA,Total de l'article 2,droits_constates,74570848,bpt6k1422831m,222,36,
+1949,I,1,2,,TA,Total de l'article 2,recouvrements,54410229.30,bpt6k1422831m,222,36,
+1949,I,1,3,1,L,Contribution mobilière,prevision,12000000,bpt6k1422831m,222,36,
+1949,I,1,3,1,L,Contribution mobilière,droits_constates,22876696,bpt6k1422831m,222,36,
+1949,I,1,3,1,L,Contribution mobilière,recouvrements,16951686.10,bpt6k1422831m,222,36,
+1949,I,1,4,1,L,Patentes,prevision,109000000,bpt6k1422831m,222,36,
+1949,I,1,4,1,L,Patentes,droits_constates,192652595,bpt6k1422831m,222,36,
+1949,I,1,4,1,L,Patentes,recouvrements,143499635.90,bpt6k1422831m,222,36,
+1949,I,1,4,2,L,Licences,prevision,3750000,bpt6k1422831m,222,36,
+1949,I,1,4,2,L,Licences,droits_constates,4370365,bpt6k1422831m,222,36,
+1949,I,1,4,2,L,Licences,recouvrements,3655097,bpt6k1422831m,222,36,
+1949,I,1,4,,TA,Total de l'article 4,prevision,112750000,bpt6k1422831m,222,36,
+1949,I,1,4,,TA,Total de l'article 4,droits_constates,197022960,bpt6k1422831m,222,36,
+1949,I,1,4,,TA,Total de l'article 4,recouvrements,147154732.90,bpt6k1422831m,222,36,
+1949,I,1,5,1,L,Taxe sur le bétail,prevision,46000000,bpt6k1422831m,222,36,
+1949,I,1,5,1,L,Taxe sur le bétail,droits_constates,48878710,bpt6k1422831m,222,36,
+1949,I,1,5,1,L,Taxe sur le bétail,recouvrements,43786572.50,bpt6k1422831m,222,36,
+1949,I,1,5,2,L,Taxe sur les armes à feu,prevision,1350000,bpt6k1422831m,222,36,
+1949,I,1,5,2,L,Taxe sur les armes à feu,droits_constates,1610100,bpt6k1422831m,222,36,
+1949,I,1,5,2,L,Taxe sur les armes à feu,recouvrements,1290882,bpt6k1422831m,222,36,
+1949,I,1,5,3,L,Autres taxes assimilées (vélocipèdes et motos),prevision,100000,bpt6k1422831m,222,36,
+1949,I,1,5,3,L,Autres taxes assimilées (vélocipèdes et motos),droits_constates,403585,bpt6k1422831m,222,36,
+1949,I,1,5,3,L,Autres taxes assimilées (vélocipèdes et motos),recouvrements,403585,bpt6k1422831m,222,36,
+1949,I,1,5,,TA,Total de l'article 5,prevision,47450000,bpt6k1422831m,222,36,
+1949,I,1,5,,TA,Total de l'article 5,droits_constates,50892395,bpt6k1422831m,222,36,
+1949,I,1,5,,TA,Total de l'article 5,recouvrements,45481039.50,bpt6k1422831m,222,36,
+1949,I,1,6,1,L,Taxe vicinale,prevision,,bpt6k1422831m,222,36,"« » » imprimé (case vide)"
+1949,I,1,6,1,L,Taxe vicinale,droits_constates,,bpt6k1422831m,222,36,"« » » imprimé (case vide)"
+1949,I,1,6,1,L,Taxe vicinale,recouvrements,,bpt6k1422831m,222,36,"« » » imprimé (case vide)"
+1949,I,1,7,1-5,G,"Recettes d'exercices antérieurs : 1) Impôts personnels, 2) Impôts fonciers, 3) Contribution mobilière, 4) Patentes et licences, 5) Taxes assimilées (groupe sous accolade)",prevision,16000000,bpt6k1422831m,223,38,"les 5 paragraphes sont listés sans valeur individuelle, une seule accolade groupant les 5 lignes pour les 3 colonnes"
+1949,I,1,7,1-5,G,"Recettes d'exercices antérieurs : 1) Impôts personnels, 2) Impôts fonciers, 3) Contribution mobilière, 4) Patentes et licences, 5) Taxes assimilées (groupe sous accolade)",droits_constates,382298430,bpt6k1422831m,223,38,
+1949,I,1,7,1-5,G,"Recettes d'exercices antérieurs : 1) Impôts personnels, 2) Impôts fonciers, 3) Contribution mobilière, 4) Patentes et licences, 5) Taxes assimilées (groupe sous accolade)",recouvrements,284033392.20,bpt6k1422831m,223,38,
+1949,I,1,7,,TA,Total de l'article 7,prevision,16000000,bpt6k1422831m,223,38,
+1949,I,1,7,,TA,Total de l'article 7,droits_constates,382298430,bpt6k1422831m,223,38,
+1949,I,1,7,,TA,Total de l'article 7,recouvrements,284033392.20,bpt6k1422831m,223,38,
+1949,I,1,,,TC,Total du chapitre I er,prevision,873700000,bpt6k1422831m,223,38,
+1949,I,1,,,TC,Total du chapitre I er,droits_constates,1789678504.60,bpt6k1422831m,223,38,"écart imprimé : somme des totaux d'article (TA1+TA2+art.3+TA4+TA5+art.6+TA7) = 1.796.032.448,60, soit 6.353.944 F de plus que le total imprimé ; cet écart correspond exactement au montant « droits constatés » de la ligne « Taxe spéciale sur les propriétés non mises en valeur » (article 2, §3) ; vérifié sur l'image (les prévisions et les recouvrements du chapitre, eux, concordent exactement) ; voir exception proposée (controle=chapitre, colonne=droits_constates, cle=I-1)"
+1949,I,1,,,TC,Total du chapitre I er,recouvrements,1447928868.40,bpt6k1422831m,223,38,

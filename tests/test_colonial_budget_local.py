@@ -46,3 +46,16 @@ def test_1913_total_recettes_ordinaires():
     r = [x for x in cache.lire(SID, D) if x["periode"] == "1913" and x["niveau"] == "RT" and x["section"] == "I"]
     assert {x["base"]: float(x["valeur"]) for x in r if x["valeur"]} == {"prevision": 2312942.15,
                                                                         "recouvrements": 2148890.68}
+
+
+def test_1949_vue_216():
+    # compte définitif 1949, ark bpt6k1422831m, vue 216 (p. 28), relu sur l'image
+    assert val(1949, "recouvrements", "RG", "Totaux généraux") == 3212603987.30
+    assert val(1949, "prevision", "RG", "Totaux généraux") == 2664900000
+
+
+def test_1954_vue_378():
+    # compte définitif 1954, ark bpt6k14228321, vue 378 (p. 44-45), relu sur l'image
+    assert val(1954, "recouvrements", "RG", "Total général") == 5987518229
+    assert val(1954, "droits_constates", "R", "Récapitulation : Chapitre Ier") == 1124940902
+    assert val(1954, "recouvrements", "R", "Récapitulation : Chapitre Ier") == 913262294

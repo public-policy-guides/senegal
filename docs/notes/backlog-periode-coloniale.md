@@ -178,5 +178,31 @@ Plan CI : `../cote-divoire/docs/notes/periode-coloniale-plan.md` (validé le 22/
 
 ## Prochaine action
 
-Relire et contrôler les saisies 1913/1926 rendues par l'agent (`uv run scripts/colonial_budget_local.py`,
-exceptions vérifiées sur l'image), puis 1949 et 1954.
+**22/12 soir (reprise handoff)** : saisies en vol par trois agents (1926 chap. II-VI + art. 4 détail ;
+1949 `bpt6k1422831m` 215-223 ; 1954 `bpt6k14228321` dès vue 345 — le volume réunit les comptes 1950-1954,
+comptes successifs vues 9, 128, 237, 345) ; juriste sur le texte IR du 15/12/1932 (cb344370734). Exceptions
+proposées par les agents, à vérifier et verser ici. `west-africa/scripts/gallica_openapi.py` : verrou
+inter-processus (`~/.cache/gallica/.verrou`) pour que plusieurs sessions respectent « une requête à la fois »
+— **non commité** (le dépôt porte aussi les deux entrées CI non commitées, à la session CI).
+- IR 1932 (juriste, fait) : projet du 8/11 rejeté ; texte adopté = Commission permanente 15/12/1932, arrêté GG
+  n° 3320 F du 31/12 (`verifie`) ; barème définitif non lu → report JO Sénégal janv. 1933 / JO AOF. Détail :
+  `textes-fiscaux-coloniaux.md` § Q2.
+- 1926 (agent, contrôlé ici) : chap. I complet (art. 3 décomposition, art. 4 détail vues 13-14) et chap. II
+  (enregistrement, timbre, domaine, forêts ; vues 14-16) ; 1926 : 14 exacts, 3 exceptions (dont domaine, coquille
+  15 000 pour 150 000, relue sur l'image vue 16). Le fichier a dû être reconstruit (virgules non protégées dans
+  `note` de 8 lignes, section « II » du chap. II ramenée à « I ») ; le script refuse désormais un nombre de champs
+  incorrect. **Reste 1926** : chap. III-VI (vues 17-20 et suivantes) ; détail nature × circonscription des art.
+  enregistrement et domaine non saisi (totaux par circonscription seulement).
+
+**23/12** : saisies des agents du 22/12 relues et contrôlées (219 exacts, 12 exceptions vérifiées ; 1949 vue 216 et
+1954 vue 378 relues ici sur l'image) ; tests figés 1949 et 1954 ajoutés (7 verts). Couverture :
+- 1949 (`bpt6k1422831m`) : récapitulation par chapitre (vue 216) + détail du chapitre 1er (impôts directs) ; pas de
+  colonne des droits constatés dans ce compte. **Report** : détail chapitres 2-7 (vues 217-223 à repérer).
+- 1954 (`bpt6k14228321`) : récapitulation des 20 chapitres (vue 378) + détail chap. I-V (impôts sur le revenu,
+  contribution mobilière, foncier, patentes) et budget d'équipement. **Report** : détail chap. VI (taxes sur les
+  transactions) et XIII (enregistrement) au moins ; recouvrements du budget d'équipement non imprimés ligne à ligne
+  (exception).
+- 1926 : chap. III-VI restent (vues 17-20 et suivantes).
+
+Prochaine étape : table libellé → rubrique (la récapitulation par chapitre suffit pour 1949/1954), puis figure
+budget local seul (Q3).

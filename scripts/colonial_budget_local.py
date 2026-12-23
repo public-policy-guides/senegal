@@ -39,7 +39,12 @@ SOURCE = "Colonie du Sénégal, compte définitif des recettes du budget local, 
 
 def lire(p):
     with p.open(encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        rows = list(csv.DictReader(f))
+    # Une virgule non protégée dans `note` décale les champs sans erreur : la refuser.
+    mauvaises = [i + 2 for i, r in enumerate(rows) if None in r or None in r.values()]
+    if mauvaises:
+        sys.exit(f"{p.name} : nombre de champs incorrect aux lignes {mauvaises[:10]} (guillemets autour de `note` ?)")
+    return rows
 
 
 def montant(r):
