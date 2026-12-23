@@ -296,5 +296,26 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   OCR vue 347). Report : vue 347 sur l'image ; budget primitif 1950 / budgets supplémentaires. Remboursement de
   l'avance 1951 non trouvé (compte 1952, chapitre « Avances remboursables » vers vue 206 à lire).
 
-Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
-(périmètre, décision D2).
+- **Lot de reports mineurs (23/12 soir, documentaliste, contrôlé ici)** :
+  - **Avance de 700 MF (1951) : remboursement à partir de 1954** (`verifie`). Compte 1952 (`bpt6k14228321` vue 206,
+    p. 108) : chap. XXIII « Avances remboursables » vide. Compte 1953 (vue 342, annexe C) : « Avance de Trésorerie de
+    700.000.000 destinée à couvrir le déficit de l'exercice 1951 et remboursable à partir de 1954 ». Compte 1954 (vue
+    408, p. 76, image relue ici) : dépenses, chap. I art. 2 « Avances du Trésor » § 1 « Annuité de remboursement de
+    l'avance de trésorerie » 245 096 000 F (crédits = mandats = paiements). Report : solde après 1954 (comptes 1955+).
+  - **1950 vue 347** (`verifie`, image) : total des prévisions de la section ordinaire dans le détail « 2.534.000.000 »
+    (droits constatés 3 828 282 231 ; recouvrements 3 133 648 316) ; confirme les deux versions des prévisions
+    (crédits primitifs 2 867 MF). Point clos.
+  - **Chiffre d'affaires 1949** : taxe locale sur le CA, 97 487 017,30 F recouvrés pour 150 MF prévus (vue 223 p. 38 ;
+    vue 198 p. 10 : « la taxe sur le chiffre d'affaires n'a rapporté que 97 millions pour 150 millions de
+    prévisions », `verifie`) ; 1950 : 221,9 MF pour 420 MF (vue 326, `verifie`) ; aucune taxe indirecte locale en
+    1948. Taxe nouvelle, en montée : explication du 6,3 % de 1949 (première ou deuxième année de perception, année
+    incomplète plausible : `indice`). **Acte instituant la taxe (date, taux) : indécidable en ligne** (JO AOF hors
+    Gallica) ; à chercher aux ANOM/ANS, dans Bourcart (1956) ou les débats du Grand Conseil. Report : ordre de
+    recettes vue 363 de 1950 (« Part Budget sur produit taxe chiffre affaires ») non lu sur l'image.
+  - **1934, antérieurs du CA** (`bpt6k54473661`) : chap. VI « Recettes des exercices antérieurs » (vue 24 ; tableau
+    vue 71) en une ligne sans ventilation (1 007 716,29 F recouvrés) ; chap. II art. 5 = 25 693 562,07 F, ligne unique.
+    Ni établi ni exclu : CSV de périmètre inchangé (`non_etabli`).
+
+Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
+d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
+vue 363 de 1950, 1925).
