@@ -74,12 +74,21 @@ Lu dans l'annexe (`verifie`, texte du PDF) :
 
 ## Incidence sur les décisions
 
-- **D3 (grille)** : la comparaison conforte « ristournes du budget général » à part (Cogneau les annule en
-  consolidation) ; elle ajoute deux points : (i) isoler la **taxe sur le bétail** (rubrique propre, rattachée au
-  groupe capitation dans la figure), (ii) noter la convention de l'enregistrement. « Exercice propre » : sans
-  équivalent chez Cogneau (comptes définitifs tels qu'imprimés) ; reco inchangée.
-- **D2 (1913)** : la convention de Cogneau est la somme des deux budgets. Reco révisée : hors figure des parts (les
-  directs du service local ne sont pas ventilés) mais, en note, total de la colonie = service local + pays de
-  protectorat (calcul signalé, transferts entre les deux à vérifier) ; saisir le reste du protectorat (vues 13-15).
-- **D1 (figure)** : remplacer 1926 par 1925 avant toute intégration ; une phrase de recoupement avec l'AOF (part du
-  Sénégal) peut accompagner la figure.
+**Principe (consigne de l'utilisateur, 23/12)** : Cogneau sert aux **vérifications**, pas de norme. Notre grille
+suit la structure et la nature juridique des comptes imprimés du Sénégal. Quand nos conventions diffèrent, on
+passe des unes aux autres par une table de correspondance dans `scripts/colonial_cogneau_comparaison.py`, sans
+modifier nos rubriques.
+
+- **D3 (grille)** :
+  - « ristournes du budget général » à part : justifié pour une raison propre (c'est un transfert, pas un impôt) ;
+    Cogneau les annule aussi.
+  - **taxe sur le bétail** : elle reste là où l'imprimé la classe (taxes assimilées). Seul un code de
+    sous-rubrique est utile, pour que la comparaison la regroupe avec la capitation à la manière de Cogneau
+    (écart de 2 à 3 points, expliqué par cette différence de convention).
+  - enregistrement : il reste où l'imprimé le classe ; la correspondance se fait dans le script.
+  - « exercice propre » : c'est notre convention ; reco inchangée.
+- **D2 (1913)** : la somme des deux budgets est une convention de Cogneau ; on ne la reprend pas. Reco : le service
+  local seul, hors figure des parts (ses impôts directs ne sont pas ventilés). Le budget des pays de protectorat
+  (vues 13-15) n'est saisi que s'il faut vérifier un écart avec Cogneau : priorité basse.
+- **D1 (figure)** : remplacer 1926 par 1925 avant toute intégration (1926 est atypique, chute du franc ; raison
+  propre). Une phrase de recoupement avec l'AOF (part du Sénégal) peut accompagner la figure.

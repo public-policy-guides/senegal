@@ -334,6 +334,11 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   fonds de concours divers (Dakar 394 282 F, spahis, gendarmerie…), § 27 (part de la taxe additionnelle affectée aux
   octrois) prévu 5,313 MF, rien recouvré. Reports : § 1-10 (vue 40) non lus ; vue 38 à relire sur image.
 
+- **Consigne (23/12)** : Cogneau sert aux vérifications, pas de norme. Nos rubriques suivent l'imprimé et la
+  correspondance avec ses conventions se fait dans le script de comparaison. D2 : on ne fait pas la somme avec le
+  protectorat (vues 13-15 en priorité basse). D3 : la taxe sur le bétail reste en taxes assimilées, avec un code de
+  sous-rubrique pour la comparaison. Détail : `comparaison-cogneau-budget-local.md`.
+
 Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
 d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
 1925).
