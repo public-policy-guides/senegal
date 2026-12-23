@@ -78,7 +78,7 @@ def test_parts_fiscales_somment_a_100():
     pytest.importorskip("pandas")
     from reperes_senegal import colonial
     p = colonial.parts()
-    assert list(p.index) == ["1926", "1937", "1949", "1954"]
+    assert list(p.index) == ["1926", "1937", "1949", "1950", "1952", "1954"]
     assert (p.drop(columns="total_fiscal").sum(axis=1).round(6) == 100).all()
 
 
@@ -118,3 +118,9 @@ def test_patente_ca_valeurs_figees():
     assert v(1932, "3", "TA", "recouvrements") == 26685487.73  # bpt6k5445958x vue 70
     assert v(1933, "5", "L", "recouvrements") == 36773282.47  # bpt6k54473572 vue 78
     assert v(1936, "3", "TA", "recouvrements") == 4767849.88  # bpt6k5447386s vue 82
+
+
+def test_1950_1952_totaux_generaux():
+    # recouvrements, total général imprimé : 1950 bpt6k1422831m vue 337 (p. 20) ; 1952 bpt6k14228321 vue 157 (p. 38)
+    assert val(1950, "recouvrements", "RG", "Totaux généraux") == 3623899700.40
+    assert val(1952, "recouvrements", "RG", "Total général") == 5639608008

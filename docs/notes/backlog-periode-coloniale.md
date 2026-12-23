@@ -252,6 +252,14 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   (§ Q5 `verifie`). Reports : acte instituant la taxe locale sur le CA (1948-49) ; clé de répartition (Bourcart
   1956) ; comptes 1951-53. Note : Gallica s'atteint par `gallica_openapi.py` (le site renvoie 403) — le préciser
   dans la consigne des juristes.
+- **1950 et 1952 saisis en entier** (deux documentalistes, contrôlés ici) : 1950 `bpt6k1422831m` vues 337-349,
+  1952 `bpt6k14228321` vues 145-157 ; 7 exercices, 689 contrôles exacts, 38 exceptions de l'imprimé (13 en 1950,
+  3 en 1952, relues sur l'image par les agents) ; rubriques ajoutées ; `colonial.parts()` prend désormais tous les
+  exercices sauf 1913. Chiffre d'affaires : 6,3 % (1949) → 13,9 % (1950) → 16,3 % (1952) → 21,3 % (1954) : montée
+  de la taxe locale. **Reports** : 1950, prévisions de la récapitulation (p. 20) supérieures de 333 MF au détail
+  (chap. I 123 MF, chap. II 210 MF) — sans doute budget supplémentaire, non vérifié ; restes à recouvrer et
+  détails par circonscription non saisis ; 1951 et 1953 restent à saisir (même volume `bpt6k14228321`, comptes
+  vers les vues 9 et 237) ; rubrique `impots_directs_non_ventiles` à 10-18 % en 1949-1952 (à expliquer, lien D3).
 
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
