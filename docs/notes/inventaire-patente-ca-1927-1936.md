@@ -9,6 +9,13 @@ l'API ; la page imprimée est entre parenthèses. Chiffres = « recouvrements ef
 
 Rappel déjà saisi : 1926 = `bpt6k5446463t` (vue 13), 1937 = `bpt6k1192402q` (vue 85).
 
+
+> **Saisie faite le 23/12 (lue sur l'image)** : `sources/transcriptions/colonial/senegal_patente_ca_1925_1936.csv`
+> (1925, 1927-1936 ; 39 totaux d'article exacts, test figé). Le CSV fait foi ; chiffres OCR du tableau ci-dessous
+> corrigés par l'image : 1928 Patentes 65 529 271,28 ; 1933 Patentes 6 663 692,53 ; 1934 Patentes 3 707 788,54 ;
+> 1936 Licences 370 891,17 et total art. 3 4 767 849,88. **Écart 1935 tranché** : la narration (5 159 877) inclut
+> 1 182 125,07 F de recouvrements d'exercices antérieurs ; le tableau (3 977 751,76) est l'exercice propre.
+
 ## Tableau
 
 | Exercice | Ark | Nature | Vues utiles | Intitulés exacts des lignes (tableau des recettes, chap. I art. 3, sauf mention) | Chiffre indice (F, recouvré) | Remarque |

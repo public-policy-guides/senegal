@@ -236,6 +236,16 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   1925 existe, `bpt6k5446449j`). Points à trancher avant saisie (périmètre de « Patentes » 1927-31, écart 1935 tableau
   / narration, surtaxe essences 1935-36). Saisie : `sources/transcriptions/colonial/senegal_patente_ca_1925_1936.csv`
   (hors glob du budget complet).
+- **Série patente + taxe additionnelle + CA saisie** (documentaliste, contrôlée ici) :
+  `senegal_patente_ca_1925_1936.csv`, 1925 et 1927-1936, lue sur l'image ; 39 totaux d'article exacts (test figé
+  `test_patente_ca_*`) ; montants maculés déduits des totaux et restes imprimés, signalés en note. Recouvrements
+  (MF) : art. 3 « Patentes et licences » 37,7 (1925) → 64-66 (1927-30) → 38,3 (1931) → 26,7 (1932, dont taxe
+  additionnelle 20,8) → 4,3-7,4 (1933-36) ; CA chap. II art. 5 : 36,8 (1933), 25,7, 15,8 (y c. surtaxe essences),
+  25,8 (1936). **Reports** : notes (4)(a) 1930 et (a) 1931 non retrouvées ; ventilation par circonscription de la
+  taxe additionnelle 1927-28 non saisie ; taxe additionnelle 1925 non vérifiée ; 1929 note (1) : ventilation des
+  droits constatés seulement ; recouvrements de certains exercices incluent des exercices antérieurs (1928, 1936 :
+  voir notes) — à harmoniser avant figure ; intégration à la série/figure des parts (rubrique
+  `patente_taxe_additionnelle`) liée à D1/D3.
 
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
