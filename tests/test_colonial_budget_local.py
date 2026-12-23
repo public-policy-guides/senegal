@@ -80,3 +80,41 @@ def test_parts_fiscales_somment_a_100():
     p = colonial.parts()
     assert list(p.index) == ["1926", "1937", "1949", "1954"]
     assert (p.drop(columns="total_fiscal").sum(axis=1).round(6) == 100).all()
+
+
+def _patente_ca():
+    p = RACINE / "sources" / "transcriptions" / "colonial" / "senegal_patente_ca_1925_1936.csv"
+    with p.open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def test_patente_ca_1925_1936_totaux_d_article():
+    # somme des paragraphes = total d'article imprimé (TA), à l'arrondi du centime
+    rs = _patente_ca()
+    groupes = {}
+    for r in rs:
+        if not r["montant_francs"]:
+            continue  # colonne non imprimée (« » »)
+        k = (r["exercice"], r["chapitre"], r["article"], r["colonne"])
+        g = groupes.setdefault(k, {"L": 0.0, "TA": None})
+        if r["niveau"] == "L":
+            g["L"] += float(r["montant_francs"])
+        elif r["niveau"] == "TA":
+            g["TA"] = float(r["montant_francs"])
+    controles = [g for g in groupes.values() if g["TA"] is not None]
+    assert len(controles) == 39
+    assert all(abs(g["TA"] - g["L"]) < 0.015 for g in controles)
+
+
+def test_patente_ca_valeurs_figees():
+    rs = _patente_ca()
+
+    def v(ex, art, niveau, col, par=""):
+        r = [x for x in rs if x["exercice"] == str(ex) and x["article"] == art and x["niveau"] == niveau
+             and x["colonne"] == col and (not par or x["paragraphe"] == par)]
+        assert len(r) == 1, (ex, art, niveau, col, par, len(r))
+        return float(r[0]["montant_francs"])
+
+    assert v(1932, "3", "TA", "recouvrements") == 26685487.73  # bpt6k5445958x vue 70
+    assert v(1933, "5", "L", "recouvrements") == 36773282.47  # bpt6k54473572 vue 78
+    assert v(1936, "3", "TA", "recouvrements") == 4767849.88  # bpt6k5447386s vue 82

@@ -111,10 +111,12 @@ définitif **introuvable en ligne** :
 - JO du Sénégal (notice BnF cb40136604r) : « Gallica intra muros » seulement (service Issues : 401) ; JO de l'AOF :
   aucune année numérisée selon le guide BnF des publications officielles coloniales. Procès-verbaux de la
   Commission permanente de décembre 1932 : non repérés (Issues ne liste que les sessions ordinaires).
-- Délibération du **30/05/1933** complétant celle du 15/12/1932 (`bpt6k57588091`, vues 41-42, p. 39-40, `indice`) :
+- Délibération du **30/05/1933** complétant celle du 15/12/1932 (`bpt6k57588091`, vues 41-42, p. 39-40, `verifie` sur l'image le 23/12 : visa de la délibération du 15/12/1932 « approuvée le 31 décembre 1932 », séance du 30 mai 1933 « sous réserve de l'approbation du Gouverneur général ») :
   art. 6 (déduction des versements de retraite et primes d'assurance-vie, plafond 6 % des rémunérations ; frais de
   passage France-colonie ; abattement de 25 % sur la valeur locative des maisons, 40 % des usines) ; art. 10
-  remplacé (majoration de 10 % pour les célibataires ou divorcés de plus de 30 ans sans charge) ; art. 27 (droit de
+  remplacé (« majoré de 10 % pour les contribuables âgés de plus de trente ans qui sont célibataires ou divorcés et
+  qui n'ayant pas d'enfants n'ont aucune personne à leur charge » ; les versements des anciens combattants ne sont pas
+  plafonnés, loi du 4 août 1923) ; art. 27 (droit de
   communication).
 - Délibération du 17/06/1935 (`bpt6k54538854`, vues 133-136, `indice` pour le dispositif) : art. 8 remplacé
   (réduction fixe de 50 F par personne à charge, au plus la moitié de l'impôt) ; exonération à la base de 18 000 F
@@ -158,13 +160,58 @@ définitif **introuvable en ligne** :
 - **Ancêtre : la « taxe additionnelle à la patente »** (documentaliste, 23/12). Compte définitif 1926
   (`bpt6k5446463t`, vue 13, p. 11, `verifie` sur l'image) : la décomposition par circonscription des
   recouvrements de l'article 3 a une colonne « Patentes et taxe additionnelle » (77 259 608,34 F, dont Dakar
-  29,9 M F, Kaolack 20,3 M F, Rufisque 16,1 M F) ; vue 12 : la taxe additionnelle « constitue le gros appoint des
-  recettes du budget » (`indice`, OCR). Session extraordinaire de novembre 1932 (`bpt6k61802522`, `indice`, OCR) :
+  29,9 M F, Kaolack 20,3 M F, Rufisque 16,1 M F) ; vue 12 (p. 10, `verifie` sur l'image) : la taxe additionnelle « qui constitue le gros appoint des
+  recettes du budget du Sénégal, est définitivement bien assise, d'un établissement et d'un recouvrement faciles » ;
+  patentes 78 430 663,97 F, licences 880 164,76 F, article 3 : 79 310 828,73 F. Session extraordinaire de novembre 1932 (`bpt6k61802522`, `verifie` sur l'image, vues 11, 14, 256, 257) :
   taxe assise sur la valeur des marchandises à l'entrée et à la sortie de la colonie (vue 11) ; arrêt de la Cour
-  d'appel de Dakar du 19/02/1932 lui reconnaissant le caractère de contribution indirecte (vue 14) ; d'où le
+  d'appel de Dakar du 19/02/1932 lui reconnaissant le caractère de contribution indirecte (vue 14, « un arrêt rendu par la Cour d'appel de Dakar, le 19 février dernier » ; l'année 1932 se déduit de la session) ; d'où le
   « simple changement de nom » en impôt sur le chiffre d'affaires, mêmes assiette et tarifs ; prévision de
-  38 M F transférée du chapitre I au chapitre II (vues 256-257). Explique la chute apparente des patentes
-  (79,3 M F en 1926, 5,3 M F en 1937). Reports : relire sur l'image vue 12 (1926) et vues 11, 14, 256-257 (1932).
+  38 M F transférée du chapitre I au chapitre II (vues 256-257 : chapitre I 69 995 000 → 32 898 000 F ; chapitre II 4 590 000 → 42 990 000 F ; transfert de « 38 000 000 », ramené à 38 400 000 F sur la base d'un mouvement commercial de 609,5 M F). Même rapport : taux de la taxe additionnelle « fixé à 6,30 % », ramené à 4,20 % (dont 3,90 % pour les budgets, 0,30 % pour les chambres de commerce) avec l'octroi de mer (vues 11, 14) ; IR : rubrique nouvelle de « 700 000 francs » prévus, dont environ 4/7 à reverser au budget de la Circonscription de Dakar (vue 257). Explique la chute apparente des patentes
+  (79,3 M F en 1926, 5,3 M F en 1937). Relecture sur l'image faite le 23/12 : aucun report.
+
+## Q5 — Chiffre d'affaires au budget local après 1946 (documentaliste, passe 1, ~25 min)
+
+**Question** : pourquoi sa part passe de 46 % (1937) à 6 % (1949), puis 21 % (1954) ?
+
+**Conclusion (`verifie` pour la structure comptable, `indice` pour le mécanisme juridique)** : ce n'est ni une
+chute de l'assiette ni la dévaluation. Après 1946 les impôts indirects sont attribués au **budget général de
+l'AOF** ; le budget local du Sénégal en reçoit une part en **ristournes** (rangées au chapitre VI « Subventions et
+ristournes », donc hors recettes fiscales de la série), et ne perçoit en propre qu'une « taxe locale » naissante.
+
+Preuves (volume `bpt6k1422831m`, comptes définitifs 1947-1950) :
+- **1947** (vues 17-18, 35-36) : le budget local n'a **aucun chapitre d'impôts indirects** ; le chap. II est le
+  seul « Produits du domaine » ; équilibre par une subvention du budget général de 346,9 MF (`verifie`).
+- **1948** (vue 122, p. 36) : chap. VI « Ristournes du Budget général » : « Ristournes (articles 38, 24 dernier
+  alinéa **loi 29 août 1947**) » 409,1 MF + fonds de concours 186,9 MF ; avance du budget général 280,2 MF ;
+  toujours pas de taxe indirecte locale (vue 100) (`verifie`).
+- **1949** (vue 226, p. 44) : chap. VI art. 3 « Ristournes » **920 MF** + subvention de fonctionnement 48,8 MF
+  = 968,8 MF, soit **34,33 %** des recettes ordinaires (vue 198), contre **97,5 MF** pour la taxe locale sur le
+  chiffre d'affaires (« n'a rapporté que 97 millions pour 150 millions de prévisions », vue 198 ; 73,7 % des
+  prévisions, art. 3 chap. II, vue 223). Les impôts indirects locaux sont donc 6 % de la série fiscale alors
+  que les ristournes pèsent six fois plus que la taxe locale (`verifie` sur l'OCR, chiffres 920/48,8/968,8 recoupés).
+- **1950** (vue 326, p. 9) : la taxe locale passe à 222 MF pour 420 MF prévus ; vue 363 : ordres de recettes
+  « Trésorier général — Part Budget sur produit taxe chiffre affaires » (partage du produit encaissé par le
+  Trésor ; `indice`, OCR) ; 1954 : 734,7 MF (21 %) : la taxe locale a monté en puissance.
+- **Cadre juridique** (`indice`, source secondaire) : la loi du 29 août 1947 (Grands Conseils) valide l'art. 7 du
+  décret organique du 18 avril 1904, modifié par celui du 8 janvier 1942, qui attribue au budget général « le
+  produit de tous les impôts, taxes, contributions et droits indirects » ; le Grand Conseil institue les taxes au
+  profit du budget général, les Conseils généraux pour les budgets locaux ; ristournes réparties par le Grand
+  Conseil (Th. Diouf, mémoire EBAD 2011, memoireonline.com, « Le Grand Conseil de l'AOF ») — **texte de la loi non
+  lu**. La loi 47-1629 est citée par d'autres sources comme loi du 29 août 1947.
+
+**Hypothèses écartées** : dévaluation (1945, 1948) : explique en partie le niveau nominal mais pas un
+rapport 46 % → 6 % ; non nécessaire. Création tardive : vraie au sens où la taxe locale n'apparaît qu'en 1949 au
+budget local (absente 1947-48, `verifie`), mais le fait déterminant est l'attribution des indirects au budget général.
+
+**Non trouvé** : texte instituant la taxe locale au Sénégal (délibération du Conseil général / arrêté, 1948-49) ; taux
+et assiette ; clé de partage des ristournes ; le texte de l'art. 38-24 de la loi 29 août 1947 ; JO AOF 1948-49
+(hors Gallica). La loi métropolitaine 49-1642 du 31 déc. 1949 (taxe locale additionnelle) est un homonyme : ne pas
+l'assimiler à l'AOF sans texte. Rien lu non plus sur la **période 1951-1953** (ristournes vs taxe locale).
+
+**Reports** : (1) Légifrance/Gallica : loi 47-1629 art. 38-39 ; (2) PV Conseil général du Sénégal 1948-49 et
+Grand Conseil (ANOM, archives.sn) ; (3) ajouter à la série une rubrique « ristournes du budget général » (1948-54)
+pour donner une série « chiffre d'affaires + ristournes » comparable à 1937 ; (4) relire à l'image vue 223/226
+(OCR de colonnes mêlées) ; (5) comptes 1951-1953 : transition.
 
 ## Reports et lacunes (à verser au backlog)
 

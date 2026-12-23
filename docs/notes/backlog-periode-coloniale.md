@@ -222,5 +222,30 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   capitation 15 % (1926) → 38 % (1937) → 17-24 % (1949-1954) ; IR ≈ 40 % dès 1949 ; chiffre d'affaires 46 % en
   1937, 6 % en 1949, 21 % en 1954 (à expliquer : transfert au budget général après 1946 ?).
 
+**23/12 soir** (trois documentalistes, contrôlés ici) :
+- Indices 1926 vue 12, nov. 1932 (vues 11, 14, 256-257) et 30/05/1933 (vues 41-42) relus sur l'image : `verifie`
+  (`textes-fiscaux-coloniaux.md` § Q2, Q4). Taux de la taxe additionnelle 6,30 % ramené à 4,20 % ; transfert 38,4 MF
+  du chap. I au chap. II.
+- **Chiffre d'affaires 1949 expliqué** (§ Q5) : après 1946 les impôts indirects vont au budget général de l'AOF ;
+  le budget local reçoit des **ristournes** (920 MF en 1949, chap. VI « Subventions et ristournes », hors série
+  fiscale) ; taxe locale sur le CA naissante (97,5 MF). Structure `verifie` (OCR), cadre juridique `indice` (loi du
+  29/08/1947, source secondaire). **Reports** : lire la loi 47-1629 art. 38-39 ; rubrique « ristournes du budget
+  général » (série comparable à 1937) — choix de grille, cf. D3 ; relire vues 223 et 226 sur l'image ; comptes 1951-53 ;
+  texte instituant la taxe locale sur le CA au Sénégal (JO AOF 1948-49 hors Gallica).
+- **Inventaire 1925-1936** : `docs/notes/inventaire-patente-ca-1927-1936.md` (un compte définitif par exercice ;
+  1925 existe, `bpt6k5446449j`). Points à trancher avant saisie (périmètre de « Patentes » 1927-31, écart 1935 tableau
+  / narration, surtaxe essences 1935-36). Saisie : `sources/transcriptions/colonial/senegal_patente_ca_1925_1936.csv`
+  (hors glob du budget complet).
+- **Série patente + taxe additionnelle + CA saisie** (documentaliste, contrôlée ici) :
+  `senegal_patente_ca_1925_1936.csv`, 1925 et 1927-1936, lue sur l'image ; 39 totaux d'article exacts (test figé
+  `test_patente_ca_*`) ; montants maculés déduits des totaux et restes imprimés, signalés en note. Recouvrements
+  (MF) : art. 3 « Patentes et licences » 37,7 (1925) → 64-66 (1927-30) → 38,3 (1931) → 26,7 (1932, dont taxe
+  additionnelle 20,8) → 4,3-7,4 (1933-36) ; CA chap. II art. 5 : 36,8 (1933), 25,7, 15,8 (y c. surtaxe essences),
+  25,8 (1936). **Reports** : notes (4)(a) 1930 et (a) 1931 non retrouvées ; ventilation par circonscription de la
+  taxe additionnelle 1927-28 non saisie ; taxe additionnelle 1925 non vérifiée ; 1929 note (1) : ventilation des
+  droits constatés seulement ; recouvrements de certains exercices incluent des exercices antérieurs (1928, 1936 :
+  voir notes) — à harmoniser avant figure ; intégration à la série/figure des parts (rubrique
+  `patente_taxe_additionnelle`) liée à D1/D3.
+
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
