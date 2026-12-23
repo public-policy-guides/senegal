@@ -218,7 +218,17 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   tous les 3 ans, non raccordable après 1960 ; le message tient en une phrase (fait). À rouvrir si l'on rédige
   l'histoire de la douane (AOF → UDEAO 1966 → CEAO 1973 → UEMOA). Calcul indicatif non publié : commerce extérieur
   ≈ 48 % des recettes fiscales de l'AOF en 1905, 43 % en 1955.
-- [ ] **Recettes du Sénégal 1960-1992** (lacune « régime de l'indépendance à 1992 ») : l'annexe des sources du WP
+- **Fait (23/12, PR suivante)** : série 1962-1997 tirée du **TOFE BCEAO via DBnomics** (source nationale, préférée à
+  ICTD/GRD) : `scripts/tofe_long.py` → `data/seriescache/sn-tofe-long-{recettes-fiscales,commerce-exterieur,
+  impots-directs}.csv`, catalogue `sn.tofe_long_*`, module `reperes_senegal.tofe_long`, section C.2 de l'annexe
+  renommée `_annexe_series_longues.qmd` (« Séries longues de la fiscalité », `sec-tofe-1962-1997`), renvoi depuis le
+  chapitre IR. Reports : (1) **recouper** 2-3 années avec une publication imprimée (FMI *Recent Economic
+  Developments*, rapports de la Zone franc, BCEAO *Notes d'information*) ; (2) **1993** atypique (impôts directs
+  102,5 Md) à expliquer ; (3) année du tableau / exercice budgétaire (juillet-juin ?) non documentée ; (4) rupture de
+  composition de 1994 non expliquée dans le texte (dévaluation, réformes : à sourcer) ; (5) lignes fines après 1997
+  manquantes ou nulles dans le miroir : relier à la série 2018-2022 (TODO rendement douane) ; (6) l'ancienne URL
+  `_annexe_series_coloniales.html` disparaît (annexe renommée le jour même).
+- [ ] Pistes restantes pour la période 1960-1992 (détail des impôts) : l'annexe des sources du WP
   2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
   1960 Zone franc ; 1961-1979 archives du FMI (archivescatalog.imf.org) ; 1980-2017 ICTD/UNU-WIDER GRD ; compléments
   BCEAO (impôts sur le commerce 1980-90) et FERDI (indirects 1980-90, directs 1981-92). Les auteurs « prévoient de

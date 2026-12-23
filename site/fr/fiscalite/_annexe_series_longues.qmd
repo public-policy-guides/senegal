@@ -1,6 +1,13 @@
-# Annexe — Séries de la fiscalité coloniale {#sec-series-coloniales}
+# Annexe — Séries longues de la fiscalité {#sec-series-longues}
 
-Cette annexe donne les séries sur lesquelles s'appuie le paragraphe consacré à l'héritage colonial
+Cette annexe réunit les séries qui prolongent vers le passé les chapitres du volume. La première
+partie porte sur la période coloniale, à partir des comptes du budget local de la colonie ; la
+seconde, sur les recettes fiscales de l'État de 1962 à 1997, à partir du tableau des opérations
+financières de l'État publié par la Banque centrale des États de l'Afrique de l'Ouest.
+
+## Le budget local de la colonie, 1925-1954 {#sec-series-coloniales}
+
+Cette partie donne les séries sur lesquelles s'appuie le paragraphe consacré à l'héritage colonial
 dans le chapitre sur l'impôt sur le revenu (@fig-ir-colonial-parts). Elles sont tirées des comptes
 définitifs du budget local de la colonie du Sénégal, lus sur l'image des volumes numérisés par la
 Bibliothèque nationale de France [@senegal-compte-definitif].
@@ -14,7 +21,7 @@ courtes. Enfin, la **nature des chiffres** : les montants sont lus sur les compt
 regroupements par rubrique et les parts sont des calculs propres à ce guide, que les comptes ne
 publient pas.
 
-## La structure des recettes fiscales du budget local
+### La structure des recettes fiscales du budget local
 
 Le tableau suivant détaille, pour chaque exercice retenu, la part de chaque rubrique dans les
 recettes fiscales recouvrées. Les rubriques suivent l'intitulé des articles des comptes. Deux
@@ -49,7 +56,7 @@ Markdown(quarto.figure_tabs(
 ))
 ```
 
-## Patentes, taxe additionnelle et chiffre d'affaires, 1925-1936
+### Patentes, taxe additionnelle et chiffre d'affaires, 1925-1936
 
 Entre 1925 et 1937, la première ressource fiscale du budget local change de nom plus que de
 nature. Dans les années 1920, l'article des comptes intitulé « Patentes et licences » comprend une
@@ -90,7 +97,7 @@ Markdown(quarto.figure_tabs(
 ))
 ```
 
-## Recoupement avec les séries de l'AOF
+### Recoupement avec les séries de l'AOF
 
 Denis Cogneau, Yannick Dupraz et Sandrine Mesplé-Somps ont reconstitué les recettes publiques de
 l'empire colonial français de 1830 à 1962, en relevant tous les trois ans les budgets des
@@ -121,3 +128,39 @@ jusqu'en 1931, puis environ la moitié de son impôt sur le revenu. Sa part de l
 modeste, de 12 % à 21 %. La part de la taxe sur le chiffre d'affaires varie davantage : après 1946,
 les impôts indirects vont pour l'essentiel au budget général de la fédération, et le budget local
 n'en perçoit qu'une taxe locale, qui apparaît en 1949.
+
+## Les recettes fiscales de l'État, 1962-1997 {#sec-tofe-1962-1997}
+
+De l'indépendance aux années 1990, le tableau des opérations financières de l'État ([TOFE](#g-tofe))
+que diffuse la BCEAO ventile les recettes fiscales du Sénégal en deux grandes lignes, les impôts
+sur le commerce extérieur et les impôts directs [@bceaoeden]. Le reste, obtenu par différence, réunit
+pour l'essentiel les impôts indirects intérieurs. Les montants sont en francs CFA courants ; on
+raisonne en parts. Après 1997, ces lignes fines manquent ou sont vides dans la série diffusée, si
+bien que la série s'arrête là.
+
+```{python}
+#| echo: false
+#| output: asis
+from reperes_senegal import tofe_long
+Markdown(quarto.figure_tabs(
+    tofe_long.figure(), tofe_long.tableau(), slug="tofe-1962-1997",
+    series_ids=tofe_long.SERIES,
+    generated="{{< meta date >}}",
+    caption="Composition des recettes fiscales de l'État du Sénégal, 1962-1997 (parts en %)",
+    sources_md="- BCEAO, tableau des opérations financières de l'État, série longue diffusée par la base EDEN [@bceaoeden] ; autres impôts et parts : calcul.",
+    note_lecture=("En 1962, les impôts sur le commerce extérieur fournissent 66,3 % des recettes fiscales de l'État. "
+                  "Autres impôts : recettes fiscales moins commerce extérieur et impôts directs (calcul). "
+                  "* 1993 : les impôts directs y dépassent les années voisines et les autres impôts y tombent à "
+                  "22 milliards, montants tels que publiés ; la ventilation de cette année est à prendre avec précaution."),
+))
+```
+
+Le commerce extérieur reste la première ressource fiscale de l'État pendant les trente années qui
+suivent l'indépendance : sa part, de 66 % en 1962, ne descend pas au-dessous de 36 % jusqu'en
+1992. C'est le prolongement de la fiscalité de la fédération coloniale, qui reposait déjà sur la
+douane, et de l'ordre de grandeur que relèvent Cogneau, Dupraz, Knebelmann et Mesplé-Somps pour les
+anciennes colonies françaises d'Afrique, plus de 30 % des recettes jusqu'à la fin des années 1980
+[@cogneau2021taxation, p. 4]. La part des impôts directs passe d'environ un sixième en 1962 à
+près d'un tiers au début des années 1990. En 1994, la composition change de palier : la part du
+commerce extérieur tombe sous 30 % et celle des autres impôts approche la moitié des recettes
+fiscales, niveau qu'elle garde jusqu'en 1997.

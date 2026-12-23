@@ -24,7 +24,7 @@ book:
   appendices:
   - _annexe_comptes_nation.qmd
   - _annexe_pib.qmd
-  - _annexe_series_coloniales.qmd
+  - _annexe_series_longues.qmd
   - _glossaire.qmd
 bibliography:
 - references.json

@@ -177,3 +177,13 @@ def test_annexe_series_coloniales():
     assert pc.iloc[-1, 2] == "25.8 *"
     md = colonial.tableau_cogneau()
     assert "1926" not in md and "| 1928 † / 1928 |  | 51,7 |" in md
+
+
+def test_tofe_1962_1997():
+    """Série TOFE 1962-1997 (BCEAO) : valeurs figées et catégorie résiduelle calculée."""
+    from reperes_senegal import tofe_long
+    d = tofe_long.donnees()
+    assert d.index[0] == "1962" and d.index[-1] == "1997" and len(d) == 36
+    assert d.loc["1962", "commerce_exterieur"] == 28.7 and d.loc["1992", "recettes_fiscales"] == 264.1
+    assert round(d.loc["1962", "part_commerce_exterieur"], 1) == 66.3
+    assert (d.autres > 0).all()
