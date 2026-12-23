@@ -30,11 +30,18 @@ COULEURS = ["#7f3b08", "#b35806", "#1f4e79", "#e08214", "#fdb863", "#c2a5cf", "#
             "#bdbdbd", "#8073ac", "#542788", "#d8daeb"]
 
 
-def parts(base: str = "recouvrements", exercices=("1926", "1937", "1949", "1954")):
-    """DataFrame : une ligne par exercice ; montants (F de l'époque) et parts (%) des rubriques fiscales."""
+EXCLUS = ("1913",)  # recettes fiscales non ventilées (« contributions directes » en bloc)
+
+
+def parts(base: str = "recouvrements", exercices=None):
+    """DataFrame : une ligne par exercice ; montants (F de l'époque) et parts (%) des rubriques fiscales.
+
+    Par défaut, tous les exercices saisis sauf ceux dont les impôts directs ne sont pas ventilés (EXCLUS)."""
     import pandas as pd
 
     df = pd.read_csv(CACHE, dtype={"periode": str})
+    if exercices is None:
+        exercices = sorted(set(df["periode"]) - set(EXCLUS))
     df = df[(df["base"] == base) & (df["fiscale"] == 1) & df["periode"].isin(exercices)]
     t = df.pivot_table(index="periode", columns="rubrique", values="valeur", aggfunc="sum").fillna(0.0)
     t = t.reindex(columns=[r for r in RUBRIQUES if r in t.columns])
