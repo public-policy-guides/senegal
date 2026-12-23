@@ -328,6 +328,12 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   (années de référence ; lié à D1) ; 1925 : taxe additionnelle comprise dans « Patentes » ? (non vérifié) ;
   écart de prévision totale 1925 (compte vs rétrospectif 1926, 1,12 MF) inexpliqué ; chap. IV art. 4 § 11-35 non détaillé ; rubrique bétail (D3) ; protectorat 1913 vues 13-15 (D2).
 
+- **1925, vérifications complémentaires (23/12 soir)** : la taxe additionnelle est **comprise dans « Patentes »**
+  (chap. I art. 3, vue 38 : seules lignes Patentes et Licences). Le rapport de présentation, p. 10 et 14 (vues 12 et 16, OCR), attribue la plus-value surtout à la taxe additionnelle (taux porté de 1,25 à
+  3 F) ; son montant propre n'est pas isolable. Note du CSV corrigée. Chap. IV art. 4 § 11-35 lu sur image (vue 41) :
+  fonds de concours divers (Dakar 394 282 F, spahis, gendarmerie…), § 27 (part de la taxe additionnelle affectée aux
+  octrois) prévu 5,313 MF, rien recouvré. Reports : § 1-10 (vue 40) non lus ; vue 38 à relire sur image.
+
 Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
 d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
 1925).
