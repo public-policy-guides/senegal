@@ -96,11 +96,21 @@ entre 15 % et 24 %. C'est l'ordre que décrivent Cogneau, Dupraz et Mesplé-Somp
 
 ```{python}
 #| echo: false
-#| label: fig-ir-colonial-parts
-#| fig-cap: "Structure des recettes fiscales recouvrées par le budget local du Sénégal, 1925, 1937 et 1949-1954 (parts en %). Calcul sur les comptes définitifs, lus sur l'image. Budget local seulement : la douane et les impôts fédéraux de l'AOF n'y figurent pas. Les impôts directs non ventilés de 1949-1952 sont des recettes d'exercices antérieurs, imprimées sous une accolade commune. 1926, année de la chute du franc, est écartée au profit de 1925. 1913 est écartée parce que ses impôts directs ne sont pas ventilés."
+#| output: asis
 sys.path.insert(0, str(racine() / "src"))
+from socle import quarto as _q
+from socle import figtools_riche as _fr
+from IPython.display import Markdown as _Md
 from reperes_senegal import colonial
-_fig = colonial.figure_parts()
+_fr.charger_catalogue(racine() / "catalog.yml")
+_Md(_q.figure_tabs(
+    colonial.figure_parts(), colonial.tableau_parts(), slug="ir-colonial-parts",
+    series_ids=("sn-colonial-budget-local-rubriques",),
+    generated="{{< meta date >}}",
+    caption="Structure des recettes fiscales recouvrées par le budget local du Sénégal, 1925, 1937 et 1949-1954 (parts en %)",
+    sources_md="- Comptes définitifs du budget local, lus sur l'image [@senegal-compte-definitif] ; regroupement par rubrique et parts : calcul.",
+    note_lecture=("Calcul sur les comptes définitifs, lus sur l'image. Budget local seulement : la douane et les impôts fédéraux de l'AOF n'y figurent pas. Les impôts directs non ventilés de 1949-1952 sont des recettes d'exercices antérieurs, imprimées sous une accolade commune. 1926, année de la chute du franc, est écartée au profit de 1925. 1913 est écartée parce que ses impôts directs ne sont pas ventilés."),
+))
 ```
 
 Les textes qui instituent l'impôt sur le revenu en AOF et au Sénégal (impôts frappant les
