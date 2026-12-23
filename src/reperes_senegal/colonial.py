@@ -19,7 +19,7 @@ RUBRIQUES = {
     "impot_revenu": "Impôts sur le revenu (IR de 1932, cédulaires, IGR)",
     "foncier": "Impôts fonciers",
     "patentes_licences": "Patentes et licences",
-    "patente_taxe_additionnelle": "Patentes et taxe additionnelle (confondues, 1926)",
+    "patente_taxe_additionnelle": "Patentes et taxe additionnelle (confondues, 1925)",
     "taxes_assimilees": "Taxes assimilées (armes, véhicules, bétail…)",
     "impots_directs_non_ventiles": "Impôts directs non ventilés",
     "enregistrement_timbre": "Enregistrement et timbre",
@@ -30,7 +30,11 @@ COULEURS = ["#7f3b08", "#b35806", "#1f4e79", "#e08214", "#fdb863", "#c2a5cf", "#
             "#bdbdbd", "#8073ac", "#542788", "#d8daeb"]
 
 
-EXCLUS = ("1913",)  # recettes fiscales non ventilées (« contributions directes » en bloc)
+# 1913 : recettes fiscales non ventilées (« contributions directes » en bloc ; service local seul, décision D2).
+# 1926 : année atypique (chute du franc ; taxe additionnelle de 78 MF, au-dessus des impôts directs intermédiaires
+# de toute l'AOF en 1925 selon Cogneau) ; 1925 la remplace comme année
+# de référence des années 1920 (décision D1). Les deux restent au cache.
+EXCLUS = ("1913", "1926")
 
 
 def parts(base: str = "recouvrements", exercices=None):
