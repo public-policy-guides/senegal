@@ -35,9 +35,9 @@ Lu dans l'annexe (`verifie`, texte du PDF) :
 |---|---|---|---|---|
 | **1925 / 1925** (compte saisi le 23/12) | 19,1 | 56,9 | | 0 |
 | **1926 / 1925** | 20,1 | **116,2** | | 0 |
-| 1928 / 1928 (patentes seules) | | 52,4 | | 0 |
-| 1931 / 1931 (patentes seules) | | 48,7 | | 0 |
-| 1934 / 1934 (patentes seules) | | 13,1 | | 75,5 |
+| 1928 / 1928 (patentes seules, exercice propre) | | 51,7 | | 0 |
+| 1931 / 1931 (patentes seules, exercice propre) | | 46,5 | | 0 |
+| 1934 / 1934 (patentes seules, exercice propre) | | 13,1 | | 75,5 |
 | 1937 / 1937 | 20,9 | 24,0 | 53,9 | 59,1 |
 | 1949 / 1949 | 14,0 | 22,8 | 55,8 | 25,2 |
 | 1952 / 1952 | 12,7 | 18,9 | 49,5 | 37,3 |

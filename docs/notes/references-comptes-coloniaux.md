@@ -14,11 +14,15 @@ fascicule n'a pas été recopié (Gallica bloque les requêtes automatiques le 2
   {
     "id": "senegal-compte-definitif",
     "type": "book",
-    "title": "Compte définitif des recettes du budget local. Colonie du Sénégal (Pays de protectorat, puis budget local unifié), exercices 1925, 1937 et 1949 à 1954",
+    "title": "Compte définitif des recettes du budget local. Colonie du Sénégal (Pays de protectorat, puis budget local unifié), exercices 1925 à 1937 et 1949 à 1954",
     "author": [{"literal": "Colonie du Sénégal"}],
     "issued": {"date-parts": [[1926]]},
-    "publisher": "Gallica, Bibliothèque nationale de France (notice cb32744355r ; volumes bpt6k5446449j, bpt6k1192402q, bpt6k1422831m, bpt6k14228321)",
+    "publisher": "Gallica, Bibliothèque nationale de France (notice cb32744355r ; volumes bpt6k5446449j, bpt6k5446285q, bpt6k5446424q, bpt6k5469888h, bpt6k5445923q, bpt6k5445957h, bpt6k5445958x, bpt6k54473572, bpt6k54473661, bpt6k5447374k, bpt6k5447386s, bpt6k1192402q, bpt6k1422831m, bpt6k14228321)",
     "URL": "https://gallica.bnf.fr/ark:/12148/cb32744355r/date"
   }
 ]
 ```
+
+Mise à jour (D4, annexe des séries coloniales) : la référence couvre aussi les comptes 1927-1936 de la série
+patentes / chiffre d'affaires ; ajout de `senegal-conseil-colonial-1932` (session extraordinaire de novembre 1932,
+`bpt6k61802522`, notice cb344370734 ; titre descriptif, le titre exact du volume n'a pas été recopié).

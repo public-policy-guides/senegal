@@ -8,7 +8,7 @@ présenté dans sa durée, de ses antécédents — coloniaux pour l'impôt sur 
 général des impôts de 1992 jusqu'à l'état du droit en 2026, avec les textes qui le régissent, puis
 replacé dans les comptes nationaux ; deux annexes exposent les [comptes
 nationaux](_annexe_comptes_nation.html) et le [produit intérieur brut](_annexe_pib.html) du
-Sénégal. Un [glossaire](_glossaire.html) réunit les notions employées.
+Sénégal, une troisième les [séries de la fiscalité coloniale](_annexe_series_coloniales.html). Un [glossaire](_glossaire.html) réunit les notions employées.
 
 {{< include _gen/overview-policies.md >}}
 

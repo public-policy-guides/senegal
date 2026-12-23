@@ -32,7 +32,7 @@ Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménage
 
 - [Fiscalité](./fiscalite/)
 
-  L'impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe, les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives.
+  L'impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe, les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives, ainsi que les séries de la fiscalité coloniale (1925-1954).
 
 - [Les cotisations sociales](./cotisations-sociales/)
 

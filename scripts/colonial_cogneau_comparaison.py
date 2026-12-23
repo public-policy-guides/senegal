@@ -24,7 +24,6 @@ import pandas as pd
 RACINE = Path(__file__).resolve().parents[1]
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data" / "policy-guides-sources"))
 COGNEAU = SOURCES / "west-africa" / "corpus" / "cogneau" / "cogneau-series.csv"
-TRANSCRIPTIONS = RACINE / "sources" / "transcriptions" / "colonial"
 SORTIE = RACINE / "data" / "controles" / "colonial-cogneau-comparaison.csv"
 
 # exercice du Sénégal -> année de l'agrégat AOF (Cogneau : tous les 3 ans)
@@ -43,13 +42,6 @@ def aof_courant() -> pd.DataFrame:
     w = c[c.territoire == "West Africa"].pivot_table(index="annee", columns="variable", values="valeur")
     k = w["total_population"] / w["deflator_base_100_1937"] / w["purchasing_power_parity_adjustor"]
     return w[list(CATEGORIES.values()) + ["tax_revenue", "external_trade_taxes"]].mul(k, axis=0)
-
-
-def _lignes(fichier: Path) -> pd.DataFrame:
-    d = pd.read_csv(fichier, dtype=str)
-    d = d[(d.colonne == "recouvrements") & (d.niveau == "L")].copy()
-    d["montant"] = pd.to_numeric(d.montant_francs, errors="coerce").fillna(0.0)
-    return d
 
 
 def senegal() -> pd.DataFrame:
@@ -73,15 +65,15 @@ def senegal() -> pd.DataFrame:
     bet.index = bet.index.astype(int)
     out["betail"] = bet.reindex(out.index).fillna(0.0)
     out["capitation_cogneau"] = out.capitation + out.betail
-    # années de la seule série patentes / CA (1925, 1928, 1931, 1934) : intermédiaires directs et CA partiels
-    pc = _lignes(TRANSCRIPTIONS / "senegal_patente_ca_1925_1936.csv")
-    pc["exercice"] = pc.exercice.astype(int)
+    # années de la seule série patentes / CA (1928, 1931, 1934) : intermédiaires directs et CA partiels, lus dans la
+    # série en exercice propre sn-colonial-patente-ca (décision D3 : antérieurs retranchés quand imprimés)
+    pc = pd.read_csv(RACINE / "data" / "seriescache" / "sn-colonial-patente-ca.csv")
     for an in (1925, 1928, 1931, 1934):
         if an in out.index:
             continue
-        d = pc[pc.exercice == an]
-        out.loc[an, "intermediaires_directs"] = d[d.chapitre == "I"].montant.sum()
-        out.loc[an, "modernes_indirects"] = d[d.chapitre == "II"].montant.sum()
+        d = pc[pc.periode == an]
+        out.loc[an, "intermediaires_directs"] = d[d.rubrique == "patentes_licences"].valeur.sum()
+        out.loc[an, "modernes_indirects"] = d[d.rubrique == "chiffre_affaires"].valeur.sum()
         out.loc[an, "partiel"] = 1
     return out.sort_index()
 
@@ -99,7 +91,7 @@ def comparer() -> pd.DataFrame:
             ref = a.loc[aof, var]
             rows.append(dict(exercice_senegal=sn, annee_aof=aof, categorie=cat, senegal_mf=round(v / 1e6, 3),
                              aof_mf=round(ref / 1e6, 3), part_pct=round(100 * v / ref, 1) if ref else None,
-                             note="série patentes/CA seule" if s.loc[sn].get("partiel") == 1 else ""))
+                             note="série patentes/CA seule (exercice propre)" if s.loc[sn].get("partiel") == 1 else ""))
     return pd.DataFrame(rows)
 
 
