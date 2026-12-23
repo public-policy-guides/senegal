@@ -644,6 +644,28 @@
       "publisher": "Banque mondiale",
       "number": "Report No. 1720a-SE",
       "URL": "https://documents.worldbank.org/curated/en/309431468107088736"
+    },
+    {
+      "id": "worldbank1996senegalicr",
+      "type": "report",
+      "title": "Republic of Senegal. Economic Recovery Credit. Implementation Completion Report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            6,
+            26
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "number": "Report No. 15874",
+      "URL": "https://documents.worldbank.org/curated/en/663491468166776836"
     }
   ]
 }
