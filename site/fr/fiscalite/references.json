@@ -623,6 +623,27 @@
       "publisher": "Banque mondiale, région Afrique, département sahélien",
       "number": "Report No. 11041-SE",
       "URL": "https://documents.worldbank.org/curated/en/145871468306282080"
+    },
+    {
+      "id": "worldbank1979senegal",
+      "type": "report",
+      "title": "The Economic Trends and Prospects of Senegal. Volume 1: The Main Report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1979,
+            12
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "number": "Report No. 1720a-SE",
+      "URL": "https://documents.worldbank.org/curated/en/309431468107088736"
     }
   ]
 }

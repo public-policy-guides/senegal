@@ -144,7 +144,9 @@ juillet 1991 à décembre 1992 ; l'année civile s'applique à partir du 1^er^ j
 [@worldbank1993senegal]. Les recettes de la série coïncident avec celles des exercices 1981/82 à
 1991/92 publiées par la Banque mondiale, à 0,8 milliard près, sauf pour 1985/86 (185,1 milliards
 contre 189,1) : l'année 1982 de la série correspond à l'exercice 1981/82, et ainsi de suite
-[@worldbank1993senegal, p. 106]. Ses moyennes par période donnent une composition voisine : rapportées
+[@worldbank1993senegal, p. 106]. La même correspondance vaut pour les années 1970 : les recettes
+courantes des exercices 1972/73 à 1976/77 publiées par la Banque mondiale en 1979 sont celles des
+années 1973 à 1977 de la série, à 0,1 milliard près [@worldbank1979senegal, p. 58]. Ses moyennes par période donnent une composition voisine : rapportées
 aux recettes fiscales, les taxes sur le commerce extérieur en font environ 41 % et les impôts directs
 27 % à 30 %, en 1981-1984 comme en 1987-1992 (parts : calcul) [@worldbank1993senegal, p. 20].
 
@@ -160,7 +162,8 @@ Markdown(quarto.figure_tabs(
     sources_md="- BCEAO, tableau des opérations financières de l'État, série longue diffusée par la base EDEN [@bceaoeden] ; autres impôts et parts : calcul.",
     note_lecture=("En 1962, les impôts sur le commerce extérieur fournissent 66,3 % des recettes fiscales de l'État. "
                   "Autres impôts : recettes fiscales moins commerce extérieur et impôts directs (calcul). "
-                  "Jusqu'en 1992, l'année est celle de la clôture de l'exercice budgétaire (1982 : exercice 1981/82) ; "
+                  "Jusqu'en 1992, l'année est celle de la clôture de l'exercice budgétaire (1982 : exercice 1981/82), "
+                  "correspondance vérifiée pour 1973-1977 et 1982-1992 ; "
                   "1992 : exercice de dix-huit mois, juillet 1991-décembre 1992 ; année civile à partir de 1993. "
                   "* 1993 : première année civile ; les impôts directs y dépassent les années voisines et les autres "
                   "impôts y tombent à 22 milliards, montants tels que publiés ; ventilation à prendre avec précaution."),
