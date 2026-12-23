@@ -20,7 +20,7 @@ site/fr/**/_site/
 site/fr/*.html
 site/fr/*_files/
 
-# figures générées au rendu (les _freeze/ sont versionnés)
+# figures générées au rendu
 site/figures/
 site/.figcache/
 site/fr/**/.figcache/
@@ -38,3 +38,6 @@ site/fr/**/.figcache/
 .pi/settings.json
 .pi/ghost-autocomplete/
 **/.render-times.json
+
+# cache d'exécution Quarto : non versionné, la CI rend à froid (règle du socle, 23/12/2026)
+**/_freeze/
