@@ -175,3 +175,6 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 - Sécurité sociale : les codes (1973, refonte de 2026) sont cités dans `metadata.reference` des
   paramètres `prelevements_sociaux/` d'`openfisca-senegal` ; vérifie-les au corpus avant de les
   citer dans une page.
+- Gallica : le site (gallica.bnf.fr, texteBrut, SRU) renvoie 403 à toute lecture automatique ; passe par
+  `~/projets/sources-afrique-ouest/scripts/gallica_openapi.py` (`fascicules`, `chercher`, `texte`, `image` ; une
+  requête à la fois). JORF : notice `cb34378481r` (`fascicules cb34378481r 1947` → ark par jour). Constaté le 23/12.
