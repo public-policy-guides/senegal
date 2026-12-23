@@ -379,5 +379,8 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   les figures publiés ; à rouvrir si une visite d'archives ou un contact avec les auteurs se présente (envoi à un
   tiers : accord requis).
 
-Prochaine étape : chantier en pause. Rouvrir seulement pour l'option b de D4 (chapitre « Le Sénégal colonial ») si
+- **Décision (23/12, l'utilisateur suit la reco)** : pas de chapitre transversal « Le Sénégal colonial » pour
+  l'instant (option b de D4 en réserve).
+
+Prochaine étape : chantier en pause, aucune décision en attente. Rouvrir pour l'option b de D4 (chapitre « Le Sénégal colonial ») si
 d'autres chapitres reçoivent leurs antécédents coloniaux.
