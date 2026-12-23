@@ -1,0 +1,31 @@
+exercice_senegal,annee_aof,categorie,senegal_mf,aof_mf,part_pct,note
+1925,1925,capitation,17.517,91.847,19.1,
+1925,1925,intermediaires_directs,40.211,70.674,56.9,
+1925,1925,modernes_directs,0.0,0.0,,
+1925,1925,modernes_indirects,0.0,0.315,0.0,
+1926,1925,capitation,18.432,91.847,20.1,
+1926,1925,intermediaires_directs,82.096,70.674,116.2,
+1926,1925,modernes_directs,0.0,0.0,,
+1926,1925,modernes_indirects,0.0,0.315,0.0,
+1928,1928,intermediaires_directs,66.515,126.94,52.4,série patentes/CA seule
+1928,1928,modernes_indirects,0.0,1.183,0.0,série patentes/CA seule
+1931,1931,intermediaires_directs,38.312,78.695,48.7,série patentes/CA seule
+1931,1931,modernes_indirects,0.0,11.219,0.0,série patentes/CA seule
+1934,1934,intermediaires_directs,4.314,32.867,13.1,série patentes/CA seule
+1934,1934,modernes_indirects,25.694,34.052,75.5,série patentes/CA seule
+1937,1937,capitation,36.184,172.834,20.9,
+1937,1937,intermediaires_directs,10.635,44.248,24.0,
+1937,1937,modernes_directs,1.723,3.194,53.9,
+1937,1937,modernes_indirects,43.743,74.029,59.1,
+1949,1949,capitation,313.334,2242.824,14.0,
+1949,1949,intermediaires_directs,218.517,959.827,22.8,
+1949,1949,modernes_directs,630.351,1129.591,55.8,
+1949,1949,modernes_indirects,97.487,386.243,25.2,
+1952,1952,capitation,648.745,5117.834,12.7,
+1952,1952,intermediaires_directs,353.401,1869.65,18.9,
+1952,1952,modernes_directs,1124.07,2271.549,49.5,
+1952,1952,modernes_indirects,485.497,1303.094,37.3,
+1954,1955,capitation,913.262,7687.865,11.9,
+1954,1955,intermediaires_directs,504.618,2093.724,24.1,
+1954,1955,modernes_directs,1295.619,2641.658,49.0,
+1954,1955,modernes_indirects,738.728,2117.305,34.9,

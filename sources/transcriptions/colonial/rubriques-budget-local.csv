@@ -19,7 +19,7 @@ exercice,section,chapitre,article,paragraphe,rubrique,note
 1926,I,II,2,,enregistrement_timbre,timbre
 1926,I,II,3,,domaine_forets,
 1926,I,II,4,,domaine_forets,forêts
-1937,I,I,1,1-2,cote_mobiliere,"cote personnelle des non-indigènes et cote mobilière (accolade commune des recouvrements)"
+1937,I,I,1,1-2,cote_mobiliere,cote personnelle des non-indigènes et cote mobilière (accolade commune des recouvrements)
 1937,I,I,1,2,impot_personnel,cote personnelle des habitants de statut indigène (capitation)
 1937,I,I,1,3,impot_revenu,impôt personnel sur le revenu (délibération du 15/12/1932)
 1937,I,I,1,4,impot_revenu,contribution exceptionnelle sur les revenus de plus de 80 000 F
@@ -207,3 +207,24 @@ exercice,section,chapitre,article,paragraphe,rubrique,note
 1951,III,8,2,,autres_recettes,"fonds de concours du budget général et du compte arachides, contribution de la section ordinaire (même choix qu'en 1952)"
 1951,III,9,,,ordre_reserve,prélèvements sur la Caisse de réserve et avances
 1951,III,10,,,autres_recettes,recettes extraordinaires diverses
+1925,I,I,1,1-2-3,cote_mobiliere,cote personnelle-mobilière (non-indigènes)
+1925,I,I,1,4,impot_personnel,cote personnelle des habitants de statut indigène (capitation)
+1925,I,I,1,5,impot_personnel,prestations (rachat)
+1925,I,I,2,,foncier,
+1925,I,I,3,1,patente_taxe_additionnelle,ligne unique « Patentes » (vue 38) ; taxe additionnelle comprise ou non : non vérifié (comprise de 1927 à 1931 selon les comptes suivants)
+1925,I,I,3,,patentes_licences,licences
+1925,I,I,4,,taxes_assimilees,"armes, véhicules, bétail, poids et mesures"
+1925,I,II,1,amendes,autres_recettes,
+1925,I,II,1,frais-justice,autres_recettes,
+1925,I,II,1,topographique,autres_recettes,
+1925,I,II,1,,enregistrement_timbre,"enregistrement, hypothèques, immatriculation"
+1925,I,II,2,,enregistrement_timbre,timbre
+1925,I,II,3,,domaine_forets,
+1925,I,II,4,,domaine_forets,forêts
+1925,I,III,,,exploitations,"postes, usines, ports"
+1925,I,IV,,,autres_recettes,produits perçus sur ordre de recette
+1925,I,V,,,ordre_reserve,prélèvements ordinaires sur la Caisse de réserve
+1925,I,VI,,,autres_recettes,recettes des exercices antérieurs
+1925,I,VII,,,ordre_reserve,recettes d'ordre
+1925,II,VIII,,,autres_recettes,recettes diverses (section II)
+1925,II,IX,,,ordre_reserve,prélèvements extraordinaires sur la Caisse de réserve
