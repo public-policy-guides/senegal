@@ -259,7 +259,15 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   de la taxe locale. **Reports** : 1950, prévisions de la récapitulation (p. 20) supérieures de 333 MF au détail
   (chap. I 123 MF, chap. II 210 MF) — sans doute budget supplémentaire, non vérifié ; restes à recouvrer et
   détails par circonscription non saisis ; 1951 et 1953 restent à saisir (même volume `bpt6k14228321`, comptes
-  vers les vues 9 et 237) ; rubrique `impots_directs_non_ventiles` à 10-18 % en 1949-1952 (à expliquer, lien D3).
+  vers les vues 9 et 237) ; rubrique `impots_directs_non_ventiles` à 10-18 % en 1949-1952 = surtout « recettes d'exercices antérieurs » (toutes catégories sous accolade), plus amendes : à isoler dans la grille (lien D3).
+- **1951 et 1953 saisis en entier** (deux documentalistes, contrôlés ici) : 1951 `bpt6k14228321` vues 28-40,
+  1953 vues ~255-269 ; 9 exercices, 1011 contrôles exacts, 62 exceptions (16 en 1951, 8 en 1953). **1951** : totaux
+  de la section ordinaire et général corrigés à la main (+668 408 542 F) sur l'imprimé (vue 40) ; valeur corrigée
+  saisie (= arrêté de règlement, vue 11 ; = détail). Relu ici : le tableau des résultats nets (vue 14) donne des
+  recouvrements bruts de 3 979 981 886,10 (somme des chapitres) ; la correction aligne les recouvrements sur les
+  dépenses (4 648 390 428,10) et n'est rattachée à aucun chapitre : **pas une recette fiscale**, parts fiscales non
+  affectées. Report : identifier la nature de la correction (prélèvement complémentaire sur la caisse de réserve ?).
+  Série 1949-1954 complète : CA 6,3 → 13,9 → 14,2 → 16,3 → 20,3 → 21,3 %.
 
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
