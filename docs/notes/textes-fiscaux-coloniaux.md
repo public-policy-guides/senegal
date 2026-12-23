@@ -155,6 +155,16 @@ définitif **introuvable en ligne** :
 - Entre 1932 et 1961 (taxe unique, taxe sur les transactions, taxe sur les prestations de services) :
   **indécidable en l'état**. La recherche a ramené un texte sur Djibouti (taxe sur les transactions
   du 18 mai 1950, Sénat 1957) : **ne pas le prendre pour l'AOF**.
+- **Ancêtre : la « taxe additionnelle à la patente »** (documentaliste, 23/12). Compte définitif 1926
+  (`bpt6k5446463t`, vue 13, p. 11, `verifie` sur l'image) : la décomposition par circonscription des
+  recouvrements de l'article 3 a une colonne « Patentes et taxe additionnelle » (77 259 608,34 F, dont Dakar
+  29,9 M F, Kaolack 20,3 M F, Rufisque 16,1 M F) ; vue 12 : la taxe additionnelle « constitue le gros appoint des
+  recettes du budget » (`indice`, OCR). Session extraordinaire de novembre 1932 (`bpt6k61802522`, `indice`, OCR) :
+  taxe assise sur la valeur des marchandises à l'entrée et à la sortie de la colonie (vue 11) ; arrêt de la Cour
+  d'appel de Dakar du 19/02/1932 lui reconnaissant le caractère de contribution indirecte (vue 14) ; d'où le
+  « simple changement de nom » en impôt sur le chiffre d'affaires, mêmes assiette et tarifs ; prévision de
+  38 M F transférée du chapitre I au chapitre II (vues 256-257). Explique la chute apparente des patentes
+  (79,3 M F en 1926, 5,3 M F en 1937). Reports : relire sur l'image vue 12 (1926) et vues 11, 14, 256-257 (1932).
 
 ## Reports et lacunes (à verser au backlog)
 

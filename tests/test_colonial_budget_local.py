@@ -71,3 +71,12 @@ def test_rubriques_bouclent_sur_1937():
     r = [x for x in cache.lire("sn-colonial-budget-local-rubriques", D)
          if x["periode"] == "1937" and x["base"] == "recouvrements"]
     assert round(sum(float(x["valeur"]) for x in r), 2) == val(1937, "recouvrements", "RG", "Total général")
+
+
+def test_parts_fiscales_somment_a_100():
+    import pytest
+    pytest.importorskip("pandas")
+    from reperes_senegal import colonial
+    p = colonial.parts()
+    assert list(p.index) == ["1926", "1937", "1949", "1954"]
+    assert (p.drop(columns="total_fiscal").sum(axis=1).round(6) == 100).all()

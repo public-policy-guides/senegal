@@ -9,7 +9,8 @@ exercice,section,chapitre,article,paragraphe,rubrique,note
 1926,I,I,1,4,impot_personnel,cote personnelle des habitants de statut indigène (capitation)
 1926,I,I,1,5,impot_personnel,prestations (rachat)
 1926,I,I,2,,foncier,
-1926,I,I,3,,patentes_licences,
+1926,I,I,3,1,patente_taxe_additionnelle,"patentes et taxe additionnelle à la patente, confondues dans l'imprimé (vue 13, colonne « Patentes et taxe additionnelle ») ; la taxe additionnelle, assise sur la valeur des marchandises entrées et sorties, devient l'impôt sur le chiffre d'affaires au 1/1/1933"
+1926,I,I,3,,patentes_licences,licences
 1926,I,I,4,,taxes_assimilees,"armes, véhicules, bétail, poids et mesures"
 1926,I,II,1,amendes,autres_recettes,
 1926,I,II,1,frais-justice,autres_recettes,
@@ -56,7 +57,11 @@ exercice,section,chapitre,article,paragraphe,rubrique,note
 1949,I,1,5,,taxes_assimilees,
 1949,I,1,6,,impot_personnel,taxe vicinale (successeur des prestations)
 1949,I,1,7,,impots_directs_non_ventiles,recettes d'exercices antérieurs (toutes catégories sous accolade)
-1949,I,2,,,impots_indirects_domaine_non_ventiles,"impôts indirects, taxes assimilées et produits du Domaine (détail à saisir)"
+1949,I,2,1,,domaine_forets,forêts
+1949,I,2,2,3,enregistrement_timbre,droits d'immatriculation (droits fiscaux)
+1949,I,2,2,,domaine_forets,autres produits du domaine
+1949,I,2,3,,chiffre_affaires,taxe locale sur le chiffre d'affaires
+1949,I,2,4,,domaine_forets,exercices antérieurs (forêts et domaine)
 1949,I,3,,,exploitations,
 1949,I,6,,,ordre_reserve,Caisse de réserve
 1949,I,7,,,ordre_reserve,
