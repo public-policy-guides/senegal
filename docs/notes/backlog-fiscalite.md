@@ -228,6 +228,13 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   composition de 1994 non expliquée dans le texte (dévaluation, réformes : à sourcer) ; (5) lignes fines après 1997
   manquantes ou nulles dans le miroir : relier à la série 2018-2022 (TODO rendement douane) ; (6) l'ancienne URL
   `_annexe_series_coloniales.html` disparaît (annexe renommée le jour même).
+- **Recoupement (23/12, chercheur-sources, 30 min)** : aucune année `verifie`. Indice : FMI, *Senegal: Recent
+  Economic Developments*, SCR 00/091 (2000), annexe statistique, « Tax revenue » 1993 220,2 ; 1994 267,8 ; 1995
+  330,3 ; 1996 369,3 ; 1997 401,1 (extrait de moteur de recherche ; PDF imf.org et elibrary en 403, absent de
+  Wayback) : totaux identiques au TOFE BCEAO à 0,1 près (1994). Ventilation non recoupée ; 1970-1992 sans source
+  trouvée ; 1993 et rupture 1994 non expliquées (dévaluation évoquée par des sources secondaires non relues).
+  Reports : ouvrir SCR 00/091 dans un navigateur (tableau « Central Government Operations », note sur l'exercice) ;
+  RED/Staff Reports FMI 1990-1996 ; rapports de la Zone franc ; UCLGA « évaluation du potentiel fiscal du Sénégal ».
 - [ ] Pistes restantes pour la période 1960-1992 (détail des impôts) : l'annexe des sources du WP
   2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
   1960 Zone franc ; 1961-1979 archives du FMI (archivescatalog.imf.org) ; 1980-2017 ICTD/UNU-WIDER GRD ; compléments
