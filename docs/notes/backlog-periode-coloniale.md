@@ -360,6 +360,19 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
     réécrit `references.json` avec une autre indentation (diff de tout le fichier ; ré-indenté à 2 ici) ;
     (f) protectorat 1913 vues 13-15 : priorité basse.
 
-Prochaine étape : décision D4 (forme de la section séries longues ; options et reco dans `.claude/reprise.md` : annexe courte du volume fiscalité) ; sinon recherches d'archives
-hors ligne (acte de la taxe locale CA) et lectures de complément (solde de l'avance après 1954, 1925).
+- **D4 appliquée (23/12, option a ; PR #23)** : annexe `site/fr/fiscalite/_annexe_series_coloniales.qmd` (annexe C du
+  volume, `structure-fr.yml` → `_quarto.yml`), renvoi depuis `_impot_revenu.qmd` et `index.qmd`. Contenu : tableau des
+  parts par rubrique (1925, 1937, 1949-1954 ; `tbl-colonial-parts-rubriques`), figure et données patentes / CA
+  1925-1936 en exercice propre (`fig-colonial-patente-ca`), recoupement Cogneau (`tbl-colonial-cogneau`, 1926 écarté).
+  Fonctions `colonial.tableau_parts`, `figure_patente_ca`, `tableau_patente_ca`, `tableau_cogneau` (+ test figé ;
+  28 tests verts). Report (c) traité : la comparaison Cogneau lit la série en exercice propre (1928 : 51,7 % ; 1931 :
+  46,5 % ; 1934 inchangé). Références : `senegal-compte-definitif` étendue aux comptes 1927-1936 ;
+  `senegal-conseil-colonial-1932` ajoutée (titre descriptif). Rendu vérifié (annexe, chapitre IR, index).
+  - Reports : (g) `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (cb32744355r) dit « 1925 absent en
+    volume » : faux (`bpt6k5446449j`), à corriger avec l'accord de l'utilisateur (écriture dans ~/data) ;
+    (h) passer à un chapitre transversal « Le Sénégal colonial » (option b) si d'autres chapitres reçoivent leurs
+    antécédents coloniaux ; (i) restent ouverts (b), (d), (e), (f) ci-dessus, l'acte de la taxe locale sur le CA
+    (archives ANOM/ANS, Bourcart 1956), le solde de l'avance après 1954 (comptes 1955-1959 imprimés à la BnF).
 
+Prochaine étape : aucune tâche en ligne à fort rendement ; restent les recherches d'archives hors ligne et les points
+soumis à accord (g).
