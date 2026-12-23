@@ -1,10 +1,33 @@
-# Figure-data — généré le 2026-12-09
+# Figure-data — généré le 2026-12-23
 # séries : smig-escalier, sn-ipc
 # sources (citation) : 
 # fiches : 
 # méthode/hypothèses : 
 # note : Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes
 Grandeur,Année,"Montant en vigueur, moyenne de l'année (valeurs courantes)",Indice des prix à la consommation,Montant en valeurs de 2024
+SMIG mensuel,1996,36243.0,77.8,59920.3
+SMIG mensuel,1997,36243.0,76.5,60907.2
+SMIG mensuel,1998,36243.0,77.4,60199.0
+SMIG mensuel,1999,36243.0,77.5,60121.3
+SMIG mensuel,2000,36243.0,78.6,59279.9
+SMIG mensuel,2001,36243.0,80.9,57594.6
+SMIG mensuel,2002,36243.0,82.8,56272.9
+SMIG mensuel,2003,36243.0,82.8,56272.9
+SMIG mensuel,2004,36243.0,83.2,56002.4
+SMIG mensuel,2005,36243.0,84.6,55075.7
+SMIG mensuel,2006,36243.0,86.4,53928.2
+SMIG mensuel,2007,36243.0,91.5,50922.4
+SMIG mensuel,2008,36243.0,96.8,48134.3
+SMIG mensuel,2009,36243.0,94.6,49253.7
+SMIG mensuel,2010,36243.0,94.6,49253.7
+SMIG mensuel,2011,36243.0,99.0,47064.6
+SMIG mensuel,2012,36243.0,100.4,46408.4
+SMIG mensuel,2013,36243.0,101.1,46087.0
+SMIG mensuel,2014,36243.0,100.0,46594.0
+SMIG mensuel,2015,36243.0,100.1,46547.5
+SMIG mensuel,2016,36243.0,101.0,46132.7
+SMIG mensuel,2017,36243.0,103.2,45136.1
+SMIG mensuel,2018,45726.25,103.7,56688.2
 SMIG mensuel,2019,55238.25,104.8,67794.1
 SMIG mensuel,2020,57859.0,107.4,69258.4
 SMIG mensuel,2021,57859.0,109.7,67806.3

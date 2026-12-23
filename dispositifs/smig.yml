@@ -10,7 +10,7 @@ titre: Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agri
 etapes:
   # TODO : décrets SMIG/SMAG antérieurs à 1996 et leurs montants à établir (trace : aucun
   # fascicule local utile ; sondes 1960-2015 = un scan par année ; JO 1996-2019 non moissonnés).
-  - periode: avant février 1996
+  - periode: jusqu'en décembre 1995
     nature: >
       Salaires minima fixés par décret en application du Code du travail. Les décrets antérieurs
       à 1996 ne sont pas identifiés ici ; la période n'a donc pas de montant établi.
