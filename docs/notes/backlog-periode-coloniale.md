@@ -269,5 +269,26 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   affectées. Report : identifier la nature de la correction (prélèvement complémentaire sur la caisse de réserve ?).
   Série 1949-1954 complète : CA 6,3 → 13,9 → 14,2 → 16,3 → 20,3 → 21,3 %.
 
+**24/12** (documentaliste, contrôlé ici) :
+- **Correction 1951 expliquée** : les 668 408 542 F sont « prélevée[s] sur l'avance de Trésorerie de 700 millions de
+  francs consentie au Territoire », pris en recette au chap. 4 pour combler le déficit 1951 (`bpt6k14228321` vue 17,
+  p. 9, `verifie`) ; avance à 2,5 % demandée au ministère des Finances (vue 18, OCR, `indice`). Ils figurent dans le
+  détail au chap. 4 art. 7 § 3 « Autres recettes éventuelles » (697,5 MF recouvrés, rubrique `autres_recettes`, non
+  fiscale) : note ajoutée à la saisie ; le total imprimé (vue 40) les omettait, d'où la correction manuscrite. Parts
+  fiscales inchangées. Report : remboursement de l'avance (compte 1952 et suivants).
+- **Écart 333 MF des prévisions 1950** : pas de budget supplémentaire cité ; le rapport (vues 325-326) donne 805,13 MF
+  d'impôts personnels (détail 682,13 : −123) et 420 MF de taxe locale sur le CA (détail « 210.000 », vue 344 : −210) ;
+  récapitulation = crédits primitifs 2 867 MF. Coquille ou omission du détail imprimé, `indice` (OCR). Report : relire
+  vues 325-326 et 343-344 sur l'image ; budget primitif 1950 (arrêté 6082 du 21/12/1949) pour trancher.
+- **Périmètre des recouvrements patente/CA établi** (documentaliste, contrôlé ici) :
+  `sources/transcriptions/colonial/senegal_patente_ca_perimetre.csv` (exercice × article). Art. 3 : tableau **y
+  compris** exercices antérieurs en 1927-1933 et 1936 (0,4 à 2,2 MF imprimés en narration, `verifie` 1929-1933 et
+  1936, `indice` 1927-28) ; **exercice propre** en 1934 (antérieurs 797 796,09 hors tableau) et 1935 (1 420 668,92) ;
+  1925 non établi. Art. 5 (CA, 1933-36) : non établi (antérieurs peut-être au chap. VI, indice 1934 vue 20). Notes (4)
+  et (a) 1930, (a) 1931 : renvois sans texte imprimé (image lue). Note 1936 corrigée (409 793,11 pour l'art. 3).
+  Pour une série homogène « exercice propre », retrancher les antérieurs de 1927-33 et 1936 (montants imprimés) ;
+  choix à faire avec D3. Reports : narration 1927 (vue 21) et 1928 (vue 13) à relire sur l'image ; art. 5 et
+  chap. VI ; 1925.
+
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
