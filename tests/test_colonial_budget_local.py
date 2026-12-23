@@ -164,3 +164,16 @@ def test_patente_ca_exercice_propre():
     assert float(rs[("1936", "3")]["valeur"]) == 4358056.77  # vue 17
     assert float(rs[("1934", "3")]["valeur"]) == 4313883.36  # tableau = exercice propre
     assert rs[("1925", "3")]["perimetre"] == "non_etabli"
+
+
+def test_annexe_series_coloniales():
+    """Annexe D4 : tableaux tirés des caches (valeurs figées), 1926 écarté du recoupement Cogneau."""
+    from reperes_senegal import colonial
+    t = colonial.tableau_parts()
+    assert list(t.columns[1:]) == ["1925", "1937", "1949", "1950", "1951", "1952", "1953", "1954"]
+    assert t.iloc[-1]["1937"] == 94.4
+    pc = colonial.tableau_patente_ca()
+    assert pc.Exercice.tolist()[0] == "1925" and "1926" not in pc.Exercice.tolist()
+    assert pc.iloc[-1, 2] == "25.8 *"
+    md = colonial.tableau_cogneau()
+    assert "1926" not in md and "| 1928 † / 1928 |  | 51,7 |" in md

@@ -91,7 +91,8 @@ le chiffre d'affaires 46 %. De 1949 à 1954, les impôts sur le revenu, c'est-à
 cédulaires et l'impôt général sur le revenu, deviennent la première ressource fiscale du budget local,
 avec 37 % à 44 % des recettes. L'impôt personnel, devenu minimum fiscal, tombe à une part comprise
 entre 15 % et 24 %. C'est l'ordre que décrivent Cogneau, Dupraz et Mesplé-Somps
-[@cogneau2018, p. 24].
+[@cogneau2018, p. 24]. Les séries détaillées, dont celle des patentes et du chiffre d'affaires de
+1925 à 1936, sont données en annexe (@sec-series-coloniales).
 
 ```{python}
 #| echo: false

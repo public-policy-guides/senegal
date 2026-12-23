@@ -57,7 +57,8 @@ parties:
     resume: 'L''impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à
       aujourd''hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le
       tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe,
-      les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives.'
+      les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives, ainsi que
+      les séries de la fiscalité coloniale (1925-1954).'
     chapitres:
     - index.qmd
     - _impot_revenu.qmd
@@ -70,6 +71,7 @@ parties:
     annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_pib.qmd
+    - _annexe_series_coloniales.qmd
     - _glossaire.qmd
     weight: {ref: tva, label: fig-fiscalite-weight, caption: 'Ce que pèse la fiscalité du Sénégal : recettes fiscales en % du PIB, des recettes totales et dons et des dépenses totales du TOFE'}
     founding: {droits-accises: cgi-2012}

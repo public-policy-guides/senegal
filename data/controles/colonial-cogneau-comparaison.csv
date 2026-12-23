@@ -7,12 +7,12 @@ exercice_senegal,annee_aof,categorie,senegal_mf,aof_mf,part_pct,note
 1926,1925,intermediaires_directs,82.096,70.674,116.2,
 1926,1925,modernes_directs,0.0,0.0,,
 1926,1925,modernes_indirects,0.0,0.315,0.0,
-1928,1928,intermediaires_directs,66.515,126.94,52.4,série patentes/CA seule
-1928,1928,modernes_indirects,0.0,1.183,0.0,série patentes/CA seule
-1931,1931,intermediaires_directs,38.312,78.695,48.7,série patentes/CA seule
-1931,1931,modernes_indirects,0.0,11.219,0.0,série patentes/CA seule
-1934,1934,intermediaires_directs,4.314,32.867,13.1,série patentes/CA seule
-1934,1934,modernes_indirects,25.694,34.052,75.5,série patentes/CA seule
+1928,1928,intermediaires_directs,65.611,126.94,51.7,série patentes/CA seule (exercice propre)
+1928,1928,modernes_indirects,0.0,1.183,0.0,série patentes/CA seule (exercice propre)
+1931,1931,intermediaires_directs,36.585,78.695,46.5,série patentes/CA seule (exercice propre)
+1931,1931,modernes_indirects,0.0,11.219,0.0,série patentes/CA seule (exercice propre)
+1934,1934,intermediaires_directs,4.314,32.867,13.1,série patentes/CA seule (exercice propre)
+1934,1934,modernes_indirects,25.694,34.052,75.5,série patentes/CA seule (exercice propre)
 1937,1937,capitation,36.184,172.834,20.9,
 1937,1937,intermediaires_directs,10.635,44.248,24.0,
 1937,1937,modernes_directs,1.723,3.194,53.9,

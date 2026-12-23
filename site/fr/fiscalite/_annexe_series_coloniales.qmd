@@ -1,0 +1,123 @@
+# Annexe — Séries de la fiscalité coloniale {#sec-series-coloniales}
+
+Cette annexe donne les séries sur lesquelles s'appuie le paragraphe consacré à l'héritage colonial
+dans le chapitre sur l'impôt sur le revenu (@fig-ir-colonial-parts). Elles sont tirées des comptes
+définitifs du budget local de la colonie du Sénégal, lus sur l'image des volumes numérisés par la
+Bibliothèque nationale de France [@senegal-compte-definitif].
+
+Trois précautions commandent leur lecture. D'abord, le **périmètre** : le budget local ne retrace
+que les recettes que la colonie recouvre elle-même. Les droits de douane et les autres impôts
+fédéraux vont au budget général de l'[Afrique occidentale française](#g-aof) et n'y figurent pas.
+Ensuite, l'**unité** : les montants sont en francs de l'époque, que les dévaluations successives
+rendent incomparables d'une décennie à l'autre. On raisonne donc en parts, ou sur des séries
+courtes. Enfin, la **nature des chiffres** : les montants sont lus sur les comptes, mais les
+regroupements par rubrique et les parts sont des calculs propres à ce guide, que les comptes ne
+publient pas.
+
+## La structure des recettes fiscales du budget local
+
+Le tableau suivant détaille, pour chaque exercice retenu, la part de chaque rubrique dans les
+recettes fiscales recouvrées. Les rubriques suivent l'intitulé des articles des comptes. Deux
+exercices saisis sont écartés. En 1913, les impôts directs du service local ne sont pas ventilés,
+et la capitation est perçue par le budget distinct des pays de protectorat. En 1926, année de la
+chute du franc, les patentes, gonflées par une taxe additionnelle assise sur la valeur des
+marchandises, rapportent plus du double de 1925, si bien que 1925 sert d'année de référence pour les années 1920.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from socle import quarto
+from socle import figtools_riche as fr
+from socle.quarto import racine
+from IPython.display import Markdown
+
+fr.charger_catalogue(racine() / "catalog.yml")
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import colonial
+
+Markdown(quarto.figure_tabs(
+    None, colonial.tableau_parts(), slug="colonial-parts-rubriques",
+    series_ids=("sn-colonial-budget-local-rubriques",),
+    generated="{{< meta date >}}",
+    caption="Parts des rubriques dans les recettes fiscales recouvrées par le budget local du Sénégal, 1925, 1937 et 1949-1954 (%), et total en millions de francs de l'époque",
+    sources_md="- Comptes définitifs du budget local, lus sur l'image [@senegal-compte-definitif] ; regroupement par rubrique et parts : calcul.",
+    note_lecture=("En 1937, l'impôt personnel fournit 38,4 % des recettes fiscales recouvrées par le budget local. "
+                  "Les impôts directs non ventilés de 1949-1952 sont des recettes d'exercices antérieurs, imprimées "
+                  "sous une accolade commune. Les ristournes versées par le budget général de l'AOF ne sont pas des "
+                  "recettes fiscales du budget local et n'entrent pas dans le total."),
+))
+```
+
+## Patentes, taxe additionnelle et chiffre d'affaires, 1925-1936
+
+Entre 1925 et 1937, la première ressource fiscale du budget local change de nom plus que de
+nature. Dans les années 1920, l'article des comptes intitulé « Patentes et licences » comprend une
+**taxe additionnelle** à la patente, assise sur la valeur des marchandises à l'entrée et à la
+sortie de la colonie [@senegal-conseil-colonial-1932]. Le compte de 1926 la décrit comme le « gros
+appoint des recettes du budget du Sénégal » [@senegal-compte-definitif]. Le compte de 1931 attribue
+la chute des recouvrements de cette année-là à la crise et au cours de l'arachide
+[@senegal-compte-definitif].
+
+En 1932, un arrêt de la Cour d'appel de Dakar reconnaît à la taxe additionnelle le caractère d'une
+contribution indirecte. Le Conseil colonial en tire les conséquences à sa session extraordinaire de
+novembre 1932. Une délibération du 8 novembre 1932 institue, au Sénégal et dans la circonscription
+de Dakar, un **impôt sur le chiffre d'affaires** à compter du 1^er^ janvier 1933. Le rapport
+présenté au Conseil y voit un « simple changement de nom », à assiette et à tarifs inchangés. Le
+même rapport ramène le taux de la taxe de 6,30 % à 4,20 %, dont 3,90 % pour les budgets et 0,30 %
+pour les chambres de commerce. La prévision correspondante, 38,4 millions de francs, passe du
+chapitre des impôts directs à celui des impôts indirects [@senegal-conseil-colonial-1932]. De là
+vient la chute apparente des patentes dans les comptes, de 25,8 millions de francs en 1932 à
+5,2 millions en 1933, et l'apparition de la taxe sur le chiffre d'affaires, qui rapporte
+36,8 millions de francs dès sa première année (@fig-colonial-patente-ca).
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(quarto.figure_tabs(
+    colonial.figure_patente_ca(), colonial.tableau_patente_ca(), slug="colonial-patente-ca",
+    series_ids=("sn-colonial-patente-ca",),
+    generated="{{< meta date >}}",
+    caption="Patentes et licences (taxe additionnelle comprise) et taxe sur le chiffre d'affaires recouvrées par le budget local du Sénégal, 1925-1936, en millions de francs de l'époque",
+    sources_md=("- Comptes définitifs du budget local 1925-1936, lus sur l'image [@senegal-compte-definitif].\n"
+                "- Changement de nom de la taxe additionnelle : session extraordinaire du Conseil colonial de "
+                "novembre 1932 [@senegal-conseil-colonial-1932]."),
+    note_lecture=("Recouvrements de l'exercice propre : les recouvrements sur exercices antérieurs, compris dans le "
+                  "tableau des comptes de 1927 à 1933 et de 1936, en sont retranchés d'après les montants imprimés "
+                  "dans le rapport du compte (calcul). * Périmètre non établi : valeur du tableau telle qu'imprimée. "
+                  "Taxe sur le chiffre d'affaires de 1935 et 1936 : surtaxe sur les essences de pétrole comprise. "
+                  "1926, année atypique, n'est pas reprise dans la série."),
+))
+```
+
+## Recoupement avec les séries de l'AOF
+
+Denis Cogneau, Yannick Dupraz et Sandrine Mesplé-Somps ont reconstitué les recettes publiques de
+l'empire colonial français de 1830 à 1962, en relevant tous les trois ans les budgets des
+fédérations et des colonies [@cogneau2018]. Leur série de l'Afrique occidentale française consolide
+le budget général et les budgets locaux, transferts entre budgets annulés. Rapprocher le budget
+local du Sénégal de cet agrégat permet de vérifier l'ordre de grandeur des montants lus ici.
+
+Les deux sources ne classent pas les impôts de la même façon. Pour le rapprochement, on adopte les
+catégories des auteurs, sans modifier les rubriques du guide : la taxe sur le bétail, que les
+comptes du Sénégal rangent parmi les taxes assimilées, rejoint la capitation, et les droits
+d'enregistrement, que les auteurs classent parmi les monopoles, sortent des recettes fiscales
+[@cogneau2018].
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(colonial.tableau_cogneau() + "\n\n: Part du budget local du Sénégal dans les recettes de l'AOF reconstituées par Cogneau, Dupraz et Mesplé-Somps, par catégorie d'impôt (%, calcul) {#tbl-colonial-cogneau}\n\n"
+         "*Note de lecture.* En 1937, le budget local du Sénégal recouvre 53,9 % de l'impôt sur le revenu "
+         "de l'AOF. † Seule la série des patentes et du chiffre d'affaires est saisie pour ces exercices. "
+         "L'agrégat de l'AOF est ramené en francs courants par la formule des auteurs. Pour 1954, il est "
+         "comparé à l'année 1955 de l'AOF. 1926 est écarté : la taxe additionnelle du Sénégal y dépasserait "
+         "à elle seule les impôts directs intermédiaires de toute l'AOF en 1925.\n")
+```
+
+Les ordres de grandeur concordent (@tbl-colonial-cogneau). Le Sénégal recouvre environ la moitié
+des impôts directs intermédiaires de l'AOF tant que la taxe additionnelle y est comptée, soit
+jusqu'en 1931, puis environ la moitié de son impôt sur le revenu. Sa part de la capitation est plus
+modeste, de 12 % à 21 %. La part de la taxe sur le chiffre d'affaires varie davantage : après 1946,
+les impôts indirects vont pour l'essentiel au budget général de la fédération, et le budget local
+n'en perçoit qu'une taxe locale, qui apparaît en 1949.
