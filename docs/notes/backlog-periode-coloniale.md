@@ -310,12 +310,13 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
     prévisions », `verifie`) ; 1950 : 221,9 MF pour 420 MF (vue 326, `verifie`) ; aucune taxe indirecte locale en
     1948. Taxe nouvelle, en montée : explication du 6,3 % de 1949 (première ou deuxième année de perception, année
     incomplète plausible : `indice`). **Acte instituant la taxe (date, taux) : indécidable en ligne** (JO AOF hors
-    Gallica) ; à chercher aux ANOM/ANS, dans Bourcart (1956) ou les débats du Grand Conseil. Report : ordre de
-    recettes vue 363 de 1950 (« Part Budget sur produit taxe chiffre affaires ») non lu sur l'image.
+    Gallica) ; à chercher aux ANOM/ANS, dans Bourcart (1956) ou les débats du Grand Conseil. Vue 363 de 1950 (OCR,
+    `indice`) : ordre de recettes n° 908 du 8/01/1951, « Trésorier général. — Part Budget sur produit taxe chiffre
+    affaires » 102 200 F, émis en période complémentaire : montant marginal, sans effet sur les parts.
   - **1934, antérieurs du CA** (`bpt6k54473661`) : chap. VI « Recettes des exercices antérieurs » (vue 24 ; tableau
     vue 71) en une ligne sans ventilation (1 007 716,29 F recouvrés) ; chap. II art. 5 = 25 693 562,07 F, ligne unique.
     Ni établi ni exclu : CSV de périmètre inchangé (`non_etabli`).
 
 Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
 d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
-vue 363 de 1950, 1925).
+1925).
