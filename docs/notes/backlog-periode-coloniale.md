@@ -209,9 +209,18 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   personnelles additionnelles, inséparables sous l'accolade de 1954).
 - IR 1932 (juriste, 23/12) : barème définitif introuvable en ligne (JO Sénégal et JO AOF de 1933 hors Gallica) ;
   indices de la délibération du 30/05/1933 et de 1935 versés dans `textes-fiscaux-coloniaux.md` § Q2.
-- **À expliquer avant toute figure** : patentes 1926 = 79,3 M F recouvrés (prévision 44,4 M) contre 5,3 M F en
-  1937 — périmètre (Circonscription de Dakar détachée en 1924 ?), part reversée au budget général, ou crise ;
-  chercher la source.
+- **Patentes 1926 expliquées** (documentaliste + image vue 13) : la colonne imprimée est « Patentes et taxe
+  additionnelle » ; la taxe additionnelle (valeur des marchandises entrées/sorties) devient l'impôt sur le chiffre
+  d'affaires au 1/1/1933 (`textes-fiscaux-coloniaux.md` § Q4). Rubrique distincte `patente_taxe_additionnelle` pour
+  1926 § 1. **Report** : série homogène « patente + taxe additionnelle + chiffre d'affaires » 1926-1937 (comptes
+  1927-1936 à repérer).
+- 1949 complet (chap. 7 bis-11 saisis, agent) ; 1926 : chap. V « sans objet », VII texte seul. Reports de saisie :
+  colonnes restes à recouvrer non saisies (aucun exercice) ; 1926 chap. VII (110 538,84 F d'émissions non versées,
+  hors colonnes de la série).
+- **Figure préparée** (hors `site/`) : `src/reperes_senegal/colonial.py` (`parts`, `figure_parts` : parts des
+  rubriques dans les recettes fiscales recouvrées, 1926, 1937, 1949, 1954 ; 1913 exclu, non ventilé). Constats :
+  capitation 15 % (1926) → 38 % (1937) → 17-24 % (1949-1954) ; IR ≈ 40 % dès 1949 ; chiffre d'affaires 46 % en
+  1937, 6 % en 1949, 21 % en 1954 (à expliquer : transfert au budget général après 1946 ?).
 
-Prochaine étape : figure budget local par rubrique (Q3 : budget local seul), à préparer hors `site/` puis à
-soumettre ; reste de saisie 1949 ; 1913 pays de protectorat (périmètre).
+Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
+(périmètre, décision D2).

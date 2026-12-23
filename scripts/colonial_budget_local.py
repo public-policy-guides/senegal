@@ -125,7 +125,7 @@ def controler(rows):
 RUBRIQUES = SAISIES / "rubriques-budget-local.csv"
 SERIE_RUB = "sn-colonial-budget-local-rubriques"
 FISCALES = {"impot_personnel", "cote_mobiliere", "impot_revenu", "foncier", "patentes_licences",
-            "taxes_assimilees", "impots_directs_non_ventiles", "enregistrement_timbre", "chiffre_affaires",
+            "patente_taxe_additionnelle", "taxes_assimilees", "impots_directs_non_ventiles", "enregistrement_timbre", "chiffre_affaires",
             "impots_indirects_domaine_non_ventiles"}
 
 
