@@ -601,6 +601,28 @@
       "publisher": "Paris School of Economics",
       "number": "PSE Working Paper 2021-62 (halshs-03420664)",
       "URL": "https://shs.hal.science/halshs-03420664"
+    },
+    {
+      "id": "worldbank1993senegal",
+      "type": "report",
+      "title": "Senegal: Macroeconomic Update Report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1993,
+            6,
+            4
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale, région Afrique, département sahélien",
+      "number": "Report No. 11041-SE",
+      "URL": "https://documents.worldbank.org/curated/en/145871468306282080"
     }
   ]
 }

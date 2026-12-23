@@ -235,6 +235,14 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   trouvée ; 1993 et rupture 1994 non expliquées (dévaluation évoquée par des sources secondaires non relues).
   Reports : ouvrir SCR 00/091 dans un navigateur (tableau « Central Government Operations », note sur l'exercice) ;
   RED/Staff Reports FMI 1990-1996 ; rapports de la Zone franc ; UCLGA « évaluation du potentiel fiscal du Sénégal ».
+- **Recoupé (23/12)** : Banque mondiale, *Senegal: Macroeconomic Update Report* n° 11041-SE (4 juin 1993,
+  documents.worldbank.org, PDF ouvert) : SA Table 44 p. 106, recettes fiscales des exercices 1981/82-1991/92 =
+  années 1982-1992 du TOFE BCEAO (0,8 Md près ; 1986 : 185,1 contre 189,1) ; Table 2.7 p. 20, composition moyenne
+  cohérente ; **exercice juillet-juin jusqu'en 1991, 1991/92 de 18 mois, année civile dès 1993** (p. liminaire ;
+  idem rapport 11506-SE). Texte et note de figure de C.2 corrigés, référence `worldbank1993senegal`. Restent :
+  avant 1982 (correspondance année/exercice non vérifiée), 1993 (première année civile : ventilation atypique non
+  expliquée), écart 1986, 1992 sur 18 mois (niveau non comparable ; parts seulement), rupture 1994.
+  Autres documents BM utiles non lus en détail : 11506-SE (sept. 1993), Public Expenditure Review (mai 1993).
 - [ ] Pistes restantes pour la période 1960-1992 (détail des impôts) : l'annexe des sources du WP
   2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
   1960 Zone franc ; 1961-1979 archives du FMI (archivescatalog.imf.org) ; 1980-2017 ICTD/UNU-WIDER GRD ; compléments
