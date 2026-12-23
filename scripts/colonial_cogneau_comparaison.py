@@ -6,7 +6,7 @@ part du budget local du Sénégal (recouvrements) dans chaque catégorie de Cogn
 sont lues, les parts ne sont publiées nulle part.
 
 Classement de Cogneau (annexe de données, p. 35-36) appliqué à nos rubriques :
-- capitation (head taxes) : impôt personnel, prestations, ET taxe sur le bétail ;
+- capitation (head taxes) : impôt personnel, prestations, ET taxe sur le bétail (sous-rubrique « betail ») ;
 - intermédiaires directs : foncier, patentes (y c. taxe additionnelle), licences, cote mobilière (choix nôtre) ;
 - modernes directs : impôt sur le revenu ; modernes indirects : chiffre d'affaires ;
 - enregistrement : « registration fees » classés en monopoles (hors recettes fiscales).
@@ -67,17 +67,11 @@ def senegal() -> pd.DataFrame:
         "taxes_assimilees": g(["taxes_assimilees"]),
         "enregistrement": g(["enregistrement_timbre"]),
     })
-    # taxe sur le bétail : lue au détail des comptes, reclassée en capitation (convention Cogneau)
-    for an in out.index:
-        f = TRANSCRIPTIONS / f"senegal_budget_local_{an}.csv"
-        if not f.exists():
-            continue
-        d = _lignes(f)
-        b = d[d.libelle.str.contains("bétail", case=False, na=False)].montant.sum()
-        if an in (1953, 1954):  # article 2 « taxe sur le bétail » imprimé sans détail (total d'article)
-            b = out.loc[an, "taxes_assimilees"]
-        out.loc[an, "betail"] = b
-    out["betail"] = out.get("betail", 0.0).fillna(0.0)
+    # taxe sur le bétail : rubrique « taxes assimilées » (comme l'imprimé), sous-rubrique « betail » de la table des
+    # rubriques ; reclassée ici en capitation (convention Cogneau), sans toucher à nos rubriques
+    bet = rub[rub.sous_rubrique.fillna("") == "betail"].groupby("periode").valeur.sum()
+    bet.index = bet.index.astype(int)
+    out["betail"] = bet.reindex(out.index).fillna(0.0)
     out["capitation_cogneau"] = out.capitation + out.betail
     # années de la seule série patentes / CA (1925, 1928, 1931, 1934) : intermédiaires directs et CA partiels
     pc = _lignes(TRANSCRIPTIONS / "senegal_patente_ca_1925_1936.csv")

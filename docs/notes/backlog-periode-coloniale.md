@@ -339,6 +339,27 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   protectorat (vues 13-15 en priorité basse). D3 : la taxe sur le bétail reste en taxes assimilées, avec un code de
   sous-rubrique pour la comparaison. Détail : `comparaison-cogneau-budget-local.md`.
 
-Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
-d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
-1925).
+- **Décisions D1-D3 appliquées (23/12, l'utilisateur suit les recos ; branche `periode-coloniale-decisions-d1-d3`)** :
+  - **D3** : rubrique `ristournes_budget_general` (non fiscale) dans `rubriques-budget-local.csv` : 1937 II-2-2 ;
+    1949-1952 chap. 4 art. 2 (ristournes des droits et taxes, rangées « ristournes du budget général » en 1953-54) ;
+    chap. 6 art. 3 § 1 (1949, 1951, 1952 ; 1950 : accolade ristournes + subventions, non séparables) ; 1953-54
+    chap. XXVI art. 3. Colonne `sous_rubrique` (« betail » : 1925, 1926, 1949-1954) portée au cache des rubriques ;
+    la comparaison Cogneau la lit au lieu de chercher le libellé (sortie identique). Parts fiscales inchangées
+    (contrôlé : agrégats fiscal / non fiscal identiques). Série patente/CA en exercice propre :
+    `scripts/colonial_patente_ca.py` → `data/seriescache/sn-colonial-patente-ca.csv` (catalogue
+    `sn.colonial_patente_ca`), valeurs = « Totaux » des narrations (1927, 1928, 1929, 1936 recoupés).
+  - **D1** : années de référence sans 1926 (`colonial.EXCLUS`) ; paragraphe d'antécédents et figure
+    `fig-ir-colonial-parts` dans `site/fr/fiscalite/_impot_revenu.qmd` (remplace le TODO documentaliste) ; référence
+    `senegal-compte-definitif` versée (`docs/notes/references-comptes-coloniaux.md`). Rendu vérifié.
+  - **D2** : 1913 = service local seul, hors figure (déjà exclu) ; pas de somme avec le protectorat.
+  - Reports : (a) section « séries longues » (2e temps de D1) : à concevoir (plan du volume) ; (b) titre exact
+    des fascicules Gallica non recopié (Cloudflare bloque les requêtes automatiques le 23/12) : la référence décrit
+    la collection ; (c) la comparaison Cogneau lit encore la patente/CA telle qu'imprimée (antérieurs compris) pour
+    1928, 1931, 1934 : passer à la série exercice propre si l'on rouvre la comparaison (écart < 3 %) ; (d) 1937 :
+    « taxe sur les animaux (chevaux et chameaux) » (1 992 F) non marquée « betail » ; (e) socle : `ppg-bibliography`
+    réécrit `references.json` avec une autre indentation (diff de tout le fichier ; ré-indenté à 2 ici) ;
+    (f) protectorat 1913 vues 13-15 : priorité basse.
+
+Prochaine étape : (a) section séries longues, si l'utilisateur la veut maintenant ; sinon recherches d'archives
+hors ligne (acte de la taxe locale CA) et lectures de complément (solde de l'avance après 1954, 1925).
+

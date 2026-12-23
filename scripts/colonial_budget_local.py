@@ -134,7 +134,9 @@ def rubriquer(rows, table):
 
     Le poste le plus fin disponible est retenu : lignes (L, G) d'un article s'il en a de remplies, sinon son total
     (TA), sinon le total de chapitre (TC) ou la récapitulation (R) d'un chapitre saisi sans détail. Clé de la table :
-    exercice, section, chapitre, article, paragraphe ; une case vide de la table vaut pour tout le niveau.
+    exercice, section, chapitre, article, paragraphe ; une case vide de la table vaut pour tout le niveau. La table
+    donne une rubrique et, au besoin, une sous-rubrique (ex. « betail » dans les taxes assimilées, pour la
+    comparaison avec Cogneau) : la clé de sortie est (exercice, colonne, rubrique, sous-rubrique).
     """
     def rub(ex, sec, ch, art="", par=""):
         for k in ((ex, sec, ch, art, par), (ex, sec, ch, art, ""), (ex, sec, ch, "", "")):
@@ -150,7 +152,8 @@ def rubriquer(rows, table):
         if r is None:
             manquants.add(cle)
             return
-        out[(ex, col, r)] = round(out[(ex, col, r)] + v, 2)
+        k = (ex, col) + tuple(r)
+        out[k] = round(out[k] + v, 2)
 
     par = defaultdict(list)
     for r in rows:
@@ -219,14 +222,14 @@ def main():
             w.writerow(dict(periode=r["exercice"], valeur=r["montant_francs"], base=r["colonne"],
                             source=SOURCE.format(e=r["exercice"], a=r["ark"]),
                             **{k: r[k] for k in EN_TETE[4:]}))
-    table = {(t["exercice"], t["section"], t["chapitre"], t["article"], t["paragraphe"]): t["rubrique"]
-             for t in lire(RUBRIQUES)}
+    table = {(t["exercice"], t["section"], t["chapitre"], t["article"], t["paragraphe"]):
+             (t["rubrique"], t.get("sous_rubrique", "")) for t in lire(RUBRIQUES)}
     agr, manquants = rubriquer(rows, table)
     with (CACHE / f"{SERIE_RUB}.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["periode", "valeur", "base", "rubrique", "fiscale", "source"])
-        for (ex, col, r), v in sorted(agr.items()):
-            w.writerow([ex, f"{v:.2f}", col, r, int(r in FISCALES),
+        w.writerow(["periode", "valeur", "base", "rubrique", "sous_rubrique", "fiscale", "source"])
+        for (ex, col, r, sr), v in sorted(agr.items()):
+            w.writerow([ex, f"{v:.2f}", col, r, sr, int(r in FISCALES),
                         f"somme des postes de {SERIE} rubriqués par {RUBRIQUES.name} (calcul)"])
     with (CTRL / "colonial-budget-local-non-rubriques.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")

@@ -83,7 +83,8 @@ def test_parts_fiscales_somment_a_100():
     pytest.importorskip("pandas")
     from reperes_senegal import colonial
     p = colonial.parts()
-    assert list(p.index) == ["1925", "1926", "1937", "1949", "1950", "1951", "1952", "1953", "1954"]
+    # 1913 (non ventilé) et 1926 (atypique, remplacé par 1925) hors des années de référence (décisions D1, D2)
+    assert list(p.index) == ["1925", "1937", "1949", "1950", "1951", "1952", "1953", "1954"]
     assert (p.drop(columns="total_fiscal").sum(axis=1).round(6) == 100).all()
 
 
@@ -132,3 +133,34 @@ def test_1950_1953_totaux_generaux():
     # 1951 : total corrigé à la main sur l'imprimé (vue 40), = arrêté de règlement (vue 11)
     assert val(1951, "recouvrements", "RG", "Total général") == 5268633233
     assert val(1953, "recouvrements", "RG", "Total général") == 6386078339
+
+
+def _rub(ex, rubrique, sous=None):
+    return round(sum(float(x["valeur"]) for x in cache.lire("sn-colonial-budget-local-rubriques", D)
+                     if x["periode"] == str(ex) and x["base"] == "recouvrements" and x["rubrique"] == rubrique
+                     and (sous is None or x["sous_rubrique"] == sous)), 2)
+
+
+def test_ristournes_budget_general_a_part():
+    # décision D3 : transfert du budget général, rubrique propre, non fiscale
+    assert _rub(1953, "ristournes_budget_general") == 1479250000 + 49233851 + 80005336 + 206408917
+    assert _rub(1949, "ristournes_budget_general") == 920000000 + 40014113
+    r = {x["fiscale"] for x in cache.lire("sn-colonial-budget-local-rubriques", D)
+         if x["rubrique"] == "ristournes_budget_general"}
+    assert r == {"0"}
+
+
+def test_betail_sous_rubrique_des_taxes_assimilees():
+    # décision D3 : la taxe sur le bétail reste en taxes assimilées ; la sous-rubrique sert à la comparaison Cogneau
+    assert _rub(1954, "taxes_assimilees", "betail") == _rub(1954, "taxes_assimilees")
+    assert 0 < _rub(1925, "taxes_assimilees", "betail") < _rub(1925, "taxes_assimilees")
+
+
+def test_patente_ca_exercice_propre():
+    # décision D3 : antérieurs imprimés retranchés (1927-1933, 1936) ; valeurs = « Totaux » des narrations
+    rs = {(x["periode"], x["article"]): x for x in cache.lire("sn-colonial-patente-ca", D)}
+    assert float(rs[("1927", "3")]["valeur"]) == 63607341.03  # vue 21
+    assert float(rs[("1929", "3")]["valeur"]) == 62189444.31  # vue 14
+    assert float(rs[("1936", "3")]["valeur"]) == 4358056.77  # vue 17
+    assert float(rs[("1934", "3")]["valeur"]) == 4313883.36  # tableau = exercice propre
+    assert rs[("1925", "3")]["perimetre"] == "non_etabli"

@@ -79,7 +79,28 @@ le revenu ne se développent qu'après la Seconde Guerre mondiale, et la capitat
 fortement régressive, est maintenue dans la plupart des pays jusqu'aux années 1970, parfois sous un
 autre nom, tandis que se généralise le prélèvement à la source sur les salaires
 [@mesplesomps2022].
-<!-- TODO (documentaliste) : série de la part de la capitation et de l'impôt sur le revenu dans les recettes de l'AOF et du Sénégal (Cogneau et al. 2018, annexe) pour remplacer le chiffre de 1925 par une évolution. -->
+
+Les comptes définitifs du budget local de la colonie permettent de suivre ce basculement au Sénégal même
+[@senegal-compte-definitif]. On y lit les recettes fiscales que la colonie recouvre elle-même ; la
+douane et les autres impôts fédéraux vont au budget général de l'AOF et n'y figurent pas
+(@fig-ir-colonial-parts). En 1925, l'impôt personnel, c'est-à-dire la capitation et le rachat des
+prestations, fournit 24 % de ces recettes. Les patentes, qui comprennent alors une taxe additionnelle
+assise sur la valeur des marchandises entrées et sorties, en fournissent 61 %. En 1937, l'impôt
+personnel sur le revenu ne rapporte encore que 2 %. L'impôt personnel en fournit 38 % et la taxe sur
+le chiffre d'affaires 46 %. De 1949 à 1954, les impôts sur le revenu, c'est-à-dire les impôts
+cédulaires et l'impôt général sur le revenu, deviennent la première ressource fiscale du budget local,
+avec 37 % à 44 % des recettes. L'impôt personnel, devenu minimum fiscal, tombe à une part comprise
+entre 15 % et 24 %. C'est l'ordre que décrivent Cogneau, Dupraz et Mesplé-Somps
+[@cogneau2018, p. 24].
+
+```{python}
+#| echo: false
+#| label: fig-ir-colonial-parts
+#| fig-cap: "Structure des recettes fiscales recouvrées par le budget local du Sénégal, 1925, 1937 et 1949-1954 (parts en %). Calcul sur les comptes définitifs, lus sur l'image. Budget local seulement : la douane et les impôts fédéraux de l'AOF n'y figurent pas. Les impôts directs non ventilés de 1949-1952 sont des recettes d'exercices antérieurs, imprimées sous une accolade commune. 1926, année de la chute du franc, est écartée au profit de 1925. 1913 est écartée parce que ses impôts directs ne sont pas ventilés."
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import colonial
+_fig = colonial.figure_parts()
+```
 
 Les textes qui instituent l'impôt sur le revenu en AOF et au Sénégal (impôts frappant les
 traitements et salaires, les bénéfices, les valeurs mobilières) ne sont pas identifiés ici : son
