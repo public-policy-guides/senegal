@@ -139,9 +139,14 @@ raisonne en parts. Après 1997, ces lignes fines manquent ou sont vides dans la 
 bien que la série s'arrête là.
 
 Jusqu'en 1992, l'année du tableau est un exercice budgétaire et non une année civile. L'exercice de
-l'État court du 1^er^ juillet au 30 juin jusqu'en 1991 ; l'exercice 1991/92 dure dix-huit mois, de
-juillet 1991 à décembre 1992 ; l'année civile s'applique à partir du 1^er^ janvier 1993
-[@worldbank1993senegal]. Les recettes de la série coïncident avec celles des exercices 1981/82 à
+l'État court du 1^er^ juillet au 30 juin. Pour passer à l'année civile, applicable à partir du
+1^er^ janvier 1993, l'État vote un budget de transition de dix-huit mois, de juillet 1991 à décembre
+1992 [@worldbank1993senegal, p. 37]. Les statistiques ne suivent pas ce budget : la Banque mondiale
+présente un exercice 1991/92 de douze mois (juillet 1991-juin 1992), puis une année civile 1992 qui
+le chevauche [@worldbank1994senegalerc, annexe I, p. 5]. Le point 1992 de la série est l'exercice
+1991/92 de douze mois : ses recettes fiscales (264,1 milliards) sont celles de cet exercice
+(263,3 milliards) [@worldbank1993senegal, p. 106]. Le second semestre 1992 n'a donc pas de point
+propre dans la série. Les recettes de la série coïncident avec celles des exercices 1981/82 à
 1991/92 publiées par la Banque mondiale, à 0,8 milliard près, sauf pour 1985/86 (185,1 milliards
 contre 189,1) : l'année 1982 de la série correspond à l'exercice 1981/82, et ainsi de suite
 [@worldbank1993senegal, p. 106]. La même correspondance vaut pour les années 1970 : les recettes
@@ -164,7 +169,8 @@ Markdown(quarto.figure_tabs(
                   "Autres impôts : recettes fiscales moins commerce extérieur et impôts directs (calcul). "
                   "Jusqu'en 1992, l'année est celle de la clôture de l'exercice budgétaire (1982 : exercice 1981/82), "
                   "correspondance vérifiée pour 1973-1977 et 1982-1992 ; "
-                  "1992 : exercice de dix-huit mois, juillet 1991-décembre 1992 ; année civile à partir de 1993. "
+                  "1992 : exercice 1991/92 sur douze mois, juillet 1991-juin 1992 (le second semestre 1992 n'a pas de point) ; "
+                  "année civile à partir de 1993. "
                   "* 1993 : première année civile ; les impôts directs y dépassent les années voisines et les autres "
                   "impôts y tombent à 22 milliards, montants tels que publiés ; ventilation à prendre avec précaution."),
 ))
@@ -176,7 +182,12 @@ suivent l'indépendance : sa part, de 66 % en 1962, ne descend pas au-dessous de
 douane, et de l'ordre de grandeur que relèvent Cogneau, Dupraz, Knebelmann et Mesplé-Somps pour les
 anciennes colonies françaises d'Afrique, plus de 30 % des recettes jusqu'à la fin des années 1980
 [@cogneau2021taxation, p. 4]. La part des impôts directs passe d'environ un sixième en 1962 à
-près d'un tiers au début des années 1990. En 1994, la composition change de palier : la part du
+près d'un tiers au début des années 1990. En 1993, première année civile, les ressources de l'État
+reculent : la Banque mondiale estime les recettes et dons à 273,1 milliards, contre 313,9 pour
+l'année civile 1992. En août 1993, l'État adopte un plan qui réduit les salaires publics et relève
+les droits d'importation et le prix des produits pétroliers [@worldbank1994senegalerc, p. 1-2,
+et annexe I, p. 5]. Le niveau des impôts directs publié pour 1993 reste, lui, sans explication
+trouvée. En 1994, la composition change de palier : la part du
 commerce extérieur tombe sous 30 % et celle des autres impôts approche la moitié des recettes
 fiscales, niveau qu'elle garde jusqu'en 1997. C'est l'année de la dévaluation de 50 % du franc CFA.
 Selon la Banque mondiale, les recettes tirées des importations baissent alors plus que prévu, avec
