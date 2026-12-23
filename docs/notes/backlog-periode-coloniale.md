@@ -222,5 +222,20 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   capitation 15 % (1926) → 38 % (1937) → 17-24 % (1949-1954) ; IR ≈ 40 % dès 1949 ; chiffre d'affaires 46 % en
   1937, 6 % en 1949, 21 % en 1954 (à expliquer : transfert au budget général après 1946 ?).
 
+**23/12 soir** (trois documentalistes, contrôlés ici) :
+- Indices 1926 vue 12, nov. 1932 (vues 11, 14, 256-257) et 30/05/1933 (vues 41-42) relus sur l'image : `verifie`
+  (`textes-fiscaux-coloniaux.md` § Q2, Q4). Taux de la taxe additionnelle 6,30 % ramené à 4,20 % ; transfert 38,4 MF
+  du chap. I au chap. II.
+- **Chiffre d'affaires 1949 expliqué** (§ Q5) : après 1946 les impôts indirects vont au budget général de l'AOF ;
+  le budget local reçoit des **ristournes** (920 MF en 1949, chap. VI « Subventions et ristournes », hors série
+  fiscale) ; taxe locale sur le CA naissante (97,5 MF). Structure `verifie` (OCR), cadre juridique `indice` (loi du
+  29/08/1947, source secondaire). **Reports** : lire la loi 47-1629 art. 38-39 ; rubrique « ristournes du budget
+  général » (série comparable à 1937) — choix de grille, cf. D3 ; relire vues 223 et 226 sur l'image ; comptes 1951-53 ;
+  texte instituant la taxe locale sur le CA au Sénégal (JO AOF 1948-49 hors Gallica).
+- **Inventaire 1925-1936** : `docs/notes/inventaire-patente-ca-1927-1936.md` (un compte définitif par exercice ;
+  1925 existe, `bpt6k5446449j`). Points à trancher avant saisie (périmètre de « Patentes » 1927-31, écart 1935 tableau
+  / narration, surtaxe essences 1935-36). Saisie : `sources/transcriptions/colonial/senegal_patente_ca_1925_1936.csv`
+  (hors glob du budget complet).
+
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
