@@ -246,6 +246,12 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
   droits constatés seulement ; recouvrements de certains exercices incluent des exercices antérieurs (1928, 1936 :
   voir notes) — à harmoniser avant figure ; intégration à la série/figure des parts (rubrique
   `patente_taxe_additionnelle`) liée à D1/D3.
+- 1949 vues 223, 224, 226 relues sur l'image : saisie confirmée (taxe locale CA, ristournes 920 MF, subvention
+  48,77 MF ; alignement chap. IV art. 1 correct). **Loi 47-1629 du 29/08/1947 lue** (JORF 31/08/1947,
+  `bpt6k1582282r` vues 2-5) : ristournes = art. 38, 24° dernier alinéa ; taxe locale CA = art. 38, 25° et art. 39
+  (§ Q5 `verifie`). Reports : acte instituant la taxe locale sur le CA (1948-49) ; clé de répartition (Bourcart
+  1956) ; comptes 1951-53. Note : Gallica s'atteint par `gallica_openapi.py` (le site renvoie 403) — le préciser
+  dans la consigne des juristes.
 
 Prochaine étape : décision D1 (intégrer la figure au site, où) ; chiffre d'affaires 1949 ; 1913 pays de protectorat
 (périmètre, décision D2).
