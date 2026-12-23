@@ -34,6 +34,11 @@ def test_controles_sans_echec():
     assert "ECHEC" not in statuts
 
 
+def test_1925_vue_38():
+    # compte définitif 1925, ark bpt6k5446449j, lu sur l'image
+    assert val(1925, "recouvrements", "L", "Patentes") == 37469634.53
+
+
 def test_1926_vues_12_13():
     # compte définitif 1926, ark bpt6k5446463t, relu sur l'image
     assert val(1926, "prevision", "L", "Patentes") == 44440000  # coquille imprimée (exception)
@@ -78,7 +83,7 @@ def test_parts_fiscales_somment_a_100():
     pytest.importorskip("pandas")
     from reperes_senegal import colonial
     p = colonial.parts()
-    assert list(p.index) == ["1926", "1937", "1949", "1950", "1951", "1952", "1953", "1954"]
+    assert list(p.index) == ["1925", "1926", "1937", "1949", "1950", "1951", "1952", "1953", "1954"]
     assert (p.drop(columns="total_fiscal").sum(axis=1).round(6) == 100).all()
 
 

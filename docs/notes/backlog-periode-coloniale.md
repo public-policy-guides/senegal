@@ -317,6 +317,17 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
     vue 71) en une ligne sans ventilation (1 007 716,29 F recouvrés) ; chap. II art. 5 = 25 693 562,07 F, ligne unique.
     Ni établi ni exclu : CSV de périmètre inchangé (`non_etabli`).
 
+- **Comparaison avec Cogneau (23/12 soir)** : `docs/notes/comparaison-cogneau-budget-local.md`, script
+  `scripts/colonial_cogneau_comparaison.py` → `data/controles/colonial-cogneau-comparaison.csv` (calcul). Pièces
+  additionnelles reçues inventoriées (`FrEmpireMiliSub.dta` : Empire entier, rien par colonie ; annexe WP 2021 :
+  Sénégal dès 1960). Niveaux cohérents (part du Sénégal dans l'AOF stable), **sauf 1926** : taxe additionnelle
+  78,4 MF > intermédiaires directs de toute l'AOF en 1925 (70,7) ; 1926 atypique (chute du franc), 1925 existe
+  (`bpt6k5446449j`) → **1925 saisi** (documentaliste, vérifié ; 1925/1925 : capitation 19 %, intermédiaires 57 %). Écarts de convention : taxe sur le bétail
+  (capitation chez Cogneau ; 2 à 3 points de la figure), enregistrement (monopoles chez Cogneau ; < 4 %).
+  Comptes 1955-1959 à la BnF en imprimé (dépouillés par Cogneau). Reports : remplacer 1926 par 1925 dans la figure
+  (années de référence ; lié à D1) ; 1925 : taxe additionnelle comprise dans « Patentes » ? (non vérifié) ;
+  écart de prévision totale 1925 (compte vs rétrospectif 1926, 1,12 MF) inexpliqué ; chap. IV art. 4 § 11-35 non détaillé ; rubrique bétail (D3) ; protectorat 1913 vues 13-15 (D2).
+
 Prochaine étape : décisions D1-D3 (voir `.claude/reprise.md`). Sans décision, il ne reste que des recherches
 d'archives hors ligne (acte de la taxe locale CA) et des lectures de complément (solde de l'avance après 1954,
 1925).
