@@ -18,7 +18,7 @@ CATEGORIES = {
 }
 # Année signalée : impôts directs (102,5 Md) au-dessus du commerce extérieur et « autres » à 22,2 Md, entre 64,2
 # (1992) et 125,0 (1994) : ventilation probablement atypique, non expliquée (montants tels que publiés).
-SIGNALEES = ("1993",)  # première année civile (exercices juillet-juin jusqu'en 1991, 1991/92 de 18 mois)
+SIGNALEES = ("1993",)  # première année civile (exercices juillet-juin jusqu'en 1991, 1991/92 sur douze mois ; S2 1992 sans point)
 
 
 def donnees():

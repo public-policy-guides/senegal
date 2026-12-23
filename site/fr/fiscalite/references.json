@@ -625,6 +625,28 @@
       "URL": "https://documents.worldbank.org/curated/en/145871468306282080"
     },
     {
+      "id": "worldbank1994senegalerc",
+      "type": "report",
+      "title": "Report and Recommendation of the President of the International Development Association to the Executive Directors on a Proposed Economic Recovery Credit of SDR 18.2 Million to the Republic of Senegal",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1994,
+            2,
+            28
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale, Association internationale de développement",
+      "number": "Report No. P-6273-SE",
+      "URL": "https://documents.worldbank.org/curated/en/550871468104644082"
+    },
+    {
       "id": "worldbank1979senegal",
       "type": "report",
       "title": "The Economic Trends and Prospects of Senegal. Volume 1: The Main Report",

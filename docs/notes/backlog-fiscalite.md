@@ -243,11 +243,19 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
   avant 1982 : **1973-1977 vérifiés** (BM 1720a-SE, 1979, Table 7 p. 58 : recettes courantes = R2 BCEAO à 0,1
   près) ; années 1960 : BM 212 vol. 3 (1973, Plasschaert, Table 6, exercices 1964/65-1971/72, détail par impôt) proche
   en ordre de grandeur mais alignement et nomenclature non établis (piste : détail des impôts 1965-1972) ; 1993 (première année civile : ventilation atypique non
-  expliquée), écart 1986, 1992 sur 18 mois (niveau non comparable ; parts seulement). Rupture 1994 **sourcée**
+  expliquée), écart 1986. Rupture 1994 **sourcée**
   (BM ICR n° 15874, 26/06/1996, p. 3-4 : baisse des recettes d'importation, réforme tarifaire 6-124 % → 5-45 %, TVA
   cinq taux 7-34 % → deux taux 10-20 %) ; à reporter aussi dans la chronologie TVA / douane (dispositifs) si un texte
   daté est trouvé.
   Autres documents BM utiles non lus en détail : 11506-SE (sept. 1993), Public Expenditure Review (mai 1993).
+- **Corrigé (23/12, PR fiscalite-tofe-1992)** : le « 1992 de 18 mois » était faux pour la série. Le budget de
+  transition de 18 mois existe (11041-SE p. 37), mais la Table 44 donne 1991/92 sur **douze mois** (263,3 Md ;
+  TOFE BCEAO 1992 : 264,1) et la BM publie à part une année civile 1992 (P-6273-SE, 28/02/1994, annexe I p. 5 : recettes
+  et dons 1991/92 327,5 ; 1992 313,9 ; 1993 est. 273,1). Le second semestre 1992 n'a donc pas de point propre. Texte,
+  note de figure, catalogue et référence `worldbank1994senegalerc` mis à jour ; 1993 mise en contexte (plan d'août
+  1993 : salaires publics, droits d'importation, produits pétroliers ; P-6273 § 4). Reste ouvert : **niveau des
+  impôts directs 1993** (102,5 Md) sans ventilation publiée trouvée (P-6273 ne ventile pas les recettes) ; écart
+  1986 ; années 1960. Rendement faible : chantier en pause.
 - [ ] Pistes restantes pour la période 1960-1992 (détail des impôts) : l'annexe des sources du WP
   2021-62 (`cogneau-et-al-2021-annexe-sources.xlsx`) ne donne **que des codes de source**, pas de valeurs : Sénégal
   1960 Zone franc ; 1961-1979 archives du FMI (archivescatalog.imf.org) ; 1980-2017 ICTD/UNU-WIDER GRD ; compléments
