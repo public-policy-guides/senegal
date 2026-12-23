@@ -122,6 +122,68 @@ def controler(rows):
     return out
 
 
+RUBRIQUES = SAISIES / "rubriques-budget-local.csv"
+SERIE_RUB = "sn-colonial-budget-local-rubriques"
+FISCALES = {"impot_personnel", "cote_mobiliere", "impot_revenu", "foncier", "patentes_licences",
+            "taxes_assimilees", "impots_directs_non_ventiles", "enregistrement_timbre", "chiffre_affaires",
+            "impots_indirects_domaine_non_ventiles"}
+
+
+def rubriquer(rows, table):
+    """Montants par (exercice, colonne, rubrique) et postes non rubriqués.
+
+    Le poste le plus fin disponible est retenu : lignes (L, G) d'un article s'il en a de remplies, sinon son total
+    (TA), sinon le total de chapitre (TC) ou la récapitulation (R) d'un chapitre saisi sans détail. Clé de la table :
+    exercice, section, chapitre, article, paragraphe ; une case vide de la table vaut pour tout le niveau.
+    """
+    def rub(ex, sec, ch, art="", par=""):
+        for k in ((ex, sec, ch, art, par), (ex, sec, ch, art, ""), (ex, sec, ch, "", "")):
+            if k in table:
+                return table[k]
+        return None
+
+    out, manquants = defaultdict(float), set()
+
+    def ajouter(ex, col, r, v, cle):
+        if v is None:
+            return
+        if r is None:
+            manquants.add(cle)
+            return
+        out[(ex, col, r)] = round(out[(ex, col, r)] + v, 2)
+
+    par = defaultdict(list)
+    for r in rows:
+        if "-" not in r["exercice"] and r["section"] != "RECETTES":
+            par[(r["exercice"], r["colonne"])].append(r)
+    for (ex, col), rs in sorted(par.items()):
+        chap = defaultdict(list)
+        for r in rs:
+            if r["niveau"] in ("L", "G", "TA", "TC", "R"):
+                chap[(r["section"], r["chapitre"])].append(r)
+        for (sec, ch), crs in chap.items():
+            arts = defaultdict(list)
+            for r in crs:
+                if r["niveau"] in ("L", "G", "TA"):
+                    arts[r["article"]].append(r)
+            if arts:
+                for a, ars in arts.items():
+                    lignes = [r for r in ars if r["niveau"] in ("L", "G") and montant(r) is not None]
+                    if lignes:
+                        for r in lignes:
+                            ajouter(ex, col, rub(ex, sec, ch, a, r["paragraphe"]), montant(r),
+                                    (ex, sec, ch, a, r["paragraphe"], r["libelle"][:60]))
+                    else:
+                        ta = [r for r in ars if r["niveau"] == "TA"]
+                        if ta:
+                            ajouter(ex, col, rub(ex, sec, ch, a), montant(ta[0]), (ex, sec, ch, a, "", ta[0]["libelle"][:60]))
+            else:
+                t = [r for r in crs if r["niveau"] == "TC"] or [r for r in crs if r["niveau"] == "R"]
+                if t:
+                    ajouter(ex, col, rub(ex, sec, ch), montant(t[0]), (ex, sec, ch, "", "", t[0]["libelle"][:60]))
+    return out, manquants
+
+
 def main():
     fichiers = sorted(SAISIES.glob("senegal_budget_local_*.csv"))
     if not fichiers:
@@ -157,6 +219,21 @@ def main():
             w.writerow(dict(periode=r["exercice"], valeur=r["montant_francs"], base=r["colonne"],
                             source=SOURCE.format(e=r["exercice"], a=r["ark"]),
                             **{k: r[k] for k in EN_TETE[4:]}))
+    table = {(t["exercice"], t["section"], t["chapitre"], t["article"], t["paragraphe"]): t["rubrique"]
+             for t in lire(RUBRIQUES)}
+    agr, manquants = rubriquer(rows, table)
+    with (CACHE / f"{SERIE_RUB}.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["periode", "valeur", "base", "rubrique", "fiscale", "source"])
+        for (ex, col, r), v in sorted(agr.items()):
+            w.writerow([ex, f"{v:.2f}", col, r, int(r in FISCALES),
+                        f"somme des postes de {SERIE} rubriqués par {RUBRIQUES.name} (calcul)"])
+    with (CTRL / "colonial-budget-local-non-rubriques.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["exercice", "section", "chapitre", "article", "paragraphe", "libelle"])
+        w.writerows(sorted(manquants))
+    if manquants:
+        print(f"{len(manquants)} poste(s) sans rubrique (data/controles/colonial-budget-local-non-rubriques.csv)")
     n = defaultdict(int)
     for c in res:
         n[c["statut"]] += 1

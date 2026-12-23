@@ -194,15 +194,24 @@ inter-processus (`~/.cache/gallica/.verrou`) pour que plusieurs sessions respect
   incorrect. **Reste 1926** : chap. III-VI (vues 17-20 et suivantes) ; détail nature × circonscription des art.
   enregistrement et domaine non saisi (totaux par circonscription seulement).
 
-**23/12** : saisies des agents du 22/12 relues et contrôlées (219 exacts, 12 exceptions vérifiées ; 1949 vue 216 et
-1954 vue 378 relues ici sur l'image) ; tests figés 1949 et 1954 ajoutés (7 verts). Couverture :
-- 1949 (`bpt6k1422831m`) : récapitulation par chapitre (vue 216) + détail du chapitre 1er (impôts directs) ; pas de
-  colonne des droits constatés dans ce compte. **Report** : détail chapitres 2-7 (vues 217-223 à repérer).
-- 1954 (`bpt6k14228321`) : récapitulation des 20 chapitres (vue 378) + détail chap. I-V (impôts sur le revenu,
-  contribution mobilière, foncier, patentes) et budget d'équipement. **Report** : détail chap. VI (taxes sur les
-  transactions) et XIII (enregistrement) au moins ; recouvrements du budget d'équipement non imprimés ligne à ligne
-  (exception).
-- 1926 : chap. III-VI restent (vues 17-20 et suivantes).
+**23/12** : saisies relues et contrôlées (430 exacts, 22 exceptions de l'imprimé ; 1949 vue 216 et 1954 vue 378
+relues ici sur l'image, les autres exceptions vérifiées par l'agent sur image recadrée, deux recoupées ici sur l'OCR).
+Tests figés 1949, 1954, rubriques (9 verts). Couverture :
+- 1926 : chap. I-IV, VI, VIII, IX (vues 9-21) — complet sauf vérification que V et VII n'existent pas.
+- 1949 : récapitulation + détail chap. 1-7 (vues 216-226). **Report** : chap. 7 bis (bas de vue 226) et section
+  extraordinaire (chap. 8-11) ; relire à l'œil vue 224 chap. IV art. 1 (alignement des lignes b, 1 bis, 1 ter).
+- 1954 : complet (vues 371-378).
+- **Table des rubriques faite** : `sources/transcriptions/colonial/rubriques-budget-local.csv` (13 rubriques ;
+  clé exercice/section/chapitre/article/paragraphe, case vide = tout le niveau) ; agrégation dans
+  `scripts/colonial_budget_local.py` → cache `sn-colonial-budget-local-rubriques` (calcul, colonne `fiscale`),
+  postes sans rubrique dans `data/controles/colonial-budget-local-non-rubriques.csv` (vide, testé). Choix de
+  rubriques fait sans décision humaine, révisable (impôt personnel = capitation + prestations/taxe vicinale + taxes
+  personnelles additionnelles, inséparables sous l'accolade de 1954).
+- IR 1932 (juriste, 23/12) : barème définitif introuvable en ligne (JO Sénégal et JO AOF de 1933 hors Gallica) ;
+  indices de la délibération du 30/05/1933 et de 1935 versés dans `textes-fiscaux-coloniaux.md` § Q2.
+- **À expliquer avant toute figure** : patentes 1926 = 79,3 M F recouvrés (prévision 44,4 M) contre 5,3 M F en
+  1937 — périmètre (Circonscription de Dakar détachée en 1924 ?), part reversée au budget général, ou crise ;
+  chercher la source.
 
-Prochaine étape : table libellé → rubrique (la récapitulation par chapitre suffit pour 1949/1954), puis figure
-budget local seul (Q3).
+Prochaine étape : figure budget local par rubrique (Q3 : budget local seul), à préparer hors `site/` puis à
+soumettre ; reste de saisie 1949 ; 1913 pays de protectorat (périmètre).

@@ -59,3 +59,15 @@ def test_1954_vue_378():
     assert val(1954, "recouvrements", "RG", "Total général") == 5987518229
     assert val(1954, "droits_constates", "R", "Récapitulation : Chapitre Ier") == 1124940902
     assert val(1954, "recouvrements", "R", "Récapitulation : Chapitre Ier") == 913262294
+
+
+def test_tous_les_postes_rubriques():
+    with (RACINE / "data" / "controles" / "colonial-budget-local-non-rubriques.csv").open(encoding="utf-8") as f:
+        assert list(csv.DictReader(f)) == []
+
+
+def test_rubriques_bouclent_sur_1937():
+    # 1937 : aucune coquille dans les lignes → la somme des rubriques retrouve le total général imprimé
+    r = [x for x in cache.lire("sn-colonial-budget-local-rubriques", D)
+         if x["periode"] == "1937" and x["base"] == "recouvrements"]
+    assert round(sum(float(x["valeur"]) for x in r), 2) == val(1937, "recouvrements", "RG", "Total général")

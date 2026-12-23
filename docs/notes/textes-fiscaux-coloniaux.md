@@ -106,6 +106,26 @@ mais les numéros de 1932-33 n'ont pas été ouverts. Ne pas confondre avec l'IR
 - Reports : texte du 15/12/1932 (JO du Sénégal de janvier 1933, ou arrêté 3320 F au JO AOF ; procès-verbal de la
   Commission permanente) ; approbation de la délibération CA.
 
+**Recherche du 23/12 (juriste, API BnF ; statut `indice` = lu sur l'OCR, non relu sur l'image)** — barème
+définitif **introuvable en ligne** :
+- JO du Sénégal (notice BnF cb40136604r) : « Gallica intra muros » seulement (service Issues : 401) ; JO de l'AOF :
+  aucune année numérisée selon le guide BnF des publications officielles coloniales. Procès-verbaux de la
+  Commission permanente de décembre 1932 : non repérés (Issues ne liste que les sessions ordinaires).
+- Délibération du **30/05/1933** complétant celle du 15/12/1932 (`bpt6k57588091`, vues 41-42, p. 39-40, `indice`) :
+  art. 6 (déduction des versements de retraite et primes d'assurance-vie, plafond 6 % des rémunérations ; frais de
+  passage France-colonie ; abattement de 25 % sur la valeur locative des maisons, 40 % des usines) ; art. 10
+  remplacé (majoration de 10 % pour les célibataires ou divorcés de plus de 30 ans sans charge) ; art. 27 (droit de
+  communication).
+- Délibération du 17/06/1935 (`bpt6k54538854`, vues 133-136, `indice` pour le dispositif) : art. 8 remplacé
+  (réduction fixe de 50 F par personne à charge, au plus la moitié de l'impôt) ; exonération à la base de 18 000 F
+  (débat ; 25 000 F demandés, refusés).
+- Budget 1934 (`bpt6k57588091`, vues 12 et 65, `indice`) : aucune recette d'IR au budget 1933, 1 000 000 F prévus
+  pour 1934.
+- Reports : JO du Sénégal et JO de l'AOF de janvier 1933 (CRL microfilm, ANOM BIB AOM 50108) ; sessions de novembre
+  1933 (`bpt6k5758810p`, vue 150), juin 1934 (exonération ramenée à 18 000 F), novembre 1936 (`bpt6k5453399f`,
+  vue 17, point 15°) ; presse (*Paris-Dakar* 1933). Relire sur l'image les vues 41-42 de `bpt6k57588091` avant
+  toute citation.
+
 ## Q3. Cédulaires et IGR d'après-guerre
 
 - **Délibération n° 57-084 du 27 décembre 1957 « portant codification des impôts sur le revenu »**

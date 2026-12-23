@@ -338,3 +338,39 @@ exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_fran
 1926,I,II,4,,TA,Forêts (article 4),prevision,90000,bpt6k5446463t,17,15,"plus-value imprimée 25.770,62 concorde ; article sans détail par paragraphe ni décomposition par circonscription"
 1926,I,II,4,,TA,Forêts (article 4),recouvrements,115770.62,bpt6k5446463t,17,15,"plus-value imprimée 25.770,62 concorde ; « plus-value de 29.715,62 due à une surveillance plus active des coupes, atténuée par une moins-value de 3.945 constatée au titre des contraventions en matière forestière »"
 1926,I,II,4,,TA,Forêts (article 4),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),prevision,4803000,bpt6k5446463t,17,15,"plus-value imprimée 4.514.193,42 concorde avec les totaux imprimés"
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),recouvrements,9317193.42,bpt6k5446463t,17,15,"plus-value imprimée 4.514.193,42 concorde avec les totaux imprimés"
+1926,I,III,,,TC,Recettes des exploitations industrielles (chapitre III),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",prevision,2080000,bpt6k5446463t,17,15,"plus-value 2.218.157,18 concorde ; article sans détail"
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",recouvrements,4298157.18,bpt6k5446463t,17,15,"plus-value 2.218.157,18 concorde ; article sans détail"
+1926,I,III,1,,TA,"Postes, Télégraphes, Téléphones (article 1)",droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",prevision,2703000,bpt6k5446463t,17,15,"plus-value 2.312.303,74 concorde ; article sans détail"
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",recouvrements,5015303.74,bpt6k5446463t,17,15,"plus-value 2.312.303,74 concorde ; article sans détail"
+1926,I,III,3,,TA,"Usines, fabriques, etc. (article 3)",droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,III,4,,TA,Service des ports (article 4),prevision,20000,bpt6k5446463t,17,15,moins-value imprimée 16.267 concorde ; article sans détail
+1926,I,III,4,,TA,Service des ports (article 4),recouvrements,3733,bpt6k5446463t,17,15,moins-value imprimée 16.267 concorde ; article sans détail
+1926,I,III,4,,TA,Service des ports (article 4),droits_constates,,bpt6k5446463t,17,15,colonne non imprimée (vide)
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),prevision,4410124,bpt6k5446463t,18,16,"plus-value imprimée 1.416.201,92 concorde ; lu sur image recadrée (OCR : 5.826.525,92 erroné)"
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),recouvrements,5826325.92,bpt6k5446463t,18,16,"plus-value imprimée 1.416.201,92 concorde ; lu sur image recadrée (OCR : 5.826.525,92 erroné)"
+1926,I,IV,,,TC,Produits perçus sur ordre de recette (chapitre IV),droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",prevision,1497425,bpt6k5446463t,18,16,"moins-value imprimée 44.827,45 concorde"
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",recouvrements,1452597.55,bpt6k5446463t,18,16,"moins-value imprimée 44.827,45 concorde"
+1926,I,IV,1,,TA,"Subventions, contingents (article 1)",droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),prevision,478985,bpt6k5446463t,18,16,"plus-value imprimée 270.432,53 concorde"
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),recouvrements,749417.53,bpt6k5446463t,18,16,"plus-value imprimée 270.432,53 concorde"
+1926,I,IV,3,,TA,Revenus de la Colonie (article 3),droits_constates,,bpt6k5446463t,18,16,colonne non imprimée (vide)
+1926,I,IV,4,,TA,Produits divers (article 4),prevision,1883264,bpt6k5446463t,19,17,"ÉCART IMPRIMÉ : recouvrements lus 1.948.660,71 (image recadrée) alors que la plus-value imprimée 66.396,71 et le total du chapitre imposent 1.949.660,71 ; valeur imprimée conservée"
+1926,I,IV,4,,TA,Produits divers (article 4),recouvrements,1948660.71,bpt6k5446463t,19,17,"ÉCART IMPRIMÉ : recouvrements lus 1.948.660,71 (image recadrée) alors que la plus-value imprimée 66.396,71 et le total du chapitre imposent 1.949.660,71 ; valeur imprimée conservée"
+1926,I,IV,4,,TA,Produits divers (article 4),droits_constates,,bpt6k5446463t,19,17,colonne non imprimée (vide)
+1926,I,IV,5,,TA,Recettes imprévues (article 5),prevision,550450,bpt6k5446463t,20,18,"plus-value imprimée 1.124.200,13 concorde"
+1926,I,IV,5,,TA,Recettes imprévues (article 5),recouvrements,1674650.13,bpt6k5446463t,20,18,"plus-value imprimée 1.124.200,13 concorde"
+1926,I,IV,5,,TA,Recettes imprévues (article 5),droits_constates,,bpt6k5446463t,20,18,colonne non imprimée (vide)
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),prevision,400000,bpt6k5446463t,20,18,"plus-value imprimée 558.074,38 concorde ; chapitre sans article"
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),recouvrements,958074.38,bpt6k5446463t,20,18,"plus-value imprimée 558.074,38 concorde ; chapitre sans article"
+1926,I,VI,,,TC,Recettes des exercices antérieurs (chapitre VI),droits_constates,,bpt6k5446463t,20,18,colonne non imprimée (vide)
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),prevision,,bpt6k5446463t,21,19,"report de fonds de concours non employés ; total 445.085,82 imprimé sans plus-value ; prévision non imprimée (« » »)"
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),recouvrements,445085.82,bpt6k5446463t,21,19,"report de fonds de concours non employés ; total 445.085,82 imprimé sans plus-value"
+1926,II,VIII,,,TC,Recettes diverses (chapitre VIII),droits_constates,,bpt6k5446463t,21,19,colonne non imprimée (vide)
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),prevision,5000000,bpt6k5446463t,21,19,"moins-value imprimée 3.840.720,59 concorde"
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),recouvrements,1159279.41,bpt6k5446463t,21,19,"moins-value imprimée 3.840.720,59 concorde"
+1926,II,IX,,,TC,Prélèvements extraordinaires sur la Caisse de réserve (chapitre IX),droits_constates,,bpt6k5446463t,21,19,colonne non imprimée (vide)

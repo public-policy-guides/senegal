@@ -112,3 +112,312 @@ exercice,section,chapitre,article,paragraphe,niveau,libelle,colonne,montant_fran
 1949,I,1,,,TC,Total du chapitre I er,prevision,873700000,bpt6k1422831m,223,38,
 1949,I,1,,,TC,Total du chapitre I er,droits_constates,1789678504.60,bpt6k1422831m,223,38,"écart imprimé : somme des totaux d'article (TA1+TA2+art.3+TA4+TA5+art.6+TA7) = 1.796.032.448,60, soit 6.353.944 F de plus que le total imprimé ; cet écart correspond exactement au montant « droits constatés » de la ligne « Taxe spéciale sur les propriétés non mises en valeur » (article 2, §3) ; vérifié sur l'image (les prévisions et les recouvrements du chapitre, eux, concordent exactement) ; voir exception proposée (controle=chapitre, colonne=droits_constates, cle=I-1)"
 1949,I,1,,,TC,Total du chapitre I er,recouvrements,1447928868.40,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,prevision,3180000,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,droits_constates,4717183,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : a) Permis de coupe de bois d'œuvre,recouvrements,4717183,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : b) Produits des cueillettes,prevision,205000,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : b) Produits des cueillettes,droits_constates,203821,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : b) Produits des cueillettes,recouvrements,203821,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : c) Concessions forestières,prevision,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : c) Concessions forestières,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : c) Concessions forestières,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : d) Permis de coupe de bois de chauffage,prevision,17930000,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : d) Permis de coupe de bois de chauffage,droits_constates,5680177,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : d) Permis de coupe de bois de chauffage,recouvrements,5680177,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : e) Ventes de coupes aux enchères,prevision,800000,bpt6k1422831m,223,38,
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : e) Ventes de coupes aux enchères,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,1,L,Forêts — redevances et taxes forestières : e) Ventes de coupes aux enchères,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : a) Cessions de bois de feu,prevision,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : a) Cessions de bois de feu,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : a) Cessions de bois de feu,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : b) Cessions de charbons de bois,prevision,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : b) Cessions de charbons de bois,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,2,L,Forêts — produits d'exploitations en régie : b) Cessions de charbons de bois,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : a) Transactions et contraventions,prevision,450000,bpt6k1422831m,223,38,
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : a) Transactions et contraventions,droits_constates,1182144,bpt6k1422831m,223,38,
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : a) Transactions et contraventions,recouvrements,1182144,bpt6k1422831m,223,38,
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : b) Ventes après saisies,prevision,50000,bpt6k1422831m,223,38,
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : b) Ventes après saisies,droits_constates,70275,bpt6k1422831m,223,38,
+1949,I,2,1,3,L,Forêts — produits des amendes et pénalités : b) Ventes après saisies,recouvrements,70275,bpt6k1422831m,223,38,
+1949,I,2,1,,TA,Total de l'article 1er,prevision,22615000,bpt6k1422831m,223,38,
+1949,I,2,1,,TA,Total de l'article 1er,droits_constates,11853600,bpt6k1422831m,223,38,
+1949,I,2,1,,TA,Total de l'article 1er,recouvrements,11853600,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : a) Concessions ordinaires,prevision,10000,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : a) Concessions ordinaires,droits_constates,3980,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : a) Concessions ordinaires,recouvrements,3980,bpt6k1422831m,223,38,sous-totaux de paragraphe imprimés non saisis (pas de double compte)
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : b) Redevances minières,prevision,300000,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : b) Redevances minières,droits_constates,254450,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : b) Redevances minières,recouvrements,254450,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : c) Occupations du domaine,prevision,1700000,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : c) Occupations du domaine,droits_constates,5616048,bpt6k1422831m,223,38,
+1949,I,2,2,1,L,Autres produits du domaine — redevances immobilières : c) Occupations du domaine,recouvrements,5613348,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : a) Domaine immobilier,prevision,1500000,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : a) Domaine immobilier,droits_constates,3590238,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : a) Domaine immobilier,recouvrements,3590238,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : b) Domaine mobilier,prevision,300000,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : b) Domaine mobilier,droits_constates,2798492.7,bpt6k1422831m,223,38,
+1949,I,2,2,2,L,Autres produits du domaine — aliénations : b) Domaine mobilier,recouvrements,2798492.7,bpt6k1422831m,223,38,
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : a) Droits fiscaux,prevision,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : a) Droits fiscaux,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : a) Droits fiscaux,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : b) Taxe de bornage,prevision,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : b) Taxe de bornage,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,3,L,Autres produits du domaine — droits d'immatriculation : b) Taxe de bornage,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : a) Produits d'extraction et de ramassage,prevision,900000,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : a) Produits d'extraction et de ramassage,droits_constates,7904923,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : a) Produits d'extraction et de ramassage,recouvrements,7904923,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,"Autres produits du domaine — produits divers : b) Épaves et biens vacants, ivoires",prevision,25000,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,"Autres produits du domaine — produits divers : b) Épaves et biens vacants, ivoires",droits_constates,696571,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,"Autres produits du domaine — produits divers : b) Épaves et biens vacants, ivoires",recouvrements,696571,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : c) Produits accessoires non classés,prevision,100000,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : c) Produits accessoires non classés,droits_constates,543539.3,bpt6k1422831m,223,38,
+1949,I,2,2,4,L,Autres produits du domaine — produits divers : c) Produits accessoires non classés,recouvrements,543539.3,bpt6k1422831m,223,38,
+1949,I,2,2,,TA,Total de l'article 2,prevision,4835000,bpt6k1422831m,223,38,
+1949,I,2,2,,TA,Total de l'article 2,droits_constates,21408242,bpt6k1422831m,223,38,
+1949,I,2,2,,TA,Total de l'article 2,recouvrements,21405542,bpt6k1422831m,223,38,
+1949,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,prevision,150000000,bpt6k1422831m,223,38,
+1949,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,droits_constates,97487017.3,bpt6k1422831m,223,38,
+1949,I,2,3,1,L,Taxe locale sur le chiffre d'affaires,recouvrements,97487017.3,bpt6k1422831m,223,38,
+1949,I,2,4,1,L,Recettes d'exercices antérieurs : Forêts,prevision,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; case non imprimée (vide)
+1949,I,2,4,1,L,Recettes d'exercices antérieurs : Forêts,droits_constates,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; « » » imprimé (case vide)
+1949,I,2,4,1,L,Recettes d'exercices antérieurs : Forêts,recouvrements,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; « » » imprimé (case vide)
+1949,I,2,4,2,L,Recettes d'exercices antérieurs : Autres produits du domaine,prevision,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; case non imprimée (vide)
+1949,I,2,4,2,L,Recettes d'exercices antérieurs : Autres produits du domaine,droits_constates,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; « » » imprimé (case vide)
+1949,I,2,4,2,L,Recettes d'exercices antérieurs : Autres produits du domaine,recouvrements,,bpt6k1422831m,223,38,accolade sur les lignes 1 et 2 de l'article 4; « » » imprimé (case vide)
+1949,I,2,4,1-2,G,"Accolade prévision : 2 lignes de l'article 4 (forêts, autres produits du domaine)",prevision,25000,bpt6k1422831m,223,38,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,2,4,1-2,G,"Accolade prévision : 2 lignes de l'article 4 (forêts, autres produits du domaine)",droits_constates,,bpt6k1422831m,223,38,"ligne de groupe, pas une ligne imprimée seule; case non imprimée (vide)"
+1949,I,2,4,1-2,G,"Accolade prévision : 2 lignes de l'article 4 (forêts, autres produits du domaine)",recouvrements,,bpt6k1422831m,223,38,"ligne de groupe, pas une ligne imprimée seule; case non imprimée (vide)"
+1949,I,2,4,,TA,Total de l'article 4,prevision,25000,bpt6k1422831m,223,38,
+1949,I,2,4,,TA,Total de l'article 4,droits_constates,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,4,,TA,Total de l'article 4,recouvrements,,bpt6k1422831m,223,38,« » » imprimé (case vide)
+1949,I,2,,,TC,Total du chapitre II,prevision,177475000,bpt6k1422831m,223,38,
+1949,I,2,,,TC,Total du chapitre II,droits_constates,130748859.3,bpt6k1422831m,223,38,
+1949,I,2,,,TC,Total du chapitre II,recouvrements,130746159.3,bpt6k1422831m,223,38,
+1949,I,3,1,1,L,Imprimerie : Recettes d'impression,prevision,6500000,bpt6k1422831m,224,40,
+1949,I,3,1,1,L,Imprimerie : Recettes d'impression,droits_constates,13595606,bpt6k1422831m,224,40,
+1949,I,3,1,1,L,Imprimerie : Recettes d'impression,recouvrements,13595606,bpt6k1422831m,224,40,
+1949,I,3,1,2,L,Imprimerie : Insertions au Journal officiel,prevision,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,1,2,L,Imprimerie : Insertions au Journal officiel,droits_constates,80722,bpt6k1422831m,224,40,
+1949,I,3,1,2,L,Imprimerie : Insertions au Journal officiel,recouvrements,80722,bpt6k1422831m,224,40,
+1949,I,3,1,,TA,Total de l'article 1er,prevision,6500000,bpt6k1422831m,224,40,
+1949,I,3,1,,TA,Total de l'article 1er,droits_constates,13676328,bpt6k1422831m,224,40,
+1949,I,3,1,,TA,Total de l'article 1er,recouvrements,13676328,bpt6k1422831m,224,40,
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : a) Abonnements,prevision,770000,bpt6k1422831m,224,40,accolade (droits constatés et recouvrements imprimés entre les lignes a et b)
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : a) Abonnements,droits_constates,1502207.9,bpt6k1422831m,224,40,accolade (droits constatés et recouvrements imprimés entre les lignes a et b)
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : a) Abonnements,recouvrements,1502207.9,bpt6k1422831m,224,40,accolade (droits constatés et recouvrements imprimés entre les lignes a et b)
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : b) Recettes diverses,prevision,1630000,bpt6k1422831m,224,40,
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : b) Recettes diverses,droits_constates,986015.8,bpt6k1422831m,224,40,
+1949,I,3,2,1,L,Usine des Eaux — Usine de Saint-Louis : b) Recettes diverses,recouvrements,986015.8,bpt6k1422831m,224,40,
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : a) Alimentation en eau douce de Dakar,prevision,75000000,bpt6k1422831m,224,40,"droits constatés et recouvrements imprimés entre les lignes a et b, rattachés à a) (les colonnes de comparaison : en moins 2.405.934,80 = 75.000.000 − 72.594.065,20) ; assignation=position"
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : a) Alimentation en eau douce de Dakar,droits_constates,79307041,bpt6k1422831m,224,40,"droits constatés et recouvrements imprimés entre les lignes a et b, rattachés à a) (les colonnes de comparaison : en moins 2.405.934,80 = 75.000.000 − 72.594.065,20) ; assignation=position"
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : a) Alimentation en eau douce de Dakar,recouvrements,72594065.2,bpt6k1422831m,224,40,"droits constatés et recouvrements imprimés entre les lignes a et b, rattachés à a) (les colonnes de comparaison : en moins 2.405.934,80 = 75.000.000 − 72.594.065,20) ; assignation=position"
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : b) Vente de l'eau de mer,prevision,500000,bpt6k1422831m,224,40,
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : b) Vente de l'eau de mer,droits_constates,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : b) Vente de l'eau de mer,recouvrements,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : c) Assainissement,prevision,1500000,bpt6k1422831m,224,40,
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : c) Assainissement,droits_constates,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : c) Assainissement,recouvrements,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : d) Cessions aux particuliers,prevision,3500000,bpt6k1422831m,224,40,
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : d) Cessions aux particuliers,droits_constates,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,2,L,Usine des Eaux — Usine de Dakar : d) Cessions aux particuliers,recouvrements,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,2,,TA,Total de l'article 2,prevision,82900000,bpt6k1422831m,224,40,
+1949,I,3,2,,TA,Total de l'article 2,droits_constates,81795264.7,bpt6k1422831m,224,40,
+1949,I,3,2,,TA,Total de l'article 2,recouvrements,75082288.9,bpt6k1422831m,224,40,
+1949,I,3,3,1,L,Transit de l'Afrique occidentale française,prevision,2600000,bpt6k1422831m,224,40,
+1949,I,3,3,1,L,Transit de l'Afrique occidentale française,droits_constates,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,3,1,L,Transit de l'Afrique occidentale française,recouvrements,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,3,3,,TA,Total de l'article 3,prevision,2600000,bpt6k1422831m,224,40,total non répété imprimé ; ligne unique
+1949,I,3,3,,TA,Total de l'article 3,droits_constates,,bpt6k1422831m,224,40,total non répété imprimé ; ligne unique; « » » imprimé (case vide)
+1949,I,3,3,,TA,Total de l'article 3,recouvrements,,bpt6k1422831m,224,40,total non répété imprimé ; ligne unique; « » » imprimé (case vide)
+1949,I,3,4,1,L,Garage central : Travaux et réparations en cession,prevision,3000000,bpt6k1422831m,224,40,
+1949,I,3,4,1,L,Garage central : Travaux et réparations en cession,droits_constates,1873939.1,bpt6k1422831m,224,40,
+1949,I,3,4,1,L,Garage central : Travaux et réparations en cession,recouvrements,1863471.6,bpt6k1422831m,224,40,
+1949,I,3,5,1,L,"Fabrication des liants, briqueterie : Montant des cessions",prevision,1900000,bpt6k1422831m,224,40,
+1949,I,3,5,1,L,"Fabrication des liants, briqueterie : Montant des cessions",droits_constates,162148.5,bpt6k1422831m,224,40,
+1949,I,3,5,1,L,"Fabrication des liants, briqueterie : Montant des cessions",recouvrements,52676,bpt6k1422831m,224,40,
+1949,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,prevision,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,droits_constates,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,1,L,Recettes d'exercices antérieurs : Imprimerie,recouvrements,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,prevision,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,droits_constates,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,2,L,Recettes d'exercices antérieurs : Usines des Eaux,recouvrements,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,prevision,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,droits_constates,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,3,L,Recettes d'exercices antérieurs : Transit de l'A. O. F.,recouvrements,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,prevision,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,droits_constates,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,4,L,Recettes d'exercices antérieurs : Garage central,recouvrements,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,5,L,"Recettes d'exercices antérieurs : Fabrication des liants, briqueterie",prevision,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,5,L,"Recettes d'exercices antérieurs : Fabrication des liants, briqueterie",droits_constates,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,5,L,"Recettes d'exercices antérieurs : Fabrication des liants, briqueterie",recouvrements,,bpt6k1422831m,224,40,accolade sur les lignes 1 à 5 de l'article 6; case non imprimée (vide)
+1949,I,3,6,1-5,G,"Accolade : 5 lignes de l'article 6 (imprimerie, usines des eaux, transit de l'A.O.F., garage central, liants-briqueterie)",prevision,750000,bpt6k1422831m,224,40,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,3,6,1-5,G,"Accolade : 5 lignes de l'article 6 (imprimerie, usines des eaux, transit de l'A.O.F., garage central, liants-briqueterie)",droits_constates,36985589.2,bpt6k1422831m,224,40,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,3,6,1-5,G,"Accolade : 5 lignes de l'article 6 (imprimerie, usines des eaux, transit de l'A.O.F., garage central, liants-briqueterie)",recouvrements,18369704.3,bpt6k1422831m,224,40,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,3,6,,TA,Total de l'article 6,prevision,750000,bpt6k1422831m,224,40,
+1949,I,3,6,,TA,Total de l'article 6,droits_constates,36985589.2,bpt6k1422831m,224,40,
+1949,I,3,6,,TA,Total de l'article 6,recouvrements,18369704.3,bpt6k1422831m,224,40,
+1949,I,3,,,TC,Total du chapitre III,prevision,97650000,bpt6k1422831m,224,40,
+1949,I,3,,,TC,Total du chapitre III,droits_constates,134493269.5,bpt6k1422831m,224,40,
+1949,I,3,,,TC,Total du chapitre III,recouvrements,109044468.8,bpt6k1422831m,224,40,
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : a) Participations aux dépenses des écoles Normales,prevision,30584480,bpt6k1422831m,224,40,
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : a) Participations aux dépenses des écoles Normales,droits_constates,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : a) Participations aux dépenses des écoles Normales,recouvrements,,bpt6k1422831m,224,40,« » » imprimé (case vide)
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : b) Autres participations,prevision,,bpt6k1422831m,224,40,ligne sans montant ; voir 1 bis; case non imprimée (vide)
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : b) Autres participations,droits_constates,,bpt6k1422831m,224,40,ligne sans montant ; voir 1 bis; case non imprimée (vide)
+1949,I,4,1,1,L,Participations des territoires du Groupe Togo et du Cameroun aux dépenses du Budget local : b) Autres participations,recouvrements,,bpt6k1422831m,224,40,ligne sans montant ; voir 1 bis; case non imprimée (vide)
+1949,I,4,1,1 bis,L,Subvention du Budget général pour couvrir le déficit des communes,prevision,3304000,bpt6k1422831m,224,40,"assignation=position à vérifier : prévision, droits constatés et recouvrements imprimés entre les lignes ; appariement confirmé par les colonnes de comparaison (en plus 28.719.480 = 32.023.480 − 3.304.000) ; ligne b) ou 1 bis"
+1949,I,4,1,1 bis,L,Subvention du Budget général pour couvrir le déficit des communes,droits_constates,34204627.6,bpt6k1422831m,224,40,"assignation=position à vérifier : prévision, droits constatés et recouvrements imprimés entre les lignes ; appariement confirmé par les colonnes de comparaison (en plus 28.719.480 = 32.023.480 − 3.304.000) ; ligne b) ou 1 bis"
+1949,I,4,1,1 bis,L,Subvention du Budget général pour couvrir le déficit des communes,recouvrements,32023480,bpt6k1422831m,224,40,"assignation=position à vérifier : prévision, droits constatés et recouvrements imprimés entre les lignes ; appariement confirmé par les colonnes de comparaison (en plus 28.719.480 = 32.023.480 − 3.304.000) ; ligne b) ou 1 bis"
+1949,I,4,1,1 ter,L,Remboursement par les communes des dépenses de Police (Saint-Louis-Dakar-Rufisque),prevision,67876000,bpt6k1422831m,224,40,prévision 67.876.000 appariée à « en moins » 67.876.000 ; assignation=position
+1949,I,4,1,1 ter,L,Remboursement par les communes des dépenses de Police (Saint-Louis-Dakar-Rufisque),droits_constates,,bpt6k1422831m,224,40,prévision 67.876.000 appariée à « en moins » 67.876.000 ; assignation=position; « » » imprimé (case vide)
+1949,I,4,1,1 ter,L,Remboursement par les communes des dépenses de Police (Saint-Louis-Dakar-Rufisque),recouvrements,,bpt6k1422831m,224,40,prévision 67.876.000 appariée à « en moins » 67.876.000 ; assignation=position; « » » imprimé (case vide)
+1949,I,4,1,2,L,Participations diverses,prevision,1650000,bpt6k1422831m,224,40,
+1949,I,4,1,2,L,Participations diverses,droits_constates,1727750,bpt6k1422831m,224,40,
+1949,I,4,1,2,L,Participations diverses,recouvrements,1727750,bpt6k1422831m,224,40,
+1949,I,4,1,2 bis,L,Participation des communes et du port de commerce aux dépenses de lutte contre l'incendie (de Trésorerie),prevision,9131600,bpt6k1422831m,224,40,"prévision imprimée 9.131.600 ; la colonne « en moins » 6.565.255,50 impliquerait 9.131.000"
+1949,I,4,1,2 bis,L,Participation des communes et du port de commerce aux dépenses de lutte contre l'incendie (de Trésorerie),droits_constates,2565744.5,bpt6k1422831m,224,40,"prévision imprimée 9.131.600 ; la colonne « en moins » 6.565.255,50 impliquerait 9.131.000"
+1949,I,4,1,2 bis,L,Participation des communes et du port de commerce aux dépenses de lutte contre l'incendie (de Trésorerie),recouvrements,2565744.5,bpt6k1422831m,224,40,"prévision imprimée 9.131.600 ; la colonne « en moins » 6.565.255,50 impliquerait 9.131.000"
+1949,I,4,1,3,L,Remboursement par les Sociétés de Prévoyance de partie de l'annuité de l'emprunt de 60 millions,prevision,1495000,bpt6k1422831m,224,40,
+1949,I,4,1,3,L,Remboursement par les Sociétés de Prévoyance de partie de l'annuité de l'emprunt de 60 millions,droits_constates,795166.1,bpt6k1422831m,224,40,
+1949,I,4,1,3,L,Remboursement par les Sociétés de Prévoyance de partie de l'annuité de l'emprunt de 60 millions,recouvrements,795166.1,bpt6k1422831m,224,40,
+1949,I,4,1,,TA,Total de l'article 1er,prevision,114040480,bpt6k1422831m,224,40,
+1949,I,4,1,,TA,Total de l'article 1er,droits_constates,39293288.2,bpt6k1422831m,224,40,
+1949,I,4,1,,TA,Total de l'article 1er,recouvrements,37112140.6,bpt6k1422831m,224,40,
+1949,I,4,2,1,L,Ristournes des droits et taxes : Taxe de conditionnement,prevision,45000000,bpt6k1422831m,225,42,
+1949,I,4,2,1,L,Ristournes des droits et taxes : Taxe de conditionnement,droits_constates,40014113,bpt6k1422831m,225,42,
+1949,I,4,2,1,L,Ristournes des droits et taxes : Taxe de conditionnement,recouvrements,40014113,bpt6k1422831m,225,42,
+1949,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,prevision,400000,bpt6k1422831m,225,42,
+1949,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,droits_constates,790533.9,bpt6k1422831m,225,42,
+1949,I,4,3,1,L,Retenues : Retenues pour la constitution du pécule des contractuels,recouvrements,790533.9,bpt6k1422831m,225,42,
+1949,I,4,3,2,L,Retenues : Retenues pour l'ameublement et le logement des fonctionnaires,prevision,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,3,2,L,Retenues : Retenues pour l'ameublement et le logement des fonctionnaires,droits_constates,1152,bpt6k1422831m,225,42,
+1949,I,4,3,2,L,Retenues : Retenues pour l'ameublement et le logement des fonctionnaires,recouvrements,1152,bpt6k1422831m,225,42,
+1949,I,4,3,3,L,Retenues : Retenues diverses,prevision,,bpt6k1422831m,225,42,droits constatés 19.834 et recouvrements 19.134 imprimés (cohérents avec les totaux); « » » imprimé (case vide)
+1949,I,4,3,3,L,Retenues : Retenues diverses,droits_constates,19834,bpt6k1422831m,225,42,droits constatés 19.834 et recouvrements 19.134 imprimés (cohérents avec les totaux)
+1949,I,4,3,3,L,Retenues : Retenues diverses,recouvrements,19134,bpt6k1422831m,225,42,droits constatés 19.834 et recouvrements 19.134 imprimés (cohérents avec les totaux)
+1949,I,4,3,,TA,Total de l'article 3,prevision,400000,bpt6k1422831m,225,42,
+1949,I,4,3,,TA,Total de l'article 3,droits_constates,811519.9,bpt6k1422831m,225,42,
+1949,I,4,3,,TA,Total de l'article 3,recouvrements,810819.9,bpt6k1422831m,225,42,
+1949,I,4,4,1,L,Services divers : Assistance médicale et hygiène,prevision,300000,bpt6k1422831m,225,42,
+1949,I,4,4,1,L,Services divers : Assistance médicale et hygiène,droits_constates,362126,bpt6k1422831m,225,42,
+1949,I,4,4,1,L,Services divers : Assistance médicale et hygiène,recouvrements,362126,bpt6k1422831m,225,42,
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : a) Ateliers et transports fluviaux,prevision,4920000,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : a) Ateliers et transports fluviaux,droits_constates,,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b; case non imprimée (vide)
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : a) Ateliers et transports fluviaux,recouvrements,,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b; case non imprimée (vide)
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : b) Divers,prevision,150000,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : b) Divers,droits_constates,,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b; case non imprimée (vide)
+1949,I,4,4,2,L,Services divers — Travaux publics et services annexes : b) Divers,recouvrements,,bpt6k1422831m,225,42,accolade sur les lignes 2 a et 2 b; case non imprimée (vide)
+1949,I,4,4,2 a-b,G,"Accolade droits constatés/recouvrements : 2 lignes du paragraphe 2 de l'article 4 (ateliers et transports fluviaux, divers)",prevision,,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule; case non imprimée (vide)"
+1949,I,4,4,2 a-b,G,"Accolade droits constatés/recouvrements : 2 lignes du paragraphe 2 de l'article 4 (ateliers et transports fluviaux, divers)",droits_constates,6567831.8,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,4,4,2 a-b,G,"Accolade droits constatés/recouvrements : 2 lignes du paragraphe 2 de l'article 4 (ateliers et transports fluviaux, divers)",recouvrements,6311503.4,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,4,4,3,L,Services divers : Produits et travaux topographiques,prevision,925000,bpt6k1422831m,225,42,
+1949,I,4,4,3,L,Services divers : Produits et travaux topographiques,droits_constates,1041641,bpt6k1422831m,225,42,
+1949,I,4,4,3,L,Services divers : Produits et travaux topographiques,recouvrements,1041641,bpt6k1422831m,225,42,
+1949,I,4,4,4,L,Services divers : Service de l'Agriculture,prevision,840000,bpt6k1422831m,225,42,
+1949,I,4,4,4,L,Services divers : Service de l'Agriculture,droits_constates,1261647.4,bpt6k1422831m,225,42,
+1949,I,4,4,4,L,Services divers : Service de l'Agriculture,recouvrements,1261647.4,bpt6k1422831m,225,42,
+1949,I,4,4,5,L,Services divers : Service de l'Élevage,prevision,10000,bpt6k1422831m,225,42,
+1949,I,4,4,5,L,Services divers : Service de l'Élevage,droits_constates,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,4,5,L,Services divers : Service de l'Élevage,recouvrements,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,4,6,L,Services divers : Service des Eaux et Forêts,prevision,500000,bpt6k1422831m,225,42,
+1949,I,4,4,6,L,Services divers : Service des Eaux et Forêts,droits_constates,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,4,6,L,Services divers : Service des Eaux et Forêts,recouvrements,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,4,,TA,Total de l'article 4,prevision,7645000,bpt6k1422831m,225,42,
+1949,I,4,4,,TA,Total de l'article 4,droits_constates,9233246.2,bpt6k1422831m,225,42,
+1949,I,4,4,,TA,Total de l'article 4,recouvrements,8976917.8,bpt6k1422831m,225,42,
+1949,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance des passeports, cartes d'identité, livrets de domestiques, livrets de travail, cartes de routes et cartes diverses",prevision,4000000,bpt6k1422831m,225,42,
+1949,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance des passeports, cartes d'identité, livrets de domestiques, livrets de travail, cartes de routes et cartes diverses",droits_constates,3698136,bpt6k1422831m,225,42,
+1949,I,4,5,1,L,"Taxes d'usage et menus droits : Frais de délivrance des passeports, cartes d'identité, livrets de domestiques, livrets de travail, cartes de routes et cartes diverses",recouvrements,3698136,bpt6k1422831m,225,42,
+1949,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,prevision,4747000,bpt6k1422831m,225,42,
+1949,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,droits_constates,5855534.1,bpt6k1422831m,225,42,
+1949,I,4,5,2,L,Taxes d'usage et menus droits : Autres taxes et menus droits,recouvrements,5822935.1,bpt6k1422831m,225,42,
+1949,I,4,5,,TA,Total de l'article 5,prevision,8747000,bpt6k1422831m,225,42,
+1949,I,4,5,,TA,Total de l'article 5,droits_constates,9553670.1,bpt6k1422831m,225,42,
+1949,I,4,5,,TA,Total de l'article 5,recouvrements,9521071.1,bpt6k1422831m,225,42,
+1949,I,4,6,1,L,Amendes : Amendes judiciaires,prevision,3000000,bpt6k1422831m,225,42,
+1949,I,4,6,1,L,Amendes : Amendes judiciaires,droits_constates,6886714.3,bpt6k1422831m,225,42,
+1949,I,4,6,1,L,Amendes : Amendes judiciaires,recouvrements,6882114.3,bpt6k1422831m,225,42,
+1949,I,4,7,1,L,Recettes éventuelles et non classées : Revenus des valeurs de la Caisse de réserve,prevision,25000,bpt6k1422831m,225,42,
+1949,I,4,7,1,L,Recettes éventuelles et non classées : Revenus des valeurs de la Caisse de réserve,droits_constates,43059.8,bpt6k1422831m,225,42,
+1949,I,4,7,1,L,Recettes éventuelles et non classées : Revenus des valeurs de la Caisse de réserve,recouvrements,43059.8,bpt6k1422831m,225,42,
+1949,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,prevision,100000,bpt6k1422831m,225,42,
+1949,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,droits_constates,8217.2,bpt6k1422831m,225,42,
+1949,I,4,7,2,L,Recettes éventuelles et non classées : Majorations pour cessions,recouvrements,8217.2,bpt6k1422831m,225,42,
+1949,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,prevision,8500000,bpt6k1422831m,225,42,
+1949,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,droits_constates,42752308.7,bpt6k1422831m,225,42,
+1949,I,4,7,3,L,Recettes éventuelles et non classées : Autres recettes éventuelles,recouvrements,40956442.6,bpt6k1422831m,225,42,
+1949,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,prevision,1500000,bpt6k1422831m,225,42,
+1949,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,droits_constates,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,7,4,L,Recettes éventuelles et non classées : Contrôle des tourteaux d'arachides,recouvrements,,bpt6k1422831m,225,42,« » » imprimé (case vide)
+1949,I,4,7,,TA,Total de l'article 7,prevision,10125000,bpt6k1422831m,225,42,
+1949,I,4,7,,TA,Total de l'article 7,droits_constates,42803585.7,bpt6k1422831m,225,42,
+1949,I,4,7,,TA,Total de l'article 7,recouvrements,41007719.6,bpt6k1422831m,225,42,
+1949,I,4,8,1 et 1 bis,L,Recettes d'exercices antérieurs : Participations et fonds de concours,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,1 et 1 bis,L,Recettes d'exercices antérieurs : Participations et fonds de concours,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,1 et 1 bis,L,Recettes d'exercices antérieurs : Participations et fonds de concours,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,2,L,Recettes d'exercices antérieurs : Retenues,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,2,L,Recettes d'exercices antérieurs : Retenues,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,2,L,Recettes d'exercices antérieurs : Retenues,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,3,L,Recettes d'exercices antérieurs : Recettes des services divers,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,3,L,Recettes d'exercices antérieurs : Recettes des services divers,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,3,L,Recettes d'exercices antérieurs : Recettes des services divers,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,4,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,4,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,4,L,Recettes d'exercices antérieurs : Taxe d'usage et menus droits,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,5,L,Recettes d'exercices antérieurs : Amendes,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,5,L,Recettes d'exercices antérieurs : Amendes,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,5,L,Recettes d'exercices antérieurs : Amendes,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,6,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,prevision,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,6,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,droits_constates,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,6,L,Recettes d'exercices antérieurs : Recettes éventuelles ou non classées,recouvrements,,bpt6k1422831m,225,42,accolade sur les 6 lignes de l'article 8; case non imprimée (vide)
+1949,I,4,8,1-6,G,Accolade : 6 lignes de l'article 8 (recettes d'exercices antérieurs),prevision,1997520,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,4,8,1-6,G,Accolade : 6 lignes de l'article 8 (recettes d'exercices antérieurs),droits_constates,170405561,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,4,8,1-6,G,Accolade : 6 lignes de l'article 8 (recettes d'exercices antérieurs),recouvrements,21858794.4,bpt6k1422831m,225,42,"ligne de groupe, pas une ligne imprimée seule"
+1949,I,4,8,,TA,Total de l'article 8,prevision,1997520,bpt6k1422831m,225,42,
+1949,I,4,8,,TA,Total de l'article 8,droits_constates,170405561,bpt6k1422831m,225,42,
+1949,I,4,8,,TA,Total de l'article 8,recouvrements,21858794.4,bpt6k1422831m,225,42,
+1949,I,4,,,TC,Total du chapitre IV,prevision,190955000,bpt6k1422831m,225,42,
+1949,I,4,,,TC,Total du chapitre IV,droits_constates,319001718.4,bpt6k1422831m,225,42,
+1949,I,4,,,TC,Total du chapitre IV,recouvrements,166183710.7,bpt6k1422831m,225,42,
+1949,I,5,1,1,L,Magasin du service des Eaux de Dakar,prevision,10000000,bpt6k1422831m,225,42,chapitre sans article ni total distinct (ligne unique)
+1949,I,5,1,1,L,Magasin du service des Eaux de Dakar,droits_constates,,bpt6k1422831m,225,42,chapitre sans article ni total distinct (ligne unique); « » » imprimé (case vide)
+1949,I,5,1,1,L,Magasin du service des Eaux de Dakar,recouvrements,,bpt6k1422831m,225,42,chapitre sans article ni total distinct (ligne unique); « » » imprimé (case vide)
+1949,I,6,1,1,L,Prélèvement sur la caisse de réserve,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,1,1,L,Prélèvement sur la caisse de réserve,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,1,1,L,Prélèvement sur la caisse de réserve,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,2,2,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,2,2,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,2,2,L,Prélèvement au compte « Provisions pour dépenses faites dans la Métropole »,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,3,1,L,Subventions et ristournes du Budget général : Ristournes,prevision,920000000,bpt6k1422831m,226,44,
+1949,I,6,3,1,L,Subventions et ristournes du Budget général : Ristournes,droits_constates,920000000,bpt6k1422831m,226,44,
+1949,I,6,3,1,L,Subventions et ristournes du Budget général : Ristournes,recouvrements,920000000,bpt6k1422831m,226,44,
+1949,I,6,3,2,L,Subventions et ristournes du Budget général : Subventions du Budget général pour dépenses de fonctionnement services généraux,prevision,114220000,bpt6k1422831m,226,44,"observation imprimée : Article 38, 24e alinéa de la loi du 29 août 1947"
+1949,I,6,3,2,L,Subventions et ristournes du Budget général : Subventions du Budget général pour dépenses de fonctionnement services généraux,droits_constates,48770396.1,bpt6k1422831m,226,44,"observation imprimée : Article 38, 24e alinéa de la loi du 29 août 1947"
+1949,I,6,3,2,L,Subventions et ristournes du Budget général : Subventions du Budget général pour dépenses de fonctionnement services généraux,recouvrements,48770396.1,bpt6k1422831m,226,44,"observation imprimée : Article 38, 24e alinéa de la loi du 29 août 1947"
+1949,I,6,3,,TA,Total de l'article 3,prevision,1034220000,bpt6k1422831m,226,44,
+1949,I,6,3,,TA,Total de l'article 3,droits_constates,968770396.1,bpt6k1422831m,226,44,
+1949,I,6,3,,TA,Total de l'article 3,recouvrements,968770396.1,bpt6k1422831m,226,44,
+1949,I,6,4,1,L,Subventions de la Caisse de réajustement des prix,prevision,280000000,bpt6k1422831m,226,44,
+1949,I,6,4,1,L,Subventions de la Caisse de réajustement des prix,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,4,1,L,Subventions de la Caisse de réajustement des prix,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,6,,,TC,Total du chapitre VI,prevision,1314220000,bpt6k1422831m,226,44,"recouvrements imprimés 968.770.396,10 ; la récapitulation (vue 216) imprime 986.770.396,10"
+1949,I,6,,,TC,Total du chapitre VI,droits_constates,968770396.1,bpt6k1422831m,226,44,"recouvrements imprimés 968.770.396,10 ; la récapitulation (vue 216) imprime 986.770.396,10"
+1949,I,6,,,TC,Total du chapitre VI,recouvrements,968770396.1,bpt6k1422831m,226,44,"recouvrements imprimés 968.770.396,10 ; la récapitulation (vue 216) imprime 986.770.396,10"
+1949,I,7,1,a,L,Contribution de provisions : En France,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,a,L,Contribution de provisions : En France,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,a,L,Contribution de provisions : En France,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,b,L,Contribution de provisions : À Dakar,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,b,L,Contribution de provisions : À Dakar,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,b,L,Contribution de provisions : À Dakar,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,c,L,Contribution de provisions : Aux agences spéciales,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,c,L,Contribution de provisions : Aux agences spéciales,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,c,L,Contribution de provisions : Aux agences spéciales,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,,TA,Total de l'article 1er,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,,TA,Total de l'article 1er,droits_constates,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,1,,TA,Total de l'article 1er,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,2,1,L,Recettes d'ordre éventuelles,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,2,1,L,Recettes d'ordre éventuelles,droits_constates,42721613.4,bpt6k1422831m,226,44,
+1949,I,7,2,1,L,Recettes d'ordre éventuelles,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,,,TC,Total du chapitre VII,prevision,,bpt6k1422831m,226,44,« » » imprimé (case vide)
+1949,I,7,,,TC,Total du chapitre VII,droits_constates,42721613.4,bpt6k1422831m,226,44,
+1949,I,7,,,TC,Total du chapitre VII,recouvrements,,bpt6k1422831m,226,44,« » » imprimé (case vide)

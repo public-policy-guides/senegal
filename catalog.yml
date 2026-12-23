@@ -327,14 +327,28 @@
     - nom: Colonie du Sénégal — Compte définitif des recettes et des dépenses du budget local, exercice 1937 (Gallica, ark bpt6k1192402q, vues 84-89)
       url: https://gallica.bnf.fr/ark:/12148/bpt6k1192402q
       consulte_le: 2026-12-22
-    - nom: Idem, exercice 1926 (ark bpt6k5446463t, vues 9-17) et exercice 1913, service local (ark bpt6k5446961q, vues 6-9)
+    - nom: Idem, exercice 1926 (ark bpt6k5446463t, vues 9-21) et exercice 1913, service local (ark bpt6k5446961q, vues 6-9)
       url: https://gallica.bnf.fr/ark:/12148/bpt6k5446463t
       consulte_le: 2026-12-22
-    - nom: Idem, exercice 1949 (ark bpt6k1422831m, vues 216-223) et exercice 1954 (ark bpt6k14228321, vues 371-378)
+    - nom: Idem, exercice 1949 (ark bpt6k1422831m, vues 216-226) et exercice 1954 (ark bpt6k14228321, vues 371-378)
       url: https://gallica.bnf.fr/ark:/12148/bpt6k14228321
       consulte_le: 2026-12-23
   caveats:
     - 'Instantané data/seriescache/sn-colonial-budget-local.csv (format long : une ligne par poste imprimé et par colonne, avec section, chapitre, article, paragraphe, niveau, ark, vue, page imprimée), écrit par scripts/colonial_budget_local.py depuis la saisie paginée sources/transcriptions/colonial/senegal_budget_local_<exercice>.csv. Valeurs lues sur l''image, jamais calculées.'
-    - 'Exercices saisis : 1937 (complet) ; 1913 (service local : 4 articles, exposé narratif sans colonne des droits constatés) ; 1926 (chapitres I et II) et totaux 1924-1926 du tableau rétrospectif ; 1949 (récapitulation par chapitre, détail du chapitre 1er seulement ; pas de colonne des droits constatés) ; 1954 (récapitulation par chapitre, détail des chapitres I à V et du budget d''équipement). À venir : 1926 chapitres III-VI, détail 1949 chapitres 2-7 et 1954 chapitres VI-XXXIII (docs/notes/backlog-periode-coloniale.md). Pays de protectorat 1913 saisis à part (senegal_pays_protectorat_1913.csv), hors cache : périmètre non tranché.'
+    - 'Exercices saisis : 1937 (complet) ; 1913 (service local : 4 articles, exposé narratif sans colonne des droits constatés) ; 1926 (chapitres I à IV, VI, VIII, IX) et totaux 1924-1926 du tableau rétrospectif ; 1949 (récapitulation par chapitre, détail des chapitres 1 à 7 ; chapitre 7 bis et section extraordinaire en récapitulation seulement) ; 1954 (complet : récapitulation, détail des chapitres et du budget d''équipement). À venir : 1949 chapitre 7 bis et chapitres 8-11 (docs/notes/backlog-periode-coloniale.md). Pays de protectorat 1913 saisis à part (senegal_pays_protectorat_1913.csv), hors cache : périmètre non tranché.'
     - 'Budget local seulement : la douane et les recettes fédérales vont au budget général de l''AOF ; aucune quote-part fédérale n''est imputée. Francs de l''époque, sans conversion.'
-    - 'Contrôles (data/controles/colonial-budget-local-controles.csv) : lignes = article, articles = chapitre, chapitre = récapitulation, récapitulations = total général, au centime. Exacts sauf douze écarts de l''imprimé (1926, 1937, 1949, 1954), vérifiés sur l''image (data/controles/colonial-budget-local-exceptions.csv).'
+    - 'Contrôles (data/controles/colonial-budget-local-controles.csv) : lignes = article, articles = chapitre, chapitre = récapitulation, récapitulations = total général, au centime. Exacts sauf 22 écarts de l''imprimé (1926, 1937, 1949, 1954), vérifiés sur l''image (data/controles/colonial-budget-local-exceptions.csv).'
+- id: sn.colonial_budget_local_rubriques
+  titre: Recettes du budget local de la colonie du Sénégal par rubrique (calcul sur les comptes définitifs)
+  unite: francs courants de l'époque
+  perimetre: Colonie du Sénégal, budget local (hors budget général de l'AOF et budgets annexes)
+  frequence: A
+  base: "colonne comptable : prevision, droits_constates, recouvrements"
+  famille: finances_coloniales
+  sources:
+    - nom: Calcul sur sn.colonial_budget_local (comptes définitifs, Gallica) ; table des rubriques sources/transcriptions/colonial/rubriques-budget-local.csv
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k1192402q
+      consulte_le: 2026-12-23
+  caveats:
+    - 'CALCUL, pas une lecture : somme, par exercice, colonne et rubrique (impôt personnel, cote mobilière, impôt sur le revenu, foncier, patentes et licences, taxes assimilées, enregistrement et timbre, chiffre d''affaires, domaine et forêts, exploitations, ordre et Caisse de réserve, autres), du poste le plus fin saisi (lignes, sinon total d''article, sinon récapitulation du chapitre). Colonne fiscale = 1 pour les rubriques d''impôts. Écrit par scripts/colonial_budget_local.py dans data/seriescache/sn-colonial-budget-local-rubriques.csv ; postes sans rubrique listés dans data/controles/colonial-budget-local-non-rubriques.csv (vide attendu).'
+    - 'Les nomenclatures changent d''un exercice à l''autre (1937 par mode de perception, 1949 par grande catégorie, 1954 par impôt) : rubriques « non ventilées » quand le détail n''est pas saisi (1913 contributions directes ; 1949 impôts indirects et domaine, exercices antérieurs). Les écarts de l''imprimé passent dans la somme quand le poste fin est fautif (1949 : −20 F, écart non localisé du chapitre IV ; 1954 : +100 F, coquille d''une ligne du chapitre XXIII) ; 1954 : recouvrements du budget d''équipement non imprimés ligne à ligne, donc absents.'
