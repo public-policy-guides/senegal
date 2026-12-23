@@ -360,6 +360,6 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
     réécrit `references.json` avec une autre indentation (diff de tout le fichier ; ré-indenté à 2 ici) ;
     (f) protectorat 1913 vues 13-15 : priorité basse.
 
-Prochaine étape : (a) section séries longues, si l'utilisateur la veut maintenant ; sinon recherches d'archives
+Prochaine étape : décision D4 (forme de la section séries longues ; options et reco dans `.claude/reprise.md` : annexe courte du volume fiscalité) ; sinon recherches d'archives
 hors ligne (acte de la taxe locale CA) et lectures de complément (solde de l'avance après 1954, 1925).
 
