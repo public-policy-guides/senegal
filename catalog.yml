@@ -380,7 +380,7 @@
       consulte_le: 2026-12-23
   caveats:
     - 'Instantané data/seriescache/sn-tofe-long-recettes-fiscales.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
-    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'
+    - 'Recoupé (verifie, 23/12) : Banque mondiale, Macroeconomic Update Report n° 11041-SE (4 juin 1993), SA Table 44 p. 106 : recettes fiscales des exercices 1981/82-1991/92 = années 1982-1992 de la série à 0,8 Md près, sauf 1986 (185,1 contre 189,1) ; Table 2.7 p. 20 : composition moyenne cohérente. Exercice juillet-juin jusqu''en 1991, 1991/92 de 18 mois (juillet 1991-décembre 1992), année civile dès 1993 (même rapport, p. liminaire). Avant 1982 : correspondance non vérifiée. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés ; totaux 1993-1997 identiques au FMI SCR 00/091 (indice).'
 
 - id: sn.tofe_long_commerce_exterieur
   titre: "Impôts sur le commerce extérieur, TOFE du Sénégal, 1962-1997"
@@ -394,7 +394,7 @@
       consulte_le: 2026-12-23
   caveats:
     - 'Instantané data/seriescache/sn-tofe-long-commerce-exterieur.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
-    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'
+    - 'Recoupé (verifie, 23/12) : Banque mondiale, Macroeconomic Update Report n° 11041-SE (4 juin 1993), SA Table 44 p. 106 : recettes fiscales des exercices 1981/82-1991/92 = années 1982-1992 de la série à 0,8 Md près, sauf 1986 (185,1 contre 189,1) ; Table 2.7 p. 20 : composition moyenne cohérente. Exercice juillet-juin jusqu''en 1991, 1991/92 de 18 mois (juillet 1991-décembre 1992), année civile dès 1993 (même rapport, p. liminaire). Avant 1982 : correspondance non vérifiée. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés ; totaux 1993-1997 identiques au FMI SCR 00/091 (indice).'
 
 - id: sn.tofe_long_impots_directs
   titre: "Impôts directs, TOFE du Sénégal, 1962-1997"
@@ -408,4 +408,4 @@
       consulte_le: 2026-12-23
   caveats:
     - 'Instantané data/seriescache/sn-tofe-long-impots-directs.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
-    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'
+    - 'Recoupé (verifie, 23/12) : Banque mondiale, Macroeconomic Update Report n° 11041-SE (4 juin 1993), SA Table 44 p. 106 : recettes fiscales des exercices 1981/82-1991/92 = années 1982-1992 de la série à 0,8 Md près, sauf 1986 (185,1 contre 189,1) ; Table 2.7 p. 20 : composition moyenne cohérente. Exercice juillet-juin jusqu''en 1991, 1991/92 de 18 mois (juillet 1991-décembre 1992), année civile dès 1993 (même rapport, p. liminaire). Avant 1982 : correspondance non vérifiée. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés ; totaux 1993-1997 identiques au FMI SCR 00/091 (indice).'
