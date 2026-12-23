@@ -367,3 +367,45 @@
   caveats:
     - 'CALCUL (décision D3) : recouvrement du tableau moins les recouvrements sur exercices antérieurs imprimés dans la narration quand le tableau les comprend (art. 3 : 1927-1933 et 1936) ; tableau tel quel en 1934-1935 (exercice propre). Écrit par scripts/colonial_patente_ca.py dans data/seriescache/sn-colonial-patente-ca.csv (colonnes recouvrement_imprime, anterieurs_retranches, perimetre).'
     - 'Périmètre non établi (colonne perimetre = non_etabli) : 1925 (art. 3) et l''art. 5 (1933-1936) ; valeur du tableau. 1926 absent de la série (au cache du budget local) ; taxe additionnelle comprise dans les patentes jusqu''en 1931, ligne propre en 1932-1933.'
+
+- id: sn.tofe_long_recettes_fiscales
+  titre: "Recettes fiscales, TOFE du Sénégal, 1962-1997"
+  unite: milliards FCFA courants
+  perimetre: Sénégal (administration centrale)
+  frequence: A
+  famille: tofe_long
+  sources:
+    - nom: "BCEAO, tableau des opérations financières de l'État (TOFE), via DBnomics (KKKFP1004A0AP, indexé le 2026-12-20)"
+      url: https://db.nomics.world/BCEAO/TOFE/KKKFP1004A0AP
+      consulte_le: 2026-12-23
+  caveats:
+    - 'Instantané data/seriescache/sn-tofe-long-recettes-fiscales.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
+    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'
+
+- id: sn.tofe_long_commerce_exterieur
+  titre: "Impôts sur le commerce extérieur, TOFE du Sénégal, 1962-1997"
+  unite: milliards FCFA courants
+  perimetre: Sénégal (administration centrale)
+  frequence: A
+  famille: tofe_long
+  sources:
+    - nom: "BCEAO, tableau des opérations financières de l'État (TOFE), via DBnomics (KKKFP1009A0AP, indexé le 2026-12-20)"
+      url: https://db.nomics.world/BCEAO/TOFE/KKKFP1009A0AP
+      consulte_le: 2026-12-23
+  caveats:
+    - 'Instantané data/seriescache/sn-tofe-long-commerce-exterieur.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
+    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'
+
+- id: sn.tofe_long_impots_directs
+  titre: "Impôts directs, TOFE du Sénégal, 1962-1997"
+  unite: milliards FCFA courants
+  perimetre: Sénégal (administration centrale)
+  frequence: A
+  famille: tofe_long
+  sources:
+    - nom: "BCEAO, tableau des opérations financières de l'État (TOFE), via DBnomics (KKKFP1014A0AP, indexé le 2026-12-20)"
+      url: https://db.nomics.world/BCEAO/TOFE/KKKFP1014A0AP
+      consulte_le: 2026-12-23
+  caveats:
+    - 'Instantané data/seriescache/sn-tofe-long-impots-directs.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
+    - 'Non recoupé avec une publication imprimée (FMI, Zone franc) ; correspondance année du tableau / exercice budgétaire non documentée par le miroir. 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés.'

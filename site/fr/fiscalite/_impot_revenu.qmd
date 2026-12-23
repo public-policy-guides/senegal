@@ -117,7 +117,8 @@ Les textes qui instituent l'impôt sur le revenu en AOF et au Sénégal (impôts
 traitements et salaires, les bénéfices, les valeurs mobilières) ne sont pas identifiés ici : son
 architecture d'origine, ses taux et son lien avec les [impôts cédulaires](#g-impot-cedulaire) et la
 [surtaxe progressive](#g-surtaxe-progressive) du modèle français ne sont donc pas décrits. Il en
-va de même du régime appliqué de l'indépendance à 1992.
+va de même du régime appliqué de l'indépendance à 1992, dont seul le rendement par grande catégorie
+est donné en annexe (@sec-tofe-1962-1997).
 <!-- RECHERCHE ir-aof-cedulaires : textes coloniaux (JO de l'AOF, Archives nationales du Sénégal, séries S et T ; thèse A. Touré, 1991) et régime 1960-1992 ; voir docs/notes/backlog-fiscalite.md. -->
 
 ### Le Code général des impôts de 1992
