@@ -374,5 +374,10 @@ Tests figés 1949, 1954, rubriques (9 verts). Couverture :
     antécédents coloniaux ; (i) restent ouverts (b), (d), (e), (f) ci-dessus, l'acte de la taxe locale sur le CA
     (archives ANOM/ANS, Bourcart 1956), le solde de l'avance après 1954 (comptes 1955-1959 imprimés à la BnF).
 
-Prochaine étape : aucune tâche en ligne à fort rendement ; restent les recherches d'archives hors ligne et les points
-soumis à décision (archives, option b).
+- **Décision (23/12, l'utilisateur suit la reco)** : recherches d'archives hors ligne **reportées** (acte de la taxe
+  locale sur le CA : ANOM/ANS, Bourcart 1956 ; comptes 1955-1959 imprimés à la BnF). Sans effet sur les chiffres ni
+  les figures publiés ; à rouvrir si une visite d'archives ou un contact avec les auteurs se présente (envoi à un
+  tiers : accord requis).
+
+Prochaine étape : chantier en pause. Rouvrir seulement pour l'option b de D4 (chapitre « Le Sénégal colonial ») si
+d'autres chapitres reçoivent leurs antécédents coloniaux.
