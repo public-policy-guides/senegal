@@ -6,7 +6,7 @@ Pour chaque dispositif, les étapes dont le texte n'a pas encore été trouvé, 
 
 ### Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)
 
-- *Texte non établi* — **avant février 1996** : Salaires minima fixés par décret en application du Code du travail. ([transmettre un document](https://github.com/public-policy-guides/senegal/issues/new?template=document.yml&title=Document+%3A+Salaire+minimum+interprofessionnel+garanti+%28SMIG%29+et+salaire+minimum+agricole+garanti+%28SMAG%29+%E2%80%94+avant+f%C3%A9vrier+1996&interet=Texte+recherch%C3%A9+pour+%C2%AB+Salaire+minimum+interprofessionnel+garanti+%28SMIG%29+et+salaire+minimum+agricole+garanti+%28SMAG%29+%C2%BB%2C+avant+f%C3%A9vrier+1996.))
+- *Texte non établi* — **jusqu'en décembre 1995** : Salaires minima fixés par décret en application du Code du travail. ([transmettre un document](https://github.com/public-policy-guides/senegal/issues/new?template=document.yml&title=Document+%3A+Salaire+minimum+interprofessionnel+garanti+%28SMIG%29+et+salaire+minimum+agricole+garanti+%28SMAG%29+%E2%80%94+jusqu%27en+d%C3%A9cembre+1995&interet=Texte+recherch%C3%A9+pour+%C2%AB+Salaire+minimum+interprofessionnel+garanti+%28SMIG%29+et+salaire+minimum+agricole+garanti+%28SMAG%29+%C2%BB%2C+jusqu%27en+d%C3%A9cembre+1995.))
 
 ### Impôt sur le revenu des personnes physiques
 
