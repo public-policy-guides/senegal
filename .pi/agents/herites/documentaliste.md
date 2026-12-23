@@ -31,3 +31,6 @@ Dépôt : `reperes-socio-fiscaux-senegal`. Ne modifie aucun fichier du site ; re
   `docs/notes/sources-nationales-cotisations.md`.
 - Franc CFA constant : la déflation attend la série `sn.ipc` (`docs/notes/backlog-fiscalite.md`) ;
   ne la calcule pas dans une note.
+- Gallica : le site (gallica.bnf.fr, texteBrut, SRU) renvoie 403 à toute lecture automatique ; passe par
+  `~/projets/sources-afrique-ouest/scripts/gallica_openapi.py` (`fascicules`, `chercher`, `texte`, `image` ; une
+  requête à la fois). JORF : notice `cb34378481r` (`fascicules cb34378481r 1947` → ark par jour). Constaté le 23/12.
