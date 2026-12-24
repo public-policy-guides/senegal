@@ -176,9 +176,15 @@ Markdown("\n".join([
     "(art. 104) [@senegal1992cgi ; @cgi-92-40-consolide] |",
     "| Loi n° 98-52 du 31 décembre 1998 | art. 104 et 112 | ajustement | barème du droit progressif par "
     f"part : {bareme_en_clair(bar_part)} ; plafond de 50 % du revenu imposable [@cgi-92-40-consolide] |",
-    "| Loi n° 2004-12 du 6 février 2004 modifiant le Code général des impôts | — | objet non relevé | — |",
+    "| Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général des impôts "
+    "(*J.O.* n° 6149 du 23 février 2004) | art. 4 (art. 74 à 83 du Code) et 6 | **rupture** — dispositif "
+    "secondaire | contribution globale unique des petits entrepreneurs, au 1^er^ janvier 2004 "
+    "(@sec-ir-cgu) [@loi2004-12] |",
     "| Loi n° 2004-39 du 28 décembre 2004 (loi de finances pour 2005) | art. 111 | ajustement | droit "
     "proportionnel sur les salaires [@cgi-92-40-consolide] |",
+    "| Loi n° 2006-17 du 30 juin 2006 (*J.O.* n° 6291 du 5 août 2006) | art. 77 ter et 77 quater | "
+    "ajustement — dispositif secondaire | tarif de la contribution globale unique en trois catégories "
+    "[@loi2006-17] |",
 ]))
 ```
 
@@ -186,7 +192,7 @@ Les seuils du barème de 1998 sont lus dans la version consolidée annotée du C
 p. 111-112) [@cgi-92-40-consolide], source secondaire ; leur date d'effet (revenus 1999) n'est
 pas établie sur le texte de la loi n° 98-52 publié au *Journal officiel*. Le barème appliqué aux
 revenus 1992 à 1997 n'y figure pas.
-<!-- TODO (juriste) : J.O. de la loi 98-52 (Juridoc : n° 5838 du 02-01-1999) et clause d'effet ; lois 2009-2012 touchant l'art. 112 ; barème initial de 1992 ; taux du droit proportionnel (art. 111) ; objet de la loi 2004-12. Barème saisi au dispositif : `bareme_ir_par_part`. -->
+<!-- TODO (juriste) : J.O. de la loi 98-52 (Juridoc : n° 5838 du 02-01-1999) et clause d'effet ; lois 2009-2012 touchant l'art. 112 ; barème initial de 1992 ; taux du droit proportionnel (art. 111). Barème saisi au dispositif : `bareme_ir_par_part`. -->
 :::
 
 ## Comment se calcule l'impôt {#sec-ir-calcul}
@@ -574,8 +580,9 @@ p. 1188).
 | années 1930 | antécédent — objet non relevé | texte non identifié [@cogneau2018, p. 24] | — → impôt sur le revenu au Sénégal |
 | revenus 1992 | **rupture** — premier régime identifié | loi n° 92-40 du 9 juillet 1992, art. 104, 111, 112 [@senegal1992cgi ; @cgi-92-40-consolide] | régime antérieur non identifié → droit proportionnel + droit progressif par part ; plafond |
 | 1998 | ajustement | loi n° 98-52 du 31 décembre 1998, art. 104 et 112 [@cgi-92-40-consolide] | → dix tranches par part, 0 % à 50 % ; plafond de 50 % |
-| 2004 | objet non relevé | loi n° 2004-12 du 6 février 2004 | — |
+| 2004 | secondaire — rupture | loi n° 2004-12 du 6 février 2004, art. 4 et 6 [@loi2004-12] | — → contribution globale unique des petits entrepreneurs (@sec-ir-cgu) |
 | 2005 | ajustement | loi n° 2004-39 du 28 décembre 2004, art. 111 [@cgi-92-40-consolide] | droit proportionnel sur les salaires |
+| 2007 | secondaire — ajustement | loi n° 2006-17 du 30 juin 2006, art. 77 ter [@loi2006-17] | tarif de la contribution globale unique en trois catégories |
 | revenus 2013 | **rupture** — refonte | loi n° 2012-31 du 31 décembre 2012, art. 47, 173, 174, 718 [@cgi2012, pp. 1462, 1485, 1602] | deux droits, dix tranches, quotient familial, plafond 50 % → impôt unique, six tranches 0-40 %, réduction pour charges de famille, plafond 40 % |
 | revenus 2018 | ajustement | loi n° 2018-10 du 30 mars 2018, art. 20 [@loi2018-10, art. 20, p. 341] | lots de loterie exclus du revenu net global (art. 54-III) |
 | 2020 | secondaire — mesure temporaire | ordonnance n° 002-2020 du 23 avril 2020, art. 1^er^ [@ord2020-002, pp. 891-892] | subvention égale aux retenues sur salaires dues à compter de mars 2020 (art. 185 bis) |
@@ -771,6 +778,60 @@ professions relevant des bénéfices non commerciaux et les activités immobili�
 restent redevables des retenues à la source et peuvent opter pour le régime du réel simplifié
 [@cgi2012, art. 131, 134 et 136, pp. 1475-1476].
 
+La contribution globale unique naît de la loi n° 2004-12 du 6 février 2004, applicable à compter du
+1^er^ janvier 2004. Impôt « synthétique » des personnes physiques dont le chiffre d'affaires
+n'excède pas 50 millions de FCFA pour les livraisons de biens et 25 millions pour les prestations de
+services, elle tient déjà lieu de l'impôt sur le revenu des bénéfices industriels et commerciaux, de
+l'impôt du minimum fiscal, de la patente, de la TVA, de la contribution forfaitaire à la charge des
+employeurs et de la licence des débits de boissons [@loi2004-12, art. 4 (art. 74 du Code) et 6].
+L'exposé des motifs y voit « une simplification majeure de la fiscalité pour les petites
+entreprises », destinée à « favoriser le civisme fiscal, d'élargir l'assiette et d'adapter la
+fiscalité aux petites unités économiques » [@loi2004-12, exposé des motifs]. Jusqu'en 2012, l'impôt
+est un montant forfaitaire par tranche de chiffre d'affaires : la loi de 2004 fixe un tarif pour les
+prestataires de services et un pour les commerçants (art. 77) ; la loi n° 2006-17 le remplace par
+trois tarifs, en distinguant parmi les commerçants les produits alimentaires et le ciment
+(art. 77 ter) [@loi2006-17]. Cette loi ne fixant pas de date d'effet, le chapitre date le nouveau
+tarif de la contribution de 2007, première année établie après sa publication : la contribution
+d'une année est assise sur le chiffre d'affaires de l'année précédente (art. 78)
+[@loi2004-12, art. 4].
+
+::: {.chronologie-repliable titre="Tarif forfaitaire de la contribution globale unique, 2004-2012"}
+
+```{python}
+#| label: tbl-ir-cgu-forfaits
+#| tbl-cap: "Montant annuel de la contribution globale unique par tranche de chiffre d'affaires, 2004-2012 (FCFA)"
+#| output: asis
+# Montants forfaitaires du dispositif (`cgu_forfait_*`, selon [parametres] source) : tarif de 2004
+# (loi 2004-12) et tarif de 2007 (loi 2006-17), lus à une date de chaque période.
+def _forfait(pid, date):
+    return repere.en_vigueur(_disp_ir, pid, _inst, date).valeur
+_cols = [("2004", "prestataires", _forfait("cgu_forfait_prestataires", "2004-06-30"), 25_000_000),
+         ("2004", "commerçants", _forfait("cgu_forfait_autres", "2004-06-30"), 50_000_000),
+         ("2007", "prestataires", _forfait("cgu_forfait_prestataires", "2010-06-30"), 25_000_000),
+         ("2007", "commerçants, produits alimentaires et ciment",
+          _forfait("cgu_forfait_ciment_denrees", "2010-06-30"), 50_000_000),
+         ("2007", "autres commerçants", _forfait("cgu_forfait_autres", "2010-06-30"), 50_000_000)]
+assert _forfait("cgu_forfait_ciment_denrees", "2004-06-30") == _cols[1][2]  # 2004 : tarif unique
+def _montant(b, ca, plafond):
+    if ca >= plafond:
+        return "—"
+    return _fcfa([m for s, m in b if s <= ca][-1])
+_seuils = sorted({s for *_, b, _p in _cols for s, _ in b})
+_l = ["| Chiffre d'affaires | " + " | ".join(f"{a} : {c}" for a, c, *_ in _cols) + " |",
+      "|---|" + "---:|" * len(_cols)]
+for _i, _s in enumerate(_seuils):
+    _fin = _seuils[_i + 1] if _i + 1 < len(_seuils) else 50_000_000
+    _l.append(f"| {_fcfa(_s)} à {_fcfa(_fin)} | "
+              + " | ".join(_montant(b, _s, p) for *_, b, p in _cols) + " |")
+Markdown("\n".join(_l))
+```
+
+*Note de lecture* : [@loi2004-12, art. 4 (art. 77 du Code)] ; [@loi2006-17, art. 77 ter]. « — » :
+au-delà du plafond du régime (25 millions de FCFA pour les prestataires de services). Le revendeur
+à la fois de produits alimentaires ou de ciment et d'autres produits relève du tarif des autres
+commerçants (art. 77 quater). Montants en francs CFA courants.
+:::
+
 Son assiette est le chiffre d'affaires. Le Code de 2012 la calcule par un barème progressif par
 tranches propre à chaque catégorie (prestataires de services ; revendeurs de ciment et de denrées
 alimentaires ; autres producteurs et revendeurs), avec un minimum de perception de 30 000 FCFA pour
@@ -811,7 +872,6 @@ Markdown("\n".join(_l))
 de finances pour 2020 [@lf2020, art. 27, p. 3300] ; de 2013 à 2019, l'impôt est la somme des parts du
 chiffre d'affaires comprises dans chaque tranche multipliées par le taux de la tranche (« M » :
 millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
-<!-- TODO (documentaliste) : naissance de la CGU (loi 2004-12, objet non relevé) et tarif 2004-2012 (ancien CGI, art. 77 ter, source secondaire). -->
 
 ### Les impositions particulières {#sec-ir-autres}
 
@@ -825,10 +885,12 @@ millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
   salariés ; cette retenue est libératoire de l'impôt sur le revenu pour ces produits
   [@lf2025, art. 30, pp. 36-37].
 
-::: {.chronologie-repliable titre="Dispositifs secondaires de l'impôt sur le revenu : textes date par date, 2012-2025"}
+::: {.chronologie-repliable titre="Dispositifs secondaires de l'impôt sur le revenu : textes date par date, 2004-2025"}
 
 | Année | Dispositif | Portée | Texte et article | Ce qu'il fixe |
 |---|---|---|---|---|
+| 2004 | contribution globale unique | rupture | loi n° 2004-12, art. 4 et 6 [@loi2004-12] | chiffre d'affaires jusqu'à 50 M FCFA (25 M pour les services) ; montant forfaitaire par tranche ; tient lieu de six impôts |
+| 2007 | contribution globale unique | ajustement | loi n° 2006-17, art. 77 ter et 77 quater [@loi2006-17] | tarif forfaitaire en trois catégories (@tbl-ir-cgu-forfaits) |
 | 2013 | retenue à la source | état du Code de 2012 | loi n° 2012-31, art. 181-183 [@cgi2012, pp. 1486-1487] | retenue par l'employeur ou le débirentier ; libératoire pour les seuls salariés (art. 59) |
 | 2013 | capitaux mobiliers | état du Code de 2012 | loi n° 2012-31, art. 173-2 [@cgi2012, p. 1485] | taux du @tbl-ir-capitaux |
 | 2013 | contribution globale unique | état du Code de 2012 | loi n° 2012-31, art. 134-137 [@cgi2012, p. 1476] | chiffre d'affaires jusqu'à 50 M FCFA ; tient lieu de six impôts |
@@ -841,7 +903,7 @@ millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
 | 2025 | retenue à la source | fin de la mesure de 2020 | loi n° 2025-02, art. 18 et 21 [@lf2025, p. 35] | abrogation des art. 185 bis et 634 ter |
 | 2025 | honoraires médicaux | **naissance** | loi n° 2025-02, art. 30 [@lf2025, pp. 36-37] | retenue libératoire de 10 % (art. 212 ter) |
 
-: Les dispositifs secondaires de l'impôt sur le revenu, texte par texte, 2012-2025 {#tbl-ir-secondaires}
+: Les dispositifs secondaires de l'impôt sur le revenu, texte par texte, 2004-2025 {#tbl-ir-secondaires}
 :::
 
 ## Le rendement {#sec-ir-rendement}

@@ -362,6 +362,40 @@
       }
     },
     {
+      "id": "loi2004-12",
+      "type": "legislation",
+      "title": "Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            2,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 6149 du 23 février 2004 ; transcription du Journal officiel sur jo.gouv.sn (capture web.archive.org du 20 août 2022).",
+      "URL": "http://www.jo.gouv.sn/spip.php?article496"
+    },
+    {
+      "id": "loi2006-17",
+      "type": "legislation",
+      "title": "Loi n° 2006-17 du 30 juin 2006 modifiant certaines dispositions du Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            6,
+            30
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 6291 du 5 août 2006 ; transcription du Journal officiel sur jo.gouv.sn (capture web.archive.org).",
+      "URL": "http://www.jo.gouv.sn/spip.php?article4921"
+    },
+    {
       "id": "loi2018-10",
       "type": "legislation",
       "title": "Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du Code général des impôts",

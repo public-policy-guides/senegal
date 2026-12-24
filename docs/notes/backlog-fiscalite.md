@@ -180,8 +180,13 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   openfisca-senegal PR #131, 0.28.0 publiée ; correspondance tonnage/montant d'après le CGI DGID 2025,
   art. 169, pdf p. 80 ; trois `tdv_voilier_*`). Reste ouvert : « au-dessus de 10 tonneaux, 100 000 F » —
   par tonneau ou forfait, le texte ne le dit pas. Non saisis : vergers (revenu cadastral).
-- [ ] Reste non publié depuis le modèle : tarif CGU 2004-2012 (ancien CGI, art. 77 ter, au modèle
-  `cgu/montants`, source secondaire) ; naissance de la CGU (loi 2004-12). Les tableaux comparatifs
+- [x] CGU 2004-2012 (24/12) : loi 2004-12 (J.O. 6149 du 23-02-2004, art. 4 et 6 : CGU applicable au
+  1er janvier 2004, tarif art. 77) et loi 2006-17 (J.O. 6291 du 05-08-2006, art. 77 ter) lues dans la
+  transcription du J.O. sur jo.gouv.sn (via web.archive.org : site injoignable en direct) ; modèle 0.29.0
+  (PR #132 : valeurs 2004, tarif 2007 vérifié et sourcé) ; socle PR #61 (`bareme_serie` lit les barèmes
+  à montants) ; trois `cgu_forfait_*` + étapes `cgu-2004`/`cgu-2007` au dispositif ; paragraphe,
+  @tbl-ir-cgu-forfaits, lignes des tableaux 1992/registre/secondaires ; références `loi2004-12`,
+  `loi2006-17`. Date 2007-01-01 du tarif 2006-17 : conventionnelle (voir décision en attente). Les tableaux comparatifs
   (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) : barèmes engendrés depuis `bareme_ir_par_part` et
   `bareme_ir` (24/12, PR #45) ; restent en dur les plafonds (50 %/40 %) et la réduction 0-45 %.
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
