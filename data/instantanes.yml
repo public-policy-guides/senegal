@@ -671,6 +671,12 @@ impot-revenu.tdv_residence_multiple:
   '2013-01-01': 3
 impot-revenu.tdv_sejour_jour:
   '2013-01-01': 75000
+impot-revenu.tdv_voilier_3_tonneaux:
+  '2013-01-01': 200000
+impot-revenu.tdv_voilier_plus_10:
+  '2013-01-01': 100000
+impot-revenu.tdv_voilier_tonneau_3_10:
+  '2013-01-01': 5000
 impot-revenu.tdv_voiture_15_20cv:
   '2013-01-01': 2500000
 impot-revenu.tdv_voiture_moins_15cv:
