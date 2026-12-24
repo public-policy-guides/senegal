@@ -35,7 +35,6 @@ citations:
   - dispositifs/impot-revenu.yml:49
   - dispositifs/tva.yml:32
   - site/fr/fiscalite/_impot_revenu.qmd:111,140,147
-  - site/fr/fiscalite/_quotient_familial.qmd:7,65
   - site/fr/fiscalite/references.json:17
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
   statut_corpus: verifie
@@ -62,7 +61,6 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:82
   - site/fr/fiscalite/_impot_revenu.qmd:112,142,148
-  - site/fr/fiscalite/_quotient_familial.qmd:68
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7533-du-27-mai-2022.pdf
   statut_corpus: verifie
   statut: verifie

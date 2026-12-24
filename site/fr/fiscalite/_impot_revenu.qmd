@@ -45,8 +45,8 @@ les retraités, l'employeur ou la caisse le retient à la source à chaque paiem
 - **Comment** : le revenu net global, somme de six catégories de revenus après abattements et
   charges, passe dans le barème ; l'impôt obtenu est réduit selon le nombre de parts, puis plafonné
   en part du revenu imposable (@sec-ir-calcul).
-- **La famille** : le nombre de parts et la réduction pour [charge de famille](#g-charge-de-famille)
-  ont leur propre chapitre, [Quotient familial et charges de famille](_quotient_familial.html).
+- **La famille** : depuis 2013, le nombre de parts ne divise plus le revenu, il fixe une réduction
+  d'impôt pour [charge de famille](#g-charge-de-famille) (@sec-ir-famille).
 - **Le rendement** propre de l'impôt n'est pas isolé dans les comptes publiés (@sec-ir-rendement).
 
 ## La mise en place : de la capitation au Code de 1992 {#sec-ir-mise-en-place}
@@ -176,8 +176,7 @@ réécrits en 2022.
    barème progressif de l'article 173 [@lfr2022, art. 52, pp. 598-599] (@tbl-ir-bareme-2026).
 5. **La réduction pour charges de famille.** L'impôt du barème est diminué d'un pourcentage qui
    dépend du nombre de parts, entre un minimum et un maximum en francs [@cgi2012, art. 174, p.
-   1485] : le détail est au chapitre [Quotient familial et charges de
-   famille](_quotient_familial.html).
+   1485] (@sec-ir-famille).
 6. **Le plafond.** Le montant de l'impôt ne peut excéder 43 % du revenu imposable
    [@lfr2022, art. 42, p. 597].
 7. **La perception.** Sur les traitements, salaires et pensions, l'impôt est retenu à la source
@@ -263,6 +262,61 @@ les vergers et les avions de tourisme ; le coût réel des voyages à l'étrange
 jour de séjour [@cgi2012, art. 169-170, p. 1484]. Les revenus exonérés dont le contribuable
 justifie viennent en déduction de ce revenu forfaitaire.
 :::
+
+### Les charges de famille : nombre de parts et réduction d'impôt {#sec-ir-famille}
+
+**Depuis les revenus 2013, la famille ne joue plus par un quotient familial mais par une réduction
+d'impôt : le nombre de parts du foyer fixe un pourcentage de l'impôt du barème, borné par un
+minimum et un maximum en francs** [@cgi2012, art. 174, p. 1485]. Jusqu'aux revenus 2012, le droit
+progressif se calculait par part de [quotient familial](#g-quotient-familial) : le revenu était
+divisé par le nombre de parts, cinq au plus, avant application du barème (article 112 du Code de
+1992, @sec-ir-mise-en-place). La loi n° 2012-31 a opéré « le remplacement du quotient familial
+par la réduction d'impôt pour charge de famille » (@sec-ir-reforme-2013). Le mot « parts » est
+resté ; il ne désigne plus un diviseur du revenu, mais un barème de réduction.
+
+**Le nombre de parts** dépend de la situation de famille et des enfants à charge (art. 174.2 et
+174.4) :
+
+| Situation | Parts |
+|---|---|
+| Célibataire, divorcé ou veuf **sans enfant** à charge | **1** |
+| Marié sans enfant, ou célibataire/divorcé avec **1 enfant** à charge | **1,5** |
+| Par **enfant à charge** supplémentaire | **+ ½ part** |
+
+: Nombre de parts selon la situation de famille (art. 174 du Code général des impôts de 2012) {#tbl-ir-parts}
+
+- **Conjoint sans revenus** (art. 174.3) : une demi-part supplémentaire est accordée lorsque le
+  contribuable est le seul du couple à disposer de revenus.
+- **Plafond** : le nombre de parts est limité à cinq (art. 174.2).
+- **Cas dérogatoires** (art. 175) : 1,5 part pour le contribuable dont un enfant est décédé, qui a
+  un enfant majeur atteint d'une invalidité d'au moins 40 %, ou qui a adopté un enfant dans les
+  conditions prévues.
+- **Non-résidents** (art. 176) : 1,5 part au plus.
+- **Enfants à charge et date d'appréciation** : la notion d'enfant à charge est définie à
+  l'article 177 ; la situation de famille retenue est celle du 1^er^ janvier de l'année
+  d'imposition (article 178).
+
+**La réduction** vaut le taux attaché au nombre de parts, appliqué à l'impôt du barème, puis
+ramenée entre le minimum et le maximum ($D_n$ dans la formule ci-dessus) :
+
+| Parts | Taux | Minimum (FCFA) | Maximum (FCFA) |
+|---|---|---|---|
+| 1 | 0 % | 0 | 0 |
+| 1,5 | 10 % | 100 000 | 300 000 |
+| 2 | 15 % | 200 000 | 650 000 |
+| 2,5 | 20 % | 300 000 | 1 100 000 |
+| 3 | 25 % | 400 000 | 1 650 000 |
+| 3,5 | 30 % | 500 000 | 2 030 000 |
+| 4 | 35 % | 600 000 | 2 490 000 |
+| 4,5 | 40 % | 700 000 | 2 755 000 |
+| 5 | 45 % | 800 000 | 3 180 000 |
+
+: Réduction d'impôt pour charge de famille selon le nombre de parts (art. 174.1 du Code général des impôts de 2012) {#tbl-charge-famille}
+
+*Note de lecture* : [@cgi2012, art. 174, p. 1485] ; francs CFA courants, inchangés depuis les
+revenus 2013. Un marié avec deux enfants à charge a 2,5 parts : son impôt du barème est réduit de
+20 %, d'au moins 300 000 et d'au plus 1 100 000 FCFA. L'impôt ainsi réduit reste soumis au
+plafond de 43 % du revenu imposable (étape 6).
 
 ## Les grandes réformes {#sec-ir-reformes}
 
@@ -503,8 +557,7 @@ fr.figure_tabs(
   à 630 001 FCFA et la tranche à 40 % à 13 500 001 FCFA depuis les revenus 2013 ; seul le sommet a
   changé en 2022.
 - **Les abattements et la réduction pour charges de famille** sont ceux du Code de 2012
-  (@tbl-ir-abattements ; [Quotient familial et charges de
-  famille](_quotient_familial.html)).
+  (@tbl-ir-abattements ; @tbl-charge-famille).
 - **Le plafond** est de 43 % du revenu imposable depuis les revenus 2022.
 
 <!-- TODO (statisticien) : abattements (900 000, 1 800 000 FCFA) en FCFA constants 2013-2026, avec l'IHPC de la BCEAO, comme les seuils du barème (@sec-ir-bareme-annuel). -->
