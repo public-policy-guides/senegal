@@ -24,6 +24,7 @@ Sénégal, une troisième les [séries longues de la fiscalité](_annexe_series_
 - @sec-accises — Les taxes spécifiques sur les tabacs, les boissons, le café et le thé, les corps gras, les véhicules, les cosmétiques et les produits pétroliers, refondues par le Code de 2012. Leurs taux ont été relevés depuis, jusqu'à 100 % pour les tabacs et 65 % pour les boissons alcoolisées par la loi n° 2025-17 du 27 septembre 2025.
 - @sec-comptes-nation — Le cadre de comptabilité nationale du volume : les bases successives du PIB (1987, 1999, 2014 et 2021), dont les deux dernières relèvent le niveau mesuré de 29,4 % puis de 13,5 % (en 2021), trois séries longues présentées sans raccord, le rattachement de chaque dispositif à sa ligne du TOFE, et les recettes totales et dons de l'État rapportés au PIB.
 - @sec-pib — Le PIB nominal du Sénégal dans ses deux bases récentes, présentées côte à côte et sans raccord : la base 2014, de 1999 à 2023, et la base 2021, de 2014 à 2025, avec l'ampleur de la révision année par année. Tout ratio au PIB du volume se lit à l'intérieur d'une base.
+- @sec-series-longues — Les séries qui prolongent les chapitres vers le passé : la structure des recettes fiscales du budget local de la colonie du Sénégal de 1925 à 1954, lue sur ses comptes définitifs, puis les recettes fiscales de l'État de 1962 à 1997, tirées du tableau des opérations financières de l'État publié par la Banque centrale des États de l'Afrique de l'Ouest.
 
 {{< include _gen/overview-families.md >}}
 

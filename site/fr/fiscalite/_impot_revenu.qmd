@@ -202,6 +202,8 @@ chacune fixée par un article du Code général des impôts de 2012.** La sectio
 droit au 1^er^ janvier 2026 ; les montants viennent du Code de 2012, sauf le barème et le plafond,
 réécrits en 2022.
 
+### Les sept étapes, du revenu brut au paiement {#sec-ir-etapes}
+
 1. **Le champ.** Est imposable toute personne physique domiciliée au Sénégal, sur l'ensemble de
    ses revenus de source sénégalaise ou étrangère ; une personne domiciliée hors du Sénégal ne
    l'est que sur ses revenus de source sénégalaise [@cgi2012, art. 48-49, pp. 1462-1463].

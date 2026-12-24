@@ -1,451 +1,454 @@
 {
-  "format": 2,
-  "n_pages": 25,
-  "pages": {
-    "fr/comment-constitue.html": {
-      "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "7f25a98c26561e90f2114b86ccf53116b9c4c39e",
-      "figures": 0,
-      "mots_prose": 216,
-      "n_cellules": 0,
-      "titres": [
-        "Comment ce guide est constitué",
-        "Les sources",
-        "La datation : continuités et ruptures",
-        "Les séries chiffrées"
-      ]
-    },
-    "fr/contribute.html": {
-      "empreinte": "fa2ce2898b8a26d66ebb503d65883201bf39fb62",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "91a3cc16139947a960df904e86e37fc55332700f",
-      "figures": 0,
-      "mots_prose": 1241,
-      "n_cellules": 0,
-      "titres": [
-        "Contribuer",
-        "Comment contribuer",
-        "Les textes recherchés",
-        "Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)",
-        "Impôt sur le revenu des personnes physiques",
-        "Taxe sur la valeur ajoutée",
-        "Droits de douane (tarif extérieur commun)",
-        "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
-        "Droits d'enregistrement (mutations immobilières, baux, actes de sociétés)",
-        "Contributions foncières des propriétés bâties et non bâties, surtaxe foncière",
-        "Droits d'accises (taxes spécifiques du Code général des impôts)",
-        "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
-        "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
-        "Produit intérieur brut et ses bases"
-      ]
-    },
-    "fr/cotisations-sociales/_css.html": {
-      "empreinte": "ad9d651fae984ec4603af5ead4c04063242abfe3",
-      "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
-      "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
-      "figures": 0,
-      "mots_prose": 994,
-      "n_cellules": 18,
-      "titres": [
-        "Table des matières",
-        "2 La CSS — prestations familiales et accidents du travail",
-        "2.1 Les prestations familiales",
-        "2.2 Les accidents du travail et maladies professionnelles",
-        "2.3 L'assiette minimale",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/_glossaire.html": {
-      "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
-      "figures": 0,
-      "mots_prose": 908,
-      "n_cellules": 0,
-      "titres": [
-        "Table des matières",
-        "Glossaire",
-        "Afrique occidentale française (AOF)",
-        "Année de base",
-        "Caisse de sécurité sociale (CSS)",
-        "Changement de base",
-        "Charge de famille",
-        "Impôt cédulaire",
-        "Impôt de capitation",
-        "Institution de prévoyance retraite du Sénégal (IPRES)",
-        "Prélèvements communautaires",
-        "Prélèvements obligatoires",
-        "Pression fiscale",
-        "Quotient familial",
-        "Régime complémentaire des cadres (IPRES)",
-        "Salaire minimum interprofessionnel garanti (SMIG)",
-        "Surtaxe progressive (IGR)",
-        "Système de comptabilité nationale (SCN)",
-        "Tableau des opérations financières de l'État (TOFE)",
-        "Tarif extérieur commun (TEC)",
-        "Taux réduit (TVA)",
-        "Taxe sur la valeur ajoutée (TVA)"
-      ]
-    },
-    "fr/cotisations-sociales/_ipres.html": {
-      "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
-      "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
-      "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
-      "figures": 1,
-      "mots_prose": 852,
-      "n_cellules": 12,
-      "titres": [
-        "Table des matières",
-        "1 L'IPRES — la retraite",
-        "1.1 Les taux de cotisation",
-        "1.2 Les assiettes et plafonds",
-        "1.3 Combien de cotisants ?",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/_prestations_familiales.html": {
-      "empreinte": "a49438c5848b1bdf6d4ba66d46911c1f59a951ed",
-      "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
-      "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
-      "figures": 0,
-      "mots_prose": 493,
-      "n_cellules": 30,
-      "titres": [
-        "Table des matières",
-        "3 Les prestations familiales",
-        "3.1 L'état du droit",
-        "3.2 Dans les comptes",
-        "3.3 Des prestations familiales au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/index.html": {
-      "empreinte": "278ae2f3827218030720569d06a56c512e122d0a",
-      "empreinte_cellules": "d6d2bea94fab0bc84e72acb848372bc3db66824d",
-      "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
-      "figures": 1,
-      "mots_prose": 880,
-      "n_cellules": 34,
-      "titres": [
-        "Table des matières",
-        "Les cotisations sociales",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/fiscalite/_annexe_comptes_nation.html": {
-      "empreinte": "1acaa35d7f741736b27f0e025824af8d601e6b5e",
-      "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
-      "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
-      "figures": 2,
-      "mots_prose": 1307,
-      "n_cellules": 433,
-      "titres": [
-        "Table des matières",
-        "Annexe A — Annexe — Les comptes nationaux",
-        "A.1 Les bases successives",
-        "A.2 Vision longue période : trois séries non raccordées",
-        "A.3 Les dispositifs replacés par catégorie",
-        "A.4 Recettes totales de l'État rapportées au PIB",
-        "Limites des séries",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_annexe_pib.html": {
-      "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
-      "empreinte_cellules": "c1f34364f4b57f8f948d6a0ad0ae7523157ce868",
-      "empreinte_titres": "1489226a5f01c83e5d97f04c49c68200add86a46",
-      "figures": 2,
-      "mots_prose": 511,
-      "n_cellules": 104,
-      "titres": [
-        "Annexe B — Annexe — Le produit intérieur brut"
-      ]
-    },
-    "fr/fiscalite/_droits_accises.html": {
-      "empreinte": "12f28da739665638499a833476cca7dff4e14511",
-      "empreinte_cellules": "9aed7506e389c7dc75cc1a626a3a43ca2dc59209",
-      "empreinte_titres": "392cd0abbaaa8649059caba167fe5b2d76514054",
-      "figures": 0,
-      "mots_prose": 822,
-      "n_cellules": 225,
-      "titres": [
-        "Table des matières",
-        "7 Les droits d'accises",
-        "7.1 Les taux et tarifs en vigueur",
-        "7.2 Dans les comptes",
-        "7.3 Des droits d'accises au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_droits_enregistrement.html": {
-      "empreinte": "61f000f3c5ec673b172211d5d1c44f683e8ce9d7",
-      "empreinte_cellules": "f47a0056edf81b998b5f1067f8147f39fd7a1d94",
-      "empreinte_titres": "575df4ee2c87cc6e412428411c3f84625da11751",
-      "figures": 0,
-      "mots_prose": 539,
-      "n_cellules": 146,
-      "titres": [
-        "Table des matières",
-        "5 Les droits d'enregistrement",
-        "5.1 Les droits en vigueur",
-        "5.2 Dans les comptes",
-        "5.3 Des droits d'enregistrement au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_glossaire.html": {
-      "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
-      "figures": 0,
-      "mots_prose": 906,
-      "n_cellules": 0,
-      "titres": [
-        "Table des matières",
-        "Glossaire",
-        "Afrique occidentale française (AOF)",
-        "Année de base",
-        "Caisse de sécurité sociale (CSS)",
-        "Changement de base",
-        "Charge de famille",
-        "Impôt cédulaire",
-        "Impôt de capitation",
-        "Institution de prévoyance retraite du Sénégal (IPRES)",
-        "Prélèvements communautaires",
-        "Prélèvements obligatoires",
-        "Pression fiscale",
-        "Quotient familial",
-        "Régime complémentaire des cadres (IPRES)",
-        "Salaire minimum interprofessionnel garanti (SMIG)",
-        "Surtaxe progressive (IGR)",
-        "Système de comptabilité nationale (SCN)",
-        "Tableau des opérations financières de l'État (TOFE)",
-        "Tarif extérieur commun (TEC)",
-        "Taux réduit (TVA)",
-        "Taxe sur la valeur ajoutée (TVA)"
-      ]
-    },
-    "fr/fiscalite/_impot_revenu.html": {
-      "empreinte": "9709a36920f941d57200f2304631c41ae5032c60",
-      "empreinte_cellules": "850652225dc77437c25644998e2b3e8c3860aa29",
-      "empreinte_titres": "6f7d3bc04aee71915f342b927ac47bede1022158",
-      "figures": 3,
-      "mots_prose": 5931,
-      "n_cellules": 591,
-      "titres": [
-        "Table des matières",
-        "1 L'impôt sur le revenu",
-        "1.1 En bref",
-        "1.2 La mise en place : de la capitation au Code de 1992",
-        "1.2.1 L'héritage colonial",
-        "1.2.2 Le Code général des impôts de 1992",
-        "1.3 Comment se calcule l'impôt",
-        "1.4 Les grandes réformes",
-        "1.4.1 Revenus 2013 : un impôt unique et allégé",
-        "1.4.2 Revenus 2022 : une tranche à 43 % pour les plus hauts revenus",
-        "1.5 L'état du droit au 1 er janvier 2026",
-        "1.6 Le barème année par année, en FCFA constants",
-        "1.7 Les dispositifs secondaires",
-        "1.7.1 La retenue à la source sur les salaires et les pensions",
-        "1.7.2 Les revenus de capitaux mobiliers",
-        "1.7.3 La contribution globale unique",
-        "1.7.4 Les impositions particulières",
-        "1.8 Le rendement",
-        "1.9 Dans les comptes",
-        "1.10 De l'impôt sur le revenu au chiffre des comptes",
-        "Base législative",
-        "Notations"
-      ]
-    },
-    "fr/fiscalite/_impot_societes.html": {
-      "empreinte": "48ad18e52057b77a9f5de9541963fc21bf451c42",
-      "empreinte_cellules": "3bd84a21007409f8802c9309eb00a54cef332afb",
-      "empreinte_titres": "a5ab00da5272d6f9e5007716076f6d6d85ce4f78",
-      "figures": 0,
-      "mots_prose": 648,
-      "n_cellules": 53,
-      "titres": [
-        "Table des matières",
-        "4 L'impôt sur les sociétés",
-        "4.1 Les taux en vigueur",
-        "4.2 Dans les comptes",
-        "4.3 De l'impôt sur les sociétés au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_impots_indirects.html": {
-      "empreinte": "da3eca9068d4a79f508d7d5ffca6afddf5a757a7",
-      "empreinte_cellules": "a15e4729c6dc60c2ffa55e9a7d2c58e53a19af5a",
-      "empreinte_titres": "d8845e60b2d73935a34ac589576a19d7096bc936",
-      "figures": 1,
-      "mots_prose": 1390,
-      "n_cellules": 129,
-      "titres": [
-        "Table des matières",
-        "3 Les impôts indirects",
-        "3.1 La taxe sur la valeur ajoutée",
-        "3.1.1 Continuités et ruptures",
-        "3.1.2 Le rendement",
-        "3.2 Les droits de douane",
-        "3.2.1 Le rendement",
-        "3.2.2 Continuités et ruptures",
-        "3.3 Dans les comptes",
-        "3.4 Des recettes fiscales au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_quotient_familial.html": {
-      "empreinte": "420c12c9475d386e7b58118e069bbe4eee2942bc",
-      "empreinte_cellules": "7e4950868b17b20c59b8719c539315ddf8359d49",
-      "empreinte_titres": "72309a07c6a2f7650c9236c23e06c17e82893296",
-      "figures": 0,
-      "mots_prose": 414,
-      "n_cellules": 48,
-      "titres": [
-        "Table des matières",
-        "2 Quotient familial et charges de famille",
-        "2.1 Le nombre de parts",
-        "2.2 La réduction d'impôt pour charge de famille",
-        "2.3 Le plafonnement global de l'impôt",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_taxe_fonciere.html": {
-      "empreinte": "4170b04af0ba6d44849ff4aca51fa9990fe8cd1b",
-      "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
-      "empreinte_titres": "bd61b1f922955512cc29cc137781eb93404ad827",
-      "figures": 0,
-      "mots_prose": 526,
-      "n_cellules": 48,
-      "titres": [
-        "Table des matières",
-        "6 La taxe foncière",
-        "6.1 Les taux en vigueur",
-        "6.2 Dans les comptes",
-        "6.3 Des contributions foncières au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/index.html": {
-      "empreinte": "fb3014e606a6cdcc122479832b87bdea60e6ac2d",
-      "empreinte_cellules": "6c7333024a9d2b341417f4035ec4973398df1aad",
-      "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
-      "figures": 1,
-      "mots_prose": 1160,
-      "n_cellules": 68,
-      "titres": [
-        "Table des matières",
-        "Fiscalité",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/index.html": {
-      "empreinte": "633fe972477fd2e579a39b661cd96e8f14505de0",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
-      "figures": 0,
-      "mots_prose": 274,
-      "n_cellules": 0,
-      "titres": [
-        "Guide des politiques publiques — Sénégal",
-        "Les parties",
-        "III. Les revenus du travail et de l'activité",
-        "IV. Impôts, cotisations et prestations",
-        "Autres pages"
-      ]
-    },
-    "fr/marche-travail/_salaire_minimum.html": {
-      "empreinte": "0178bb938211c0ce935cdbb110803203e00b6f7f",
-      "empreinte_cellules": "44fe7e5481885e3c28a7afd118bf2e6a6b7b08cb",
-      "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
-      "figures": 1,
-      "mots_prose": 411,
-      "n_cellules": 190,
-      "titres": [
-        "Table des matières",
-        "1 Le salaire minimum",
-        "1.1 Le montant dans le temps",
-        "1.2 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/marche-travail/index.html": {
-      "empreinte": "9090442669c74695b71a3f5ef4fe45d1d2ede5f2",
-      "empreinte_cellules": "1f5b9eedd0474ab64070b918a9c64d916fdbf556",
-      "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
-      "figures": 0,
-      "mots_prose": 242,
-      "n_cellules": 14,
-      "titres": [
-        "Table des matières",
-        "Le marché du travail",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/retraites/_retraites_agents_publics.html": {
-      "empreinte": "a68a97bb49f5b1bb9cc295b20eaa2831fbdd33c7",
-      "empreinte_cellules": "20bba3a1e507543200cbfe26ae0825cff90ab6fd",
-      "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
-      "figures": 0,
-      "mots_prose": 319,
-      "n_cellules": 25,
-      "titres": [
-        "Table des matières",
-        "2 Les retraites — les agents publics",
-        "2.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-      "empreinte": "9759a40d1e3c5a27360c38a960ec2e7e7e6f49bd",
-      "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
-      "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
-      "figures": 0,
-      "mots_prose": 627,
-      "n_cellules": 38,
-      "titres": [
-        "Table des matières",
-        "1 Les retraites — les salariés du secteur privé",
-        "1.1 L'état du droit",
-        "1.2 Dans les comptes",
-        "1.3 Des pensions au chiffre des comptes",
-        "Base législative"
-      ]
-    },
-    "fr/retraites/index.html": {
-      "empreinte": "08b5852f4775ba5cc03b7d33aeed74681b401056",
-      "empreinte_cellules": "7b33670aa1d59afe8ebb750ee5baab977b33c89d",
-      "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
-      "figures": 0,
-      "mots_prose": 379,
-      "n_cellules": 12,
-      "titres": [
-        "Table des matières",
-        "Les retraites",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "index.html": {
-      "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "figures": 0,
-      "mots_prose": 7,
-      "n_cellules": 0,
-      "titres": []
-    }
+ "format": 2,
+ "n_pages": 25,
+ "pages": {
+  "fr/comment-constitue.html": {
+   "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7f25a98c26561e90f2114b86ccf53116b9c4c39e",
+   "figures": 0,
+   "mots_prose": 216,
+   "n_cellules": 0,
+   "titres": [
+    "Comment ce guide est constitué",
+    "Les sources",
+    "La datation : continuités et ruptures",
+    "Les séries chiffrées"
+   ]
+  },
+  "fr/contribute.html": {
+   "empreinte": "fa2ce2898b8a26d66ebb503d65883201bf39fb62",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "91a3cc16139947a960df904e86e37fc55332700f",
+   "figures": 0,
+   "mots_prose": 1217,
+   "n_cellules": 0,
+   "titres": [
+    "Contribuer",
+    "Comment contribuer",
+    "Les textes recherchés",
+    "Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)",
+    "Impôt sur le revenu des personnes physiques",
+    "Taxe sur la valeur ajoutée",
+    "Droits de douane (tarif extérieur commun)",
+    "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
+    "Droits d'enregistrement (mutations immobilières, baux, actes de sociétés)",
+    "Contributions foncières des propriétés bâties et non bâties, surtaxe foncière",
+    "Droits d'accises (taxes spécifiques du Code général des impôts)",
+    "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
+    "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
+    "Produit intérieur brut et ses bases"
+   ]
+  },
+  "fr/cotisations-sociales/_css.html": {
+   "empreinte": "ad9d651fae984ec4603af5ead4c04063242abfe3",
+   "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
+   "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
+   "figures": 0,
+   "mots_prose": 994,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "2 La CSS — prestations familiales et accidents du travail",
+    "2.1 Les prestations familiales",
+    "2.2 Les accidents du travail et maladies professionnelles",
+    "2.3 L'assiette minimale",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_glossaire.html": {
+   "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
+   "figures": 0,
+   "mots_prose": 908,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Afrique occidentale française (AOF)",
+    "Année de base",
+    "Caisse de sécurité sociale (CSS)",
+    "Changement de base",
+    "Charge de famille",
+    "Impôt cédulaire",
+    "Impôt de capitation",
+    "Institution de prévoyance retraite du Sénégal (IPRES)",
+    "Prélèvements communautaires",
+    "Prélèvements obligatoires",
+    "Pression fiscale",
+    "Quotient familial",
+    "Régime complémentaire des cadres (IPRES)",
+    "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Surtaxe progressive (IGR)",
+    "Système de comptabilité nationale (SCN)",
+    "Tableau des opérations financières de l'État (TOFE)",
+    "Tarif extérieur commun (TEC)",
+    "Taux réduit (TVA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/cotisations-sociales/_ipres.html": {
+   "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
+   "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
+   "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
+   "figures": 1,
+   "mots_prose": 852,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "1 L'IPRES — la retraite",
+    "1.1 Les taux de cotisation",
+    "1.2 Les assiettes et plafonds",
+    "1.3 Combien de cotisants ?",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_prestations_familiales.html": {
+   "empreinte": "a49438c5848b1bdf6d4ba66d46911c1f59a951ed",
+   "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
+   "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
+   "figures": 0,
+   "mots_prose": 493,
+   "n_cellules": 30,
+   "titres": [
+    "Table des matières",
+    "3 Les prestations familiales",
+    "3.1 L'état du droit",
+    "3.2 Dans les comptes",
+    "3.3 Des prestations familiales au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/index.html": {
+   "empreinte": "30827cd724c253f82d57eaeb00d32064031dd232",
+   "empreinte_cellules": "3f65675abd334d11aafb27bd0d1a9edf570bfdb1",
+   "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
+   "figures": 1,
+   "mots_prose": 880,
+   "n_cellules": 34,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/fiscalite/_annexe_comptes_nation.html": {
+   "empreinte": "1acaa35d7f741736b27f0e025824af8d601e6b5e",
+   "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
+   "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
+   "figures": 2,
+   "mots_prose": 1307,
+   "n_cellules": 433,
+   "titres": [
+    "Table des matières",
+    "Annexe A — Annexe — Les comptes nationaux",
+    "A.1 Les bases successives",
+    "A.2 Vision longue période : trois séries non raccordées",
+    "A.3 Les dispositifs replacés par catégorie",
+    "A.4 Recettes totales de l'État rapportées au PIB",
+    "Limites des séries",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_annexe_pib.html": {
+   "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
+   "empreinte_cellules": "c1f34364f4b57f8f948d6a0ad0ae7523157ce868",
+   "empreinte_titres": "1489226a5f01c83e5d97f04c49c68200add86a46",
+   "figures": 2,
+   "mots_prose": 511,
+   "n_cellules": 104,
+   "titres": [
+    "Annexe B — Annexe — Le produit intérieur brut"
+   ]
+  },
+  "fr/fiscalite/_annexe_series_longues.html": {
+   "empreinte": "dd828dd2ac0041344b8972597c031226f9d49240",
+   "empreinte_cellules": "8560c80781dea434f84e430963bde14d8ec9f72e",
+   "empreinte_titres": "dce45f37fdb1c3cf9ce06d65a6fd16b7efe6f5fa",
+   "figures": 2,
+   "mots_prose": 2386,
+   "n_cellules": 441,
+   "titres": [
+    "Table des matières",
+    "Annexe C — Annexe — Séries longues de la fiscalité",
+    "C.1 Le budget local de la colonie, 1925-1954",
+    "C.1.1 La structure des recettes fiscales du budget local",
+    "C.1.2 Patentes, taxe additionnelle et chiffre d'affaires, 1925-1936",
+    "C.1.3 Recoupement avec les séries de l'AOF",
+    "C.2 Les recettes fiscales de l'État, 1962-1997"
+   ]
+  },
+  "fr/fiscalite/_droits_accises.html": {
+   "empreinte": "0235892dfa42eb1d4590d0027d584850bb9ae412",
+   "empreinte_cellules": "9aed7506e389c7dc75cc1a626a3a43ca2dc59209",
+   "empreinte_titres": "0f0bd3308d2303027f560004340639e6e553c431",
+   "figures": 0,
+   "mots_prose": 822,
+   "n_cellules": 225,
+   "titres": [
+    "Table des matières",
+    "6 Les droits d'accises",
+    "6.1 Les taux et tarifs en vigueur",
+    "6.2 Dans les comptes",
+    "6.3 Des droits d'accises au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_droits_enregistrement.html": {
+   "empreinte": "d901195fd8ce22a826417d934d79f4e7d3067a9e",
+   "empreinte_cellules": "41b9052e973aae2a4ab77019cb6be5c110ea4755",
+   "empreinte_titres": "da02e9886847c23fc8afa057515137865717903c",
+   "figures": 0,
+   "mots_prose": 539,
+   "n_cellules": 146,
+   "titres": [
+    "Table des matières",
+    "4 Les droits d'enregistrement",
+    "4.1 Les droits en vigueur",
+    "4.2 Dans les comptes",
+    "4.3 Des droits d'enregistrement au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_glossaire.html": {
+   "empreinte": "eac255b91f8675cb21b8efb97713756e18a50b6c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9e789c7458458657e5b0bfee4facf7feee7ca8f7",
+   "figures": 0,
+   "mots_prose": 906,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Afrique occidentale française (AOF)",
+    "Année de base",
+    "Caisse de sécurité sociale (CSS)",
+    "Changement de base",
+    "Charge de famille",
+    "Impôt cédulaire",
+    "Impôt de capitation",
+    "Institution de prévoyance retraite du Sénégal (IPRES)",
+    "Prélèvements communautaires",
+    "Prélèvements obligatoires",
+    "Pression fiscale",
+    "Quotient familial",
+    "Régime complémentaire des cadres (IPRES)",
+    "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Surtaxe progressive (IGR)",
+    "Système de comptabilité nationale (SCN)",
+    "Tableau des opérations financières de l'État (TOFE)",
+    "Tarif extérieur commun (TEC)",
+    "Taux réduit (TVA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/fiscalite/_impot_revenu.html": {
+   "empreinte": "f891b7e2a49cbdbd4db7fd0bc98c7cb3c7bf798a",
+   "empreinte_cellules": "a2b53588f75c54c9d95218542614184da48e41b7",
+   "empreinte_titres": "b5ed14d4ec1cc248a874269399adff273d9f8c40",
+   "figures": 4,
+   "mots_prose": 7537,
+   "n_cellules": 912,
+   "titres": [
+    "Table des matières",
+    "1 L'impôt sur le revenu",
+    "1.1 En bref",
+    "1.2 La mise en place : de la capitation au Code de 1992",
+    "1.2.1 L'héritage colonial",
+    "1.2.2 Le Code général des impôts de 1992",
+    "1.3 Comment se calcule l'impôt",
+    "1.3.1 Les sept étapes, du revenu brut au paiement",
+    "1.3.2 Les charges de famille : nombre de parts et réduction d'impôt",
+    "1.4 Les grandes réformes",
+    "1.4.1 Revenus 2013 : un impôt unique et allégé",
+    "1.4.2 Revenus 2022 : une tranche à 43 % pour les plus hauts revenus",
+    "1.5 L'état du droit au 1 er janvier 2026",
+    "1.6 Le barème année par année, en FCFA constants",
+    "1.7 Les dispositifs secondaires",
+    "1.7.1 La retenue à la source sur les salaires et les pensions",
+    "1.7.2 Les revenus de capitaux mobiliers",
+    "1.7.3 La contribution globale unique",
+    "1.7.4 Les impositions particulières",
+    "1.8 Le rendement",
+    "1.9 Dans les comptes",
+    "1.10 De l'impôt sur le revenu au chiffre des comptes",
+    "Base législative",
+    "Notations"
+   ]
+  },
+  "fr/fiscalite/_impot_societes.html": {
+   "empreinte": "ca5edbcf76570dc8068ed26bc5d82dd9cf902f21",
+   "empreinte_cellules": "3bd84a21007409f8802c9309eb00a54cef332afb",
+   "empreinte_titres": "bd0d6cc756a18dfdc77bcef54784f404bfb93e0e",
+   "figures": 0,
+   "mots_prose": 648,
+   "n_cellules": 53,
+   "titres": [
+    "Table des matières",
+    "3 L'impôt sur les sociétés",
+    "3.1 Les taux en vigueur",
+    "3.2 Dans les comptes",
+    "3.3 De l'impôt sur les sociétés au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_impots_indirects.html": {
+   "empreinte": "d92c6dee529f5526aa3dd933901493631db51c46",
+   "empreinte_cellules": "a15e4729c6dc60c2ffa55e9a7d2c58e53a19af5a",
+   "empreinte_titres": "d70bf5ce82f9995043732c7de4f508a9ae8c0cff",
+   "figures": 1,
+   "mots_prose": 1517,
+   "n_cellules": 129,
+   "titres": [
+    "Table des matières",
+    "2 Les impôts indirects",
+    "2.1 La taxe sur la valeur ajoutée",
+    "2.1.1 Continuités et ruptures",
+    "2.1.2 Le rendement",
+    "2.2 Les droits de douane",
+    "2.2.1 Le rendement",
+    "2.2.2 Continuités et ruptures",
+    "2.3 Dans les comptes",
+    "2.4 Des recettes fiscales au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_taxe_fonciere.html": {
+   "empreinte": "51128c92f7b017c6db019e666e683116d1aa3a0a",
+   "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
+   "empreinte_titres": "e00659f7a7cc3c323179d5556bec17ee1e39ec82",
+   "figures": 0,
+   "mots_prose": 526,
+   "n_cellules": 48,
+   "titres": [
+    "Table des matières",
+    "5 La taxe foncière",
+    "5.1 Les taux en vigueur",
+    "5.2 Dans les comptes",
+    "5.3 Des contributions foncières au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/index.html": {
+   "empreinte": "b92c2f1570ea2a3c9ea73078f0f72eed6e7df636",
+   "empreinte_cellules": "ac3813b92491a201486b1752455ba551b283f9ba",
+   "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
+   "figures": 1,
+   "mots_prose": 1141,
+   "n_cellules": 68,
+   "titres": [
+    "Table des matières",
+    "Fiscalité",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/index.html": {
+   "empreinte": "633fe972477fd2e579a39b661cd96e8f14505de0",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
+   "figures": 0,
+   "mots_prose": 291,
+   "n_cellules": 0,
+   "titres": [
+    "Guide des politiques publiques — Sénégal",
+    "Les parties",
+    "III. Les revenus du travail et de l'activité",
+    "IV. Impôts, cotisations et prestations",
+    "Autres pages"
+   ]
+  },
+  "fr/marche-travail/_salaire_minimum.html": {
+   "empreinte": "0178bb938211c0ce935cdbb110803203e00b6f7f",
+   "empreinte_cellules": "44fe7e5481885e3c28a7afd118bf2e6a6b7b08cb",
+   "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
+   "figures": 1,
+   "mots_prose": 411,
+   "n_cellules": 190,
+   "titres": [
+    "Table des matières",
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "9090442669c74695b71a3f5ef4fe45d1d2ede5f2",
+   "empreinte_cellules": "1f5b9eedd0474ab64070b918a9c64d916fdbf556",
+   "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
+   "figures": 0,
+   "mots_prose": 242,
+   "n_cellules": 14,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/retraites/_retraites_agents_publics.html": {
+   "empreinte": "a68a97bb49f5b1bb9cc295b20eaa2831fbdd33c7",
+   "empreinte_cellules": "20bba3a1e507543200cbfe26ae0825cff90ab6fd",
+   "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
+   "figures": 0,
+   "mots_prose": 319,
+   "n_cellules": 25,
+   "titres": [
+    "Table des matières",
+    "2 Les retraites — les agents publics",
+    "2.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
+   "empreinte": "9759a40d1e3c5a27360c38a960ec2e7e7e6f49bd",
+   "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
+   "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
+   "figures": 0,
+   "mots_prose": 627,
+   "n_cellules": 38,
+   "titres": [
+    "Table des matières",
+    "1 Les retraites — les salariés du secteur privé",
+    "1.1 L'état du droit",
+    "1.2 Dans les comptes",
+    "1.3 Des pensions au chiffre des comptes",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/index.html": {
+   "empreinte": "08b5852f4775ba5cc03b7d33aeed74681b401056",
+   "empreinte_cellules": "7b33670aa1d59afe8ebb750ee5baab977b33c89d",
+   "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
+   "figures": 0,
+   "mots_prose": 379,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "Les retraites",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   }
+ }
 }
