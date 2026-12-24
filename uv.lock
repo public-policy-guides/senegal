@@ -2106,6 +2106,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "ppg-core-uemoa"
+version = "0.2.0"
+source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#e06333808289a690a7499e88a9702beb97130024" }
+dependencies = [
+    { name = "httpx" },
+    { name = "ppg-core" },
+]
+
+[[package]]
 name = "prometheus-client"
 version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2581,7 +2590,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "ppg-core" },
-    { name = "socle-uemoa" },
+    { name = "ppg-core-uemoa" },
 ]
 
 [package.optional-dependencies]
@@ -2604,9 +2613,9 @@ requires-dist = [
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
     { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "ppg-core-uemoa", git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
-    { name = "socle-uemoa", git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },
 ]
 provides-extras = ["dev", "site"]
@@ -2835,15 +2844,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz", hash = "sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81", size = 34031, upload-time = "2024-12-04T17:35:28.174Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl", hash = "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274", size = 11050, upload-time = "2024-12-04T17:35:26.475Z" },
-]
-
-[[package]]
-name = "socle-uemoa"
-version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#ac550db114bf7dcd90e18db3bf03a6e9ebf6e49f" }
-dependencies = [
-    { name = "httpx" },
-    { name = "ppg-core" },
 ]
 
 [[package]]

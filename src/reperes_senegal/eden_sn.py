@@ -1,4 +1,4 @@
-"""Extraction des séries macro du Sénégal depuis BCEAO EDEN, via le cœur `socle`.
+"""Extraction des séries macro du Sénégal depuis BCEAO EDEN, via `ppg_core_uemoa`.
 
     uv run reperes-sn-eden --serie sn.tofe --debut 2018 --fin 2022 -o corpus/tofe.csv
     uv run reperes-sn-eden --tableau 3 --debut 2010 --fin 2023
@@ -10,7 +10,7 @@ import argparse
 import csv
 import sys
 
-from socle_uemoa.connecteurs import eden
+from ppg_core_uemoa.connectors import eden
 
 from . import pays
 
@@ -18,15 +18,15 @@ from . import pays
 def extraire_serie(serie_id: str, debut: int, fin: int, freq: str = "A") -> list[list[str]]:
     """Extrait une série du catalogue (ex. 'sn.tofe') pour le Sénégal."""
     idtab = pays.TABLEAUX_EDEN[serie_id]
-    return eden.extraire_pays([pays.ISO], idtab=idtab, debut=debut, fin=fin, freq=freq)
+    return eden.extract_countries([pays.ISO], idtab=idtab, start=debut, end=fin, freq=freq)
 
 
 def extraire_tableau(idtab: str, debut: int, fin: int, freq: str = "A") -> list[list[str]]:
-    return eden.extraire_pays([pays.ISO], idtab=idtab, debut=debut, fin=fin, freq=freq)
+    return eden.extract_countries([pays.ISO], idtab=idtab, start=debut, end=fin, freq=freq)
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description="Extraction EDEN pour le Sénégal (via socle).")
+    p = argparse.ArgumentParser(description="Extraction EDEN pour le Sénégal (via ppg_core_uemoa).")
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--serie", choices=sorted(pays.TABLEAUX_EDEN), help="id de série du catalogue")
     g.add_argument("--tableau", help="idTab EDEN brut (3 PIB nominal, 2 TOFE…)")
@@ -41,7 +41,7 @@ def main() -> None:
     else:
         lignes = extraire_tableau(a.tableau, a.debut, a.fin, a.freq)
 
-    if not eden.contient_donnees(lignes):
+    if not eden.has_data(lignes):
         sys.exit("Aucune donnée (EDEN volatile ? réessayer plus tard).")
     sortie = open(a.sortie, "w", newline="", encoding="utf-8") if a.sortie else sys.stdout  # noqa: SIM115
     csv.writer(sortie).writerows(lignes)

@@ -24,7 +24,7 @@ pivots:
     series: [sn-ipc]
   depenses-tofe-bceao:
     # Ligne D1 du TOFE (EDEN A_2, KKKFP1023A0AP) via DBnomics. Cache sn-tofe-depenses écrit par
-    # socle_uemoa.dbnomics_bceao (catalog.yml). Version post-audit de la Cour des comptes (fév. 2025) :
+    # ppg_core_uemoa.dbnomics_bceao (catalog.yml). Version post-audit de la Cour des comptes (fév. 2025) :
     # 2019-2023 révisés (+17-25 %) ; les bulletins trimestriels BCEAO 2026 gardent 2023 d'avant l'audit
     # (4 803,6) — voir sources-afrique-ouest/docs/chaines/pivots.md § BCEAO.
     millesime: "2025-03-19"

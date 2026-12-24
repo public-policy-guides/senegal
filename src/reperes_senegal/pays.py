@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 ISO = "SN"
-CODE_EDEN = "K"  # cf. socle_uemoa.connecteurs.eden.PAYS["SN"]
+CODE_EDEN = "K"  # cf. ppg_core_uemoa.connectors.eden.COUNTRIES["SN"]
 
 # Tableaux EDEN utiles, par identifiant de série du catalogue.
 TABLEAUX_EDEN = {

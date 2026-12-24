@@ -108,7 +108,7 @@
       url: https://edenpub.bceao.int/
       consulte_le: 2026-11-27
   caveats:
-    - 'Snapshot : data/seriescache/sn-tofe-depenses.csv (1962-2024), écrit par socle.connecteurs.interface.vers_cache avec socle_uemoa.dbnomics_bceao.connecteur("2") (EDEN en 404 depuis le 2026-12-03). Dénominateur depenses_etat de plan-macro.yml.'
+    - 'Snapshot : data/seriescache/sn-tofe-depenses.csv (1962-2024), écrit par socle.connecteurs.interface.vers_cache avec ppg_core_uemoa.dbnomics_bceao.connector("2") (EDEN en 404 depuis le 2026-12-03). Dénominateur depenses_etat de plan-macro.yml.'
     - 'Écart avec la capture EDEN directe du 2026-11-27, plus récente : 2018 identique (2 902,9), mais 2019 4 139,7 contre 3 994,7 ici, 2020 4 137,5 contre 4 318,5, 2021 4 729,8 contre 4 520,8, 2022 6 256,9 contre 5 725,7 (+9 %). Révisions post-audit de la Cour des comptes probables, non documentées. Le miroir est gardé pour avoir une série d''un seul millésime ; sn-tofe-recettes, elle, prend 2022 de la capture directe : les ratios dépenses/recettes de 2022 mêlent deux millésimes. À reprendre quand EDEN répondra de nouveau.'
     - 'Dans ce millésime, plusieurs lignes 2023 du TOFE recopient 2022 (voir sn.tofe) ; 2024 antérieur à la révision du RSESM de décembre 2025 (dépenses totales 33,6 % du PIB). Millésimes antérieurs non comparés.'
 

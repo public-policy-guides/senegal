@@ -49,10 +49,10 @@ une croissance ou un ratio d'un segment à l'autre.
 ```{python}
 #| echo: false
 #| output: asis
-# Figure commune aux dépôts UEMOA (socle_uemoa.figures, factorisée le 2026-12-05).
-from socle_uemoa.figures import pib_nominal_long
+# Figure commune aux dépôts UEMOA (ppg_core_uemoa.figures, factorisée le 2026-12-05).
+from ppg_core_uemoa.figures import nominal_gdp_long
 
-Markdown(pib_nominal_long("sn", "du Sénégal"))
+Markdown(nominal_gdp_long("sn", "du Sénégal"))
 ```
 
 ## Les dispositifs replacés par catégorie
