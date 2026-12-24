@@ -141,12 +141,35 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `ppg-verify-all` vert.
   IS sans bloc historique (paramètre à un seul état).
 
+## Rendu depuis le modèle (24/12/2026)
+
+- [x] `socle.toml` : `[parametres] source = "modele"` ; instantané recapturé sur openfisca-senegal 0.23.0
+  (44 entrées) ; `ppg-contribute --references` : 0 conflit, 0 absent, 0 date suspecte.
+- [x] Réduction pour charge de famille : modèle restructuré (nœuds `taux`/`minimum`/`maximum`, feuilles
+  `parts_1` … `parts_5`) ; trois ensembles + `parts_maximum`, `demi_part_enfant` dans `impot-revenu.yml` ;
+  @tbl-charge-famille et la figure du taux marginal supérieur engendrés depuis le dispositif.
+- [ ] `bareme_ir_par_part` (CGI 1992, art. 112) sans chemin : le modèle porte ce barème dans
+  `bareme_impot_progressif` au 2007-01-01 (date conventionnelle de la branche ceq), le dispositif au
+  1999-01-01 (loi 98-52, clause d'effet non lue). Choix à faire : (a) paramètre distinct dans le modèle
+  (`bareme_impot_progressif_par_part`, 1999-2012) — propre, formule `droit_progressif` d'avant 2013 à
+  adapter ; (b) redater au 1999-01-01 dans le modèle et laisser le dispositif sans chemin ; recommandé (a).
+  Avertissements « change au 2007-01-01 dans l'instantané (non publiée) » sur `bareme_ir` et
+  `parts_maximum` : attendus tant que (a) n'est pas fait.
+- [ ] Tableaux encore saisis en dur dans `_impot_revenu.qmd` (abattements art. 164/168/172, charges
+  déductibles art. 55, retenues sur capitaux mobiliers, CGU) : à déclarer en paramètres du dispositif
+  et à verser au modèle quand il les porte (abattements : `abattement_*` existent déjà).
+- [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
+
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
 
 - **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
 - [x] PR modèle https://github.com/openfisca/openfisca-senegal/pull/115 (0.15.0, FUSIONNÉE le 10/12, 8d6e5e7 ; dispositif accises redaté 2013-01-04, 21 chemins ajoutés accises/IS/foncier, instantané recapturé, 0 écart) : accises CGI 2012 redatées 2013-01-04 (loi 70-14, art. 2 ; art. 718 ne couvre que IR/IS/salaires) ; foncier reste 2013-01-01 (règle 2). Après fusion : instantané, dispositifs droits-accises.
 - [ ] Paramètres CSS (AT/MP, prestations familiales, code 1973) datés 2013-01-01 sans lien avec le CGI : à redater.
-- [ ] Sans chemin : droits-enregistrement (9 paramètres, absents du modèle).
+- [x] Sans chemin : droits-enregistrement (9 paramètres) — versés au modèle 0.23.0 (PR openfisca-senegal #126,
+  24/12), chemins ajoutés, 0 conflit.
+- [ ] Date des droits d'enregistrement du CGI 2012 : 2012-12-31 dans le dispositif ET le modèle, alors que la
+  convention du 10/12 (pas de clause d'effet pour le livre III → JO + délai de la loi 70-14) donnerait
+  2013-01-04, comme les accises. À redater des deux côtés ensemble (dispositif + modèle), puis recapturer.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115).
 

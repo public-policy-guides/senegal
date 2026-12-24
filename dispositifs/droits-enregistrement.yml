@@ -135,43 +135,52 @@ etapes:
 # loi n° 2015-06 reconduit certains taux : le point de 2015 en fait le texte en vigueur.
 parametres:
   - id: mutation_immeubles
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.mutation_immeubles
     libelle: Mutations à titre onéreux d'immeubles
     champ: ventes d'immeubles et de droits réels immobiliers, cessions de droit au bail, fonds de commerce
     unite: "%"
     valeurs: {"2012-12-31": 0.10, "2015-03-23": 0.05}
   - id: ventes_meubles
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.ventes_meubles
     libelle: Ventes de meubles, échanges d'immeubles
     champ: dont cessions de terrains domaniaux à usage d'habitation
     unite: "%"
     valeurs: {"2012-12-31": 0.05, "2015-03-23": 0.03}
   - id: baux
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.baux
     libelle: Baux à durée limitée
     champ: baux, sous-baux et prorogations
     unite: "%"
     valeurs: {"2012-12-31": 0.02, "2015-03-23": 0.02}
   - id: gratuit_ligne_directe
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.gratuit_ligne_directe
     libelle: Mutations à titre gratuit entre époux et en ligne directe
     unite: "%"
     valeurs: {"2012-12-31": 0.03, "2015-03-23": 0.02}
   - id: donations_autres
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.donations_autres
     libelle: Donations, hors époux et ligne directe
     unite: "%"
     valeurs: {"2012-12-31": 0.10, "2015-03-23": 0.10}
   - id: deces_autres
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.deces_autres
     libelle: Mutations par décès, hors époux et ligne directe
     unite: "%"
     valeurs: {"2012-12-31": 0.10, "2015-03-23": 0.05}
   - id: societes_titres
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.societes_titres
     libelle: Actes de sociétés et cessions de titres
     champ: capital des sociétés et GIE supérieur à 100 millions FCFA ; cessions d'actions, de parts et d'obligations ; logement social
     unite: "%"
     valeurs: {"2012-12-31": 0.01, "2015-03-23": 0.01}
   - id: droit_fixe_societes
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.droit_fixe_societes
     libelle: Droit fixe, constitution et prorogation de sociétés
     champ: capital au plus égal à 100 millions FCFA
     unite: FCFA
     valeurs: {"2012-12-31": 25000, "2020-01-01": 10000}
   - id: droit_fixe_general
+    chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.droit_fixe_general
     libelle: Droit fixe, actes non tarifés
     champ: résiliations de baux, transformations, dissolutions sans transmission…
     unite: FCFA

@@ -9,7 +9,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 111
 - [CGI de 1992 annoté, version consolidée (DGID, 2008), art. 112, p. 111-112](http://www.fiduciasn.com/images/cgi_fondas.pdf) [@cgi-92-40-consolide]
 - Loi n° 2004-12 du 6 février 2004 modifiant le CGI
-- [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174 (charges de famille, plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602)
+- [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174-178 (charges de famille — parts, cas dérogatoires, non-résidents, enfants à charge ; plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602)
 - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 20 (CGI art. 54-III) (J.O. n° 7082 du 30-03-2018, p. 341)
 - Ordonnance n° 002-2020 du 23 avril 2020 relative aux mesures fiscales en soutien aux entreprises (COVID-19), art. 1er (CGI art. 185 bis, 634 bis, 634 ter, 706 bis) (J.O. n° 7305 du 25-04-2020, p. 891-892)
 - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021, art. 37 (CGI art. 171, étalement des revenus exceptionnels) (J.O. n° 7383 du 24-12-2020, p. 2173)
