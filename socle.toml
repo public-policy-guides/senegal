@@ -28,3 +28,10 @@ pays = ["senegal", "uemoa", "bceao"]
 [publication]
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
+
+[parametres]
+# Source des chiffres publiés (socle.repere.source_parametres) : "modele" depuis le 23/12/2026 —
+# les valeurs viennent de l'instantané figé du modèle openfisca-senegal (data/instantanes.yml) ;
+# la saisie d'après la loi des dispositifs reste le contrôle (ppg-contribute --references : 0 conflit)
+# et le repli des paramètres sans chemin (bareme_ir_par_part).
+source = "modele"

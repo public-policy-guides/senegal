@@ -6,14 +6,17 @@ import sys; sys.path.insert(0, ".")
 import pandas as pd
 from IPython.display import Markdown
 from socle import bareme as bar
-from socle import dispositif, repere
+from socle import dispositif, instantanes, repere
 from socle import figtools_riche as fr
 from socle.quarto import racine
 
 fr.set_cache_dir(".figcache")  # vues riches (liens de base législative, etc.)
 # Barèmes datés de l'art. 173, lus au J.O. et saisis au dispositif (paramètre `bareme_ir`).
 _disp_ir = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
-_bar_dates, _, _ = repere.baremes_dates(_disp_ir, "bareme_ir")
+# Instantané figé du modèle OpenFisca (data/instantanes.yml) : source des valeurs quand
+# [parametres] source = "modele" (socle.toml), contrôle sinon.
+_inst = instantanes.lire(racine() / "data" / "instantanes.yml")
+_bar_dates, _, _ = repere.baremes_dates(_disp_ir, "bareme_ir", _inst)
 # États datés du barème (revenus 2013 et 2022), pour la figure superposée.
 baremes_ir = {f"revenus {d[:4]}": b for d, b in sorted(_bar_dates.items())}
 # Barème en vigueur au 1er janvier 2026 : le dernier état daté (aucune loi ne le modifie de 2023
@@ -299,19 +302,21 @@ resté ; il ne désigne plus un diviseur du revenu, mais un barème de réductio
 **La réduction** vaut le taux attaché au nombre de parts, appliqué à l'impôt du barème, puis
 ramenée entre le minimum et le maximum ($D_n$ dans la formule ci-dessus) :
 
-| Parts | Taux | Minimum (FCFA) | Maximum (FCFA) |
-|---|---|---|---|
-| 1 | 0 % | 0 | 0 |
-| 1,5 | 10 % | 100 000 | 300 000 |
-| 2 | 15 % | 200 000 | 650 000 |
-| 2,5 | 20 % | 300 000 | 1 100 000 |
-| 3 | 25 % | 400 000 | 1 650 000 |
-| 3,5 | 30 % | 500 000 | 2 030 000 |
-| 4 | 35 % | 600 000 | 2 490 000 |
-| 4,5 | 40 % | 700 000 | 2 755 000 |
-| 5 | 45 % | 800 000 | 3 180 000 |
-
-: Réduction d'impôt pour charge de famille selon le nombre de parts (art. 174.1 du Code général des impôts de 2012) {#tbl-charge-famille}
+```{python}
+#| label: tbl-charge-famille
+#| tbl-cap: "Réduction d'impôt pour charge de famille selon le nombre de parts (art. 174.1 du Code général des impôts de 2012)"
+#| output: asis
+# Trois ensembles du dispositif (taux, minimum, maximum par nombre de parts), en vigueur au
+# 1er janvier 2026 ; valeurs selon [parametres] source du socle.toml (loi ou modèle).
+_fam = {k: repere.en_vigueur(_disp_ir, f"reduction_famille_{k}", _inst, "2026-01-01").valeur
+        for k in ("taux", "minimum", "maximum")}
+_libelles = _disp_ir.parametre("reduction_famille_taux").libelles
+_lignes = ["| Parts | Taux | Minimum (FCFA) | Maximum (FCFA) |", "|---|---:|---:|---:|"]
+for _b, _lib in _libelles.items():
+    _lignes.append(f"| {_lib.split()[0]} | {repere.taux(_fam['taux'][_b])} | "
+                   + f"{_fam['minimum'][_b]:,.0f} | {_fam['maximum'][_b]:,.0f} |".replace(",", " "))
+Markdown("\n".join(_lignes))
+```
 
 *Note de lecture* : [@cgi2012, art. 174, p. 1485] ; francs CFA courants, inchangés depuis les
 revenus 2013. Un marié avec deux enfants à charge a 2,5 parts : son impôt du barème est réduit de
@@ -331,12 +336,10 @@ FCFA.**
 #| output: asis
 from socle import frise
 
-_enr_tms = [
-    {"parametre": "tms", "date_effet": "2013-01-01", "valeur": 0.40,
-     "texte": "Loi n° 2012-31, art. 173"},
-    {"parametre": "tms", "date_effet": "2022-01-01", "valeur": 0.43,
-     "texte": "Loi n° 2022-19, art. 173"},
-]
+# Taux marginal supérieur = taux de la dernière tranche de chaque état daté du barème (`bareme_ir`).
+_textes_tms = {"2013-01-01": "Loi n° 2012-31, art. 173", "2022-01-01": "Loi n° 2022-19, art. 173"}
+_enr_tms = [{"parametre": "tms", "date_effet": d, "valeur": b[-1][1], "texte": _textes_tms[d]}
+            for d, b in sorted(_bar_dates.items())]
 _serie_tms = frise.serie_escalier(_enr_tms, ["tms"], echelle=100)
 fig_tms = frise.fig_escalier(
     _serie_tms, {"tms": ("Taux marginal supérieur de l'IR", "#1f77b4")},
@@ -344,9 +347,9 @@ fig_tms = frise.fig_escalier(
     format_valeur=lambda v: f"{v:g} %".replace(".", ","), figsize=(7, 3.6))
 
 df_tms = pd.DataFrame([
-    {"Période (année de revenu)": "revenus 2013 à 2021", "Taux marginal supérieur": "40 %",
+    {"Période (année de revenu)": "revenus 2013 à 2021", "Taux marginal supérieur": repere.taux(_bar_dates["2013-01-01"][-1][1]),
      "Texte": "Loi n° 2012-31 du 31 déc. 2012, art. 173 (J.O. n° 6706)"},
-    {"Période (année de revenu)": "à compter des revenus 2022", "Taux marginal supérieur": "43 %",
+    {"Période (année de revenu)": "à compter des revenus 2022", "Taux marginal supérieur": repere.taux(_bar_dates["2022-01-01"][-1][1]),
      "Texte": "Loi n° 2022-19 du 27 mai 2022, art. 173 (J.O. n° 7533)"},
 ])
 fr.register_provenance(
