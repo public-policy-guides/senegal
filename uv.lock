@@ -2097,7 +2097,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#308410a4d841a2d97e90e969c957b6af32831fe8" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#c1c6d5c81c5540fb78bcb16fe9ed4276ecea89e1" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -2108,7 +2108,7 @@ dependencies = [
 [[package]]
 name = "ppg-core-uemoa"
 version = "0.3.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#96a945f438c5a89528f11c951db67db109949575" }
+source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#85206a9686cde0ef7317f799ca7076481ec9d109" }
 dependencies = [
     { name = "httpx" },
     { name = "ppg-core" },
@@ -2612,7 +2612,7 @@ requires-dist = [
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
-    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "ppg-core", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" },
     { name = "ppg-core-uemoa", git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
