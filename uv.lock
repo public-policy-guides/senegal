@@ -2107,8 +2107,8 @@ dependencies = [
 
 [[package]]
 name = "ppg-core-uemoa"
-version = "0.2.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#e06333808289a690a7499e88a9702beb97130024" }
+version = "0.3.0"
+source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#96a945f438c5a89528f11c951db67db109949575" }
 dependencies = [
     { name = "httpx" },
     { name = "ppg-core" },
