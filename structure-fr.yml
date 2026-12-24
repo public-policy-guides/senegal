@@ -54,7 +54,7 @@ parties:
   volumes:
   - slug: fiscalite
     titre: Fiscalité
-    resume: 'L''impôt sur le revenu — barème progressif, quotient familial et sa lignée de 1860 à
+    resume: 'L''impôt sur le revenu — barème progressif, réduction pour charges de famille et sa lignée de 1860 à
       aujourd''hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le
       tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe,
       les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives, ainsi que
@@ -62,7 +62,6 @@ parties:
     chapitres:
     - index.qmd
     - _impot_revenu.qmd
-    - _quotient_familial.qmd
     - _impots_indirects.qmd
     - _impot_societes.qmd
     - _droits_enregistrement.qmd
@@ -100,7 +99,7 @@ parties:
       - {id: sn-ansd-s13-base2014, code: D.61, side: ressources, label: "Cotisations sociales reçues par les administrations publiques"}
     adjacent_topics:
     - {topic: "Les pensions que financent les cotisations à l'IPRES", volume: retraites}
-    - {topic: "L'impôt sur le revenu et son quotient familial", volume: fiscalite, chapter: _quotient_familial.qmd}
+    - {topic: "L'impôt sur le revenu et sa réduction pour charges de famille", volume: fiscalite, chapter: _impot_revenu.qmd}
   - slug: retraites
     titre: Les retraites
     resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
