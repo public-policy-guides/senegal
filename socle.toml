@@ -2,12 +2,12 @@
 # Les agents génériques viennent du socle, sans copie ni lien ; ce dépôt ajoute ou surcharge
 # les siens dans .pi/agents/. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
-socles = ["../../socle-socio-fiscal", "../../socle-uemoa"]   # du plus général au plus particulier
+socles = ["../core", "../core-uemoa"]   # du plus général au plus particulier
 ecartes = []                          # agents du socle à ne pas charger ici
 
 # Démarrage de session (lu par `ppg-session start`).
 [session]
-voisins = ["../../socle-socio-fiscal", "../../socle-uemoa", "${POLICY_GUIDES_SOURCES}/west-africa"]
+voisins = ["../core", "../core-uemoa", "${POLICY_GUIDES_SOURCES}/west-africa"]
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 10

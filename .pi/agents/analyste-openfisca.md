@@ -5,7 +5,7 @@ model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
 ---
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es l'analyste du modèle OpenFisca d'un pays (ex. `openfisca-senegal`).
 

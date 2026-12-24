@@ -7,7 +7,7 @@ model: sonnet
 
 <!-- généré par ppg-agents depuis .pi/agents/documentaliste.md : ne pas éditer -->
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/documentaliste.md (générique) et de .pi/agents/herites/documentaliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/documentaliste.md (générique) et de .pi/agents/herites/documentaliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es documentaliste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`. Ta mission :
 rassembler et **sourcer** la matière d'une section donnée, sans rédiger le site. Le particulier
