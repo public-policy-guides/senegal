@@ -2095,6 +2095,17 @@ wheels = [
 ]
 
 [[package]]
+name = "ppg-core"
+version = "0.1.0"
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#3cde3d364ea4094f41851769260e7bc10bc8b5c3" }
+dependencies = [
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "pypdf" },
+    { name = "pyyaml" },
+]
+
+[[package]]
 name = "prometheus-client"
 version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2569,7 +2580,7 @@ name = "reperes-socio-fiscaux-senegal"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "socle-socio-fiscal" },
+    { name = "ppg-core" },
     { name = "socle-uemoa" },
 ]
 
@@ -2592,9 +2603,9 @@ requires-dist = [
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
+    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
-    { name = "socle-socio-fiscal", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "socle-uemoa", git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },
 ]
@@ -2827,23 +2838,12 @@ wheels = [
 ]
 
 [[package]]
-name = "socle-socio-fiscal"
-version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#dcbc0540d6c5db00fa4eee469a341aeac59a4f55" }
-dependencies = [
-    { name = "httpx" },
-    { name = "pydantic" },
-    { name = "pypdf" },
-    { name = "pyyaml" },
-]
-
-[[package]]
 name = "socle-uemoa"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#843f095af84ced9d0c82547d17609ca815b58a35" }
+source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#ac550db114bf7dcd90e18db3bf03a6e9ebf6e49f" }
 dependencies = [
     { name = "httpx" },
-    { name = "socle-socio-fiscal" },
+    { name = "ppg-core" },
 ]
 
 [[package]]

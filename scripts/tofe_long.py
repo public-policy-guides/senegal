@@ -13,8 +13,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from socle import cache
-from socle.connecteurs.dbnomics import ConnecteurDBnomics
+from ppg_core import cache
+from ppg_core.connecteurs.dbnomics import ConnecteurDBnomics
 
 RACINE = Path(__file__).resolve().parents[1]
 DOSSIER = RACINE / "data" / "seriescache"

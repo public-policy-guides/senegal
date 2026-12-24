@@ -24,7 +24,7 @@ SIGNALEES = ("1993",)  # première année civile (exercices juillet-juin jusqu'e
 def donnees():
     """DataFrame indexé par année (str) : niveaux (Md FCFA) et parts (%) des trois catégories."""
     import pandas as pd
-    from socle import cache
+    from ppg_core import cache
 
     def s(sid):
         return {x["periode"]: float(x["valeur"]) for x in cache.lire(sid, DOSSIER)}

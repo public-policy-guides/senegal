@@ -22,7 +22,7 @@ import sys
 import time
 
 import httpx
-from socle.config import Config
+from ppg_core.config import Config
 
 from .jo_sn import lien_pdf_depuis_page
 from .pays import JO_BASE, JO_LISTING

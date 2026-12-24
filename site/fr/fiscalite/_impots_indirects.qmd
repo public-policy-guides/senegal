@@ -10,7 +10,7 @@ ppg-generate (lancé par ppg-verify-all) d'après docs/notes/fiscalite-impots-in
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
-from socle.quarto import racine
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 ```
 
