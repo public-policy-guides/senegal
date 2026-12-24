@@ -513,17 +513,22 @@ p. 1188).
 630 000 FCFA à 43 % au-delà de 50 millions de FCFA ; l'impôt est ensuite réduit selon les parts et
 plafonné à 43 % du revenu imposable.**
 
-| Tranche de revenu imposable (FCFA) | Taux (%) |
-|---|---:|
-| de 0 à 630 000 | 0 |
-| de 630 001 à 1 500 000 | 20 |
-| de 1 500 001 à 4 000 000 | 30 |
-| de 4 000 001 à 8 000 000 | 35 |
-| de 8 000 001 à 13 500 000 | 37 |
-| de 13 500 001 à 50 000 000 | 40 |
-| au-delà de 50 000 000 | 43 |
-
-: Barème de l'impôt sur le revenu au 1er janvier 2026 (art. 173 du Code général des impôts) {#tbl-ir-bareme-2026 .tableau-prose}
+```{python}
+#| label: tbl-ir-bareme-2026
+#| tbl-cap: "Barème de l'impôt sur le revenu au 1er janvier 2026 (art. 173 du Code général des impôts)"
+#| classes: tableau-prose
+#| output: asis
+# Dernier état daté du barème (`bareme_ir`, dispositif selon [parametres] source).
+def _fcfa(x):
+    return f"{x:,.0f}".replace(",", " ")
+_l = ["| Tranche de revenu imposable (FCFA) | Taux (%) |", "|---|---:|"]
+for _i, (_s, _t) in enumerate(bar_sn):
+    _debut = _fcfa(_s + 1) if _s else "0"
+    _borne = (f"au-delà de {_fcfa(_s)}" if _i + 1 == len(bar_sn)
+              else f"de {_debut} à {_fcfa(bar_sn[_i + 1][0])}")
+    _l.append(f"| {_borne} | {round(_t * 100, 1):g} |".replace(".", ","))
+Markdown("\n".join(_l))
+```
 
 *Note de lecture* : barème de la loi n° 2022-19 [@lfr2022, art. 52, pp. 598-599], en francs CFA
 courants ; il s'applique au revenu imposable arrondi au millier de francs inférieur.
