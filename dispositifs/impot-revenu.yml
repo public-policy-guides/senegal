@@ -233,3 +233,37 @@ parametres:
     libelle: Parts par enfant à charge (art. 174.2 du CGI)
     chemin: nombre_de_parts.par_enfant
     valeurs: {"2013-01-01": 0.5}
+
+  # Abattements sur les salaires et les pensions, réduction des artisans : loi 2012-31, art. 164,
+  # 168 et 172, J.O. 6706 du 31-12-2012, p. 1482-1485 (pages_ir_complementaires de
+  # sources/citations-jo.yml). Inchangés depuis les revenus 2013.
+  - id: abattement_salaires
+    datation: revenus
+    libelle: Abattement forfaitaire sur les traitements et salaires (art. 168 b du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_salaire
+    valeurs: {"2013-01-01": 0.30}
+  - id: abattement_salaires_plafond
+    datation: revenus
+    libelle: Plafond de l'abattement sur les traitements et salaires (art. 168 b du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.abattement_salaire_max
+    valeurs: {"2013-01-01": 900000}
+  - id: abattement_pensions
+    datation: revenus
+    libelle: Abattement sur les pensions et rentes viagères (art. 164 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_retraite
+    valeurs: {"2013-01-01": 0.40}
+  - id: abattement_pensions_minimum
+    datation: revenus
+    libelle: Minimum de l'abattement sur les pensions (art. 164 du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.abattement_retraite_min
+    valeurs: {"2013-01-01": 1800000}
+  - id: reduction_artisans
+    datation: revenus
+    libelle: Réduction du revenu imposable des artisans et adhérents d'un centre de gestion agréé (art. 172 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_benefice
+    valeurs: {"2013-01-01": 0.15}

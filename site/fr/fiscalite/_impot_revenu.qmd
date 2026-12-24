@@ -187,14 +187,31 @@ réécrits en 2022.
    des salaires, ces retenues sont libératoires. Les autres contribuables déclarent chaque année le
    revenu de l'année précédente [@cgi2012, art. 59-60, p. 1464].
 
-| Revenu | Abattement ou réduction | Article |
-|---|---|---|
-| Traitements et salaires | 30 % forfaitaire, représentatif des cotisations obligatoires de retraite et des frais professionnels, au plus 900 000 FCFA | art. 168 b) |
-| Agents de l'État en poste diplomatique ou consulaire | 10 % spécial, 20 % dans les pays hors zone CFA, appliqué avant les 30 % | art. 168 a) |
-| Pensions et rentes viagères | 40 %, sans être inférieur à 1 800 000 FCFA ; pas d'abattement de 30 % | art. 164 et 168 |
-| Artisans et ouvriers à façon sans autre concours que leur famille, un compagnon et un apprenti ; adhérents d'un centre de gestion agréé au régime du réel simplifié | réduction de 15 % du revenu imposable de l'activité | art. 172 |
-
-: Abattements sur les salaires et les pensions et réduction de base des artisans (Code général des impôts de 2012) {#tbl-ir-abattements}
+```{python}
+#| label: tbl-ir-abattements
+#| tbl-cap: "Abattements sur les salaires et les pensions et réduction de base des artisans (Code général des impôts de 2012)"
+#| output: asis
+# Valeurs en vigueur au 1er janvier 2026 (dispositif, selon [parametres] source) ; la ligne des
+# agents en poste diplomatique n'a pas de paramètre (taux non portés par le modèle).
+def _v(pid):
+    return repere.en_vigueur(_disp_ir, pid, _inst, "2026-01-01").valeur
+def _f(x):
+    return f"{x:,.0f}".replace(",", " ")
+Markdown("\n".join([
+    "| Revenu | Abattement ou réduction | Article |",
+    "|---|---|---|",
+    f"| Traitements et salaires | {repere.taux(_v('abattement_salaires'))} forfaitaire, représentatif des "
+    f"cotisations obligatoires de retraite et des frais professionnels, au plus "
+    f"{_f(_v('abattement_salaires_plafond'))} FCFA | art. 168 b) |",
+    "| Agents de l'État en poste diplomatique ou consulaire | 10 % spécial, 20 % dans les pays hors "
+    "zone CFA, appliqué avant les 30 % | art. 168 a) |",
+    f"| Pensions et rentes viagères | {repere.taux(_v('abattement_pensions'))}, sans être inférieur à "
+    f"{_f(_v('abattement_pensions_minimum'))} FCFA ; pas d'abattement de 30 % | art. 164 et 168 |",
+    "| Artisans et ouvriers à façon sans autre concours que leur famille, un compagnon et un "
+    "apprenti ; adhérents d'un centre de gestion agréé au régime du réel simplifié | réduction de "
+    f"{repere.taux(_v('reduction_artisans'))} du revenu imposable de l'activité | art. 172 |",
+]))
+```
 
 *Note de lecture* : abattements du Code de 2012 [@cgi2012, art. 164, p. 1482 ; art. 168, p. 1483 ;
 art. 172, pp. 1484-1485], montants en francs CFA courants.
