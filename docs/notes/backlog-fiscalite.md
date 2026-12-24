@@ -155,9 +155,12 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   adapter ; (b) redater au 1999-01-01 dans le modèle et laisser le dispositif sans chemin ; recommandé (a).
   Avertissements « change au 2007-01-01 dans l'instantané (non publiée) » sur `bareme_ir` et
   `parts_maximum` : attendus tant que (a) n'est pas fait.
-- [ ] Tableaux encore saisis en dur dans `_impot_revenu.qmd` (abattements art. 164/168/172, charges
-  déductibles art. 55, retenues sur capitaux mobiliers, CGU) : à déclarer en paramètres du dispositif
-  et à verser au modèle quand il les porte (abattements : `abattement_*` existent déjà).
+- [x] Abattements art. 164/168 b/172 : cinq paramètres reliés aux `abattement_*` du modèle, 0 conflit,
+  @tbl-ir-abattements engendré (24/12). Reste en dur la ligne des agents diplomatiques (art. 168 a, 10 %
+  / 20 %), absente du modèle.
+- [ ] Tableaux encore saisis en dur dans `_impot_revenu.qmd` : charges déductibles (art. 55), retenues
+  sur capitaux mobiliers, CGU, barème 2026 en prose : à déclarer au dispositif et à verser au modèle
+  (CGU : le modèle a `impots_directs/cgu`).
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)

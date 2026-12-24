@@ -165,6 +165,28 @@ _metadonnees:
     - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
       (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
       1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+  impot-revenu.abattement_pensions:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012)
+  impot-revenu.abattement_pensions_minimum:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 96
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 164.1
+  impot-revenu.abattement_salaires:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012)
+  impot-revenu.abattement_salaires_plafond:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 168 b et 182, p. 1484 et 1486
   impot-revenu.bareme_ir:
     reference:
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
@@ -188,6 +210,11 @@ _metadonnees:
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.4
       (nombre de parts plafonné à 5) (J.O. n° 6706 du 31-12-2012)
+  impot-revenu.reduction_artisans:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 172, p. 1484-1485
+    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 172
   impot-revenu.reduction_famille_maximum:
     reference:
     - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.1
@@ -370,6 +397,17 @@ droits-enregistrement.societes_titres:
 droits-enregistrement.ventes_meubles:
   '2012-12-31': 0.05
   '2015-03-23': 0.03
+impot-revenu.abattement_pensions:
+  '2007-01-01': 0.33333333333
+  '2013-01-01': 0.4
+impot-revenu.abattement_pensions_minimum:
+  '2007-01-01': 1800000.0
+  '2013-01-01': 1800000.0
+impot-revenu.abattement_salaires:
+  '2007-01-01': 0.132
+  '2013-01-01': 0.3
+impot-revenu.abattement_salaires_plafond:
+  '2013-01-01': 900000.0
 impot-revenu.bareme_ir:
   '2007-01-01':
   - - 0.0
@@ -426,6 +464,8 @@ impot-revenu.demi_part_enfant:
 impot-revenu.parts_maximum:
   '2007-01-01': 5
   '2013-01-01': 5
+impot-revenu.reduction_artisans:
+  '2007-01-01': 0.15
 impot-revenu.reduction_famille_maximum:
   parts_1:
     '2013-01-01': 0.0
