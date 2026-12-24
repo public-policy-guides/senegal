@@ -193,8 +193,6 @@ _metadonnees:
       6706 du 31-12-2012), art. 168 b et 182, p. 1484 et 1486
   impot-revenu.bareme_ir:
     reference:
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 104 et 112
     - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 173,
       718 (clause d''effet : le titre premier du Livre I, IR compris, s''applique
       aux traitements, salaires, indemnités et émoluments dus et versés à compter
@@ -202,6 +200,12 @@ _metadonnees:
     - 'Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 173
       (J.O. n° 7533 du 27-05-2022) : tranches 40 % de 13 500 001 à 50 000 000 et 43
       % au-delà — revenus 2022'
+  impot-revenu.bareme_ir_par_part:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 104 et 112
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit progressif par part — revenus 2013'
   impot-revenu.capitaux_mobiliers:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 173-2
@@ -414,30 +418,30 @@ droits-douane.prelevement_communautaire_solidarite:
 droits-douane.redevance_statistique:
   '2007-01-01': 0.01
 droits-enregistrement.baux:
-  '2012-12-31': 0.02
+  '2013-01-04': 0.02
   '2015-03-23': 0.02
 droits-enregistrement.deces_autres:
-  '2012-12-31': 0.1
+  '2013-01-04': 0.1
   '2015-03-23': 0.05
 droits-enregistrement.donations_autres:
-  '2012-12-31': 0.1
+  '2013-01-04': 0.1
   '2015-03-23': 0.1
 droits-enregistrement.droit_fixe_general:
-  '2012-12-31': 5000
+  '2013-01-04': 5000
 droits-enregistrement.droit_fixe_societes:
-  '2012-12-31': 25000
+  '2013-01-04': 25000
   '2020-01-01': 10000
 droits-enregistrement.gratuit_ligne_directe:
-  '2012-12-31': 0.03
+  '2013-01-04': 0.03
   '2015-03-23': 0.02
 droits-enregistrement.mutation_immeubles:
-  '2012-12-31': 0.1
+  '2013-01-04': 0.1
   '2015-03-23': 0.05
 droits-enregistrement.societes_titres:
-  '2012-12-31': 0.01
+  '2013-01-04': 0.01
   '2015-03-23': 0.01
 droits-enregistrement.ventes_meubles:
-  '2012-12-31': 0.05
+  '2013-01-04': 0.05
   '2015-03-23': 0.03
 impot-revenu.abattement_diplomatique:
   hors_zone_cfa:
@@ -456,27 +460,6 @@ impot-revenu.abattement_salaires:
 impot-revenu.abattement_salaires_plafond:
   '2013-01-01': 900000.0
 impot-revenu.bareme_ir:
-  '2007-01-01':
-  - - 0.0
-    - 0.0
-  - - 600000.0
-    - 0.18
-  - - 890000.0
-    - 0.22
-  - - 1010000.0
-    - 0.25
-  - - 1410000.0
-    - 0.28
-  - - 2475000.0
-    - 0.3
-  - - 3540000.0
-    - 0.35
-  - - 7650000.0
-    - 0.4
-  - - 9650000.0
-    - 0.45
-  - - 12650000.0
-    - 0.5
   '2013-01-01':
   - - 0.0
     - 0.0
@@ -505,6 +488,29 @@ impot-revenu.bareme_ir:
     - 0.4
   - - 50000000.0
     - 0.43
+impot-revenu.bareme_ir_par_part:
+  '1999-01-01':
+  - - 0.0
+    - 0.0
+  - - 600000.0
+    - 0.18
+  - - 890000.0
+    - 0.22
+  - - 1010000.0
+    - 0.25
+  - - 1410000.0
+    - 0.28
+  - - 2475000.0
+    - 0.3
+  - - 3540000.0
+    - 0.35
+  - - 7650000.0
+    - 0.4
+  - - 9650000.0
+    - 0.45
+  - - 12650000.0
+    - 0.5
+  '2013-01-01': null
 impot-revenu.capitaux_mobiliers:
   autres_revenus:
     '2013-01-01': 0.16
