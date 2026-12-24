@@ -167,8 +167,16 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   openfisca-senegal 0.24.0 publiée), ensemble `capitaux_mobiliers` et sept `charge_*` au dispositif,
   0 conflit, @tbl-ir-capitaux et @tbl-ir-charges engendrés. Restent en dur les lignes sans montant
   (art. 55-2, 55-6, 55-7). Art. 55 : modifications 2013-2019 non contrôlées (corpus 2013-2019 incomplet).
-- [ ] Reste en dur : ligne des agents diplomatiques (art. 168 a) ; tarif CGU 2004-2012 (ancien CGI,
-  art. 77 ter, au modèle `cgu/montants`, source secondaire) non publié ; naissance de la CGU (loi 2004-12).
+- [x] Agents en poste diplomatique (art. 168 a, 10 % / 20 %) : versés au modèle (PR #128, 0.25.0 publiée),
+  ensemble `abattement_diplomatique`, ligne de @tbl-ir-abattements engendrée. @tbl-ir-parts : ligne
+  « par enfant » engendrée depuis `demi_part_enfant` (PR #41).
+- [ ] Reste en dur, sans paramètre au modèle : forfaits du revenu minimum d'après le train de vie
+  (art. 169, tableau du J.O. 6706 p. 1484 : résidences ×3, piscine 500 000, domestiques 400 000,
+  voitures 2-3 M selon puissance, bateaux, chevaux, avions, 75 000 F/jour à l'étranger) : à verser au
+  modèle (paramètres seuls) puis engendrer la phrase ; tarif CGU 2004-2012 (ancien CGI, art. 77 ter, au
+  modèle `cgu/montants`, source secondaire) non publié ; naissance de la CGU (loi 2004-12).
+  Les tableaux comparatifs (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) citent le barème par part :
+  attendent la décision sur `bareme_ir_par_part`.
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)

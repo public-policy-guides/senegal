@@ -264,6 +264,16 @@ parametres:
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.abattement_salaire_max
     valeurs: {"2013-01-01": 900000}
+  - id: abattement_diplomatique
+    datation: revenus
+    type: ensemble
+    libelle: Abattement spécial des agents de l'État en poste diplomatique ou consulaire (art. 168 a du CGI)
+    champ: appliqué avant l'abattement forfaitaire de 30 % de l'art. 168 b
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.abattement_special_diplomatique
+    libelles: {zone_cfa: "Postes situés dans la zone CFA", hors_zone_cfa: "Postes situés hors zone CFA"}
+    valeurs:
+      "2013-01-01": {zone_cfa: 0.10, hors_zone_cfa: 0.20}
   - id: abattement_pensions
     datation: revenus
     libelle: Abattement sur les pensions et rentes viagères (art. 164 du CGI)

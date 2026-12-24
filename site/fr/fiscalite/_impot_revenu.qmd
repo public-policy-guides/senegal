@@ -191,8 +191,7 @@ réécrits en 2022.
 #| label: tbl-ir-abattements
 #| tbl-cap: "Abattements sur les salaires et les pensions et réduction de base des artisans (Code général des impôts de 2012)"
 #| output: asis
-# Valeurs en vigueur au 1er janvier 2026 (dispositif, selon [parametres] source) ; la ligne des
-# agents en poste diplomatique n'a pas de paramètre (taux non portés par le modèle).
+# Valeurs en vigueur au 1er janvier 2026 (dispositif, selon [parametres] source).
 def _v(pid):
     return repere.en_vigueur(_disp_ir, pid, _inst, "2026-01-01").valeur
 def _f(x):
@@ -203,8 +202,9 @@ Markdown("\n".join([
     f"| Traitements et salaires | {repere.taux(_v('abattement_salaires'))} forfaitaire, représentatif des "
     f"cotisations obligatoires de retraite et des frais professionnels, au plus "
     f"{_f(_v('abattement_salaires_plafond'))} FCFA | art. 168 b) |",
-    "| Agents de l'État en poste diplomatique ou consulaire | 10 % spécial, 20 % dans les pays hors "
-    "zone CFA, appliqué avant les 30 % | art. 168 a) |",
+    f"| Agents de l'État en poste diplomatique ou consulaire | {repere.taux(_v('abattement_diplomatique')['zone_cfa'])} "
+    f"spécial, {repere.taux(_v('abattement_diplomatique')['hors_zone_cfa'])} dans les pays hors zone CFA, "
+    f"appliqué avant les {repere.taux(_v('abattement_salaires'))} | art. 168 a) |",
     f"| Pensions et rentes viagères | {repere.taux(_v('abattement_pensions'))}, sans être inférieur à "
     f"{_f(_v('abattement_pensions_minimum'))} FCFA ; pas d'abattement de 30 % | art. 164 et 168 |",
     "| Artisans et ouvriers à façon sans autre concours que leur famille, un compagnon et un "
