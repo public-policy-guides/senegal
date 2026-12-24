@@ -69,8 +69,8 @@ etapes:
       commerçants, tarif A (produits alimentaires et ciment) et tarif B (autres produits), le tarif B
       s'appliquant aux revendeurs mixtes (art. 77 quater). La loi ne porte pas de clause d'effet ; la
       CGU d'une année étant établie sur le chiffre d'affaires de l'année précédente (art. 78), le
-      tarif est daté de la CGU de 2007, première année établie après la loi (date conventionnelle,
-      celle du modèle OpenFisca).
+      tarif est daté de la CGU de 2007, première année établie après la loi (date
+      conventionnelle).
     date_effet: "2007-01-01"
     statut: verifie
     textes:

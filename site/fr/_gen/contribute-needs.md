@@ -11,7 +11,6 @@ Pour chaque dispositif, les étapes dont le texte n'a pas encore été trouvé, 
 ### Impôt sur le revenu des personnes physiques
 
 - *Texte non établi* — **1860-1960 (époque coloniale, AOF)** : Fiscalité directe coloniale : impôt de capitation (forfait par tête), puis apparition d'impôts cédulaires sur le revenu dans les années 1930-1940. ([transmettre un document](https://github.com/public-policy-guides/senegal/issues/new?template=document.yml&title=Document+%3A+Imp%C3%B4t+sur+le+revenu+des+personnes+physiques+%E2%80%94+1860-1960+%28%C3%A9poque+coloniale%2C+AOF%29&interet=Texte+recherch%C3%A9+pour+%C2%AB+Imp%C3%B4t+sur+le+revenu+des+personnes+physiques+%C2%BB%2C+1860-1960+%28%C3%A9poque+coloniale%2C+AOF%29.))
-- *Texte officiel à retrouver* — **revenus 2004** : Modifications du CGI, dont l'institution de la contribution globale unique (CGU) ([transmettre un document](https://github.com/public-policy-guides/senegal/issues/new?template=document.yml&title=Document+%3A+Imp%C3%B4t+sur+le+revenu+des+personnes+physiques+%E2%80%94+revenus+2004&interet=Texte+recherch%C3%A9+pour+%C2%AB+Imp%C3%B4t+sur+le+revenu+des+personnes+physiques+%C2%BB%2C+revenus+2004.))
 
 ### Taxe sur la valeur ajoutée
 

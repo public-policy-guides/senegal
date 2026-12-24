@@ -346,7 +346,7 @@
   base: "colonne comptable : prevision, droits_constates, recouvrements"
   famille: finances_coloniales
   sources:
-    - nom: Calcul sur sn.colonial_budget_local (comptes définitifs, Gallica) ; table des rubriques sources/transcriptions/colonial/rubriques-budget-local.csv
+    - nom: Comptes définitifs du budget local de la colonie du Sénégal (Gallica), regroupés par rubrique d'impôt
       url: https://gallica.bnf.fr/ark:/12148/bpt6k1192402q
       consulte_le: 2026-12-23
   caveats:
@@ -361,7 +361,7 @@
   base: recouvrements
   famille: finances_coloniales
   sources:
-    - nom: Comptes définitifs du budget local 1925-1936 (Gallica, notice cb32744355r) ; saisie sources/transcriptions/colonial/senegal_patente_ca_1925_1936.csv et périmètre senegal_patente_ca_perimetre.csv
+    - nom: Comptes définitifs du budget local 1925-1936 (Gallica, notice cb32744355r), chap. I art. 3 et chap. II art. 5
       url: https://gallica.bnf.fr/ark:/12148/cb32744355r/date
       consulte_le: 2026-12-23
   caveats:
