@@ -292,14 +292,29 @@ Markdown("\n".join([
 la Loterie nationale sénégalaise et des autres loteries autorisées ne sont pas comptés dans le
 revenu net global [@loi2018-10, art. 20, p. 341].
 
-Le revenu minimum d'après le train de vie s'obtient en appliquant à chaque élément un forfait :
-trois fois la valeur locative réelle des résidences, majorée de 500 000 FCFA par piscine ;
-400 000 FCFA par gardien, cuisinier, jardinier ou autre employé de maison ; de 2 000 000 à
-3 000 000 FCFA par voiture de tourisme selon la puissance (moitié pour une voiture à usage
-principalement professionnel, pour une seule voiture) ; des forfaits pour les bateaux de plaisance, les chevaux de course,
-les vergers et les avions de tourisme ; le coût réel des voyages à l'étranger et 75 000 FCFA par
-jour de séjour [@cgi2012, art. 169-170, p. 1484]. Les revenus exonérés dont le contribuable
-justifie viennent en déduction de ce revenu forfaitaire.
+```{python}
+#| output: asis
+# Forfaits du train de vie : dispositif (`tdv_*`, selon [parametres] source), au 1er janvier 2026.
+def _tv(pid):
+    return repere.en_vigueur(_disp_ir, pid, _inst, "2026-01-01").valeur
+def _ff(x):
+    return f"{x:,.0f}".replace(",", " ")
+_fois = {2: "deux", 3: "trois", 4: "quatre"}.get(_tv("tdv_residence_multiple"), f"{_tv('tdv_residence_multiple'):g}")
+_moitie = "moitié" if _tv("tdv_voiture_usage_pro") == 0.5 else f"réduction de {repere.taux(_tv('tdv_voiture_usage_pro'))}"
+Markdown(
+    "Le revenu minimum d'après le train de vie s'obtient en appliquant à chaque élément un forfait : "
+    f"{_fois} fois la valeur locative réelle des résidences, majorée de {_ff(_tv('tdv_piscine'))} FCFA "
+    f"par piscine ; {_ff(_tv('tdv_employe_maison'))} FCFA par gardien, cuisinier, jardinier ou autre "
+    f"employé de maison ; de {_ff(_tv('tdv_voiture_moins_15cv'))} à {_ff(_tv('tdv_voiture_plus_20cv'))} "
+    f"FCFA par voiture de tourisme selon la puissance ({_moitie} pour une voiture à usage "
+    "principalement professionnel, pour une seule voiture) ; des forfaits pour les bateaux de "
+    f"plaisance, les chevaux de course (de {_ff(_tv('tdv_cheval_local'))} à "
+    f"{_ff(_tv('tdv_cheval_pur_sang'))} FCFA par cheval), les vergers et les avions de tourisme "
+    f"({_ff(_tv('tdv_avion'))} FCFA) ; le coût réel des voyages à l'étranger et "
+    f"{_ff(_tv('tdv_sejour_jour'))} FCFA par jour de séjour [@cgi2012, art. 169-170, pp. 1483-1484]. "
+    "Les revenus exonérés dont le contribuable justifie viennent en déduction de ce revenu forfaitaire."
+)
+```
 :::
 
 ### Les charges de famille : nombre de parts et réduction d'impôt {#sec-ir-famille}
