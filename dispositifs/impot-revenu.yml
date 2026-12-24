@@ -187,6 +187,7 @@ parametres:
     libelle: Barème du droit progressif par part (art. 112 du CGI de 1992)
     champ: revenu imposable par part de quotient familial (cinq parts au plus) ; seuil = début de la tranche
     unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif_par_part
     valeurs:
       # Version de la loi 98-52 du 31-12-1998, lue dans le CGI annoté DGID 2008 (source
       # secondaire, texte #4 de l'étape). Date : revenus 1999 (clause d'effet non lue au J.O.).

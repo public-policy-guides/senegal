@@ -148,7 +148,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - [x] Réduction pour charge de famille : modèle restructuré (nœuds `taux`/`minimum`/`maximum`, feuilles
   `parts_1` … `parts_5`) ; trois ensembles + `parts_maximum`, `demi_part_enfant` dans `impot-revenu.yml` ;
   @tbl-charge-famille et la figure du taux marginal supérieur engendrés depuis le dispositif.
-- [ ] `bareme_ir_par_part` (CGI 1992, art. 112) sans chemin : le modèle porte ce barème dans
+- [x] `bareme_ir_par_part` (CGI 1992, art. 112) sans chemin : le modèle porte ce barème dans
   `bareme_impot_progressif` au 2007-01-01 (date conventionnelle de la branche ceq), le dispositif au
   1999-01-01 (loi 98-52, clause d'effet non lue). Choix à faire : (a) paramètre distinct dans le modèle
   (`bareme_impot_progressif_par_part`, 1999-2012) — propre, formule `droit_progressif` d'avant 2013 à
@@ -156,6 +156,10 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   **Décision utilisateur 24/12 : (a).**
   Avertissements « change au 2007-01-01 dans l'instantané (non publiée) » sur `bareme_ir` et
   `parts_maximum` : attendus tant que (a) n'est pas fait.
+  **Fait (24/12)** : openfisca-senegal PR #130, 0.27.0 publiée (nouveau `bareme_impot_progressif_par_part`
+  1999-01-01 → 2013, `bareme_impot_progressif` réduit au CGI 2012, formules d'avant 2013 et inversion
+  adaptées, résultats 2008/2011 identiques, test de non-régression) ; `chemin:` ajouté ; ppg-contribute :
+  0 écart, plus aucun paramètre sans chemin ; rendu de _impot_revenu sans avertissement.
 - [x] Abattements art. 164/168 b/172 : cinq paramètres reliés aux `abattement_*` du modèle, 0 conflit,
   @tbl-ir-abattements engendré (24/12). Reste en dur la ligne des agents diplomatiques (art. 168 a, 10 %
   / 20 %), absente du modèle.
@@ -176,8 +180,8 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   page du tableau ambiguë : correspondance tonnage/montant à relire), vergers (revenu cadastral).
 - [ ] Reste non publié depuis le modèle : tarif CGU 2004-2012 (ancien CGI, art. 77 ter, au modèle
   `cgu/montants`, source secondaire) ; naissance de la CGU (loi 2004-12). Les tableaux comparatifs
-  (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) citent le barème par part : attendent la décision sur
-  `bareme_ir_par_part`.
+  (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) citent le barème par part : à engendrer depuis
+  `bareme_ir_par_part` (relié au modèle depuis 0.27.0).
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
@@ -187,10 +191,13 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - [ ] Paramètres CSS (AT/MP, prestations familiales, code 1973) datés 2013-01-01 sans lien avec le CGI : à redater.
 - [x] Sans chemin : droits-enregistrement (9 paramètres) — versés au modèle 0.23.0 (PR openfisca-senegal #126,
   24/12), chemins ajoutés, 0 conflit.
-- [ ] Date des droits d'enregistrement du CGI 2012 : 2012-12-31 dans le dispositif ET le modèle, alors que la
+- [x] Date des droits d'enregistrement du CGI 2012 : 2012-12-31 dans le dispositif ET le modèle, alors que la
   convention du 10/12 (pas de clause d'effet pour le livre III → JO + délai de la loi 70-14) donnerait
   2013-01-04, comme les accises. À redater des deux côtés ensemble (dispositif + modèle), puis recapturer.
-  **Décision utilisateur 24/12 : redater.**
+  **Décision utilisateur 24/12 : redater.** Fait (24/12) : modèle 0.27.0 (PR #130, `official_journal_date`
+  ajoutée), dispositif `droits-enregistrement.yml` (étape et neuf paramètres au 2013-01-04), recapture 0 écart.
+  Reste : la loi 2015-06 (étape 2015-03-23) est datée de sa promulgation, J.O. non identifié (convention :
+  J.O. + délai) — à redater quand le J.O. sera trouvé.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115).
 
