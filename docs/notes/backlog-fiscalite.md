@@ -159,9 +159,16 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   @tbl-ir-abattements engendré (24/12). Reste en dur la ligne des agents diplomatiques (art. 168 a, 10 %
   / 20 %), absente du modèle.
 - [x] Barème au 1er janvier 2026 (@tbl-ir-bareme-2026) engendré depuis `bareme_ir` (PR #38).
-- [ ] Tableaux encore saisis en dur dans `_impot_revenu.qmd` : charges déductibles (art. 55), retenues
-  sur capitaux mobiliers, CGU : à déclarer au dispositif et à verser au modèle
-  (CGU : le modèle a `impots_directs/cgu`).
+- [x] CGU (art. 141) : trois barèmes + minimum reliés à `impots_directs/cgu`, @tbl-ir-cgu engendré ;
+  étape « revenus 2020 » (LF 2020, art. 22 et 27, J.O. 7247 p. 3300, lue au corpus local) ; référence
+  `lf2020` ajoutée. Faux conflit « 5 tranches à 5 % » levé dans le socle (`bareme_serie` fusionne les
+  tranches contiguës de même taux, socle PR #58). PR #39.
+- [x] Capitaux mobiliers (art. 173-2) et charges déductibles (art. 55) : versés au modèle (PR #127,
+  openfisca-senegal 0.24.0 publiée), ensemble `capitaux_mobiliers` et sept `charge_*` au dispositif,
+  0 conflit, @tbl-ir-capitaux et @tbl-ir-charges engendrés. Restent en dur les lignes sans montant
+  (art. 55-2, 55-6, 55-7). Art. 55 : modifications 2013-2019 non contrôlées (corpus 2013-2019 incomplet).
+- [ ] Reste en dur : ligne des agents diplomatiques (art. 168 a) ; tarif CGU 2004-2012 (ancien CGI,
+  art. 77 ter, au modèle `cgu/montants`, source secondaire) non publié ; naissance de la CGU (loi 2004-12).
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)

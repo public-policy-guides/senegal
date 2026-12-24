@@ -332,3 +332,72 @@ parametres:
     valeurs:
       "2013-01-01": {prestataires_service: 30000, revendeurs_ciment_et_denrees_alimentaires: 25000,
                      autres_producteurs_et_revendeurs: 25000}
+
+  # Retenue à la source sur les revenus de capitaux mobiliers (CGI 2012, art. 173-2) : loi 2012-31,
+  # J.O. 6706 du 31-12-2012, p. 1485 (OCR, 24/12/2026) ; taux inchangés par la loi 2022-19, art. 52,
+  # J.O. 7533 du 27-05-2022, p. 599 (couche texte), qui restreint seulement le champ du taux de 25 %.
+  - id: capitaux_mobiliers
+    datation: revenus
+    type: ensemble
+    libelle: Taux des retenues à la source sur les revenus de capitaux mobiliers (art. 173-2 du CGI)
+    champ: taux proportionnels, par dérogation au barème de l'art. 173-1
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.retenue_capitaux_mobiliers
+    libelles: {plus_values: "Plus-values sur valeurs mobilières",
+               dividendes: "Dividendes : actions et parts de sociétés passibles de l'impôt sur les sociétés",
+               obligations: "Revenus d'obligations",
+               obligations_long_terme_senegal: "Obligations émises au Sénégal, à échéance d'au moins cinq ans",
+               lots: "Lots",
+               autres_revenus: "Autres revenus de capitaux mobiliers (jetons de présence, créances, dépôts)",
+               comptes_de_depot: "Intérêts des comptes de dépôt et comptes courants bancaires",
+               bons_de_caisse: "Intérêts des bons de caisse (libératoire de tous impôts)"}
+    valeurs:
+      "2013-01-01": {plus_values: 0.25, dividendes: 0.10, obligations: 0.13,
+                     obligations_long_terme_senegal: 0.06, lots: 0.15, autres_revenus: 0.16,
+                     comptes_de_depot: 0.08, bons_de_caisse: 0.20}
+
+  # Charges déductibles du revenu global (CGI 2012, art. 55) : loi 2012-31, J.O. 6706 du
+  # 31-12-2012, p. 1464 (OCR, 24/12/2026). Aucune modification de l'art. 55 relevée dans le corpus
+  # 2020-2026 (corpus 2013-2019 incomplet).
+  - id: charge_pensions_taux
+    datation: revenus
+    libelle: Pensions alimentaires déductibles, limite en proportion du revenu net (art. 55-1 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.pensions_alimentaires.taux
+    valeurs: {"2013-01-01": 0.05}
+  - id: charge_pensions_plafond
+    datation: revenus
+    libelle: Pensions alimentaires déductibles, maximum (art. 55-1 du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.pensions_alimentaires.plafond
+    valeurs: {"2013-01-01": 300000}
+  - id: charge_retraite_taux
+    datation: revenus
+    libelle: Versements volontaires de retraite déductibles, limite en proportion des traitements et salaires (art. 55-3 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.versements_retraite.taux
+    valeurs: {"2013-01-01": 0.10}
+  - id: charge_assurance_vie_taux
+    datation: revenus
+    libelle: Primes d'assurance sur la vie déductibles, limite en proportion du revenu net (art. 55-4 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.assurance_vie.taux
+    valeurs: {"2013-01-01": 0.05}
+  - id: charge_assurance_vie_plafond
+    datation: revenus
+    libelle: Primes d'assurance sur la vie déductibles, maximum avant majoration (art. 55-4 du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.assurance_vie.plafond
+    valeurs: {"2013-01-01": 200000}
+  - id: charge_assurance_vie_par_enfant
+    datation: revenus
+    libelle: Primes d'assurance sur la vie déductibles, majoration du maximum par enfant à charge (art. 55-4 du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.assurance_vie.majoration_par_enfant
+    valeurs: {"2013-01-01": 20000}
+  - id: charge_dons_taux
+    datation: revenus
+    libelle: Dons déductibles, limite en proportion du revenu net avant charges (art. 55-5 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.charges_deductibles.dons.taux
+    valeurs: {"2013-01-01": 0.005}
