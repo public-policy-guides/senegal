@@ -180,8 +180,8 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   page du tableau ambiguë : correspondance tonnage/montant à relire), vergers (revenu cadastral).
 - [ ] Reste non publié depuis le modèle : tarif CGU 2004-2012 (ancien CGI, art. 77 ter, au modèle
   `cgu/montants`, source secondaire) ; naissance de la CGU (loi 2004-12). Les tableaux comparatifs
-  (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) citent le barème par part : à engendrer depuis
-  `bareme_ir_par_part` (relié au modèle depuis 0.27.0).
+  (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) : barèmes engendrés depuis `bareme_ir_par_part` et
+  `bareme_ir` (24/12, PR #45) ; restent en dur les plafonds (50 %/40 %) et la réduction 0-45 %.
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
