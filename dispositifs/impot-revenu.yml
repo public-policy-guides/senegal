@@ -414,8 +414,10 @@ parametres:
     valeurs: {"2013-01-01": 0.005}
 
   # Revenu minimum d'après le train de vie (CGI 2012, art. 169) : loi 2012-31, J.O. 6706 du
-  # 31-12-2012, p. 1483-1484 (tableau lu sur l'image, 24/12/2026). Bateaux à voiles (mise en page
-  # ambiguë) et vergers (revenu cadastral) non déclarés.
+  # 31-12-2012, p. 1483-1484 (tableau lu sur l'image, 24/12/2026). Bateaux à voiles : au J.O. les
+  # montants sont décalés d'une ligne ; correspondance d'après le CGI mis à jour par la DGID (janvier
+  # 2025, art. 169, pdf p. 80, corpus/senegal/textes/dgid-CGI-2025.pdf). Vergers (revenu cadastral)
+  # non déclarés.
   - id: tdv_residence_multiple
     datation: revenus
     libelle: "Résidences : revenu forfaitaire en multiple de la valeur locative réelle (art. 169 du CGI)"
@@ -458,6 +460,24 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_directs.train_de_vie.voitures.reduction_usage_professionnel
     valeurs: {"2013-01-01": 0.5}
+  - id: tdv_voilier_3_tonneaux
+    datation: revenus
+    libelle: "Bateau de plaisance à voiles : jusqu'à 3 tonneaux (art. 169 du CGI)"
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.train_de_vie.bateaux_voiles.jusqu_a_3_tonneaux
+    valeurs: {"2013-01-01": 200000}
+  - id: tdv_voilier_tonneau_3_10
+    datation: revenus
+    libelle: "Bateau de plaisance à voiles : par tonneau au-dessus de 3, jusqu'à 10 (art. 169 du CGI)"
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.train_de_vie.bateaux_voiles.par_tonneau_3_a_10
+    valeurs: {"2013-01-01": 5000}
+  - id: tdv_voilier_plus_10
+    datation: revenus
+    libelle: "Bateau de plaisance à voiles : au-dessus de 10 tonneaux, par tonneau ou forfait non précisé (art. 169 du CGI)"
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.train_de_vie.bateaux_voiles.au_dessus_de_10_tonneaux
+    valeurs: {"2013-01-01": 100000}
   - id: tdv_bateau_moteur_20cv
     datation: revenus
     libelle: "Bateau de plaisance à moteur : 20 premiers CV (art. 169 du CGI)"
