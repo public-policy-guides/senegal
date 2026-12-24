@@ -186,9 +186,22 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   (PR #132 : valeurs 2004, tarif 2007 vérifié et sourcé) ; socle PR #61 (`bareme_serie` lit les barèmes
   à montants) ; trois `cgu_forfait_*` + étapes `cgu-2004`/`cgu-2007` au dispositif ; paragraphe,
   @tbl-ir-cgu-forfaits, lignes des tableaux 1992/registre/secondaires ; références `loi2004-12`,
-  `loi2006-17`. Date 2007-01-01 du tarif 2006-17 : conventionnelle (voir décision en attente). Les tableaux comparatifs
-  (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) : barèmes engendrés depuis `bareme_ir_par_part` et
-  `bareme_ir` (24/12, PR #45) ; restent en dur les plafonds (50 %/40 %) et la réduction 0-45 %.
+  `loi2006-17`. Date 2007-01-01 du tarif 2006-17 : conventionnelle (voir décision en attente).
+- [x] Tableaux comparatifs (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) : barèmes engendrés depuis
+  `bareme_ir_par_part` et `bareme_ir` (24/12, PR #45) ; restent en dur les plafonds (50 %/40 %) et la
+  réduction 0-45 %.
+- [ ] **DÉCISION EN ATTENTE** — date du tarif CGU de la loi 2006-17 (J.O. 6291 du samedi 05-08-2006,
+  sans clause d'effet). Options : (a) 2007-01-01, CGU de 2007, première année établie après la loi
+  (art. 78 : CGU assise sur le CA de l'année précédente) — date actuelle du modèle et du dispositif,
+  aucune modification ; (b) entrée en vigueur de droit commun (loi 70-14 : J.O. + délai, 8 ou 9 août 2006
+  selon le décompte du dimanche) — conforme à la lettre de la convention du 10/12, mais un tarif annuel
+  changé en cours d'année n'a pas de sens pour une CGU déjà établie ; (c) 2006-01-01 (année de la loi,
+  analogie LFR 2022) — rétroactif sur une CGU 2006 déjà mise en recouvrement. **Recommandé : (a)**
+  (changerait si une circulaire DGID d'application fixait l'année d'imposition).
+- [ ] Loi 98-52 (barème par part) : J.O. n° 5838 du 02-01-1999 (Juridoc, notice seule, texte non
+  accessible) ; clause d'effet non lue, date 1999-01-01 conventionnelle des deux côtés.
+- [ ] Bateaux à voiles « au-dessus de 10 tonneaux : 100 000 F » : par tonneau ou forfait, ni le J.O. ni
+  le CGI DGID 2025 ne le disent (lacune de source, pas de décision).
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
