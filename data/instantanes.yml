@@ -198,6 +198,38 @@ _metadonnees:
     - 'Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 173
       (J.O. n° 7533 du 27-05-2022) : tranches 40 % de 13 500 001 à 50 000 000 et 43
       % au-delà — revenus 2022'
+  impot-revenu.cgu_autres_commercants:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 141
+    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
+      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
+      141-I)
+    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
+      141
+  impot-revenu.cgu_minimum:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012, p. 1478), art. 141-II
+    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 141-II
+  impot-revenu.cgu_prestataires:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 141
+    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
+      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
+      141-I)
+    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
+      141
+  impot-revenu.cgu_revendeurs_ciment_denrees:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012), art. 141
+    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
+      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
+      141-I)
+    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
+      141
   impot-revenu.demi_part_enfant:
     reference:
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
@@ -458,6 +490,50 @@ impot-revenu.bareme_ir:
     - 0.4
   - - 50000000.0
     - 0.43
+impot-revenu.cgu_autres_commercants:
+  '2013-01-01':
+  - - 0
+    - 0.02
+  - - 10000000
+    - 0.03
+  - - 37000000
+    - 0.038
+  '2020-01-01':
+  - - 0
+    - 0.02
+impot-revenu.cgu_minimum:
+  autres_producteurs_et_revendeurs:
+    '2013-01-01': 25000
+  prestataires_service:
+    '2013-01-01': 30000
+  revendeurs_ciment_et_denrees_alimentaires:
+    '2013-01-01': 25000
+impot-revenu.cgu_prestataires:
+  '2013-01-01':
+  - - 0
+    - 0.04
+  - - 500000
+    - 0.05
+  - - 3000000
+    - 0.06
+  - - 10000000
+    - 0.07
+  - - 37000000
+    - 0.08
+  '2020-01-01':
+  - - 0
+    - 0.05
+impot-revenu.cgu_revendeurs_ciment_denrees:
+  '2013-01-01':
+  - - 0
+    - 0.01
+  - - 10000000
+    - 0.02
+  - - 37000000
+    - 0.028
+  '2020-01-01':
+  - - 0
+    - 0.02
 impot-revenu.demi_part_enfant:
   '2007-01-01': 0.5
   '2013-01-01': 0.5

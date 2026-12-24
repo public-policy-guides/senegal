@@ -674,7 +674,48 @@ l'État et des collectivités locales » [@cgi2012, art. 134-135, p. 1476]. En s
 professions relevant des bénéfices non commerciaux et les activités immobilières ; les assujettis
 restent redevables des retenues à la source et peuvent opter pour le régime du réel simplifié
 [@cgi2012, art. 131, 134 et 136, pp. 1475-1476].
-<!-- TODO (documentaliste) : naissance de la CGU (loi 2004-12, objet non relevé), son tarif et son évolution 2013-2026. -->
+
+Son assiette est le chiffre d'affaires. Le Code de 2012 la calcule par un barème progressif par
+tranches propre à chaque catégorie (prestataires de services ; revendeurs de ciment et de denrées
+alimentaires ; autres producteurs et revendeurs), avec un minimum de perception de 30 000 FCFA pour
+les prestataires et de 25 000 FCFA pour les commerçants [@cgi2012, art. 141, p. 1478]. La loi de
+finances pour 2020 remplace ces barèmes par un taux unique de 5 % pour les prestataires de services
+et de 2 % pour les commerçants et producteurs, et abroge le tarif particulier des revendeurs mixtes
+(art. 142) ; le minimum de perception est inchangé [@lf2020, art. 22 et 27, p. 3300].
+
+```{python}
+#| label: tbl-ir-cgu
+#| tbl-cap: "Tarif de la contribution globale unique selon la catégorie (art. 141 du Code général des impôts)"
+#| output: asis
+# Valeurs du dispositif (selon [parametres] source) : revenus 2013 et 1er janvier 2026.
+def _cgu(pid, date):
+    return repere.en_vigueur(_disp_ir, pid, _inst, date).valeur
+def _m(x):
+    return f"{x / 1e6:g}".replace(".", ",")
+def _tranches(b, plafond=50_000_000):
+    if len(b) == 1:
+        return f"{repere.taux(b[0][1])} du chiffre d'affaires"
+    bornes = [s for s, _ in b[1:]] + [plafond]
+    return " ; ".join(f"{repere.taux(t)} de {_m(s)} à {_m(f)} M" for (s, t), f in zip(b, bornes))
+_mini = _cgu("cgu_minimum", "2026-01-01")
+_cat = [("Prestataires de services", "cgu_prestataires", "prestataires_service"),
+        ("Revendeurs de ciment et de denrées alimentaires", "cgu_revendeurs_ciment_denrees",
+         "revendeurs_ciment_et_denrees_alimentaires"),
+        ("Autres producteurs et revendeurs", "cgu_autres_commercants",
+         "autres_producteurs_et_revendeurs")]
+_l = ["| Catégorie | 2013-2019 : taux par tranche de chiffre d'affaires (FCFA) | Depuis 2020 | Minimum de perception (FCFA) |",
+      "|---|---|---|---:|"]
+for _lib, _pid, _cle in _cat:
+    _l.append(f"| {_lib} | {_tranches(_cgu(_pid, '2013-01-01'))} | "
+              f"{_tranches(_cgu(_pid, '2026-01-01'))} | {_mini[_cle]:,.0f} |".replace(",000 |", " 000 |"))
+Markdown("\n".join(_l))
+```
+
+*Note de lecture* : barèmes du Code de 2012 [@cgi2012, art. 141, p. 1478] et taux uniques de la loi
+de finances pour 2020 [@lf2020, art. 27, p. 3300] ; de 2013 à 2019, l'impôt est la somme des parts du
+chiffre d'affaires comprises dans chaque tranche multipliées par le taux de la tranche (« M » :
+millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
+<!-- TODO (documentaliste) : naissance de la CGU (loi 2004-12, objet non relevé) et tarif 2004-2012 (ancien CGI, art. 77 ter, source secondaire). -->
 
 ### Les impositions particulières {#sec-ir-autres}
 
@@ -696,6 +737,7 @@ restent redevables des retenues à la source et peuvent opter pour le régime du
 | 2013 | capitaux mobiliers | état du Code de 2012 | loi n° 2012-31, art. 173-2 [@cgi2012, p. 1485] | taux du @tbl-ir-capitaux |
 | 2013 | contribution globale unique | état du Code de 2012 | loi n° 2012-31, art. 134-137 [@cgi2012, p. 1476] | chiffre d'affaires jusqu'à 50 M FCFA ; tient lieu de six impôts |
 | 2013 | pensions de source étrangère | état du Code de 2012 | loi n° 2012-31, art. 180 [@cgi2012, p. 1486] | décote de 80 % |
+| 2020 | contribution globale unique | étape | loi n° 2019-17, art. 22 et 27 [@lf2020, p. 3300] | taux unique : 5 % (prestataires), 2 % (commerçants et producteurs) ; abrogation de l'art. 142 |
 | 2020 | retenue à la source | étape temporaire | ordonnance n° 002-2020, art. 1^er^ [@ord2020-002, pp. 891-892] | subvention égale aux retenues sur salaires dues à compter de mars 2020 (art. 185 bis), sous engagement de maintien de l'emploi (art. 634 ter) |
 | 2022 | capitaux mobiliers | étape | loi n° 2022-19, art. 52 [@lfr2022, p. 599] | taux de 25 % limité aux plus-values réalisées par un intermédiaire domicilié au Sénégal |
 | 2022 | rémunérations occultes | ajustement | loi n° 2022-19, art. 43 [@lfr2022, p. 597] | réécriture du premier alinéa de l'art. 258 |
