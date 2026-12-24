@@ -316,13 +316,21 @@ resté ; il ne désigne plus un diviseur du revenu, mais un barème de réductio
 **Le nombre de parts** dépend de la situation de famille et des enfants à charge (art. 174.2 et
 174.4) :
 
-| Situation | Parts |
-|---|---|
-| Célibataire, divorcé ou veuf **sans enfant** à charge | **1** |
-| Marié sans enfant, ou célibataire/divorcé avec **1 enfant** à charge | **1,5** |
-| Par **enfant à charge** supplémentaire | **+ ½ part** |
-
-: Nombre de parts selon la situation de famille (art. 174 du Code général des impôts de 2012) {#tbl-ir-parts}
+```{python}
+#| label: tbl-ir-parts
+#| tbl-cap: "Nombre de parts selon la situation de famille (art. 174 du Code général des impôts de 2012)"
+#| output: asis
+# Part par enfant : dispositif (`demi_part_enfant`, selon [parametres] source), au 1er janvier 2026.
+_pe = repere.en_vigueur(_disp_ir, "demi_part_enfant", _inst, "2026-01-01").valeur
+_pe_txt = "½" if _pe == 0.5 else f"{_pe:g}".replace(".", ",")
+Markdown("\n".join([
+    "| Situation | Parts |",
+    "|---|---|",
+    "| Célibataire, divorcé ou veuf **sans enfant** à charge | **1** |",
+    "| Marié sans enfant, ou célibataire/divorcé avec **1 enfant** à charge | **1,5** |",
+    f"| Par **enfant à charge** supplémentaire | **+ {_pe_txt} part** |",
+]))
+```
 
 - **Conjoint sans revenus** (art. 174.3) : une demi-part supplémentaire est accordée lorsque le
   contribuable est le seul du couple à disposer de revenus.
