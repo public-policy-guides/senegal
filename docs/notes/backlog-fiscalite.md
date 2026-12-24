@@ -190,7 +190,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - [x] Tableaux comparatifs (@tbl-ir-cgi-1992, @tbl-ir-avant-apres-2013) : barèmes engendrés depuis
   `bareme_ir_par_part` et `bareme_ir` (24/12, PR #45) ; restent en dur les plafonds (50 %/40 %) et la
   réduction 0-45 %.
-- [ ] **DÉCISION EN ATTENTE** — date du tarif CGU de la loi 2006-17 (J.O. 6291 du samedi 05-08-2006,
+- [x] **DÉCIDÉ le 24/12 : (a) 2007-01-01** (recommandation suivie par l'utilisateur ; état du modèle et du dispositif inchangé) — date du tarif CGU de la loi 2006-17 (J.O. 6291 du samedi 05-08-2006,
   sans clause d'effet). Options : (a) 2007-01-01, CGU de 2007, première année établie après la loi
   (art. 78 : CGU assise sur le CA de l'année précédente) — date actuelle du modèle et du dispositif,
   aucune modification ; (b) entrée en vigueur de droit commun (loi 70-14 : J.O. + délai, 8 ou 9 août 2006
@@ -288,6 +288,9 @@ catalogue sans chemin interne ; golden recapturé (fusion du quotient familial d
 Reports :
 - [ ] Le workflow ne tourne pas sur les PR (push main seulement) : une PR n'est pas contrôlée avant fusion.
   Option : ajouter `pull_request` avec déploiement conditionné à `main` (décision : gabarit du socle, huit guides).
+  → [x] FAIT le 24/12 : socle #70 (`ppg-deploy install` : `pull_request`, artefact et deploy réservés à main,
+  concurrence par référence) ; senegal #53 (premier run PR vert, deploy sauté). Autres guides : à régénérer
+  par `ppg-deploy install` (reporté au backlog du socle).
 - [ ] Les `caveats` du catalogue citent encore `scripts/…` et `data/seriescache/…` (non publiés aujourd'hui ;
   à surveiller si le rendu les affiche un jour).
 
