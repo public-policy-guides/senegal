@@ -198,6 +198,12 @@ _metadonnees:
     - 'Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 173
       (J.O. n° 7533 du 27-05-2022) : tranches 40 % de 13 500 001 à 50 000 000 et 43
       % au-delà — revenus 2022'
+  impot-revenu.capitaux_mobiliers:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 173-2
+      (J.O. n° 6706 du 31-12-2012, p. 1485) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+      art. 52 (CGI art. 173-2, taux inchangés) (J.O. n° 7533 du 27-05-2022, p. 599)
   impot-revenu.cgu_autres_commercants:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
@@ -490,6 +496,23 @@ impot-revenu.bareme_ir:
     - 0.4
   - - 50000000.0
     - 0.43
+impot-revenu.capitaux_mobiliers:
+  autres_revenus:
+    '2013-01-01': 0.16
+  bons_de_caisse:
+    '2013-01-01': 0.2
+  comptes_de_depot:
+    '2013-01-01': 0.08
+  dividendes:
+    '2013-01-01': 0.1
+  lots:
+    '2013-01-01': 0.15
+  obligations:
+    '2013-01-01': 0.13
+  obligations_long_terme_senegal:
+    '2013-01-01': 0.06
+  plus_values:
+    '2013-01-01': 0.25
 impot-revenu.cgu_autres_commercants:
   '2013-01-01':
   - - 0
@@ -534,6 +557,20 @@ impot-revenu.cgu_revendeurs_ciment_denrees:
   '2020-01-01':
   - - 0
     - 0.02
+impot-revenu.charge_assurance_vie_par_enfant:
+  '2013-01-01': 20000
+impot-revenu.charge_assurance_vie_plafond:
+  '2013-01-01': 200000
+impot-revenu.charge_assurance_vie_taux:
+  '2013-01-01': 0.05
+impot-revenu.charge_dons_taux:
+  '2013-01-01': 0.005
+impot-revenu.charge_pensions_plafond:
+  '2013-01-01': 300000
+impot-revenu.charge_pensions_taux:
+  '2013-01-01': 0.05
+impot-revenu.charge_retraite_taux:
+  '2013-01-01': 0.1
 impot-revenu.demi_part_enfant:
   '2007-01-01': 0.5
   '2013-01-01': 0.5

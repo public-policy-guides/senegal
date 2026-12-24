@@ -257,17 +257,36 @@ donné, sans réduction pour charges de famille ; montants en francs CFA courant
 
 ::: {.chronologie-repliable titre="Charges déductibles du revenu global et revenu minimum d'après le train de vie : montants et plafonds, Code de 2012"}
 
-| Charge déductible | Limite | Article |
-|---|---|---|
-| Pensions et rentes payées à titre obligatoire et gratuit | 5 % du revenu net, au plus 300 000 FCFA (sans limite si décision de justice ou preuve d'un montant supérieur) | art. 55-1 |
-| Déficits de l'exercice de liquidation en cas de cession ou cessation d'entreprise | pertes des trois années précédentes comprises | art. 55-2 |
-| Versements volontaires pour la retraite | 10 % des traitements, salaires et avantages en nature | art. 55-3 |
-| Primes d'assurance sur la vie | 5 % du revenu net, au plus 200 000 FCFA plus 20 000 FCFA par enfant à charge | art. 55-4 |
-| Dons aux œuvres et organismes agréés | 0,50 % du revenu net avant charges | art. 55-5 |
-| Zakat versée à un organisme agréé par l'État | limites fixées par décision du ministre des Finances | art. 55-6 |
-| Intérêts d'emprunt pour l'habitation principale au Sénégal | sur production du tableau d'amortissement | art. 55-7 |
-
-: Charges déductibles du revenu net global (Code général des impôts de 2012, art. 55) {#tbl-ir-charges}
+```{python}
+#| label: tbl-ir-charges
+#| tbl-cap: "Charges déductibles du revenu net global (Code général des impôts de 2012, art. 55)"
+#| output: asis
+# Limites chiffrées : dispositif (`charge_*`, selon [parametres] source), au 1er janvier 2026.
+def _ch(pid):
+    return repere.en_vigueur(_disp_ir, pid, _inst, "2026-01-01").valeur
+def _fc(x):
+    return f"{x:,.0f}".replace(",", " ")
+Markdown("\n".join([
+    "| Charge déductible | Limite | Article |",
+    "|---|---|---|",
+    f"| Pensions et rentes payées à titre obligatoire et gratuit | {repere.taux(_ch('charge_pensions_taux'))} "
+    f"du revenu net, au plus {_fc(_ch('charge_pensions_plafond'))} FCFA (sans limite si décision de justice "
+    "ou preuve d'un montant supérieur) | art. 55-1 |",
+    "| Déficits de l'exercice de liquidation en cas de cession ou cessation d'entreprise | pertes des "
+    "trois années précédentes comprises | art. 55-2 |",
+    f"| Versements volontaires pour la retraite | {repere.taux(_ch('charge_retraite_taux'))} des "
+    "traitements, salaires et avantages en nature | art. 55-3 |",
+    f"| Primes d'assurance sur la vie | {repere.taux(_ch('charge_assurance_vie_taux'))} du revenu net, au "
+    f"plus {_fc(_ch('charge_assurance_vie_plafond'))} FCFA plus "
+    f"{_fc(_ch('charge_assurance_vie_par_enfant'))} FCFA par enfant à charge | art. 55-4 |",
+    f"| Dons aux œuvres et organismes agréés | {repere.taux(_ch('charge_dons_taux'))} du revenu net avant "
+    "charges | art. 55-5 |",
+    "| Zakat versée à un organisme agréé par l'État | limites fixées par décision du ministre des "
+    "Finances | art. 55-6 |",
+    "| Intérêts d'emprunt pour l'habitation principale au Sénégal | sur production du tableau "
+    "d'amortissement | art. 55-7 |",
+]))
+```
 
 *Note de lecture* : [@cgi2012, art. 55, p. 1464] ; francs CFA courants. Depuis 2018, les lots de
 la Loterie nationale sénégalaise et des autres loteries autorisées ne sont pas comptés dans le
@@ -647,18 +666,23 @@ sur les plus-values aux profits réalisés par l'intermédiaire d'une société 
 gestion domicilié au Sénégal, les autres plus-values devant être déclarées par le bénéficiaire
 [@lfr2022, art. 52, p. 599].
 
-| Revenu | Taux, revenus 2013 (%) | Taux depuis 2022 (%) |
-|---|---:|---:|
-| Plus-values sur valeurs mobilières | 25 | 25 (si réalisées par un intermédiaire domicilié au Sénégal) |
-| Dividendes : actions et parts de sociétés passibles de l'impôt sur les sociétés | 10 | 10 |
-| Revenus d'obligations | 13 | 13 |
-| Obligations émises au Sénégal, à échéance d'au moins cinq ans | 6 | 6 |
-| Lots | 15 | 15 |
-| Autres revenus de capitaux mobiliers (jetons de présence, créances, dépôts) | 16 | 16 |
-| Intérêts des comptes de dépôt et comptes courants bancaires | 8 | 8 |
-| Intérêts des bons de caisse (libératoire de tous impôts) | 20 | 20 |
-
-: Taux des retenues à la source sur les revenus de capitaux mobiliers, revenus 2013 et depuis 2022 {#tbl-ir-capitaux}
+```{python}
+#| label: tbl-ir-capitaux
+#| tbl-cap: "Taux des retenues à la source sur les revenus de capitaux mobiliers, revenus 2013 et au 1er janvier 2026"
+#| output: asis
+# Valeurs du dispositif (`capitaux_mobiliers`, selon [parametres] source).
+_prm_cm = _disp_ir.parametre("capitaux_mobiliers")
+_cm13 = repere.en_vigueur(_disp_ir, "capitaux_mobiliers", _inst, "2013-01-01").valeur
+_cm26 = repere.en_vigueur(_disp_ir, "capitaux_mobiliers", _inst, "2026-01-01").valeur
+def _pc(x):
+    return f"{round(x * 100, 2):g}".replace(".", ",")
+_l = ["| Revenu | Taux, revenus 2013 (%) | Taux au 1er janvier 2026 (%) |", "|---|---:|---:|"]
+for _k, _lib in _prm_cm.libelles.items():
+    _suite = (" (si réalisées par un intermédiaire domicilié au Sénégal)"
+              if _k == "plus_values" else "")
+    _l.append(f"| {_lib} | {_pc(_cm13[_k])} | {_pc(_cm26[_k])}{_suite} |")
+Markdown("\n".join(_l))
+```
 
 *Note de lecture* : [@cgi2012, art. 173-2, p. 1485 ; @lfr2022, art. 52, p. 599].
 
