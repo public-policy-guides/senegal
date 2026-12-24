@@ -272,11 +272,24 @@ Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-0
 
 ## Contrôle CI non bloquant (signalé par la session policy-lab-deploy, 20/12/2026, chantier D11 du socle)
 
-- [ ] `editorial` : `jargon_depouillement` en échec dans l'étape « Contrôles du guide (ppg-verify-all --no-render) »
+- [x] (vérifié le 24/12 : `editorial` vert, PR #50) `editorial` : `jargon_depouillement` en échec dans l'étape « Contrôles du guide (ppg-verify-all --no-render) »
   du CI (run 50606312233). Cause : « n'a pas été consulté » dans `site/fr/fiscalite/_impot_revenu.qmd:116`
   (tournure de dépouillement interdite sur la page publiée). Reformuler (ou sortir l'aveu vers ce backlog), puis
   `ppg-verify-all`. Bloque le passage de l'étape en bloquant dans les huit guides (gabarit du socle) : prévenir
   la session policy-lab-deploy une fois vert.
+
+## CI du main remise au vert (24/12/2026, PR #50)
+
+pages.yml rouge depuis #46 (avant le renommage ppg-core). Corrigé : arbre du modèle recapturé
+(`ppg-coverage --module openfisca_senegal:CountryTaxBenefitSystem --write-tree data/arbre-modele.yml`, à refaire
+à chaque version du modèle — sinon `inventaire` rouge) ; aperçus, besoins, blocs engendrés régénérés ; plan du
+volume complété (annexe séries longues) ; sous-section « Les sept étapes » dans l'IR ; sources coloniales du
+catalogue sans chemin interne ; golden recapturé (fusion du quotient familial dans l'IR).
+Reports :
+- [ ] Le workflow ne tourne pas sur les PR (push main seulement) : une PR n'est pas contrôlée avant fusion.
+  Option : ajouter `pull_request` avec déploiement conditionné à `main` (décision : gabarit du socle, huit guides).
+- [ ] Les `caveats` du catalogue citent encore `scripts/…` et `data/seriescache/…` (non publiés aujourd'hui ;
+  à surveiller si le rendu les affiche un jour).
 
 ## Période coloniale et 1960-1992 : ce que donnent les données de Cogneau (23/12)
 
