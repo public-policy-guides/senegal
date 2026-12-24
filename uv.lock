@@ -2097,7 +2097,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#3cde3d364ea4094f41851769260e7bc10bc8b5c3" }
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#308410a4d841a2d97e90e969c957b6af32831fe8" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },

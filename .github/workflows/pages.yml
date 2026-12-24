@@ -4,6 +4,10 @@ name: Déployer le site (GitHub Pages)
 on:
   push:
     branches: [main]
+  # Une PR vers main est contrôlée (verify-all, rendu, golden, recette) sans rien publier : les étapes de
+  # publication et le job deploy ne tournent que sur main.
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -12,7 +16,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Un groupe par référence : une PR n'annule pas un déploiement du main.
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -85,12 +90,14 @@ jobs:
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
       - name: Préparer l'artefact Pages
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
           path: _public
 
   deploy:
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -99,3 +106,13 @@ jobs:
       - name: Déployer sur Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # Mirror (tax-benefit.org): notified after each deployment when the MIRROR_WEBHOOK_URL secret
+      # is set (organisation secret, shared by every guide); no-op otherwise. Never fails the run.
+      - name: Notify the mirror
+        env:
+          MIRROR_WEBHOOK_URL: ${{ secrets.MIRROR_WEBHOOK_URL }}
+          MIRROR_WEBHOOK_SECRET: ${{ secrets.MIRROR_WEBHOOK_SECRET }}
+        run: |
+          if [ -z "$MIRROR_WEBHOOK_URL" ]; then echo "No mirror webhook (MIRROR_WEBHOOK_URL unset)"; exit 0; fi
+          curl -fsS -m 30 -X POST -H "X-Mirror-Secret: $MIRROR_WEBHOOK_SECRET" -d "repository=$GITHUB_REPOSITORY&sha=$GITHUB_SHA" "$MIRROR_WEBHOOK_URL" || echo "::warning::mirror webhook failed"
