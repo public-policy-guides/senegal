@@ -43,12 +43,42 @@ etapes:
         url: http://www.fiduciasn.com/images/cgi_fondas.pdf
         lecture: PDF lu le 19/12/2026 (juriste), p. PDF 111-112 ; corroboré par le wiki openfisca-senegal et maketaxfair
 
-  - periode: revenus 2004
-    nature: Modifications du CGI, dont l'institution de la contribution globale unique (CGU)
-    date_effet: "2004-02-06"
-    statut: annonce
+  - periode: 2004 (contribution globale unique)
+    id: cgu-2004
+    nature: >
+      Institution de la contribution globale unique (CGI de 1992, art. 74 à 83) : impôt synthétique
+      des personnes physiques dont le chiffre d'affaires n'excède pas 50 millions de FCFA (livraisons
+      de biens) ou 25 millions (prestations de services), représentatif de l'impôt sur le revenu, de
+      la TVA, de la patente, de la licence, de l'impôt du minimum fiscal et de la contribution
+      forfaitaire à la charge de l'employeur ; montant forfaitaire par tranche de chiffre d'affaires
+      (art. 77), un tarif pour les prestataires de services, un pour les commerçants. Applicable à
+      compter du 1er janvier 2004 (art. 6).
+    date_effet: "2004-01-01"
+    statut: verifie
     textes:
-      - titre: Loi n° 2004-12 du 6 février 2004 modifiant le CGI
+      - titre: Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général des impôts
+        article: art. 4 (CGI art. 74 à 83) et 6
+        jo: J.O. n° 6149 du 23-02-2004
+        url: http://www.jo.gouv.sn/spip.php?article496
+        lecture: transcription du J.O. sur jo.gouv.sn, lue via web.archive.org (capture du 20-08-2022), 24/12/2026
+
+  - periode: 2007-2012 (contribution globale unique)
+    id: cgu-2007
+    nature: >
+      Nouveau tarif de la contribution globale unique (art. 77 ter) : prestataires de services ;
+      commerçants, tarif A (produits alimentaires et ciment) et tarif B (autres produits), le tarif B
+      s'appliquant aux revendeurs mixtes (art. 77 quater). La loi ne porte pas de clause d'effet ; la
+      CGU d'une année étant établie sur le chiffre d'affaires de l'année précédente (art. 78), le
+      tarif est daté de la CGU de 2007, première année établie après la loi (date conventionnelle,
+      celle du modèle OpenFisca).
+    date_effet: "2007-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2006-17 du 30 juin 2006 modifiant certaines dispositions du Code général des impôts
+        article: art. 77 ter et 77 quater
+        jo: J.O. n° 6291 du 05-08-2006
+        url: http://www.jo.gouv.sn/spip.php?article4921
+        lecture: transcription du J.O. sur jo.gouv.sn, lue via web.archive.org, 24/12/2026
 
   - periode: revenus 2013
     nature: >
@@ -330,6 +360,48 @@ parametres:
     valeurs:
       "2013-01-01": [[0, 0.02], [10000000, 0.03], [37000000, 0.038]]
       "2020-01-01": [[0, 0.02]]
+  # Contribution globale unique d'avant 2013 : montants forfaitaires par tranche de chiffre
+  # d'affaires (« seuil, montant » et non « seuil, taux »). Tarif de 2004 : loi 2004-12, art. 4
+  # (CGI art. 77), J.O. 6149 ; tarif de 2007 : loi 2006-17, art. 77 ter, J.O. 6291 (transcriptions
+  # du J.O. sur jo.gouv.sn). En 2004, un seul tarif pour tous les commerçants.
+  - id: cgu_forfait_prestataires
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des prestataires de services, montant forfaitaire (art. 77 et 77 ter du CGI de 1992)
+    champ: chiffre d'affaires annuel (25 millions de FCFA au plus) ; seuil = début de la tranche ; montant forfaitaire annuel
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.montants.prestataires_service
+    valeurs:
+      "2004-01-01": [[0, 10000], [330000, 25000], [500000, 50000], [1000000, 100000], [2000000, 200000], [3000000, 400000], [5000000, 800000], [7500000, 1200000], [10000000, 1800000], [15000000, 2200000], [20000000, 3000000]]
+      "2007-01-01": [[0, 10000], [330000, 20000], [500000, 40000], [1000000, 80000], [2000000, 150000], [3000000, 300000], [5000000, 500000], [7500000, 800000], [10000000, 1200000], [15000000, 1400000], [20000000, 2000000]]
+      "2013-01-01": null
+    etapes: {"2004-01-01": cgu-2004, "2007-01-01": cgu-2007}
+  - id: cgu_forfait_ciment_denrees
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des commerçants en produits alimentaires et ciment (tarif A), montant forfaitaire (art. 77 et 77 ter du CGI de 1992)
+    champ: chiffre d'affaires annuel (50 millions de FCFA au plus) ; seuil = début de la tranche ; montant forfaitaire annuel
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.montants.revendeurs_ciment_et_denrees_alimentaires
+    valeurs:
+      # 2004 : tarif unique des commerçants.
+      "2004-01-01": [[0, 5000], [330000, 15000], [500000, 30000], [1000000, 50000], [2000000, 75000], [3000000, 100000], [4000000, 150000], [5000000, 300000], [7500000, 600000], [10000000, 900000], [15000000, 1200000], [20000000, 1500000], [25000000, 1800000], [28000000, 2200000], [31000000, 2500000], [34000000, 2800000], [37000000, 3000000], [41000000, 3200000], [44000000, 3600000], [47000000, 4200000]]
+      "2007-01-01": [[0, 5000], [330000, 12500], [500000, 25250], [1000000, 50000], [2000000, 75000], [3000000, 100000], [4000000, 125000], [5000000, 187500], [7500000, 250000], [10000000, 375000], [15000000, 500000], [20000000, 625000], [25000000, 700000], [28000000, 775000], [31000000, 850000], [34000000, 925000], [37000000, 1025000], [41000000, 1100000], [44000000, 1175000], [47000000, 1250000]]
+      "2013-01-01": null
+    etapes: {"2004-01-01": cgu-2004, "2007-01-01": cgu-2007}
+  - id: cgu_forfait_autres
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des autres commerçants (tarif B), montant forfaitaire (art. 77 et 77 ter du CGI de 1992)
+    champ: chiffre d'affaires annuel (50 millions de FCFA au plus) ; seuil = début de la tranche ; montant forfaitaire annuel
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.montants.autres_producteurs_et_revendeurs
+    valeurs:
+      # 2004 : tarif unique des commerçants.
+      "2004-01-01": [[0, 5000], [330000, 15000], [500000, 30000], [1000000, 50000], [2000000, 75000], [3000000, 100000], [4000000, 150000], [5000000, 300000], [7500000, 600000], [10000000, 900000], [15000000, 1200000], [20000000, 1500000], [25000000, 1800000], [28000000, 2200000], [31000000, 2500000], [34000000, 2800000], [37000000, 3000000], [41000000, 3200000], [44000000, 3600000], [47000000, 4200000]]
+      "2007-01-01": [[0, 5000], [330000, 15000], [500000, 30000], [1000000, 60000], [2000000, 90000], [3000000, 120000], [4000000, 150000], [5000000, 225000], [7500000, 300000], [10000000, 450000], [15000000, 600000], [20000000, 750000], [25000000, 840000], [28000000, 930000], [31000000, 1020000], [34000000, 1110000], [37000000, 1230000], [41000000, 1320000], [44000000, 1410000], [47000000, 1500000]]
+      "2013-01-01": null
+    etapes: {"2004-01-01": cgu-2004, "2007-01-01": cgu-2007}
   - id: cgu_minimum
     datation: revenus
     type: ensemble
