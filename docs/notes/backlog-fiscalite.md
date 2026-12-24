@@ -158,8 +158,9 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - [x] Abattements art. 164/168 b/172 : cinq paramètres reliés aux `abattement_*` du modèle, 0 conflit,
   @tbl-ir-abattements engendré (24/12). Reste en dur la ligne des agents diplomatiques (art. 168 a, 10 %
   / 20 %), absente du modèle.
+- [x] Barème au 1er janvier 2026 (@tbl-ir-bareme-2026) engendré depuis `bareme_ir` (PR #38).
 - [ ] Tableaux encore saisis en dur dans `_impot_revenu.qmd` : charges déductibles (art. 55), retenues
-  sur capitaux mobiliers, CGU, barème 2026 en prose : à déclarer au dispositif et à verser au modèle
+  sur capitaux mobiliers, CGU : à déclarer au dispositif et à verser au modèle
   (CGU : le modèle a `impots_directs/cgu`).
 - [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
 
