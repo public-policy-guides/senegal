@@ -15,8 +15,8 @@ import sys
 from pathlib import Path
 
 import httpx
-from socle.collecte import Provenance, telecharger
-from socle.config import Config
+from ppg_core.collecte import Provenance, telecharger
+from ppg_core.config import Config
 
 from . import pays
 

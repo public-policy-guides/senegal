@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
 dependencies = [
-    "socle-socio-fiscal",
+    "ppg-core",
     "socle-uemoa",
 ]
 
@@ -35,7 +35,7 @@ packages = ["src/reperes_senegal"]
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
 # { path = "../../socle-socio-fiscal", editable = true }.
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = "main" }
 # Le modèle OpenFisca du Sénégal n'est PAS une dépendance du site : les barèmes et valeurs
 # qu'il lit sont figés dans data/instantanes.yml (volet A, socle.instantanes), lui-même versionné

@@ -2,8 +2,8 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "salariés du secteur privé"

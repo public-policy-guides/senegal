@@ -10,7 +10,7 @@ indiqués pour chaque chiffre.
 
 ```{python}
 #| echo: false
-from socle import quarto
+from ppg_core import quarto
 from IPython.display import Markdown
 ```
 

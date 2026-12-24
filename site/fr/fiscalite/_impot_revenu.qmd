@@ -5,10 +5,10 @@
 import sys; sys.path.insert(0, ".")
 import pandas as pd
 from IPython.display import Markdown
-from socle import bareme as bar
-from socle import dispositif, instantanes, repere
-from socle import figtools_riche as fr
-from socle.quarto import racine
+from ppg_core import bareme as bar
+from ppg_core import dispositif, instantanes, repere
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
 
 fr.set_cache_dir(".figcache")  # vues riches (liens de base législative, etc.)
 # Barèmes datés de l'art. 173, lus au J.O. et saisis au dispositif (paramètre `bareme_ir`).
@@ -124,8 +124,8 @@ entre 15 % et 24 %. C'est l'ordre que décrivent Cogneau, Dupraz et Mesplé-Somp
 #| echo: false
 #| output: asis
 sys.path.insert(0, str(racine() / "src"))
-from socle import quarto as _q
-from socle import figtools_riche as _fr
+from ppg_core import quarto as _q
+from ppg_core import figtools_riche as _fr
 from IPython.display import Markdown as _Md
 from reperes_senegal import colonial
 _fr.charger_catalogue(racine() / "catalog.yml")
@@ -439,7 +439,7 @@ FCFA.**
 #| label: fig-ir-tms
 #| echo: false
 #| output: asis
-from socle import frise
+from ppg_core import frise
 
 # Taux marginal supérieur = taux de la dernière tranche de chaque état daté du barème (`bareme_ir`).
 _textes_tms = {"2013-01-01": "Loi n° 2012-31, art. 173", "2022-01-01": "Loi n° 2022-19, art. 173"}
@@ -934,8 +934,8 @@ Les textes qui régissent l'impôt sur le revenu, du plus ancien au plus récent
 
 ```{python}
 #| output: asis
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
 Markdown(dispositif.base_legislative_md(disp))
 ```

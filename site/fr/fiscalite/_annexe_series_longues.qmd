@@ -34,9 +34,9 @@ marchandises, rapportent plus du double de 1925, si bien que 1925 sert d'année 
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
-from socle import quarto
-from socle import figtools_riche as fr
-from socle.quarto import racine
+from ppg_core import quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 
 fr.charger_catalogue(racine() / "catalog.yml")

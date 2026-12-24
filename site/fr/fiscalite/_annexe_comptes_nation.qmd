@@ -15,8 +15,8 @@ PIB.
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
 Markdown(dispositif.chronologie_md(disp))
@@ -64,7 +64,7 @@ Les dispositifs documentés dans ce guide se relient au cadre de la **comptabili
 ```{python}
 #| echo: false
 #| output: asis
-from socle import plan as socle_plan
+from ppg_core import plan as socle_plan
 
 p = socle_plan.charger(racine() / "plan-macro.yml")
 
@@ -95,7 +95,7 @@ fiscales seules).
 ```{python}
 #| echo: false
 #| output: asis
-from socle import cache, quarto
+from ppg_core import cache, quarto
 
 def _num(cell):
     c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
@@ -113,7 +113,7 @@ tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-tofe-recettes", 
 pib21 = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal-base2021", base)}
 
 import pandas as pd
-from socle import figtools_riche as fr
+from ppg_core import figtools_riche as fr
 fr.charger_catalogue(racine() / "catalog.yml")
 annees, ratios, lignes = [], [], []
 for a in sorted(set(pib) & set(tofe)):

@@ -4,9 +4,9 @@ from pathlib import Path
 
 import csv
 
-import socle.frise as frise
-from socle.registre import charger, filtrer
-from socle.serie import charger_catalogue
+import ppg_core.frise as frise
+from ppg_core.registre import charger, filtrer
+from ppg_core.serie import charger_catalogue
 
 from reperes_senegal import pays
 from reperes_senegal.eden_sn import extraire_serie  # import vérifie le câblage avec le cœur

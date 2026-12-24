@@ -7,7 +7,7 @@ obligatoire pour tous les salariés, et un **régime complémentaire des [cadres
 ```{python}
 #| echo: false
 import matplotlib.pyplot as plt
-from socle import quarto
+from ppg_core import quarto
 from IPython.display import Markdown
 ```
 

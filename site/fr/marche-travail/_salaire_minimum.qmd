@@ -2,8 +2,8 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
@@ -15,7 +15,7 @@ Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal 
 ```{python}
 #| echo: false
 #| output: asis
-from socle import cache, figtools_riche as fr
+from ppg_core import cache, figtools_riche as fr
 fr.charger_catalogue(racine() / "catalog.yml")
 ipc = {int(l["periode"]): float(l["valeur"])
        for l in cache.lire("sn-ipc", racine() / "data" / "seriescache")}
