@@ -80,6 +80,21 @@ etapes:
         article: art. 20 (CGI art. 54-III)
         jo: J.O. n° 7082 du 30-03-2018, p. 341
 
+  - periode: revenus 2020 (contribution globale unique)
+    nature: >
+      Contribution globale unique : le barème progressif par tranches de chiffre d'affaires de
+      l'art. 141-I (2013-2019) est remplacé par un taux unique de 5 % pour les prestataires de
+      services et de 2 % pour les commerçants et producteurs ; abrogation de l'art. 142 (tarif des
+      revendeurs mixtes). Le minimum de perception (art. 141-II) est inchangé. Pas de clause
+      d'entrée en vigueur propre : date d'effet retenue, le 1er janvier 2020 (année de la loi de
+      finances). Aucune autre modification de l'art. 141 relevée dans le corpus 2020-2026.
+    date_effet: "2020-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020
+        article: art. 22 (abroge l'art. 142 du CGI) et 27 (CGI art. 141-I)
+        jo: J.O. n° 7247 du 23-12-2019, p. 3300
+
   - periode: revenus 2020 (mesure temporaire COVID-19)
     nature: >
       Subvention directe égale aux retenues d'impôts et taxes sur traitements et salaires dues
@@ -267,3 +282,53 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_benefice
     valeurs: {"2013-01-01": 0.15}
+
+  # Contribution globale unique (CGI 2012, art. 141) : loi 2012-31, J.O. 6706 du 31-12-2012,
+  # p. 1478 (barèmes lus sur l'image, 24/12/2026) ; taux uniques depuis la loi 2019-17 (LF 2020),
+  # art. 27, J.O. 7247 du 23-12-2019, p. 3300 (couche texte). Assiette : chiffre d'affaires annuel,
+  # régime réservé aux personnes physiques dont le chiffre d'affaires n'excède pas 50 M FCFA
+  # (art. 135). Seuil = début de la tranche.
+  - id: cgu_prestataires
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des prestataires de services (art. 141-I du CGI)
+    champ: chiffre d'affaires annuel (50 millions de FCFA au plus) ; seuil = début de la tranche
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.taux.prestataires_service
+    valeurs:
+      "2013-01-01": [[0, 0.04], [500000, 0.05], [3000000, 0.06], [10000000, 0.07], [37000000, 0.08]]
+      "2020-01-01": [[0, 0.05]]
+  - id: cgu_revendeurs_ciment_denrees
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des revendeurs de ciment et de denrées alimentaires (art. 141-I du CGI)
+    champ: chiffre d'affaires annuel (50 millions de FCFA au plus) ; seuil = début de la tranche
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.taux.revendeurs_ciment_et_denrees_alimentaires
+    valeurs:
+      "2013-01-01": [[0, 0.01], [10000000, 0.02], [37000000, 0.028]]
+      # Depuis 2020 : taux unique des commerçants et producteurs.
+      "2020-01-01": [[0, 0.02]]
+  - id: cgu_autres_commercants
+    datation: revenus
+    type: bareme
+    libelle: Contribution globale unique des autres producteurs et revendeurs (art. 141-I du CGI)
+    champ: chiffre d'affaires annuel (50 millions de FCFA au plus) ; seuil = début de la tranche
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.taux.autres_producteurs_et_revendeurs
+    valeurs:
+      "2013-01-01": [[0, 0.02], [10000000, 0.03], [37000000, 0.038]]
+      "2020-01-01": [[0, 0.02]]
+  - id: cgu_minimum
+    datation: revenus
+    type: ensemble
+    libelle: Minimum de perception de la contribution globale unique (art. 141-II du CGI)
+    champ: montant annuel ; la loi distingue prestataires (30 000 F) et commerçants (25 000 F)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.cgu.minimum
+    libelles: {prestataires_service: "Prestataires de services",
+               revendeurs_ciment_et_denrees_alimentaires: "Revendeurs de ciment et de denrées alimentaires",
+               autres_producteurs_et_revendeurs: "Autres producteurs et revendeurs"}
+    valeurs:
+      "2013-01-01": {prestataires_service: 30000, revendeurs_ciment_et_denrees_alimentaires: 25000,
+                     autres_producteurs_et_revendeurs: 25000}
