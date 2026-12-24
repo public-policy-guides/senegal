@@ -153,6 +153,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   1999-01-01 (loi 98-52, clause d'effet non lue). Choix à faire : (a) paramètre distinct dans le modèle
   (`bareme_impot_progressif_par_part`, 1999-2012) — propre, formule `droit_progressif` d'avant 2013 à
   adapter ; (b) redater au 1999-01-01 dans le modèle et laisser le dispositif sans chemin ; recommandé (a).
+  **Décision utilisateur 24/12 : (a).**
   Avertissements « change au 2007-01-01 dans l'instantané (non publiée) » sur `bareme_ir` et
   `parts_maximum` : attendus tant que (a) n'est pas fait.
 - [x] Abattements art. 164/168 b/172 : cinq paramètres reliés aux `abattement_*` du modèle, 0 conflit,
@@ -189,6 +190,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - [ ] Date des droits d'enregistrement du CGI 2012 : 2012-12-31 dans le dispositif ET le modèle, alors que la
   convention du 10/12 (pas de clause d'effet pour le livre III → JO + délai de la loi 70-14) donnerait
   2013-01-04, comme les accises. À redater des deux côtés ensemble (dispositif + modèle), puis recapturer.
+  **Décision utilisateur 24/12 : redater.**
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115).
 
