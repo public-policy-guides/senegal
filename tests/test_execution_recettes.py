@@ -73,3 +73,24 @@ def test_script_relit_pdf(tmp_path):
     assert [r for r in mod.construire()] == [
         {k: (int(v) if k in ("decimales", "page_pdf") else v) for k, v in r.items()} for r in lignes()
     ] or len(mod.construire()) == len(lignes())
+
+
+def test_tableau_admin_lignes():
+    import sys
+    sys.path.insert(0, str(RACINE / "src"))
+    from reperes_senegal import execution
+    t = execution.tableau_admin_lignes(
+        [("tva_interieure_hors_petrole", "TVA intérieure hors pétrole"), ("tva_interieure_petrole", "TVA intérieure pétrole"),
+         ("tva_import", "TVA à l'import"), ("tva_import_petrole", "dont pétrole")], calcul="Somme")
+    assert "| TVA à l'import | 678,9 | 18,4 | 754,6 | 18,5 |" in t
+    assert "&emsp;dont pétrole | 192,6" in t
+    assert "*1\u202f136,6*" in t and "*1\u202f337,0*" in t  # « dont » exclu de la somme
+    assert t.splitlines()[-1].startswith("| Recettes fiscales | 3\u202f693,3 | 100,0 |")
+
+
+def test_sous_lignes_tableau3_additives():
+    d = {(r["poste"], r["periode"]): float(r["valeur_md"] or 0) for r in lignes() if r["nomenclature"] == "administrative"}
+    for a in ("2024", "2025"):
+        assert round(d[("droit_porte_hors_petrole", a)] + d[("droit_porte_petrole", a)], 1) == d[("droits_de_porte", a)]
+        assert round(d[("enregistrement", a)] + d[("timbre", a)], 1) == d[("enregistrement_timbre", a)]
+        assert round(d[("tva_import_hors_petrole", a)] + d[("tva_import_petrole", a)], 1) == d[("tva_import", a)]

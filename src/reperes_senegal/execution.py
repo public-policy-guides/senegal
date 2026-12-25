@@ -80,3 +80,40 @@ def tableau_admin(poste: str, dont: str | None = None, lib_dont: str = "",
         cel += f" {_md(vt)} | {_md(100 * v / vt)} | {_source(r)} |"
         lignes.append(cel)
     return "\n".join(lignes)
+
+
+def tableau_admin_lignes(postes, annees=(2024, 2025), calcul: str | None = None) -> str:
+    """Tableau Markdown de plusieurs lignes du tableau 3 (nomenclature administrative) : une
+    ligne par poste, une colonne de produit et une colonne de part (calcul) par année, puis la
+    ligne des recettes fiscales du même tableau.
+
+    `postes` : liste de postes, ou de couples (poste, libellé affiché) ; un libellé commençant
+    par « dont » est mis en retrait. `calcul` : libellé d'une ligne de somme des postes qui ne
+    commencent pas par « dont », marquée « calcul » (le tableau 3 ne l'imprime pas)."""
+    d = lire("administrative")
+    tete = "| Ligne du tableau 3 |"
+    for a in annees:
+        tete += f" {a}<br>(Md FCFA courants) | Part {a}<br>(%, calcul) |"
+    lignes = [tete + " Source |", "|---|" + "---:|---:|" * len(annees) + "---|"]
+    tot = {a: float(d[("recettes_fiscales", a)]["valeur_md"]) for a in annees}
+    somme = {a: 0.0 for a in annees}
+    for p in postes:
+        poste, lib = p if isinstance(p, tuple) else (p, d[(p, annees[0])]["libelle_imprime"])
+        retrait = lib.startswith("dont")
+        cel = f"| {'&emsp;' if retrait else ''}{lib} |"
+        for a in annees:
+            v = float(d[(poste, a)]["valeur_md"])
+            if not retrait:
+                somme[a] += v
+            cel += f" {_md(v)} | {_md(100 * v / tot[a])} |"
+        lignes.append(cel + f" {_source(d[(poste, annees[-1])])} |")
+    if calcul:
+        cel = f"| *{calcul} (calcul)* |"
+        for a in annees:
+            cel += f" *{_md(somme[a])}* | *{_md(100 * somme[a] / tot[a])}* |"
+        lignes.append(cel + " calcul |")
+    cel = "| Recettes fiscales |"
+    for a in annees:
+        cel += f" {_md(tot[a])} | 100,0 |"
+    lignes.append(cel + f" {_source(d[('recettes_fiscales', annees[-1])])} |")
+    return "\n".join(lignes)

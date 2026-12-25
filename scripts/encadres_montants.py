@@ -1,9 +1,12 @@
 """Montant que le guide publie pour un dispositif, repris dans l'encadré « Dans les comptes »
 (crochet `accounts_boxes.guide_amounts` de plan-macro.yml, lu par `ppg-accounts-boxes`).
 
-Seuls l'impôt sur le revenu et l'impôt sur les sociétés sont chiffrés, par les rapports
-d'exécution budgétaire du MFB (annexe 1, lignes A1111 et A1112, budget général de l'État) :
-voir `reperes_senegal.execution`. Les autres dispositifs gardent « ne chiffre pas encore ».
+Sont chiffrés, par les rapports d'exécution budgétaire du MFB (annexe 1, budget général de
+l'État) : l'impôt sur le revenu (A1111), l'impôt sur les sociétés (A1112), la TVA (A11411), les
+droits de douane (A1151) et les droits d'accises (A1142) ; voir `reperes_senegal.execution`. Les
+droits d'enregistrement n'ont pas de ligne dans l'annexe 1 (le tableau 3 qui les isole commence en
+2024, après l'année des comptes) : ils gardent, comme les autres dispositifs, « ne chiffre pas
+encore ».
 """
 from __future__ import annotations
 
@@ -17,6 +20,9 @@ from reperes_senegal import execution  # noqa: E402
 POSTES = {
     "impot-revenu": ("ir_personnes_physiques", "ligne « à la charge des personnes physiques »"),
     "impot-societes": ("is", "ligne « impôts sur les sociétés et autres entreprises »"),
+    "tva": ("tva", "ligne « impôts sur la valeur ajoutée »"),
+    "droits-douane": ("douane", "ligne « droits de douane et autres droits à l'importation »"),
+    "droits-accises": ("accises", "ligne « accises »"),
 }
 
 

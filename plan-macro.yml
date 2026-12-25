@@ -208,7 +208,7 @@ rattachements:
 # pour « années de comptes définitifs » (note d'analyse 2021-2022, p. 3). La base 2021 ne publie pas
 # de comptes par secteur : jamais de raccord. Les impôts sur les produits (D.21) ne sont pas
 # répartis par secteur : l'encadré donne alors les emplois de l'économie totale (S1). Montant du
-# guide (`guide_amounts`) : impôt sur le revenu et impôt sur les sociétés, lignes A1111 et A1112
+# guide (`guide_amounts`) : IR, IS, TVA, douane, accises, lignes A1111, A1112, A11411, A1151, A1142
 # des rapports d'exécution budgétaire du MFB (budget général) ; les autres : « ne chiffre pas encore ».
 accounts_boxes:
   output: site/fr/encadres-comptes
