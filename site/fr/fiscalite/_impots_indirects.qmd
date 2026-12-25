@@ -93,7 +93,11 @@ seulement. Ces montants ne se raccordent pas à ceux du @tbl-tva-rendement-admin
 
 **De 2019 à 2024, le produit de la TVA croît moins vite que l'ensemble des recettes fiscales :
 +31,6 % contre +53,2 % (calcul).** Il recule de 867,17 milliards de francs CFA en 2019 à
-798,69 milliards en 2020 (−7,9 %, calcul), passe à 913,50 milliards en 2021 et 995,40 milliards
+798,69 milliards en 2020 (−7,9 %, calcul) : le ministère range ce « repli de 68,48 milliards »
+parmi les causes de la baisse des recettes fiscales de 2020, « conséquence de l'effet de la
+pandémie de COVID-19 subi par les secteurs économiques et aussi des mesures prises par le Président
+de la République pour soutenir le secteur privé et maintenir les emplois » [@mfbexec2020t4,
+pp. 4-5]. Il passe à 913,50 milliards en 2021 et 995,40 milliards
 en 2022 (+9,0 %, calcul), quand les recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5],
 puis à 1 164,58 milliards en 2023, avant de revenir à 1 141,16 milliards en 2024 (−2,0 %, calcul).
 Sa part dans les recettes fiscales du budget général revient ainsi de 36,0 % en 2019 à 35,2 % en
@@ -206,7 +210,8 @@ même rapport. Budget général de l'État seulement.
 
 **Les droits à l'importation fournissent un peu moins du sixième des recettes fiscales du budget
 général.** Leur produit recule de 381,64 milliards de francs CFA en 2019 à 345,24 milliards en
-2020 (−9,5 %, calcul), passe à 392,61 milliards en 2021 et 497,20 milliards en 2022 (+26,6 %,
+2020 (−9,5 %, calcul), baisse de 36,40 milliards que le ministère impute, comme celle de la TVA,
+à la pandémie de COVID-19 et aux mesures de soutien [@mfbexec2020t4, pp. 4-5] ; il passe à 392,61 milliards en 2021 et 497,20 milliards en 2022 (+26,6 %,
 calcul), revient à 463,51 milliards en 2023 (−6,8 %, calcul), puis atteint 498,36 milliards en
 2024 ; leur part dans les recettes fiscales est de 15,8 % en 2019, 14,6 % en 2020, 15,1 % en 2021,
 15,9 % en 2022, 13,3 % en 2023 et 13,5 % en 2024 (calcul, @tbl-douane-rendement-msfp). Ce sont des agrégats de recettes

@@ -440,6 +440,13 @@ Reports :
 - Reste (sans décision) : abattement fixe de 1 800 000 F sur les pensions d'avant 1996 (rédaction d'origine de
   l'art. 96, absente de la consolidation de 2008) ; date de début de perception du PCC au Sénégal ; PCC non chiffré
   (ni paramètre du modèle ni ligne des tableaux douaniers) ; BIC 25 % / 330 000 F hors modèle (pas de variable).
+  Point du 28/12 : (1) 1 800 000 F d'avant 1996 : indécidable sans le J.O. 5476 (CGI 1992), pour lequel la
+  décision du 26/12 est de ne pas faire de démarche → en sommeil ; (2) PCC : une recherche web bornée n'apporte rien
+  de mieux que « 2003 au plus tard » (OMC WT/TPR/S/119) → en sommeil ; (3) BIC hors modèle : créer une variable
+  BIC dans openfisca-senegal est une extension du modèle, pas une correction → à trancher (DÉCISION : A. ne rien
+  faire, le guide documente le taux ; B. variable `benefices_industriels_commerciaux` et droit proportionnel 25 %
+  de l'ancien CGI, sans donnée d'enquête pour l'alimenter ; recommandation A tant qu'aucune simulation ne vise les
+  indépendants avant 2013).
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).
 
 ## Rendement de l'IR et de l'IS par les rapports d'exécution budgétaire du MFB (branche `rendement-ir-is`, non commité)
