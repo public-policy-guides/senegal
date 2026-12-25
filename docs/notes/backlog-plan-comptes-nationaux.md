@@ -93,6 +93,9 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   révision EDEN 3 135,5 → 3 058,7.
 - [ ] Montants budgétaires par dispositif (IR, IS, TVA, douane, accises, enregistrement, foncier,
   pensions IPRES/FNR, prestations CSS) : aucun chiffré, donc pas de `MONTANTS_GUIDE`.
+  Piste (27/12) : rapports d'exécution budgétaire T4 2022, 2024, 2025 et PLR 2021 déjà au corpus de
+  sources-afrique-ouest (registre.yml, `sn-rapport-execution-budget-*`) ; T4 2022, p. 2 et annexe 1 : recettes
+  fiscales 3 133,95 Md, détail par impôt à extraire (extracteur-tableaux) pour les `serie_rendement`.
 - [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
   en D.21 (mutations à titre gratuit en D.91, exclues). `ppg-generate` réécrit les figures du barème IR et
   du rendement (couleurs) sans changement de source : écarts du socle installé, non retenus.
