@@ -135,6 +135,8 @@ rattachements:
     # Les mutations à titre gratuit (pour mémoire dans le dispositif) relèvent des impôts en
     # capital (D.91) : hors de ce rattachement.
     # Le SCN 2008 a une sous-opération propre (D.214) ; l'ANSD ne publie que le total D.21.
+    # SCN 2008 (FR) § 7.96 d (mutations à titre onéreux), § 10.207 (successions, donations : D.91),
+    # § 7.97 e (timbres « sur les documents officiels ou sur les chèques » : D.29, hors rattachement).
     operation: D.21
     libelle_operation: Impôts sur les produits
     cote: ressources
@@ -153,7 +155,9 @@ rattachements:
     # Impôt périodique sur la propriété de terrains et de bâtiments utilisés pour produire (y
     # compris les logements occupés par leur propriétaire, production pour compte propre) : autres
     # impôts sur la production (SCN 2008, D.29). La part sur terrains non bâtis détenus hors
-    # production relèverait de D.59, que l'ANSD ne publie pas à part.
+    # production relèverait de D.59, que l'ANSD ne publie pas à part. SCN 2008 (FR) § 7.97 b et
+    # § 8.63 a (« y compris l'utilisation pour des services de logement produits par les
+    # propriétaires-occupants »), vérifié le 28/12.
     operation: D.29
     libelle_operation: Autres impôts sur la production
     cote: ressources

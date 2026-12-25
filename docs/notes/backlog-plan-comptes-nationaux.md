@@ -118,8 +118,9 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   - [x] Commentaire de plan-macro.yml (bloc accounts_boxes) : déjà à jour (IR, IS, TVA, douane, accises).
   - [x] Annexe 1 2024, colonnes TRIM_3/TRIM_4 : la colonne imprimée « TRIM_3_2024 » reproduit l'année
     2023 (erreur d'en-tête, contrôlée sur 19 lignes contre le rapport T4 2023) ; 1 164,58 est la TVA 2023.
-    Reste à instruire, faute de source : les baisses de la TVA en 2020 (867,17 → 798,69) et en 2024
-    (1 164,58 → 1 141,16), non expliquées dans le guide.
+    Baisse 2020 de la TVA (−68,48) et de la douane (−36,40) : expliquées par le rapport T4 2020, pp. 4-5
+    (COVID-19, mesures de soutien), citées (28/12). Reste sans source : la baisse 2024 de la TVA
+    (1 164,58 → 1 141,16) ; le rapport T4 2024 ne la commente pas (recherche par mots-clés).
   - [x] Clés `mfbplr2017` à `mfbplr2021` (date : métadonnée du PDF, documents non datés) ; § « La
     rubrique 716 des projets de loi de règlement, 2017-2021 » du chapitre enregistrement
     (`execution.tableau_plr`). Reste : périmètre de la rubrique 716 en 2021 (intitulé « Droits
@@ -144,6 +145,8 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     des impôts directs 1 326,3 (tableau 3) contre A111+A112+A113 = 1 389,6 (reclassement). Non lus :
     commentaires IS des rapports T4 2024/2025, voies et moyens 2024 (détail 7149), PLFR 2026, LFI
     2021-2022, décret de nomenclature budgétaire. Voie directe : DPB du MFB (envoi à un tiers : accord).
-- [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
-  en D.21 (mutations à titre gratuit en D.91, exclues). `ppg-generate` réécrit les figures du barème IR et
+- [x] Rattachements confirmés (28/12) par le SCN 2008 (clé `scn2008`, version française) : taxe-fonciere en
+  D.29 (§ 7.97 b ; propriétaires-occupants compris, § 8.63 a ; reste en D.59), droits-enregistrement en D.21
+  (§ 7.96 d ; successions et donations en D.91, § 10.207). Nuance : timbres résiduels (documents officiels,
+  chèques) en D.29 (§ 7.97 e) ; baux et actes de sociétés non nommés par le SCN (lecture du guide). `ppg-generate` réécrit les figures du barème IR et
   du rendement (couleurs) sans changement de source : écarts du socle installé, non retenus.

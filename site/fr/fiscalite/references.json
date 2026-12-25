@@ -1060,6 +1060,28 @@
       "publisher": "Direction générale du Budget",
       "publisher-place": "Dakar",
       "URL": "https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement"
+    },
+    {
+      "id": "scn2008",
+      "type": "book",
+      "author": [
+        {
+          "literal": "Commission européenne et al."
+        }
+      ],
+      "title": "Système de comptabilité nationale 2008",
+      "issued": {
+        "date-parts": [
+          [
+            2013
+          ]
+        ]
+      },
+      "publisher": "Nations Unies",
+      "publisher-place": "New York",
+      "ISBN": "978-92-1-261223-2",
+      "URL": "https://unstats.un.org/unsd/nationalaccount/docs/sna2008fr.pdf",
+      "note": "Coauteurs : Fonds monétaire international, Organisation de coopération et de développement économiques, Nations Unies, Banque mondiale."
     }
   ]
 }
