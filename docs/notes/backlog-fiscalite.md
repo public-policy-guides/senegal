@@ -427,6 +427,11 @@ Reports :
   la date reste conventionnelle. Vérifié le 26/12 : la liste 1992 de vie-publique.sn saute de 5475 (4 juillet)
   à 5477 (18 juillet) ; les entrées « 500 » (4 juin) et « 561 » (11 avril) sont les 5470 et 5461 mal numérotés.
   Le 5476 n'y est pas : il faudra une autre source (Archives nationales, DGID, bibliothèque), à défaut la date
-  reste conventionnelle. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
+  reste conventionnelle. Le n° et la date (J.O. 5476 du 11 juillet 1992) sont confirmés par les notices
+  Droit-Afrique et BnF. La loi 2004-12 (jo.gouv.sn, article 496) ne modifie pas les art. 96, 99 et 111 (IR). La
+  consolidation de la Librairie numérique africaine exige désormais une connexion. Il ne reste aucune piste
+  gratuite en ligne pour ces trois paramètres, ni pour l'abattement fixe de 1 800 000 F d'avant 1996 (même
+  source). Il faudrait une copie papier ou numérisée du J.O. 5476 (Archives nationales du Sénégal, BnF) :
+  démarche auprès d'un tiers, donc soumise à l'accord de l'utilisateur. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
   identifié). Piste annexe : l'art. 111-I-4° (BIC, al. 2 modifié par la loi 98-52) n'est pas examiné.
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).
