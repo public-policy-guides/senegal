@@ -116,15 +116,18 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   - [ ] Encadré `droits-douane.md` écrit mais inclus dans aucun chapitre (seul `tva.md` l'est dans
     _impots_indirects) : l'inclure ou le fusionner.
   - [ ] Commentaire de plan-macro.yml (bloc accounts_boxes) : liste encore IR/IS seuls comme chiffrés.
-  - [ ] Annexe 1 2024, colonnes TRIM_3/TRIM_4 : A11411 1 164,58 → 1 141,16 (baisse au T4) : instruire
-    le sens des colonnes (cumul ? trimestre ?) avant d'étendre la série.
+  - [x] Annexe 1 2024, colonnes TRIM_3/TRIM_4 : la colonne imprimée « TRIM_3_2024 » reproduit l'année
+    2023 (erreur d'en-tête, contrôlée sur 19 lignes contre le rapport T4 2023) ; 1 164,58 est la TVA 2023.
+    Reste à instruire, faute de source : les baisses de la TVA en 2020 (867,17 → 798,69) et en 2024
+    (1 164,58 → 1 141,16), non expliquées dans le guide.
   - [ ] Clé bibliographique pour le PLR 2021 (ligne 716 « Droits d'enregistrement », 101,77 Md, déjà
     lue dans la table longue) : à verser par le bibliographe pour chiffrer l'enregistrement en 2021.
   - [ ] Développer les sigles PSE, COSEC, PROMAD (tableau 3) et le contenu de A1151, A1142, A1133-A1134.
   - [x] Décision de l'utilisateur (27/12) : le rattachement TVA reste sur l'agrégat des recettes fiscales
     (figure « ce que pèse la fiscalité ») ; la TVA propre est montrée à part (sec-tva-rendement-execution).
-  - [ ] 2023 manquant (rapport T4 2023 non trouvé) ; rapports T4 2019-2021 et PLR 2018-2020/2022-2023 à
-    capturer. Accord de l'utilisateur (27/12) pour les écrire dans ~/data (sources-afrique-ouest, par les
+  - [x] 2023 manquant : rapport T4 2023 capturé (clé `mfbexec2023t4`, annexe 1 p. 28), ainsi que le
+    rapport T4 2020 (clé `mfbexec2020t4`, années 2019-2020) ; séries annexe 1 continues 2019-2024 ;
+    PLR 2017-2021 lus (`sn-plr-*`). Restent PLR 2022-2023 à capturer. Accord de l'utilisateur (27/12) pour les écrire dans ~/data (sources-afrique-ouest, par les
     commandes de collecte du socle, sur une branche puis PR).
   - [ ] Périmètres MSFP ≠ administratifs, à instruire : 2024, IS 610,76 (A1112) contre 420,2 ; douane
     498,36 (A1151) contre droits de porte 411,2 (+ PSE 18,7, COSEC 27,8, PROMAD 45,9 = 503,6, pas égal).

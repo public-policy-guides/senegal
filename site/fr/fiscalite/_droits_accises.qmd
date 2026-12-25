@@ -12,8 +12,8 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 ## Le rendement {#sec-accises-rendement}
 
-**Les droits d'accises rapportent au budget général de l'État de 252 milliards de francs CFA en
-2021 à 351 milliards en 2024, un peu moins du dixième des recettes fiscales, dans la nomenclature
+**Les droits d'accises rapportent au budget général de l'État de 177 milliards de francs CFA en
+2019 à 351 milliards en 2024, entre 7 % et 10 % des recettes fiscales selon l'année, dans la nomenclature
 de l'annexe 1 des rapports d'exécution budgétaire ; le tableau 3 du rapport 2025 n'a pas de ligne
 « accises ».**
 
@@ -23,12 +23,11 @@ financières de l'État ([TOFE](#g-tofe)) publié par la BCEAO n'isole pas les d
 d'exécution du budget de l'État ; ceux du quatrième trimestre donnent les recouvrements de l'année
 entière, pour le seul **budget général** de l'État, selon deux nomenclatures qui ne se raccordent
 pas, présentées au chapitre de l'impôt sur le revenu
-([le rendement](_impot_revenu.html#sec-ir-rendement)) [@mfbexec2022t4, p. 26 ;
-@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11]. Le rapport du quatrième trimestre 2023 n'est pas
-disponible : l'année 2023 manque à la série.
-<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+([le rendement](_impot_revenu.html#sec-ir-rendement)) [@mfbexec2020t4, p. 21 ;
+@mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11].
+L'annexe 1 des rapports de 2020, 2022, 2023 et 2024 couvre sans interruption les années 2019 à 2024.
 
-### Les accises, nomenclature de l'annexe 1, 2021-2024
+### Les accises, nomenclature de l'annexe 1, 2019-2024
 
 Dans l'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
 général », les impôts sur les biens et services (A114) comprennent, après les impôts généraux sur
@@ -38,7 +37,7 @@ produits pétroliers.
 
 ```{python}
 #| label: tbl-accises-rendement-msfp
-#| tbl-cap: "Accises (ligne A1142) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| tbl-cap: "Accises (ligne A1142) dans les recettes du budget général de l'État, 2019-2024 (milliards de FCFA courants)"
 #| output: asis
 import sys
 from IPython.display import Markdown
@@ -49,15 +48,19 @@ Markdown(_exe.tableau_msfp("accises"))
 ```
 
 *Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
-quatrième trimestre (A11 recettes fiscales, A1142 accises) ; le rapport 2022 les imprime en francs
-CFA, arrondis ici à 0,01 milliard. Part : calcul du guide, A1142 rapporté à A11 de la même année
-et du même rapport. n.d. : non disponible. Budget général de l'État seulement.
+quatrième trimestre (A11 recettes fiscales, A1142 accises) : 2019 et 2020 dans le rapport 2020
+(p. 21), 2021 et 2022 dans le rapport 2022 (p. 26), 2023 dans le rapport 2023 (p. 28), 2024 dans
+le rapport 2024 (p. 23) ; montants arrondis ici à 0,01 milliard. Part : calcul du guide, A1142
+rapporté à A11 de la même année et du même rapport. Budget général de l'État seulement.
 
-**De 2021 à 2024, le produit des accises suit à peu près celui des recettes fiscales.** Il passe
-de 252,04 milliards de francs CFA en 2021 à 307,62 milliards en 2022 (+22,1 %, calcul), quand les
-recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5], puis à 351,03 milliards en 2024 ;
-sa part dans les recettes fiscales reste comprise entre 9,5 % et 9,8 % (calcul,
-@tbl-accises-rendement-msfp). Ce sont des agrégats de recettes en francs courants, rapportés aux
+**De 2019 à 2024, le produit des accises fait presque doubler (+97,9 %, calcul), quand les
+recettes fiscales progressent de 53,2 % (calcul), mais par à-coups.** Il passe de 177,41 milliards
+de francs CFA en 2019 à 243,07 milliards en 2020 (+37,0 %, calcul), 252,04 milliards en 2021 et
+307,62 milliards en 2022 (+22,1 %, calcul), quand les recettes fiscales progressent de 20,9 %
+[@mfbexec2022t4, p. 5], revient à 290,01 milliards en 2023 (−5,7 %, calcul), puis atteint
+351,03 milliards en 2024. Sa part dans les recettes fiscales passe de 7,4 % en 2019 à 10,3 % en
+2020, reste entre 9,7 % et 9,8 % en 2021 et 2022, tombe à 8,3 % en 2023 et remonte à 9,5 % en 2024
+(calcul, @tbl-accises-rendement-msfp). Ce sont des agrégats de recettes en francs courants, rapportés aux
 recettes fiscales plutôt qu'à un indice de prix.
 
 ### Les taxes spécifiques du tableau 3, nomenclature administrative, 2024-2025

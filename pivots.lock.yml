@@ -41,3 +41,8 @@ pivots:
     # EDEN direct du 2026-11-27 ; le miroir DBnomics 2025-03-19 donnait 2022 = 3 135,5 (contre 3 058,7).
     millesime: "2026-11-27"
     series: [sn-recettes-fiscales]
+    ignorer:
+      # Rapport d'exécution 2019-T4 (MFB, annexe_2019) : A11 2019 = 2 410,01 (Md, 2 décimales), valeur du
+      # ministère distincte du TOFE (2 410,0 en vigueur ; 2 410,011 en 2021) ; l'arrondi coïncide avec l'ancien millésime.
+      - sn-execution-annexe2019-recettes-fiscales
+      - sn-execution-recettes-detail

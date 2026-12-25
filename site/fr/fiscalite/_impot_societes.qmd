@@ -12,8 +12,8 @@ L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **
 
 **L'impôt sur les sociétés n'apparaît pas dans le tableau des opérations financières de l'État
 publié par la BCEAO, mais les rapports d'exécution budgétaire du ministère des Finances et du
-Budget en chiffrent le produit, selon deux nomenclatures qui ne se raccordent pas : de 340
-milliards de francs CFA en 2021 à 611 milliards en 2024 dans la première, 463 milliards en 2025
+Budget en chiffrent le produit, selon deux nomenclatures qui ne se raccordent pas : de 350
+milliards de francs CFA en 2019 à 611 milliards en 2024 dans la première, 463 milliards en 2025
 dans la seconde.**
 
 Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Dans le tableau des
@@ -22,24 +22,25 @@ opérations financières de l'État ([TOFE](#g-tofe)), l'impôt sur les sociét�
 [@bceaoeden]. Les rapports trimestriels d'exécution budgétaire du ministère des Finances et du
 Budget détaillent en revanche les recettes par impôt ; ceux du quatrième trimestre donnent les
 recouvrements de l'année entière, pour le seul **budget général** de l'État
-[@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11]. Les deux nomenclatures
+[@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23 ;
+@mfbexec2025t4, p. 11]. Les deux nomenclatures
 employées sont présentées au chapitre de l'impôt sur le revenu
 ([le rendement](_impot_revenu.html#sec-ir-rendement)).
 
-### Les impôts sur les sociétés et autres entreprises, nomenclature de l'annexe 1, 2021-2024
+### Les impôts sur les sociétés et autres entreprises, nomenclature de l'annexe 1, 2019-2024
 
 Dans l'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
 général », les impôts sur le revenu, les bénéfices et les gains en capital (A111) se partagent
 entre impôts « à la charge des personnes physiques » (A1111), impôts « sur les sociétés et autres
 entreprises » (A1112) et impôts « non ventilables » (A1113) [@mfbexec2022t4, p. 26]. La ligne
 A1112 est la plus proche de l'impôt sur les sociétés ; les rapports ne disent pas si elle comprend
-l'impôt minimum forfaitaire ou les retenues sur les revenus de capitaux. L'année 2023 manque : le
-rapport du quatrième trimestre 2023 n'est pas disponible.
-<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+l'impôt minimum forfaitaire ou les retenues sur les revenus de capitaux. Les rapports du quatrième
+trimestre 2020, 2022, 2023 et 2024 donnent ensemble une série continue de 2019 à 2024
+[@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23].
 
 ```{python}
 #| label: tbl-is-rendement-msfp
-#| tbl-cap: "Impôts sur les sociétés et autres entreprises (ligne A1112) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| tbl-cap: "Impôts sur les sociétés et autres entreprises (ligne A1112) dans les recettes du budget général de l'État, 2019-2024 (milliards de FCFA courants)"
 #| output: asis
 import sys
 from IPython.display import Markdown
@@ -50,16 +51,20 @@ Markdown(_exe.tableau_msfp("is"))
 ```
 
 *Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
-quatrième trimestre (A11 recettes fiscales, A1112 impôts sur les sociétés et autres entreprises) ;
-le rapport 2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part : calcul du guide,
-A1112 rapporté à A11 de la même année et du même rapport. n.d. : non disponible. Budget général
-de l'État seulement.
+quatrième trimestre (A11 recettes fiscales, A1112 impôts sur les sociétés et autres entreprises) :
+2019 et 2020 dans le rapport 2020 (p. 21), 2021 et 2022 dans le rapport 2022 (p. 26), 2023 dans le
+rapport 2023 (p. 28), 2024 dans le rapport 2024 (p. 23). Les rapports 2022 et 2023 impriment les
+montants en francs CFA, le rapport 2020 en milliards à trois décimales ; ils sont arrondis ici à
+0,01 milliard. Part : calcul du guide, A1112 rapporté à A11 de la même année et du même rapport.
+Budget général de l'État seulement.
 
-**De 2021 à 2024, la part des impôts sur les sociétés et autres entreprises dans les recettes
-fiscales du budget général s'élève de 13,1 % à 16,5 %.** Leur produit passe de 340,46 milliards
-de francs CFA en 2021 à 450,24 milliards en 2022 (+32,2 %, calcul), puis 610,76 milliards en 2024
-(@tbl-is-rendement-msfp) ; les recettes fiscales progressent de 20,9 % de 2021 à 2022
-[@mfbexec2022t4, p. 5]. Le taux de droit commun reste, sur la période et en l'état des textes
+**De 2019 à 2024, la part des impôts sur les sociétés et autres entreprises dans les recettes
+fiscales du budget général passe de 14,5 % à 16,5 %, après un point bas de 13,1 % en 2021.** Leur
+produit, de 349,96 milliards de francs CFA en 2019 et 353,88 milliards en 2020, recule à
+340,46 milliards en 2021 (−3,8 %, calcul), puis atteint 450,24 milliards en 2022 (+32,2 %, calcul),
+508,98 milliards en 2023 et 610,76 milliards en 2024 (@tbl-is-rendement-msfp) ; les recettes
+fiscales progressent de 20,9 % de 2021 à 2022 [@mfbexec2022t4, p. 5] et de 53,2 % de 2019 à 2024
+(calcul). Le taux de droit commun reste, sur la période et en l'état des textes
 identifiés, celui de 30 % fixé par le Code de 2012 (@sec-is-taux). Ce sont des agrégats de recettes en francs courants, rapportés aux
 recettes fiscales plutôt qu'à un indice de prix.
 

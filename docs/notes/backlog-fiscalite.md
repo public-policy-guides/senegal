@@ -452,15 +452,17 @@ administratif 2024, 2025) ; passages aux comptes (2022 : A1111 525,08 Md contre 
 558 040 M ; A1112 450,24 Md contre D.5 sociétés 510 162 M) ; encadrés « Dans les comptes » IR/IS
 chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guide_amounts`).
 
-- `RECHERCHE ir-rendement-2023` : rapport trimestriel d'exécution budgétaire du quatrième
-  trimestre 2023 (MFB ; finances.gouv.sn, vie-publique.sn, Internet Archive) — année 2023 absente
-  des deux séries (IR et IS).
+- [x] ~~`RECHERCHE ir-rendement-2023`~~ : résolu (branche `recettes-par-impot-2017-2023`) — rapport
+  T4 2023 capturé (clé `mfbexec2023t4`, annexe 1 p. 28) et rapport T4 2020 (clé `mfbexec2020t4`,
+  annexe 1 p. 21 imprimée, années 2019-2020) ; séries `sn-execution-msfp-*` continues 2019-2024 ;
+  ancres retirées et prose des §§ « Le rendement » (IR, IS, TVA, douane, accises, enregistrement)
+  réécrite sur 2019-2024.
 - `RECHERCHE ir-rendement-nomenclatures` : contenu des lignes A1111 / A1112 (annexe 1) et
   « Impôts sur le revenu » / « Impôts sur les sociétés » (tableau 3) ; pourquoi l'IS 2024 vaut
   610,76 Md dans l'une et 420,2 Md dans l'autre (IR : 659,22 contre 747,7) pour des recettes
   fiscales presque identiques (3 692,11 / 3 693,3). Pistes : guide de nomenclature budgétaire
   (directive UEMOA n° 08/2009, nomenclature budgétaire de l'État), DGID, TOFE MFB.
-- **Séries avant 2021** : rapports T4 antérieurs (2013-2020), lois de règlement ; puis ratio au PIB
+- **Séries avant 2019** (2019-2020 faits par le rapport T4 2020) : rapports T4 antérieurs (2013-2018), lois de règlement ; puis ratio au PIB
   par segment de base. Réforme 2013 (IR) à marquer.
 - **Passage aux comptes** : note méthodologique ANSD des comptes des secteurs (D.5 : champ S13,
   patrimoine, base caisse/droits constatés) ; écarts 2022 de 33 Md (IR) et 60 Md (IS) non
