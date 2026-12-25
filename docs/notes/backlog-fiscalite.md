@@ -410,9 +410,20 @@ Reports :
   J.O. 5838 p. 737), seuil de 700 000 F pour les revenus 2005 (LF 2005, art. 22, J.O. 6203 p. 74), fin au
   2013-01-01 (CGI 2012). Chiffres lus sur l'image (l'OCR donnait « 1 % » en 2005). openfisca-senegal PR #140
   (0.29.7) et #141 (0.29.8, référence 2012-31). Accord valeur 129/129, date 127/127, texte 121/121.
+- Fait (26/12) : taux de l'art. 111-3° de l'ancien CGI (10, 13, 15, 16 et 8 %) datés du 1997-01-01 — loi 97-11,
+  art. 3 et 4 al. 2 (J.O. 5742, p. 192 et 195) et loi 97-19 (LFR 1997), art. 4 et 5 (J.O. 5778, p. 571), chiffres
+  vérifiés sur l'image ; abattements de l'art. 114 (10 % retraite avant les 13,2 % de 2005, 15 % du droit
+  progressif) dans la rédaction de la loi 95-06 du 5 janvier 1995 (J.O. 5619, p. 77-78), datés des revenus 1995
+  (date conventionnelle « au plus tard » : seuls 99 a et 114 al. 3 rétroagissent au 1994). Guide : étapes
+  `retenue-1995` et `capitaux-1997`, paramètres `abattement_droit_progressif` et
+  `droit_proportionnel_capitaux_mobiliers` (ensemble sur le nœud `bareme_impot_proportionnel`, rendu possible par
+  core PR #100 : seules les bandes des `libelles` comptent). openfisca-senegal 0.29.9 (PR #142) et 0.29.10
+  (PR #143, loi 2012-31 citée pour la fin des abattements). J.O. 5619 et 5778 inscrits dans
+  `sources/citations-jo.yml`. Accord valeur 132/132, date 130/130, texte 125/125.
 - Reste : abattement forfaitaire de 1 800 000 F sur les pensions d'avant 1996 (art. 96 antérieur) : date et
-  rédaction non établies. Autres taux de l'art. 111 (revenus fonciers 20 %, capitaux mobiliers) et
-  abattements 10 % / 15 % de l'art. 99 c et 114 encore datés du 2007 (branche ceq) dans le modèle, non saisis
-  dans le guide ; piste : J.O. des lois 95-06 et 97-19 (listing vie-publique.sn par année, OCR, image). Le PCC
-  de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non identifié).
+  rédaction non établies. Revenus fonciers 20 % (art. 111-I-2) et frais professionnels 10 % (art. 99 c) encore
+  datés du 2007 (branche ceq) : aucune des lois 95-06, 97-11, 97-19, 98-52 ni la LF 2005 ne les modifie ;
+  vraisemblablement la rédaction du CGI de 1992 (J.O. 5476, introuvable sur vie-publique.sn) — sans ce J.O.,
+  la date reste conventionnelle. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
+  identifié). Piste annexe : l'art. 111-I-4° (BIC, al. 2 modifié par la loi 98-52) n'est pas examiné.
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).

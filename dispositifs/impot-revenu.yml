@@ -48,6 +48,28 @@ etapes:
         url: http://www.fiduciasn.com/images/cgi_fondas.pdf
         lecture: PDF lu le 19/12/2026 (juriste), p. PDF 111-112 ; corroboré par le wiki openfisca-senegal et maketaxfair
 
+  - periode: revenus 1995 (retenue à la source sur les salaires)
+    id: retenue-1995
+    nature: >
+      La loi n° 95-06 réécrit l'article 114 (retenue à la source sur les traitements, salaires,
+      pensions et rentes viagères) : abattement spécial de 20 % des agents de l'État en poste
+      diplomatique ou consulaire pour le droit proportionnel, porté à 40 % hors de la zone CFA
+      pour compenser la dévaluation du franc CFA ; abattement forfaitaire de 10 % représentant les
+      retenues de l'employeur pour la retraite (non opéré sur les pensions et rentes) ; abattement
+      forfaitaire de 15 % pour le calcul du droit progressif. Seuls l'article 99 a et l'alinéa 3
+      de l'article 114 s'appliquent aux revenus perçus à partir du 1er janvier 1994 (art. 3) ; les
+      abattements de 10 % et 15 %, que la loi reprend, figuraient vraisemblablement déjà dans le
+      CGI de 1992 : ils sont datés ici des revenus 1995, première année entière après la loi
+      (en vigueur au plus tard à cette date).
+    date_effet: "1995-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 95-06 du 5 janvier 1995 modifiant les dispositions des articles 99 a, 100, 114, 166, 167, 207, 308 et 490 du Code général des impôts
+        article: exposé des motifs ; art. 1er (CGI art. 99 a et 114) et 3
+        jo: J.O. n° 5619 du 04-02-1995, p. 77-78
+        url: https://www.vie-publique.sn/documents/14233/JO-5619-du-04-fevrier-1995
+        lecture: scan du J.O. lu par OCR, chiffres de l'art. 114 et art. 3 vérifiés sur l'image (p. 77-78), 26/12/2026
+
   - periode: revenus 1996 (pensions)
     id: pensions-1996
     nature: >
@@ -65,6 +87,32 @@ etapes:
         jo: J.O. n° 5742 du 10-05-1997, p. 191-195
         url: https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997
         lecture: scan du J.O. lu par OCR et vérifié (exposé des motifs p. 191, art. 3 p. 192, art. 4 p. 195), 26/12/2026
+
+  - periode: revenus 1997 (capitaux mobiliers)
+    id: capitaux-1997
+    nature: >
+      Harmonisation du régime fiscal des valeurs mobilières au sein de l'UEMOA : le droit
+      proportionnel sur les revenus de capitaux mobiliers (art. 111-3°) est fixé à 10 % pour les
+      produits des actions et parts sociales, 13 % pour les obligations, 15 % pour les lots et
+      16 % pour les revenus des créances, dépôts et cautionnements, ramené à 8 % pour les produits
+      visés au 2e alinéa de l'article 143. La loi de finances rectificative pour 1997 reprend
+      l'article pour y ajouter les jetons de présence et autres rémunérations d'administrateurs
+      (taux de 16 %) et préciser que le prélèvement libératoire ne vise que l'impôt sur le revenu
+      des personnes physiques. Les deux lois s'appliquent à compter du 1er janvier 1997. Les mêmes
+      taux figurent, depuis 2013, à l'article 173-2 du CGI de 2012.
+    date_effet: "1997-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code général des impôts
+        article: art. 3 (CGI art. 111-3°) et 4, alinéa 2
+        jo: J.O. n° 5742 du 10-05-1997, p. 192 et 195
+        url: https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997
+        lecture: scan du J.O. lu par OCR, taux et clause d'effet vérifiés sur l'image, 26/12/2026
+      - titre: Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour l'année 1997
+        article: art. 4 (CGI art. 111-3° et 136) et 5
+        jo: J.O. n° 5778 du 27-12-1997, p. 571
+        url: https://www.vie-publique.sn/documents/2829/JO-5778-du-27-decembre-1997
+        lecture: scan du J.O. lu par OCR, taux et clause d'effet vérifiés sur l'image, 26/12/2026
 
   - periode: 2004 (contribution globale unique)
     id: cgu-2004
@@ -358,9 +406,20 @@ parametres:
     valeurs:
       # 13,2 % : art. 114 réécrit par la loi 2004-39 (LF 2005), art. 22, applicable aux revenus
       # perçus à compter du 1er janvier 2005 (J.O. 6203, p. 74 ; étape salaires-2005).
+      # 10 % : art. 114, 2e tiret, dans la rédaction de la loi 95-06, art. 1er (J.O. 5619, p. 77 ;
+      # revenus 1995, date conventionnelle ; étape retenue-1995).
+      "1995-01-01": 0.10
       "2005-01-01": 0.132
       "2013-01-01": 0.30
-    etapes: {"2005-01-01": salaires-2005}
+    etapes: {"1995-01-01": retenue-1995, "2005-01-01": salaires-2005}
+  - id: abattement_droit_progressif
+    datation: revenus
+    libelle: Abattement forfaitaire pour le calcul du droit progressif en retenue à la source (art. 114 du CGI de 1992)
+    unite: "%"
+    champ: "retenue à la source sur les traitements, salaires, pensions et rentes ; supprimé par le CGI de 2012"
+    chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_forfaitaire
+    valeurs: {"1995-01-01": 0.15, "2013-01-01": null}
+    etapes: {"1995-01-01": retenue-1995}
   - id: abattement_salaires_plafond
     datation: revenus
     libelle: Plafond de l'abattement sur les traitements et salaires (art. 168 b du CGI)
@@ -511,6 +570,26 @@ parametres:
     valeurs:
       "2013-01-01": {prestataires_service: 30000, revendeurs_ciment_et_denrees_alimentaires: 25000,
                      autres_producteurs_et_revendeurs: 25000}
+
+  # Droit proportionnel sur les revenus de capitaux mobiliers (CGI de 1992, art. 111-3°) : lois
+  # 97-11 (J.O. 5742) et 97-19 (J.O. 5778), applicables à compter du 1er janvier 1997. Le nœud du
+  # modèle porte aussi les autres taux de l'art. 111 : seules les bandes de `libelles` comptent.
+  - id: droit_proportionnel_capitaux_mobiliers
+    datation: revenus
+    type: ensemble
+    libelle: Taux du droit proportionnel sur les revenus de capitaux mobiliers (art. 111-3° du CGI de 1992)
+    champ: "mêmes taux, depuis 2013, à l'art. 173-2 du CGI de 2012 (paramètre suivant)"
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel
+    libelles: {actions_interets: "Produits des actions, parts sociales et parts d'intérêts de sociétés passibles de l'impôt sur les sociétés",
+               obligations: "Revenus d'obligations",
+               lots: "Lots",
+               jetons_et_autres_remunerations: "Autres revenus (créances, dépôts, cautionnements ; jetons de présence depuis la LFR 1997)",
+               produits_des_comptes: "Intérêts des comptes de dépôt et comptes courants bancaires (art. 143, 2e alinéa : taux réduit)"}
+    valeurs:
+      "1997-01-01": {actions_interets: 0.10, obligations: 0.13, lots: 0.15,
+                     jetons_et_autres_remunerations: 0.16, produits_des_comptes: 0.08}
+    etapes: {"1997-01-01": capitaux-1997}
 
   # Retenue à la source sur les revenus de capitaux mobiliers (CGI 2012, art. 173-2) : loi 2012-31,
   # J.O. 6706 du 31-12-2012, p. 1485 (OCR, 24/12/2026) ; taux inchangés par la loi 2022-19, art. 52,

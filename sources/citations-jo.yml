@@ -977,6 +977,7 @@ citations:
     les pensions, minimum 1 800 000 F) et art. 4 (pensions imposables à compter du 1er janvier 1996)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape pensions-1996)
+  - dispositifs/impot-revenu.yml (étape capitaux-1997, art. 3 et 4 al. 2)
   fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5742-du-10-mai-1997.pdf
   sha256: 2659fc45866ab4f1ac6a41ec9897a79bec1f5670501cdb3ecd5b085dd278cbe6
   statut_corpus: scan_sans_texte
@@ -1032,3 +1033,38 @@ citations:
   page_jo: 57-60
   verifie_le: '2026-12-25'
   note: Numéro spécial, scan sans couche texte (6 p.), OCR tesseract.
+- jo_numero: 5619
+  jo_date: 1995-02-04
+  url: https://www.vie-publique.sn/docs/5b3b0c71-83b5-4c99-955c-0c620469005c/JO-5619-du-04-fevrier-1995.pdf
+  texte_cite: 'Loi n° 95-06 du 5 janvier 1995 modifiant les dispositions des articles 99 a, 100,
+    114, 166, 167, 207, 308 et 490 du CGI : art. 1er (CGI art. 114, abattements de 20/40 %, 10 % et
+    15 % de la retenue à la source) et art. 3 (art. 99 a et 114 al. 3 applicables aux revenus perçus
+    à partir du 1er janvier 1994)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape retenue-1995)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5619-du-04-fevrier-1995.pdf
+  sha256: 1c815f975d689be5cceef859b296478d3e7a8435f74c70f3c4289b538346788f
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 5-6
+  page_jo: 77 (art. 1er, art. 114), 78 (art. 3)
+  verifie_le: '2026-12-26'
+  note: Scan sans couche texte (8 p.), OCR tesseract 250 dpi ; chiffres vérifiés sur l'image. Les
+    numéros 5615 à 5618 ne portent pas la loi (5617, LF 1995, lois 95-01 et 95-02 ; 5618, loi 95-04).
+- jo_numero: 5778
+  jo_date: 1997-12-27
+  url: https://www.vie-publique.sn/docs/96a31fd7-58a8-452d-9391-eb76e936e8a1/JO-5778-du-27-decembre-1997.pdf
+  texte_cite: 'Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour 1997 :
+    art. 4 (CGI art. 111-3°, taux du droit proportionnel sur les capitaux mobiliers, et art. 136) et
+    art. 5 (applicable à compter du 1er janvier 1997)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape capitaux-1997)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5778-du-27-decembre-1997.pdf
+  sha256: f8dfad920299b45dae214e91c312b01cbb8a4fb94ef0e5b0f5bfe02d89e7b328
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 9
+  page_jo: '571'
+  verifie_le: '2026-12-26'
+  note: Scan sans couche texte (28 p.), OCR tesseract 250 dpi ; taux et clause d'effet vérifiés sur
+    l'image. Les numéros 5776 et 5777 ne portent pas la loi.
