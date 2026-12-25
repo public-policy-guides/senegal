@@ -167,6 +167,25 @@ _metadonnees:
     - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
       (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
       1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
+      commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur le 1er
+      janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+  droits-douane.prelevement_communautaire_solidarite:
+    reference:
+      '2000-01-01':
+      - Acte additionnel n° 07/99 du 8 décembre 1999 (UEMOA), art. 1er (PCS porté
+        à 1 %) et 2 (à compter du 1er janvier 2000), https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+      '2017-07-01':
+      - Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017, art. 1er (PCS fixé
+        à 0,8 % pour compter du 1er juillet 2017), https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+      - Actes additionnels n° 01/2018/CCEG/UEMOA (maintien à 0,8 % en 2019) et n°
+        01/2019/CCEG/UEMOA du 12 juillet 2019 (maintien à 0,80 % à compter du 1er
+        janvier 2020, sans terme ; Bulletin officiel de l'UEMOA n° 105)
+  droits-douane.redevance_statistique:
+    reference:
+    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
+      commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur le 1er
+      janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
   droits-enregistrement.baux:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
@@ -613,13 +632,15 @@ droits-douane.bandes:
   exonere:
     '2000-01-01': 0
   prelevement_communautaire_de_solidarite:
-    '2007-01-01': 0.01
+    '2000-01-01': 0.01
+    '2017-07-01': 0.008
   redevance_statistique:
-    '2007-01-01': 0.01
+    '2000-01-01': 0.01
 droits-douane.prelevement_communautaire_solidarite:
-  '2007-01-01': 0.01
+  '2000-01-01': 0.01
+  '2017-07-01': 0.008
 droits-douane.redevance_statistique:
-  '2007-01-01': 0.01
+  '2000-01-01': 0.01
 droits-enregistrement.baux:
   '2013-01-04': 0.02
   '2015-03-23': 0.02
@@ -652,13 +673,13 @@ impot-revenu.abattement_diplomatique:
   zone_cfa:
     '2013-01-01': 0.1
 impot-revenu.abattement_pensions:
-  '2007-01-01': 0.33333333333
+  '1997-01-01': 0.33333333333
   '2013-01-01': 0.4
 impot-revenu.abattement_pensions_minimum:
-  '2007-01-01': 1800000.0
+  '1997-01-01': 1800000.0
   '2013-01-01': 1800000.0
 impot-revenu.abattement_salaires:
-  '2007-01-01': 0.132
+  '2005-01-01': 0.132
   '2013-01-01': 0.3
 impot-revenu.abattement_salaires_plafond:
   '2013-01-01': 900000.0
@@ -1012,7 +1033,7 @@ impot-revenu.parts_maximum:
   '2007-01-01': 5
   '2013-01-01': 5
 impot-revenu.reduction_artisans:
-  '2007-01-01': 0.15
+  '2013-01-01': 0.15
 impot-revenu.reduction_famille_maximum:
   parts_1:
     '2013-01-01': 0.0

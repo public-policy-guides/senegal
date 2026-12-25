@@ -3,21 +3,28 @@ id: droits-douane
 titre: Droits de douane (tarif extérieur commun)
 etapes:
   - periode: depuis 2000
+    id: tec-uemoa-2000
     nature: >
       Tarif extérieur commun de l'UEMOA (union douanière), adopté par le règlement
-      n° 02/97/CM/UEMOA du 28 novembre 1997 et entré en vigueur le 1er janvier 2000 : droit de
-      douane en quatre catégories (0 %, 5 %, 10 %, 20 %), redevance statistique et prélèvement
-      communautaire de solidarité. Les quatre taux ne sont pas établis ici sur le règlement de
-      1997 : ils viennent du FMI (rapport sur le Sénégal de 2000).
-    # TODO : lire les taux dans le règlement 02/97/CM/UEMOA ; page du rapport FMI 00/91 à noter (document scanné).
+      n° 02/97/CM/UEMOA du 28 novembre 1997, dont les taux entrent en vigueur le 1er janvier 2000
+      (art. 14) : droit de douane en quatre catégories (0 %, 5 %, 10 %, 20 %, art. 7), redevance
+      statistique de 1 % (art. 8) et prélèvement communautaire de solidarité, régi par l'acte
+      additionnel n° 04/96 (art. 11) et porté de 0,5 % à 1 % de la valeur en douane à compter du
+      1er janvier 2000 par l'acte additionnel n° 07/99.
+    # Règlement 02/97 et actes additionnels : lus dans le dépôt core-uemoa
+    # (docs/notes/tec-uemoa-cedeao.md, session mali du 25/12/2026) ; acte 07/99 relu le 25/12/2026.
     date_effet: "2000-01-01"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur commun de l'UEMOA, cité par la préface du TEC de l'UEMOA (édition du 17 janvier 2017), p. 2-3
-        url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - titre: Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur commun de l'UEMOA
+        article: art. 7 (catégories), 8 (redevance statistique), 11 (renvoi au PCS) et 14 (entrée en vigueur)
+        url: https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
       - titre: "FMI, Senegal: Recent Economic Developments, IMF Staff Country Report n° 00/91, 2000 (taux des quatre catégories)"
         lecture: page non vérifiée (document scanné) ; source reprise de la documentation du modèle
+      - titre: Acte additionnel n° 07/99 du 8 décembre 1999 (UEMOA, prélèvement communautaire de solidarité)
+        article: art. 1er (taux porté à 1 %) et 2 (à compter du 1er janvier 2000)
+        url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
 
   - periode: depuis 2015
     nature: >
@@ -32,10 +39,30 @@ etapes:
       - titre: Prélèvements communautaires (RS, PCS, PCC, PUA)
         url: https://www.douanes.ci/node/42571
 
+  - periode: depuis le 1er juillet 2017
+    id: pcs-2017
+    nature: >
+      Le prélèvement communautaire de solidarité de l'UEMOA est ramené de 1 % à 0,8 % de la valeur
+      en douane à compter du 1er juillet 2017, avec l'objectif de le stabiliser à 0,5 % au
+      1er janvier 2019 ; cet objectif n'est pas tenu : le taux est maintenu à 0,8 % pour 2019, puis
+      à compter du 1er janvier 2020, sans terme.
+    # Actes lus dans le dépôt core-uemoa (docs/notes/tec-uemoa-cedeao.md, session mali du 25/12/2026).
+    date_effet: "2017-07-01"
+    statut: verifie
+    textes:
+      - titre: Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction du prélèvement communautaire de solidarité
+        article: art. 1er
+        url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+      - titre: Acte additionnel n° 01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire de solidarité
+        article: art. 1er (maintien à 0,8 % pour 2019)
+        url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf
+      - titre: Acte additionnel n° 01/2019/CCEG/UEMOA du 12 juillet 2019, Bulletin officiel de l'UEMOA n° 105
+        article: art. 1er (maintien à 0,80 % à compter du 1er janvier 2020) et 5
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
+
 # Paramètres chiffrés (socle.repere). Bandes du TEC UEMOA (2000 : quatre catégories, d'après le
 # FMI et le modèle, PR #112) puis CEDEAO (2015 : cinquième bande) ; le nœud du modèle porte
-# aussi la redevance statistique et le PCS, déclarés à part et
-# non publiés tant qu'aucun texte n'en date le taux (dates du modèle : bouche-trou).
+# aussi la redevance statistique et le PCS, déclarés à part (règlement 02/97 et actes additionnels).
 parametres:
   - id: bandes
     type: ensemble
@@ -65,7 +92,11 @@ parametres:
     libelle: Redevance statistique
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.redevance_statistique
+    valeurs: {"2000-01-01": 0.01}
+    etapes: {"2000-01-01": "tec-uemoa-2000#1"}
   - id: prelevement_communautaire_solidarite
     libelle: Prélèvement communautaire de solidarité
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_de_solidarite
+    valeurs: {"2000-01-01": 0.01, "2017-07-01": 0.008}
+    etapes: {"2000-01-01": "tec-uemoa-2000#3", "2017-07-01": pcs-2017}
