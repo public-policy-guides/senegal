@@ -358,14 +358,17 @@ Reports :
 ## Accord guide ↔ modèle, composante texte (SOC-10)
 
 - Fait : ppg-core → fea01f2 (PR #59) ; références légales portées par les feuilles du modèle (openfisca-senegal
-  PR #135, 0.29.2, non publiée sur PyPI — 0.29.1 non plus) ; instantané régénéré ; texte 61/111 → 101/111, plus
-  aucun point « le modèle ne cite aucun acte ».
-- Reste 10 points texte en écart (détail : `uv run ppg-agreement --csv /tmp/x.csv`) :
-  - `droit_fixe_societes` 2020 : l'étape « depuis 2020 » cite les lois 2019-17 et 2019-13 ; la 2019-13 retouche
-    l'art. 472 (points 6 et 8), pas le droit fixe de l'art. 471 : côté guide, rattacher la 2019-13 au seul
-    `societes_titres` (citation `#n` de l'étape) après lecture des deux lois au J.O. (TODO déjà noté au dispositif).
-  - `impot-revenu` 2007 (parts_maximum, demi_part_enfant, abattement_salaires, abattement_pensions,
-    abattement_pensions_minimum, reduction_artisans) : le guide cite la loi 2006-17, le modèle seulement la
-    2012-31 ; à ajouter au modèle après vérification de l'article de la 2006-17.
-  - `cgu_forfait_*` 2013 : le guide cite la 2012-31, le modèle 2004-12 et 2006-17 ; ajouter au modèle la 2012-31
-    (article du CGI 2012 sur la CGU) après lecture.
+  PR #135, 0.29.2) ; texte 61/111 → 101/111.
+- Fait (25/12) : texte 101/111 → 104/105, verrou relevé (`agreement.lock.yml`).
+  - `impot-revenu` 2007 (parts_maximum, demi_part_enfant, abattements, reduction_artisans) : **pas** de
+    référence à ajouter au modèle. La loi 2006-17 (J.O. 6291, transcription jo.gouv.sn article4921 lue le 25/12)
+    modifie les art. 19, 20, 77 à 77 quater, 136, 308 bis, 426, 496, 501, 771 à 773 et 986 du CGI de 1992, mais
+    aucun article de l'IR. L'écart venait de l'outil : le guide ne documente ces paramètres qu'à partir de 2013,
+    et ppg-agreement leur prêtait l'étape `cgu-2007` à la date 2007 du modèle. Correctif dans core (PR #83) :
+    pas de point texte avant la première valeur du guide (111 → 105 points).
+  - `cgu_forfait_*` 2013 : le modèle cite la loi 2012-31, art. 141 (p. 1478) et 720 (abrogation de la loi 92-40,
+    p. 1603) (openfisca-senegal PR #136, 0.29.3, publiée sur PyPI).
+- Reste 1 point : `droit_fixe_societes` 2020. L'étape « depuis 2020 » cite les lois 2019-17 et 2019-13. Or la
+  2019-13 retouche l'art. 472 (points 6 et 8), pas le droit fixe de l'art. 471. À faire côté guide : rattacher la
+  2019-13 au seul `societes_titres` (citation `#n` de l'étape), après lecture des deux lois au J.O. (TODO déjà
+  noté au dispositif).
