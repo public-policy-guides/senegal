@@ -13,8 +13,8 @@ Les **droits d'enregistrement** frappent les actes et mutations : ventes d'immeu
 ## Le rendement {#sec-enregistrement-rendement}
 
 **Les droits d'enregistrement et de timbre rapportent au budget général de l'État 114,4 milliards
-de francs CFA en 2024 et 108,5 milliards en 2025, moins de 3 % des recettes fiscales ; seule la
-nomenclature administrative du rapport 2025 les isole.**
+de francs CFA en 2024 et 108,5 milliards en 2025, moins de 3 % des recettes fiscales ; avant 2024,
+seuls les projets de loi de règlement 2017-2021 les isolent, sous un intitulé qui change en 2021.**
 
 Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Le tableau des opérations
 financières de l'État ([TOFE](#g-tofe)) publié par la BCEAO n'isole pas les droits
@@ -36,6 +36,40 @@ p. 28] ; les rapports ne disent pas que ces lignes
 correspondent aux droits d'enregistrement décrits dans ce chapitre, et le guide ne les y identifie
 pas.
 
+### La rubrique 716 des projets de loi de règlement, 2017-2021
+
+Le projet de loi de règlement arrête chaque année les recouvrements du budget général par rubrique
+de la nomenclature budgétaire. De 2017 à 2020, la rubrique 716 s'intitule « Droits de timbre et
+d'enregistrement » [@mfbplr2017, p. 36 ; @mfbplr2018, p. 26 ; @mfbplr2019, p. 27] ; le projet de
+2020 la détaille, dont droits de timbre (17,68 milliards) et droits d'enregistrement sur le
+patrimoine (21,51 milliards) [@mfbplr2020, p. 38]. En 2021, elle devient « Droits d'enregistrement
+et taxes assimilées » [@mfbplr2021, p. 30].
+
+```{python}
+#| label: tbl-enregistrement-rendement-plr
+#| tbl-cap: "Rubrique 716 (droits de timbre et d'enregistrement) dans les recouvrements du budget général de l'État, projets de loi de règlement, 2017-2021 (milliards de FCFA courants)"
+#| output: asis
+import sys
+from IPython.display import Markdown
+from ppg_core.quarto import racine
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_plr("enregistrement"))
+```
+
+*Note de lecture* : recouvrements (colonne des réalisations) imprimés en francs CFA, arrondis ici
+au centième de milliard ; la page citée est celle de la rubrique 716 (le total des
+recettes fiscales du projet de 2020 est imprimé p. 39). Part : calcul du guide, rubrique rapportée
+au total « 071 recettes fiscales » du même projet. Budget général de l'État seulement. Les projets
+de loi de règlement 2022 et 2023 n'ont pas été trouvés.
+
+**La rubrique fait 2,1 % à 2,3 % des recettes fiscales de 2017 à 2019, recule à 1,7 % en 2020 ;
+elle atteint 4,1 % en 2021, sous un nouvel intitulé.** Elle passe de 49,61 milliards de francs CFA en 2019 à 40,19 milliards en
+2020, puis à 101,77 milliards en 2021, 4,1 % des recettes fiscales (calcul,
+@tbl-enregistrement-rendement-plr). Le changement d'intitulé de 2021 laisse penser que le périmètre
+de la rubrique a changé ; les projets consultés ne le disent pas, et le guide ne compare pas 2021
+aux années antérieures. Ce sont des agrégats en francs courants.
+
 ### Les droits d'enregistrement et de timbre, nomenclature administrative du tableau 3, 2024-2025
 
 Le tableau 3 du rapport du quatrième trimestre 2025, « Situation de mobilisation des recettes à
@@ -47,11 +81,6 @@ timbre » [@mfbexec2025t4, p. 12].
 #| label: tbl-enregistrement-rendement-admin
 #| tbl-cap: "Droits d'enregistrement et de timbre dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
 #| output: asis
-import sys
-from IPython.display import Markdown
-from ppg_core.quarto import racine
-sys.path.insert(0, str(racine() / "src"))
-from reperes_senegal import execution as _exe
 Markdown(_exe.tableau_admin_lignes(
     [("enregistrement_timbre", "3. Droits d'enregistrement et timbre"),
      ("enregistrement", "dont droits d'enregistrement"),
@@ -72,9 +101,10 @@ des marchés administratifs (−18,6 %) », et note que l'évolution des droits 
 toutefois affectée par la dématérialisation progressive et la généralisation des paiements
 électroniques » ; les droits d'enregistrement réalisent 77,1 % de leur objectif [@mfbexec2025t4,
 p. 16]. Ce sont des agrégats de recettes en francs courants, rapportés aux recettes fiscales
-plutôt qu'à un indice de prix. Aucune année antérieure à 2024 n'est chiffrée ici.
+plutôt qu'à un indice de prix. Le tableau 3 et la rubrique 716 relèvent de deux nomenclatures, que
+le guide ne raccorde pas.
 
-<!-- TODO (documentaliste) : série des droits d'enregistrement avant 2024 (projet de loi de règlement 2021, annexe I, ligne 716 « Droits d'enregistrement et taxes assimilées », déjà lue dans data/seriescache/sn-execution-recettes-detail.csv : clé bibliographique à verser ; lois de règlement 2022-2023) ; contenu des lignes A1133 et A1134 de l'annexe 1. -->
+<!-- TODO (documentaliste) : projets de loi de règlement 2022-2023 (introuvables) ; périmètre de la rubrique 716 en 2021 (nouvel intitulé) ; contenu des lignes A1133 et A1134 de l'annexe 1. -->
 
 ## Dans les comptes {#sec-enregistrement-comptes}
 

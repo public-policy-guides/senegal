@@ -235,8 +235,11 @@ Markdown(_exe.tableau_admin_lignes(
 
 *Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
 trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). Les lignes « dont » sont
-comprises dans les droits de porte ; PSE, COSEC et PROMAD ne le sont pas. Le tableau n'en développe
-pas les sigles. Part : calcul du guide, ligne rapportée aux recettes fiscales du même tableau.
+comprises dans les droits de porte ; PSE, COSEC et PROMAD ne le sont pas. La liste des sigles du
+même rapport les développe : « Prélèvement de Soutien au Secteur de l'Énergie » (PSE), « Conseil
+sénégalais des Chargeurs » (COSEC), « Programme de Modernisation de l'Administration des Douanes »
+(PROMAD) [@mfbexec2025t4, p. 5] ; les deux derniers nomment l'organisme ou le programme, non le
+prélèvement lui-même. Part : calcul du guide, ligne rapportée aux recettes fiscales du même tableau.
 Budget général de l'État seulement.
 
 **De 2024 à 2025, les droits de porte progressent de 5,7 %, moins que les recettes fiscales.** Ils
@@ -255,7 +258,7 @@ milliards de francs CFA, les droits de porte du tableau 3 411,2 milliards, soit 
 moins (calcul) ; les trois prélèvements au cordon douanier y font 92,4 milliards (calcul)
 [@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux rapports n'expose le passage d'une
 ligne à l'autre.
-<!-- TODO (documentaliste) : contenu de la ligne A1151 (droits du TEC, redevance statistique, PCS UEMOA, PC CEDEAO, PSE, COSEC, PROMAD ?) et développement des sigles PSE, COSEC, PROMAD (DGD, loi de finances) ; écart 2024 A1151 / droits de porte. -->
+<!-- TODO (documentaliste) : contenu de la ligne A1151 (droits du TEC, redevance statistique, PCS UEMOA, PC CEDEAO, PSE, COSEC, PROMAD ?) ; écart 2024 A1151 / droits de porte. Piste : annexes « voies et moyens » des PLF 2024-2025 (corpus sources-afrique-ouest : PSE, décret 2011-170, p. 27 ; COSEC perçu au cordon douanier). -->
 
 ### Continuités et ruptures
 
@@ -274,7 +277,9 @@ moitié [@cogneau2021taxation, p. 4].
 
 {{< include ../encadres-comptes/tva.md >}}
 
-Les droits de douane relèvent de la même opération : l'ANSD ne publie que le total des impôts sur les produits, sans en séparer la TVA, les droits sur les importations ou les droits d'accises.
+{{< include ../encadres-comptes/droits-douane.md >}}
+
+La TVA et les droits de douane relèvent de la même opération : l'ANSD ne publie que le total des impôts sur les produits, sans en séparer la TVA, les droits sur les importations ou les droits d'accises. Seule la part que le guide chiffre au budget de l'État diffère d'un encadré à l'autre.
 
 ## Des recettes fiscales au chiffre des comptes {#sec-indirects-passage-comptes}
 

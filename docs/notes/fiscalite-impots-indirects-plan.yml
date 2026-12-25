@@ -42,7 +42,8 @@ sections:
     type: comptes
     titre: Dans les comptes
     blocs:
-      # Un seul encadré : TVA et droits de douane relèvent de la même opération publiée (D.21) ;
-      # encadres-comptes/droits-douane.md, identique, n'est pas inclus (le passage le dit).
+      # TVA et droits de douane relèvent de la même opération publiée (D.21) ; les deux encadrés
+      # diffèrent par le montant chiffré au budget de l'État (A11411, A1151).
       - {type: inclusion, chemin: ../encadres-comptes/tva.md}   # ppg-accounts-boxes
+      - {type: inclusion, chemin: ../encadres-comptes/droits-douane.md}   # ppg-accounts-boxes
 base_legislative: [dispositifs/tva.yml, dispositifs/droits-douane.yml]

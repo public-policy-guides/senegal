@@ -113,16 +113,23 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     COSEC, PROMAD), sec-accises-rendement (A1142 ; taxe spécifique pétrole et taxe sur la consommation
     hors pétrole, non dites accises), sec-enregistrement-rendement (tableau 3 seul) ; fonction
     `execution.tableau_admin_lignes` ; encadrés tva, droits-douane, droits-accises chiffrés (2022).
-  - [ ] Encadré `droits-douane.md` écrit mais inclus dans aucun chapitre (seul `tva.md` l'est dans
-    _impots_indirects) : l'inclure ou le fusionner.
-  - [ ] Commentaire de plan-macro.yml (bloc accounts_boxes) : liste encore IR/IS seuls comme chiffrés.
+  - [x] Encadré `droits-douane.md` inclus dans _impots_indirects (§ sec-indirects-comptes), après
+    celui de la TVA : les deux diffèrent désormais par le montant chiffré (28/12, branche encadre-douane).
+  - [x] Commentaire de plan-macro.yml (bloc accounts_boxes) : déjà à jour (IR, IS, TVA, douane, accises).
   - [x] Annexe 1 2024, colonnes TRIM_3/TRIM_4 : la colonne imprimée « TRIM_3_2024 » reproduit l'année
     2023 (erreur d'en-tête, contrôlée sur 19 lignes contre le rapport T4 2023) ; 1 164,58 est la TVA 2023.
     Reste à instruire, faute de source : les baisses de la TVA en 2020 (867,17 → 798,69) et en 2024
     (1 164,58 → 1 141,16), non expliquées dans le guide.
-  - [ ] Clé bibliographique pour le PLR 2021 (ligne 716 « Droits d'enregistrement », 101,77 Md, déjà
-    lue dans la table longue) : à verser par le bibliographe pour chiffrer l'enregistrement en 2021.
-  - [ ] Développer les sigles PSE, COSEC, PROMAD (tableau 3) et le contenu de A1151, A1142, A1133-A1134.
+  - [x] Clés `mfbplr2017` à `mfbplr2021` (date : métadonnée du PDF, documents non datés) ; § « La
+    rubrique 716 des projets de loi de règlement, 2017-2021 » du chapitre enregistrement
+    (`execution.tableau_plr`). Reste : périmètre de la rubrique 716 en 2021 (intitulé « Droits
+    d'enregistrement et taxes assimilées », 101,77 Md contre 40,19 en 2020) non expliqué.
+  - [x] Sigles PSE, COSEC, PROMAD développés (liste des sigles du rapport T4 2025, p. 5).
+  - [ ] Contenu de A1151, A1142, A1133-A1134 : aucune table de passage NBE → MSFP dans le corpus
+    (documentaliste, 28/12). Faits utiles non encore cités (pas de clé) : voies et moyens PLF 2025,
+    p. 25-26 : « droit de porte » = droit de douane + redevance statistique ; codes 7171 droit de douane,
+    7172 redevance statistique, 7174 COSEC, 717903 PROMAD, 7198 PSE (classé avec le FSIPP 7197, hors
+    bloc 717x) ; PSE fixé par le décret 2011-170 (voies et moyens PLF 2024, p. 27).
   - [x] Décision de l'utilisateur (27/12) : le rattachement TVA reste sur l'agrégat des recettes fiscales
     (figure « ce que pèse la fiscalité ») ; la TVA propre est montrée à part (sec-tva-rendement-execution).
   - [x] 2023 manquant : rapport T4 2023 capturé (clé `mfbexec2023t4`, annexe 1 p. 28), ainsi que le
@@ -131,6 +138,12 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     commandes de collecte du socle, sur une branche puis PR).
   - [ ] Périmètres MSFP ≠ administratifs, à instruire : 2024, IS 610,76 (A1112) contre 420,2 ; douane
     498,36 (A1151) contre droits de porte 411,2 (+ PSE 18,7, COSEC 27,8, PROMAD 45,9 = 503,6, pas égal).
+    Instruction du 28/12 (documentaliste, corpus seul) : INDÉCIDABLE, aucun rapport n'expose le passage.
+    Pistes non vérifiées : A1112 « impôts sur les sociétés et autres entreprises » plus large que la
+    ligne IS ; code 7149 « autres impôts directs » (LFI 2024 138,3 Md) peut-être rattaché à A1112 ; total
+    des impôts directs 1 326,3 (tableau 3) contre A111+A112+A113 = 1 389,6 (reclassement). Non lus :
+    commentaires IS des rapports T4 2024/2025, voies et moyens 2024 (détail 7149), PLFR 2026, LFI
+    2021-2022, décret de nomenclature budgétaire. Voie directe : DPB du MFB (envoi à un tiers : accord).
 - [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
   en D.21 (mutations à titre gratuit en D.91, exclues). `ppg-generate` réécrit les figures du barème IR et
   du rendement (couleurs) sans changement de source : écarts du socle installé, non retenus.

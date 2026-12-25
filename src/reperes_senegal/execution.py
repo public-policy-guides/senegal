@@ -10,6 +10,8 @@ mélangées ni raccordées :
   T4 2023 (2023) et T4 2024 (2024). Une période lue dans plusieurs rapports : la ligne `retenu=oui`
   de la table longue seule est utilisée (la colonne « TRIM_3_2024 » du rapport T4 2024 est l'année
   2023, erreur d'en-tête : `retenu=non`) ;
+- `plr` : projets de loi de règlement 2017 à 2021, recouvrements par rubrique de la nomenclature
+  budgétaire (711-719) ;
 - `administrative` : tableau 3 « Situation de mobilisation des recettes » du rapport T4 2025
   (années 2024 et 2025).
 
@@ -25,7 +27,8 @@ RACINE = Path(__file__).resolve().parents[2]
 DETAIL = RACINE / "data" / "seriescache" / "sn-execution-recettes-detail.csv"
 
 # Clé bibliographique du rapport qui imprime chaque millésime (fiscalite/references.json).
-CLES = {"2020-T4": "mfbexec2020t4", "2022-T4": "mfbexec2022t4", "2023-T4": "mfbexec2023t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4"}
+CLES = {"2020-T4": "mfbexec2020t4", "2022-T4": "mfbexec2022t4", "2023-T4": "mfbexec2023t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4",
+        **{f"PLR-{a}": f"mfbplr{a}" for a in range(2017, 2022)}}
 
 
 def lire(nomenclature: str) -> dict[tuple[str, int], dict]:
@@ -119,4 +122,18 @@ def tableau_admin_lignes(postes, annees=(2024, 2025), calcul: str | None = None)
     for a in annees:
         cel += f" {_md(tot[a])} | 100,0 |"
     lignes.append(cel + f" {_source(d[('recettes_fiscales', annees[-1])])} |")
+    return "\n".join(lignes)
+
+
+def tableau_plr(poste: str, annees=(2017, 2018, 2019, 2020, 2021)) -> str:
+    """Tableau Markdown : recouvrements d'une rubrique des projets de loi de règlement, recettes
+    fiscales (rubrique 071) du même document, part (calcul)."""
+    d = lire("plr")
+    lignes = ["| Année | Produit<br>(Md FCFA courants) | Recettes fiscales (071)<br>(Md FCFA courants) "
+              "| Part<br>(%, calcul) | Source |",
+              "|---|---:|---:|---:|---|"]
+    for a in annees:
+        r, t = d[(poste, a)], d[("recettes_fiscales", a)]
+        v, vt = float(r["valeur_md"]), float(t["valeur_md"])
+        lignes.append(f"| {a} | {_md(v, 2)} | {_md(vt, 2)} | {_md(100 * v / vt)} | {_source(r)} |")
     return "\n".join(lignes)
