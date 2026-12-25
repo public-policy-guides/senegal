@@ -2097,7 +2097,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#afd7f7dabeeb73f44db61638674668a702fda2f9" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#3ba3ae95143568c79cb17ec166ab5b7fbb9a215c" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
