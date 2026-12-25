@@ -955,6 +955,111 @@
       "publisher": "Ministère des Finances et du Budget",
       "publisher-place": "Dakar",
       "URL": "https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf"
+    },
+    {
+      "id": "mfbplr2017",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement"
+    },
+    {
+      "id": "mfbplr2018",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2018",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2019",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2020",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement"
     }
   ]
 }
