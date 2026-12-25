@@ -818,6 +818,36 @@
       "publisher": "CEDEAO, Abuja",
       "note": "§ 165-166 : régime définitif du prélèvement communautaire au 1er juillet 2003, décidé au sommet de Dakar de janvier 2003.",
       "URL": "https://www.ecowas.int/wp-content/uploads/2024/08/ENG.-2003-INTERIM-REPORT-OF-THE-EXECUTIVE-SECRETARY-DR-MOHAMED-IBN-CHAMBAS.-EXECUTIVE-SECRETARIAT-ABUJA-JUNE-2003.pdf"
+    },
+    {
+      "id": "ansd2024secteurs",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes des secteurs institutionnels du Sénégal 2014-2022 (base 2014) — classeur de synthèse du 24 décembre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            24
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2024-12/Synthese-compte-secteur_2022_24_12_2024_0.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            22
+          ]
+        ]
+      }
     }
   ]
 }

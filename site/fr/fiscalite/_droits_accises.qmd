@@ -16,7 +16,7 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 ## Des droits d'accises au chiffre des comptes {#sec-accises-passage-comptes}
 
-Le guide ne chiffre pas encore le produit des droits d'accises, et les comptes ne l'isolent pas : l'ANSD publie le seul total des impôts sur les produits, sans détail par impôt, soit 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuille 0S1003, ligne 27).
+Le guide ne chiffre pas encore le produit des droits d'accises, et les comptes ne l'isolent pas : l'ANSD publie le seul total des impôts sur les produits, sans détail par impôt, soit 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 [@ansd2024secteurs, feuille 0S1003, ligne 27].
 
 <!-- TODO (documentaliste) : produit des taxes spécifiques en 2022 (loi de règlement, DGID, DGD) pour situer leur part dans D.21. -->
 

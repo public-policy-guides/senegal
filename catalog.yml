@@ -83,6 +83,10 @@
       sn-recettes-fiscales.csv (KKKFP1004A0AP) : capture EDEN directe du 2026-11-27, postérieure au miroir
       DBnomics (millésime 2025-03-19), qui donne pour 2022 des valeurs plus hautes (3 545,9 et 3 135,5
       contre 3 469,0 et 3 058,7) ; 2015-2021 identiques. On garde la capture directe (plus récente).'
+    - 'sn-tofe-recettes est une série à deux sources : 2023 (3 859,8) ne vient pas d''EDEN (malgré la colonne
+      source du cache) mais du rapport annuel 2025 de la BCEAO (annexe A20, TOFE du Sénégal : recettes et dons
+      3 859,8, recettes fiscales 3 461,8 ; aussi dans le REF de la LFI 2026) ; le miroir EDEN 2025-03-19 donne
+      3 907,8 (sources-afrique-ouest, docs/chaines/pivots.md § BCEAO).'
     - 'Dépenses 2023 : le TOFE EDEN intègre l''audit de la Cour des comptes (février 2025) : solde 2023
       de −2 301 Md, 12,3 % du PIB (la Cour : 2 291 Md, contre 4,9 % annoncés). La GFS du FMI garde les
       chiffres d''avant l''audit (besoin de financement −912 Md). Dans le miroir DBnomics, plusieurs lignes

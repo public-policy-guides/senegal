@@ -164,7 +164,7 @@ rattachements:
     # Pensions en espèces : prestations sociales autres que transferts sociaux en nature (D.62).
     # Secteur qui verse : APU (S13). Le FNR est un compte d'affectation spéciale du Trésor, mais
     # le classement de l'IPRES (S13 ou S12) n'est pas écrit par l'ANSD (recherche « IPRES »,
-    # « CSS », « sécurité sociale » dans Note-methodologique_Vf_17_05_2023.pdf : aucun résultat) ; la note d'analyse des comptes des secteurs 2014-2019 (avril 2022, p. 15) attribue
+    # « CSS », « sécurité sociale » dans Note-methodologique_Vf_17_05_2023.pdf : aucun résultat) ; la note d'analyse des comptes des secteurs 2014-2019 (mars 2022, p. 15) attribue
     # aux cotisations « recouvrées par la CSS, l'IPRES et le FNR » la hausse des cotisations
     # reçues par les administrations publiques (298,1 Md en 2019 = D.61 de S13 du classeur) :
     # lecture du guide retenue le 22/12 : S13 (à revoir si un document de l'ANSD dit autre chose).
