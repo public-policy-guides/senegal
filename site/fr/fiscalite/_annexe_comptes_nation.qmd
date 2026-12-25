@@ -77,12 +77,15 @@ Markdown(table)
 
 Les deux catégories *recette fiscale* et *cotisation* forment les
 [**prélèvements obligatoires**](_glossaire.html#g-prelevements-obligatoires). Pour l'instant, seuls des
-dispositifs de **recette fiscale** (impôt sur le revenu, TVA, droits de douane) sont rattachés ;
+dispositifs de **recette fiscale** sont rattachés ;
 les cotisations sociales et les prestations seront ajoutées à mesure que leurs dispositifs et
 leurs séries de rendement entreront au catalogue. Le rendement chiffré de chaque dispositif est
 présenté dans son chapitre : [impôt sur le revenu](_impot_revenu.html#sec-ir-rendement),
-[impôt sur les sociétés](_impot_societes.html#sec-is-rendement) et
-[impôts indirects](_impots_indirects.html#sec-tva-rendement).
+[impôt sur les sociétés](_impot_societes.html#sec-is-rendement),
+[TVA](_impots_indirects.html#sec-tva-rendement),
+[droits de douane](_impots_indirects.html#sec-douane-rendement),
+[droits d'accises](_droits_accises.html#sec-accises-rendement) et
+[droits d'enregistrement](_droits_enregistrement.html#sec-enregistrement-rendement).
 
 ## Recettes totales de l'État rapportées au PIB
 

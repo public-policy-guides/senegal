@@ -107,7 +107,20 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   - [x] Rendement IR et IS rendu (27/12, branche rendement-ir-is) : § sec-ir-rendement et sec-is-rendement,
     clés `mfbexec2022t4`, `mfbexec2024t4`, `mfbexec2025t4`, module `reperes_senegal.execution`, encadrés
     « Dans les comptes » IR/IS chiffrés (crochet `guide_amounts`, scripts/encadres_montants.py).
-  - [ ] Rendre de même la TVA, la douane, les accises et l'enregistrement dans leurs chapitres.
+  - [x] Rendre de même la TVA, la douane, les accises et l'enregistrement dans leurs chapitres (branche
+    `rendement-indirects`) : § sec-tva-rendement-execution (A11411 ; tableau 3 : TVA intérieure hors
+    pétrole, pétrole, import ; somme « calcul »), sec-douane-rendement (A1151 ; droits de porte, PSE,
+    COSEC, PROMAD), sec-accises-rendement (A1142 ; taxe spécifique pétrole et taxe sur la consommation
+    hors pétrole, non dites accises), sec-enregistrement-rendement (tableau 3 seul) ; fonction
+    `execution.tableau_admin_lignes` ; encadrés tva, droits-douane, droits-accises chiffrés (2022).
+  - [ ] Encadré `droits-douane.md` écrit mais inclus dans aucun chapitre (seul `tva.md` l'est dans
+    _impots_indirects) : l'inclure ou le fusionner.
+  - [ ] Commentaire de plan-macro.yml (bloc accounts_boxes) : liste encore IR/IS seuls comme chiffrés.
+  - [ ] Annexe 1 2024, colonnes TRIM_3/TRIM_4 : A11411 1 164,58 → 1 141,16 (baisse au T4) : instruire
+    le sens des colonnes (cumul ? trimestre ?) avant d'étendre la série.
+  - [ ] Clé bibliographique pour le PLR 2021 (ligne 716 « Droits d'enregistrement », 101,77 Md, déjà
+    lue dans la table longue) : à verser par le bibliographe pour chiffrer l'enregistrement en 2021.
+  - [ ] Développer les sigles PSE, COSEC, PROMAD (tableau 3) et le contenu de A1151, A1142, A1133-A1134.
   - [ ] DÉCISION : brancher `sn-execution-msfp-tva` sur le rattachement TVA ? Il alimente aujourd'hui la
     figure « ce que pèse la fiscalité » (agrégat des recettes fiscales, 2018-2022) ; basculer remplacerait
     l'agrégat par 3 points de TVA. Recommandation : garder l'agrégat et ajouter une série TVA à part.

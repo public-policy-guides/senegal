@@ -42,9 +42,10 @@ est aujourd'hui chiffrée ; on la rattache à la **TVA**
 comme meilleure approximation disponible du bloc des impôts indirects. Les lignes fines
 **« Impôts directs »** (rattachée à l'[impôt sur le revenu](_impot_revenu.html#sec-ir-rendement)) et
 **« Impôts sur le commerce extérieur »** (rattachée aux [droits de douane](#sec-douane-rendement)) sont **vides** (« - ») dans
-ce TOFE, qui ne chiffre donc pas leur rendement propre ; celui de l'impôt sur le revenu et de
-l'impôt sur les sociétés est tiré des rapports d'exécution budgétaire du ministère des Finances
-et du Budget, dans leurs chapitres. On présente le rendement des recettes fiscales et sa part dans les
+ce TOFE, qui ne chiffre donc pas leur rendement propre ; celui-ci est tiré des rapports d'exécution
+budgétaire du ministère des Finances et du Budget, pour la TVA plus bas
+(@sec-tva-rendement-execution), pour les droits de douane, les droits d'accises, les droits
+d'enregistrement, l'impôt sur le revenu et l'impôt sur les sociétés dans leurs sections. On présente d'abord le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
 Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD en base 2014 [@ansd2024cn] ; le montant observé, en prix courants, figure dans l'onglet Données.
 
@@ -52,6 +53,96 @@ Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le
 
 La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+
+#### La TVA, nomenclature de l'annexe 1 des rapports d'exécution budgétaire, 2021-2024 {#sec-tva-rendement-execution}
+
+**La TVA est le premier impôt du budget général de l'État : de 914 milliards de francs CFA en
+2021 à 1 141 milliards en 2024 dans la nomenclature de l'annexe 1, soit près d'un tiers des
+recettes fiscales ; le tableau 3 du rapport 2025 la ventile entre TVA intérieure et TVA à
+l'import, sans en imprimer le total.**
+
+Le ministère des Finances et du Budget publie chaque trimestre un rapport d'exécution du budget de
+l'État ; ceux du quatrième trimestre donnent les recouvrements de l'année entière, pour le seul
+**budget général** de l'État [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ;
+@mfbexec2025t4, p. 11]. Ils emploient deux nomenclatures qui ne se raccordent pas, présentées au
+chapitre de l'impôt sur le revenu ([le rendement](_impot_revenu.html#sec-ir-rendement)) : l'annexe 1
+codée des rapports de 2022 et de 2024 (années 2021, 2022 et 2024), le tableau 3 administratif du
+rapport de 2025 (années 2024 et 2025). Le rapport du quatrième trimestre 2023 n'est pas
+disponible : l'année 2023 manque à la série.
+<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+
+Dans l'annexe 1, « Situation détaillée d'exécution des recettes internes du budget général », les
+impôts sur les biens et services (A114) comprennent les impôts généraux sur les biens et services
+(A1141), dont la ligne A11411 « Impôts sur la valeur ajoutée », puis les accises (A1142)
+[@mfbexec2022t4, p. 26]. Les rapports ne disent pas si la ligne A11411 comprend la TVA perçue en
+douane comme la TVA intérieure ; la ventilation du tableau 3, ci-dessous, porte les deux.
+
+```{python}
+#| label: tbl-tva-rendement-msfp
+#| tbl-cap: "Impôts sur la valeur ajoutée (ligne A11411) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| output: asis
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_msfp("tva"))
+```
+
+*Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
+quatrième trimestre (A11 recettes fiscales, A11411 impôts sur la valeur ajoutée) ; le rapport
+2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part : calcul du guide, A11411
+rapporté à A11 de la même année et du même rapport. n.d. : non disponible. Budget général de
+l'État seulement. Ces montants ne se raccordent pas à ceux du @tbl-tva-rendement-admin.
+
+**De 2021 à 2024, le produit de la TVA croît moins vite que l'ensemble des recettes fiscales.**
+Il passe de 913,50 milliards de francs CFA en 2021 à 995,40 milliards en 2022 (+9,0 %, calcul),
+quand les recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5], puis à 1 141,16
+milliards en 2024. Sa part dans les recettes fiscales du budget général revient ainsi de 35,2 %
+en 2021 à 31,8 % en 2022 et 30,9 % en 2024 (calcul, @tbl-tva-rendement-msfp). Ce sont des
+agrégats de recettes en francs courants, rapportés aux recettes fiscales plutôt qu'à un indice de
+prix.
+
+#### Les lignes de TVA, nomenclature administrative du tableau 3, 2024-2025
+
+Le tableau 3 du rapport du quatrième trimestre 2025, « Situation de mobilisation des recettes à
+fin décembre 2025 », range la TVA dans les « taxes sur biens et services », elles-mêmes partie des
+« impôts indirects (hors FSIPP) » [@mfbexec2025t4, p. 12]. Il n'imprime pas de total de la TVA,
+mais trois lignes : la « TVA intérieure hors pétrole » et la « TVA intérieure pétrole », comptées
+parmi les taxes sur biens et services intérieurs, et la « TVA à l'import », elle-même partagée
+entre produits pétroliers et autres produits.
+
+```{python}
+#| label: tbl-tva-rendement-admin
+#| tbl-cap: "Lignes de TVA du tableau 3 dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_admin_lignes(
+    [("tva_interieure_hors_petrole", "TVA intérieure hors pétrole"),
+     ("tva_interieure_petrole", "TVA intérieure pétrole"),
+     ("tva_import", "TVA à l'import"),
+     ("tva_import_hors_petrole", "dont TVA import hors pétrole"),
+     ("tva_import_petrole", "dont TVA import pétrole")],
+    calcul="Somme des trois lignes de TVA"))
+```
+
+*Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
+trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). Les lignes « dont » sont
+comprises dans la TVA à l'import et ne s'ajoutent pas. La somme des trois lignes de TVA, en
+italique, est un calcul du guide : le tableau ne l'imprime pas. Part : calcul du guide, ligne
+rapportée aux recettes fiscales du même tableau. Budget général de l'État seulement.
+
+**En 2025, la TVA à l'import rapporte plus que la TVA intérieure.** Elle atteint 754,6 milliards
+de francs CFA, dont 232,2 milliards sur les produits pétroliers, contre 566,7 milliards pour la
+TVA intérieure hors pétrole et 15,7 milliards pour la TVA intérieure pétrole ; les trois lignes
+additionnées font 1 337,0 milliards, 32,7 % des recettes fiscales du tableau (calcul,
+@tbl-tva-rendement-admin). Le ministère attribue la progression de la TVA à l'import pétrole au
+« renforcement de la cadence de régularisation des enlèvements au Bureau des Hydrocarbures » et à la
+« régularisation partielle des dettes douanières de la SENELEC (17,7 milliards) », celle de la TVA
+intérieure hors pétrole (+31,4 %) d'abord à « la reprise des flux d'approvisionnement extérieurs
+taxés », et le repli de la TVA intérieure pétrole (−40,7 %) à « la transition énergétique entamée
+par la SENELEC », qui substitue le gaz naturel liquéfié au fuel lourd [@mfbexec2025t4, pp. 13-14].
+
+Pour 2024, la seule année commune, la somme des trois lignes du tableau 3, 1 136,6 milliards de
+francs CFA (calcul), est voisine des 1 141,16 milliards de la ligne A11411 de l'annexe 1
+[@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux rapports ne dit que les deux
+présentations couvrent les mêmes impôts : chaque série se lit pour elle-même.
 
 ## Les droits de douane
 
@@ -75,14 +166,93 @@ définitif [@cedeao2003rapportinterimaire]. La date à laquelle le Sénégal a c
 
 ### Le rendement {#sec-douane-rendement}
 
+**Les droits de douane ne sont pas chiffrés dans le TOFE publié par la BCEAO, mais les rapports
+d'exécution budgétaire du ministère des Finances et du Budget en donnent le produit : de 393
+milliards de francs CFA en 2021 à 498 milliards en 2024 dans la nomenclature de l'annexe 1,
+435 milliards de droits de porte en 2025 dans celle du tableau 3, qui imprime à part trois
+prélèvements perçus au cordon douanier.**
+
 Dans le cadre macro-économique, les droits de douane sont une **recette fiscale**, imputée sur la
 ligne **« Impôts sur le commerce extérieur »** du [TOFE](_glossaire.html#g-tofe) du Sénégal. Cette
-ligne fine est **vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022
-[@bceaoeden], qui ne chiffre donc pas le rendement propre des droits de douane ; aucune série
-n'en est donnée ici.
-<!-- TODO (documentaliste) : rendement propre des droits de douane à chercher dans une source qui l'isole (annexes budgétaires, DGD). -->
-Seul l'agrégat des recettes fiscales est aujourd'hui chiffré (voir [le
-rendement de la TVA](#sec-tva-rendement)).
+ligne fine est **vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022 [@bceaoeden]. Les
+rapports du quatrième trimestre du ministère des Finances et du Budget donnent en revanche les
+recouvrements de l'année entière pour le seul **budget général** de l'État, selon deux
+nomenclatures qui ne se raccordent pas (@sec-tva-rendement-execution) ; l'année 2023 manque, le
+rapport du quatrième trimestre 2023 n'étant pas disponible.
+<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+
+#### Les droits à l'importation, nomenclature de l'annexe 1, 2021-2024
+
+Dans l'annexe 1 des rapports, les impôts sur le commerce extérieur et les transactions
+internationales (A115) se partagent entre la ligne A1151 « Droits de douane et autres droits à
+l'importation » et la ligne A1152 « Taxes à l'exportation », vide ou nulle sur les trois années
+[@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23]. Les rapports ne disent pas quels droits et
+prélèvements la ligne A1151 regroupe.
+
+```{python}
+#| label: tbl-douane-rendement-msfp
+#| tbl-cap: "Droits de douane et autres droits à l'importation (ligne A1151) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_msfp("douane"))
+```
+
+*Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
+quatrième trimestre (A11 recettes fiscales, A1151 droits de douane et autres droits à
+l'importation). Le rapport 2022 imprime les autres lignes au franc près, mais celle-ci en montants
+ronds (392 610 000 000 et 497 200 000 000 francs CFA). Part : calcul du guide, A1151 rapporté à
+A11 de la même année et du même rapport. n.d. : non disponible. Budget général de l'État
+seulement.
+
+**Les droits à l'importation fournissent un peu moins du sixième des recettes fiscales du budget
+général.** Leur produit passe de 392,61 milliards de francs CFA en 2021 à 497,20 milliards en 2022
+(+26,6 %, calcul), puis 498,36 milliards en 2024 ; leur part dans les recettes fiscales est de
+15,1 %, 15,9 % puis 13,5 % (calcul, @tbl-douane-rendement-msfp). Ce sont des agrégats de recettes
+en francs courants, rapportés aux recettes fiscales plutôt qu'à un indice de prix.
+
+#### Les droits de porte, nomenclature administrative du tableau 3, 2024-2025
+
+Le tableau 3 du rapport du quatrième trimestre 2025 range parmi les « impôts indirects (hors
+FSIPP) » une rubrique « 2.2 Droit de porte », partagée entre droit de porte hors pétrole et droit
+de porte pétrole ; il imprime ensuite trois lignes, PSE, COSEC et PROMAD, que son commentaire
+appelle « les autres droits et taxes perçus au cordon douanier » [@mfbexec2025t4, pp. 12 et 16].
+Ces trois lignes ne sont pas comprises dans le total des droits de porte : celui-ci est la somme
+exacte de ses deux composantes, et ce sont les impôts indirects hors FSIPP qui les incluent
+(calcul sur le tableau).
+
+```{python}
+#| label: tbl-douane-rendement-admin
+#| tbl-cap: "Droits de porte et autres prélèvements au cordon douanier dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_admin_lignes(
+    [("droits_de_porte", "2.2 Droit de porte"),
+     ("droit_porte_hors_petrole", "dont droit de porte hors pétrole"),
+     ("droit_porte_petrole", "dont droit de porte pétrole"),
+     ("pse", "PSE"), ("cosec", "COSEC"), ("promad", "PROMAD")]))
+```
+
+*Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
+trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). Les lignes « dont » sont
+comprises dans les droits de porte ; PSE, COSEC et PROMAD ne le sont pas. Le tableau n'en développe
+pas les sigles. Part : calcul du guide, ligne rapportée aux recettes fiscales du même tableau.
+Budget général de l'État seulement.
+
+**De 2024 à 2025, les droits de porte progressent de 5,7 %, moins que les recettes fiscales.** Ils
+passent de 411,2 à 434,7 milliards de francs CFA, et de 11,1 % à 10,6 % des recettes fiscales du
+tableau (calcul, @tbl-douane-rendement-admin). Les trois prélèvements au cordon douanier
+rapportent 96,6 milliards en 2025, dont 54,3 milliards pour le PROMAD [@mfbexec2025t4, p. 16]. Le
+ministère attribue la réalisation des droits de porte pétrole (113,2 % de l'objectif) au
+« renforcement de la cadence des régularisations des enlèvements de produits pétroliers au Bureau
+des Hydrocarbures » et au règlement partiel des dettes douanières de la SENELEC ; il chiffre à 3,9
+milliards le gain de la réévaluation de la valeur au dédouanement du sucre et à 2,4 milliards celui
+de « la réactivation du droit de douane de 10 % sur le riz en brisures ordinaires » sur les deux
+derniers trimestres [@mfbexec2025t4, pp. 15-16].
+
+Pour 2024, les deux présentations s'écartent : la ligne A1151 de l'annexe 1 donne 498,36
+milliards de francs CFA, les droits de porte du tableau 3 411,2 milliards, soit 87,2 milliards de
+moins (calcul) ; les trois prélèvements au cordon douanier y font 92,4 milliards (calcul)
+[@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux rapports n'expose le passage d'une
+ligne à l'autre.
+<!-- TODO (documentaliste) : contenu de la ligne A1151 (droits du TEC, redevance statistique, PCS UEMOA, PC CEDEAO, PSE, COSEC, PROMAD ?) et développement des sigles PSE, COSEC, PROMAD (DGD, loi de finances) ; écart 2024 A1151 / droits de porte. -->
 
 ### Continuités et ruptures
 
@@ -105,9 +275,9 @@ Les droits de douane relèvent de la même opération : l'ANSD ne publie que le 
 
 ## Des recettes fiscales au chiffre des comptes {#sec-indirects-passage-comptes}
 
-Le seul montant que le guide chiffre ici est l'agrégat des recettes fiscales de l'État : 3 058,7 milliards de francs CFA en 2022 dans le TOFE [@bceaoeden]. Les comptes de l'ANSD inscrivent la même année, en ressources des administrations publiques, 2 099 296 millions de francs CFA d'impôts sur la production et les importations, dont 1 945 176 millions d'impôts sur les produits, et 1 080 828 millions d'impôts courants sur le revenu et le patrimoine [@ansd2024secteurs, feuille 0S1003, lignes 26, 27 et 46]. Ces deux opérations totalisent 3 180 124 millions, soit 121,4 milliards de plus que les recettes fiscales du TOFE (calcul du guide). Le TOFE est celui de l'État ; les comptes couvrent l'ensemble des administrations publiques.
+En 2022, les recettes fiscales de l'État s'élèvent à 3 058,7 milliards de francs CFA dans le TOFE [@bceaoeden] ; dans le budget général, la TVA en rapporte 995,40 milliards et les droits de douane et autres droits à l'importation 497,20 milliards (lignes A11411 et A1151, @sec-tva-rendement-execution et @sec-douane-rendement) [@mfbexec2022t4, p. 26]. Les comptes de l'ANSD inscrivent la même année, en ressources des administrations publiques, 2 099 296 millions de francs CFA d'impôts sur la production et les importations, dont 1 945 176 millions d'impôts sur les produits, et 1 080 828 millions d'impôts courants sur le revenu et le patrimoine [@ansd2024secteurs, feuille 0S1003, lignes 26, 27 et 46]. Ces deux opérations totalisent 3 180 124 millions, soit 121,4 milliards de plus que les recettes fiscales du TOFE (calcul du guide). Le TOFE est celui de l'État ; les comptes couvrent l'ensemble des administrations publiques.
 
-<!-- TODO (documentaliste) : expliquer l'écart de 121,4 Md FCFA (2022) entre D.2 + D.5 reçus par S13 (ANSD) et les recettes fiscales du TOFE (BCEAO EDEN) : impôts des collectivités territoriales, base caisse ou droits constatés, impôts en capital (D.91), recettes affectées hors budget ; aucune source lue (note méthodologique ANSD, loi de règlement 2022). Rendement propre de la TVA et des droits de douane : toujours à reconstituer. -->
+<!-- TODO (documentaliste) : expliquer l'écart de 121,4 Md FCFA (2022) entre D.2 + D.5 reçus par S13 (ANSD) et les recettes fiscales du TOFE (BCEAO EDEN) : impôts des collectivités territoriales, base caisse ou droits constatés, impôts en capital (D.91), recettes affectées hors budget ; aucune source lue (note méthodologique ANSD, loi de règlement 2022). Part de la TVA (A11411) et des droits à l'importation (A1151) dans D.21 : D.211 et D.212 non publiés par l'ANSD. -->
 
 ## Base législative {.unnumbered}
 

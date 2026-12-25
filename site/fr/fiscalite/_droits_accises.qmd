@@ -10,15 +10,99 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 {{< include _gen/accises-registre.md >}}
 
+## Le rendement {#sec-accises-rendement}
+
+**Les droits d'accises rapportent au budget général de l'État de 252 milliards de francs CFA en
+2021 à 351 milliards en 2024, un peu moins du dixième des recettes fiscales, dans la nomenclature
+de l'annexe 1 des rapports d'exécution budgétaire ; le tableau 3 du rapport 2025 n'a pas de ligne
+« accises ».**
+
+Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Le tableau des opérations
+financières de l'État ([TOFE](#g-tofe)) publié par la BCEAO n'isole pas les droits d'accises
+[@bceaoeden]. Le ministère des Finances et du Budget publie chaque trimestre un rapport
+d'exécution du budget de l'État ; ceux du quatrième trimestre donnent les recouvrements de l'année
+entière, pour le seul **budget général** de l'État, selon deux nomenclatures qui ne se raccordent
+pas, présentées au chapitre de l'impôt sur le revenu
+([le rendement](_impot_revenu.html#sec-ir-rendement)) [@mfbexec2022t4, p. 26 ;
+@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11]. Le rapport du quatrième trimestre 2023 n'est pas
+disponible : l'année 2023 manque à la série.
+<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+
+### Les accises, nomenclature de l'annexe 1, 2021-2024
+
+Dans l'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
+général », les impôts sur les biens et services (A114) comprennent, après les impôts généraux sur
+les biens et services (A1141), une ligne A1142 « Accises » [@mfbexec2022t4, p. 26]. Les rapports
+ne disent pas quelles taxes cette ligne regroupe, ni si elle comprend les taxes spécifiques sur les
+produits pétroliers.
+
+```{python}
+#| label: tbl-accises-rendement-msfp
+#| tbl-cap: "Accises (ligne A1142) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| output: asis
+import sys
+from IPython.display import Markdown
+from ppg_core.quarto import racine
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_msfp("accises"))
+```
+
+*Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
+quatrième trimestre (A11 recettes fiscales, A1142 accises) ; le rapport 2022 les imprime en francs
+CFA, arrondis ici à 0,01 milliard. Part : calcul du guide, A1142 rapporté à A11 de la même année
+et du même rapport. n.d. : non disponible. Budget général de l'État seulement.
+
+**De 2021 à 2024, le produit des accises suit à peu près celui des recettes fiscales.** Il passe
+de 252,04 milliards de francs CFA en 2021 à 307,62 milliards en 2022 (+22,1 %, calcul), quand les
+recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5], puis à 351,03 milliards en 2024 ;
+sa part dans les recettes fiscales reste comprise entre 9,5 % et 9,8 % (calcul,
+@tbl-accises-rendement-msfp). Ce sont des agrégats de recettes en francs courants, rapportés aux
+recettes fiscales plutôt qu'à un indice de prix.
+
+### Les taxes spécifiques du tableau 3, nomenclature administrative, 2024-2025
+
+Le tableau 3 du rapport du quatrième trimestre 2025, « Situation de mobilisation des recettes à
+fin décembre 2025 », n'imprime aucune ligne « accises ». Parmi les taxes sur biens et services
+intérieurs, il imprime notamment une « taxe spécifique pétrole » et une « taxe sur la consommation
+hors pétrole » [@mfbexec2025t4, p. 12] ; le rapport ne les dit pas accises, et le guide ne les
+additionne pas sous ce nom.
+
+```{python}
+#| label: tbl-accises-rendement-admin
+#| tbl-cap: "Taxe spécifique pétrole et taxe sur la consommation hors pétrole dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_admin_lignes(
+    [("taxe_specifique_petrole", "Taxe spécifique pétrole"),
+     ("taxe_consommation_hors_petrole", "Taxe sur la consommation hors pétrole")]))
+```
+
+*Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
+trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). Deux lignes du tableau,
+sans total : le tableau ne les regroupe pas. Part : calcul du guide, ligne rapportée aux recettes
+fiscales du même tableau. Budget général de l'État seulement. Ces montants ne se raccordent pas à
+ceux du @tbl-accises-rendement-msfp.
+
+**En 2025, la taxe spécifique pétrole rapporte 215,3 milliards de francs CFA et la taxe sur la
+consommation hors pétrole 98,4 milliards**, soit 5,3 % et 2,4 % des recettes fiscales du tableau
+(calcul, @tbl-accises-rendement-admin). Le ministère explique la moins-value de la première par
+« la contraction des tonnages importés sur plusieurs produits clés » et la substitution du gaz
+naturel liquéfié au fuel lourd par la SENELEC ; il lie l'écart de la seconde à son objectif au
+« maintien de mesures de soutien aux prix sur certains produits de grande consommation
+(suspensions tarifaires sur l'huile de palme, le blé et le riz en brisures) » [@mfbexec2025t4,
+pp. 14-15].
+
+<!-- TODO (documentaliste) : contenu de la ligne A1142 (taxes du CGI art. 408-444, taxe spécifique sur les produits pétroliers ?) et de la « taxe sur la consommation hors pétrole » du tableau 3 ; série avant 2021 (lois de règlement). -->
+
 ## Dans les comptes {#sec-accises-comptes}
 
 {{< include ../encadres-comptes/droits-accises.md >}}
 
 ## Des droits d'accises au chiffre des comptes {#sec-accises-passage-comptes}
 
-Le guide ne chiffre pas encore le produit des droits d'accises, et les comptes ne l'isolent pas : l'ANSD publie le seul total des impôts sur les produits, sans détail par impôt, soit 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 [@ansd2024secteurs, feuille 0S1003, ligne 27].
+En 2022, les accises rapportent 307,62 milliards de francs CFA au budget général de l'État (ligne A1142, @sec-accises-rendement) [@mfbexec2022t4, p. 26]. Les comptes ne les isolent pas : l'ANSD publie le seul total des impôts sur les produits, sans détail par impôt, soit 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 [@ansd2024secteurs, feuille 0S1003, ligne 27]. Aucune source identifiée ne situe la ligne budgétaire dans ce total.
 
-<!-- TODO (documentaliste) : produit des taxes spécifiques en 2022 (loi de règlement, DGID, DGD) pour situer leur part dans D.21. -->
+<!-- TODO (documentaliste) : passage de A1142 (307,62 Md, budget général 2022) à D.214 (non publié par l'ANSD, inclus dans D.21). -->
 
 ## Base législative {.unnumbered}
 
