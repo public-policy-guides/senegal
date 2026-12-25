@@ -56,7 +56,8 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
 - [ ] Lire en entier les J.O. 2003-2004 (scans de 27 à 34 Mo, OCR ; sommaires des n° 6141 à 6153 seulement vus,
   sans résultat) pour le décret du plafond ; J.O. 2005 pour l'allocation de 2 250 F ; J.O. 1995-2002 pour le 7 %.
 - [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
-- [ ] **Décision (utilisateur)** : valeurs du modèle avant le relèvement. Options :
+- [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
+  1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
   A. statu quo (7 % / 63 000 dès 1950) : aucune date inventée, mais faux pour 1973 au moins ;
   B. 6 % / 60 000 au 1973-08-04, 7 % / 63 000 « au plus tard » au 2020-03-07 (J.O. n° 7279, seule source
      nationale datée) : conforme à la règle des sources, mais probablement faux de 2004 à 2019 ;
