@@ -375,3 +375,21 @@ Reports :
   - Reste (mineur) : fascicules du J.O. non consultés (J.O. n° 7247 du 23-12-2019 pour la 2019-17, cité par le
     modèle ; J.O. de la 2019-13 non identifié) ; numéro de l'article de la 2019-13 qui modifie le CGI non lu
     (pages impaires absentes du scan). Corpus J.O. local sans 2019.
+
+## Accord guide ↔ modèle, composantes valeur et date (SOC-10, 25/12)
+
+- Fait : valeur 116/126 → 122/124, date 114/121 → 122/122 (verrou relevé). openfisca-senegal PR #137 (0.29.4) :
+  RS 1 % et PCS 1 % au 2000-01-01, PCS 0,8 % au 2017-07-01 (textes lus dans core-uemoa,
+  `docs/notes/tec-uemoa-cedeao.md` ; acte 07/99 relu) ; abattements de l'ancien CGI redatés (pensions 1/3 et
+  minimum 1 800 000 F : revenus 1997, loi 97-11 ; salaires 13,2 % : revenus 2005, LF 2005) ; réduction des
+  artisans au 2013-01-01 (absente du CGI de 1992, art. 111 : demi-taux). Guide : IS en convention « revenus »
+  (exercice 2012, art. 718), RS et PCS saisis et publiés (étapes `tec-uemoa-2000`, `pcs-2017`), étape 2000 des
+  douanes passée à `verifie` sur le règlement 02/97 (art. 7, 8, 11, 14).
+- Reste : `parts_maximum` et `demi_part_enfant` au 2007-01-01 (modèle : 5 et 0,5, date de la branche ceq).
+  Le CGI annoté 2008 donne l'art. 105 dans sa rédaction de la loi 2008-01 du 8 janvier 2008 (p. PDF 109-110) ;
+  la rédaction antérieure n'est pas lue. À trancher : lire la loi 2008-01 (J.O.) et l'art. 105 du CGI de 1992
+  d'origine (loi 92-40, J.O. 5476), puis dater les deux paramètres dans le guide et le modèle.
+- Reste : dates d'effet « revenus 1997 » et « revenus 2005 » déduites de l'année de la loi ; clauses d'effet des
+  lois 97-11 et 2004-39 non lues au J.O. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide
+  (acte non identifié).
+- PyPI : vérifier que 0.29.4 est publiée (workflow du dépôt) ; le guide n'en dépend pas (instantané figé).

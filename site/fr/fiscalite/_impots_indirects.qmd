@@ -57,15 +57,15 @@ Les importations hors zone CEDEAO supportent un droit de douane selon le
 [tarif extérieur commun](#g-tarif-exterieur-commun), réparti en cinq bandes, auquel s'ajoutent des
 [prélèvements communautaires](#g-prelevements-communautaires).
 
-<!-- Redevance statistique et prélèvement communautaire de solidarité : déclarés dans le
-dispositif, non publiés tant qu'aucun texte n'en date le taux (blocs restreints aux bandes). -->
-
 {{< include _gen/indirects-douane-valeurs.md >}}
 
 {{< include _gen/indirects-douane-historique.md >}}
 
-S'y ajoutent la redevance statistique (1 %) et les prélèvements communautaires de l'UEMOA et de la
-CEDEAO (dont les taux exacts, 0,8 % à 1 %, sont à confirmer sur les textes douaniers).
+La redevance statistique (1 % depuis 2000, règlement n° 02/97/CM/UEMOA, art. 8) et le prélèvement
+communautaire de solidarité de l'UEMOA (1 % à compter du 1^er^ janvier 2000, acte additionnel
+n° 07/99 ; 0,8 % depuis le 1^er^ juillet 2017, acte additionnel n° 03/2017/CCEG/UEMOA, maintenu
+depuis) figurent dans les tableaux ci-dessus. Le prélèvement communautaire de la CEDEAO, introduit
+avec le tarif de 2015, n'y est pas chiffré : l'acte qui l'institue n'est pas identifié ici.
 
 ### Le rendement {#sec-douane-rendement}
 

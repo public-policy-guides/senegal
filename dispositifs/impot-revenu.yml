@@ -282,13 +282,21 @@ parametres:
 
   # Abattements sur les salaires et les pensions, réduction des artisans : loi 2012-31, art. 164,
   # 168 et 172, J.O. 6706 du 31-12-2012, p. 1482-1485 (pages_ir_complementaires de
-  # sources/citations-jo.yml). Inchangés depuis les revenus 2013.
+  # sources/citations-jo.yml). Inchangés depuis les revenus 2013. Avant 2013 : CGI de 1992 annoté
+  # (DGID 2008), art. 96-I et 114 ; la réduction de 15 % des artisans n'y existe pas (art. 111 : taux
+  # du droit proportionnel réduit de moitié, p. PDF 111-112).
   - id: abattement_salaires
     datation: revenus
     libelle: Abattement forfaitaire sur les traitements et salaires (art. 168 b du CGI)
     unite: "%"
+    champ: "CGI de 1992, art. 114 : abattement forfaitaire de 13,2 % (cotisations de retraite) pour le droit proportionnel ; CGI de 2012 : abattement de 30 %"
     chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_salaire
-    valeurs: {"2013-01-01": 0.30}
+    valeurs:
+      # 13,2 % : art. 114 modifié par la loi 2004-39 (LF 2005), lu dans le CGI annoté DGID 2008,
+      # p. PDF 114 (texte #4 de cgi-1992). Date : revenus 2005 (clause d'effet non lue au J.O.).
+      "2005-01-01": 0.132
+      "2013-01-01": 0.30
+    etapes: {"2005-01-01": "cgi-1992#4"}
   - id: abattement_salaires_plafond
     datation: revenus
     libelle: Plafond de l'abattement sur les traitements et salaires (art. 168 b du CGI)
@@ -310,13 +318,19 @@ parametres:
     libelle: Abattement sur les pensions et rentes viagères (art. 164 du CGI)
     unite: "%"
     chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_retraite
-    valeurs: {"2013-01-01": 0.40}
+    valeurs:
+      # Un tiers : art. 96-I (loi 97-11 du 6 mai 1997), CGI annoté DGID 2008, p. PDF 95 (texte #4
+      # de cgi-1992). Date : revenus 1997 (clause d'effet non lue au J.O.).
+      "1997-01-01": 0.33333333333
+      "2013-01-01": 0.40
+    etapes: {"1997-01-01": "cgi-1992#4"}
   - id: abattement_pensions_minimum
     datation: revenus
     libelle: Minimum de l'abattement sur les pensions (art. 164 du CGI)
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.abattement_retraite_min
-    valeurs: {"2013-01-01": 1800000}
+    valeurs: {"1997-01-01": 1800000, "2013-01-01": 1800000}   # 1997 : même source que abattement_pensions
+    etapes: {"1997-01-01": "cgi-1992#4"}
   - id: reduction_artisans
     datation: revenus
     libelle: Réduction du revenu imposable des artisans et adhérents d'un centre de gestion agréé (art. 172 du CGI)

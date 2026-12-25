@@ -31,12 +31,12 @@ sections:
   - id: douane
     titre: Les droits de douane
     blocs:
-      # Redevance statistique et prélèvement communautaire de solidarité : déclarés dans le
-      # dispositif, non publiés tant qu'aucun texte n'en date le taux.
+      # Redevance statistique et prélèvement communautaire de solidarité : datés par le règlement
+      # 02/97/CM/UEMOA et les actes additionnels 07/99 et 03/2017 (dispositif droits-douane).
       - {type: valeurs, id: douane-valeurs, dispositif: dispositifs/droits-douane.yml,
-         ids: [bandes]}
+         ids: [bandes, redevance_statistique, prelevement_communautaire_solidarite]}
       - {type: historique, id: douane-historique, dispositif: dispositifs/droits-douane.yml,
-         ids: [bandes]}
+         ids: [bandes, redevance_statistique, prelevement_communautaire_solidarite]}
       - {type: chronologie, id: douane-chronologie, dispositif: dispositifs/droits-douane.yml}
   - id: comptes
     type: comptes
