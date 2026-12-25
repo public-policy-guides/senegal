@@ -207,10 +207,12 @@ rattachements:
 # sn-ansd-<secteur>-base2014.csv). Année : la plus récente sans statut ; l'ANSD donne 2021 et 2022
 # pour « années de comptes définitifs » (note d'analyse 2021-2022, p. 3). La base 2021 ne publie pas
 # de comptes par secteur : jamais de raccord. Les impôts sur les produits (D.21) ne sont pas
-# répartis par secteur : l'encadré donne alors les emplois de l'économie totale (S1). Aucun chapitre
-# ne chiffre encore un dispositif seul : pas de `guide_amounts`.
+# répartis par secteur : l'encadré donne alors les emplois de l'économie totale (S1). Montant du
+# guide (`guide_amounts`) : impôt sur le revenu et impôt sur les sociétés, lignes A1111 et A1112
+# des rapports d'exécution budgétaire du MFB (budget général) ; les autres : « ne chiffre pas encore ».
 accounts_boxes:
   output: site/fr/encadres-comptes
+  guide_amounts: scripts/encadres_montants.py
   language: fr
   data:
     kind: cache_by_sector

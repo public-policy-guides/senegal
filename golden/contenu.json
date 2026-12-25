@@ -108,7 +108,7 @@
    "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
    "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
    "figures": 0,
-   "mots_prose": 518,
+   "mots_prose": 499,
    "n_cellules": 30,
    "titres": [
     "Table des matières",
@@ -140,7 +140,7 @@
    "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
    "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
-   "mots_prose": 1332,
+   "mots_prose": 1337,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -186,7 +186,7 @@
    "empreinte_cellules": "9aed7506e389c7dc75cc1a626a3a43ca2dc59209",
    "empreinte_titres": "0f0bd3308d2303027f560004340639e6e553c431",
    "figures": 0,
-   "mots_prose": 847,
+   "mots_prose": 842,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -202,7 +202,7 @@
    "empreinte_cellules": "d90f5df7a8405d5bc6f5a9917ee060c53b037a4d",
    "empreinte_titres": "da02e9886847c23fc8afa057515137865717903c",
    "figures": 0,
-   "mots_prose": 607,
+   "mots_prose": 602,
    "n_cellules": 146,
    "titres": [
     "Table des matières",
@@ -246,12 +246,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "6ac8f989497987803365b1b62c4dbb1aa52c7029",
-   "empreinte_cellules": "1dc820afb9949dae9746131df1cdffd6de945136",
-   "empreinte_titres": "b5ed14d4ec1cc248a874269399adff273d9f8c40",
+   "empreinte": "b2c33e72beb908c86c45b65817a464d7d778b0fa",
+   "empreinte_cellules": "6721bd82917179e87af80a99618747b53f979262",
+   "empreinte_titres": "153cdfaf9d805c815671ca3ccf6f86287ad1723b",
    "figures": 4,
-   "mots_prose": 7394,
-   "n_cellules": 912,
+   "mots_prose": 8489,
+   "n_cellules": 955,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -273,6 +273,8 @@
     "1.7.3 La contribution globale unique",
     "1.7.4 Les impositions particulières",
     "1.8 Le rendement",
+    "1.8.1 Les impôts à la charge des personnes physiques, nomenclature de l'annexe 1, 2021-2024",
+    "1.8.2 L'impôt sur le revenu, nomenclature administrative du tableau 3, 2024-2025",
     "1.9 Dans les comptes",
     "1.10 De l'impôt sur le revenu au chiffre des comptes",
     "Base législative",
@@ -280,18 +282,21 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "70b278013354d00810781fe2f70fafa79ada4ac4",
-   "empreinte_cellules": "8b40d6a16d6cf9a51fb5354d424a9fc988f3596e",
-   "empreinte_titres": "bd0d6cc756a18dfdc77bcef54784f404bfb93e0e",
+   "empreinte": "dd5fe41c315f7bfea21004774cb541c47bdc2087",
+   "empreinte_cellules": "f12d6ece612ad42d7b3689e2fec4df09c7a8dcb8",
+   "empreinte_titres": "680dd5d3b47aa13654662ce4819c08fdaf2bccdc",
    "figures": 0,
-   "mots_prose": 673,
-   "n_cellules": 53,
+   "mots_prose": 1597,
+   "n_cellules": 93,
    "titres": [
     "Table des matières",
     "3 L'impôt sur les sociétés",
     "3.1 Les taux en vigueur",
-    "3.2 Dans les comptes",
-    "3.3 De l'impôt sur les sociétés au chiffre des comptes",
+    "3.2 Le rendement",
+    "3.2.1 Les impôts sur les sociétés et autres entreprises, nomenclature de l'annexe 1, 2021-2024",
+    "3.2.2 L'impôt sur les sociétés, nomenclature administrative du tableau 3, 2024-2025",
+    "3.3 Dans les comptes",
+    "3.4 De l'impôt sur les sociétés au chiffre des comptes",
     "Base législative"
    ]
   },
@@ -300,7 +305,7 @@
    "empreinte_cellules": "c979ba9744e6d6756c146eb4740ce26ae8b427d1",
    "empreinte_titres": "d70bf5ce82f9995043732c7de4f508a9ae8c0cff",
    "figures": 1,
-   "mots_prose": 1785,
+   "mots_prose": 1802,
    "n_cellules": 153,
    "titres": [
     "Table des matières",
@@ -321,7 +326,7 @@
    "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
    "empreinte_titres": "e00659f7a7cc3c323179d5556bec17ee1e39ec82",
    "figures": 0,
-   "mots_prose": 551,
+   "mots_prose": 547,
    "n_cellules": 48,
    "titres": [
     "Table des matières",
@@ -413,7 +418,7 @@
    "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
-   "mots_prose": 652,
+   "mots_prose": 635,
    "n_cellules": 38,
    "titres": [
     "Table des matières",

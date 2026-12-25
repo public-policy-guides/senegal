@@ -8,15 +8,115 @@ L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **
 
 {{< include _gen/is-registre.md >}}
 
+## Le rendement {#sec-is-rendement}
+
+**L'impôt sur les sociétés n'apparaît pas dans le tableau des opérations financières de l'État
+publié par la BCEAO, mais les rapports d'exécution budgétaire du ministère des Finances et du
+Budget en chiffrent le produit, selon deux nomenclatures qui ne se raccordent pas : de 340
+milliards de francs CFA en 2021 à 611 milliards en 2024 dans la première, 463 milliards en 2025
+dans la seconde.**
+
+Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Dans le tableau des
+opérations financières de l'État ([TOFE](#g-tofe)), l'impôt sur les sociétés relève de la ligne
+« Impôts directs », vide dans la version détaillée publiée par la BCEAO pour 2018 à 2022
+[@bceaoeden]. Les rapports trimestriels d'exécution budgétaire du ministère des Finances et du
+Budget détaillent en revanche les recettes par impôt ; ceux du quatrième trimestre donnent les
+recouvrements de l'année entière, pour le seul **budget général** de l'État
+[@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11]. Les deux nomenclatures
+employées sont présentées au chapitre de l'impôt sur le revenu
+([le rendement](_impot_revenu.html#sec-ir-rendement)).
+
+### Les impôts sur les sociétés et autres entreprises, nomenclature de l'annexe 1, 2021-2024
+
+Dans l'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
+général », les impôts sur le revenu, les bénéfices et les gains en capital (A111) se partagent
+entre impôts « à la charge des personnes physiques » (A1111), impôts « sur les sociétés et autres
+entreprises » (A1112) et impôts « non ventilables » (A1113) [@mfbexec2022t4, p. 26]. La ligne
+A1112 est la plus proche de l'impôt sur les sociétés ; les rapports ne disent pas si elle comprend
+l'impôt minimum forfaitaire ou les retenues sur les revenus de capitaux. L'année 2023 manque : le
+rapport du quatrième trimestre 2023 n'est pas disponible.
+<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+
+```{python}
+#| label: tbl-is-rendement-msfp
+#| tbl-cap: "Impôts sur les sociétés et autres entreprises (ligne A1112) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| output: asis
+import sys
+from IPython.display import Markdown
+from ppg_core.quarto import racine
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_msfp("is"))
+```
+
+*Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
+quatrième trimestre (A11 recettes fiscales, A1112 impôts sur les sociétés et autres entreprises) ;
+le rapport 2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part : calcul du guide,
+A1112 rapporté à A11 de la même année et du même rapport. n.d. : non disponible. Budget général
+de l'État seulement.
+
+**De 2021 à 2024, la part des impôts sur les sociétés et autres entreprises dans les recettes
+fiscales du budget général s'élève de 13,1 % à 16,5 %.** Leur produit passe de 340,46 milliards
+de francs CFA en 2021 à 450,24 milliards en 2022 (+32,2 %, calcul), puis 610,76 milliards en 2024
+(@tbl-is-rendement-msfp) ; les recettes fiscales progressent de 20,9 % de 2021 à 2022
+[@mfbexec2022t4, p. 5]. Le taux de droit commun reste, sur la période et en l'état des textes
+identifiés, celui de 30 % fixé par le Code de 2012 (@sec-is-taux). Ce sont des agrégats de recettes en francs courants, rapportés aux
+recettes fiscales plutôt qu'à un indice de prix.
+
+### L'impôt sur les sociétés, nomenclature administrative du tableau 3, 2024-2025
+
+Le tableau 3 du rapport du quatrième trimestre 2025, « Situation de mobilisation des recettes à
+fin décembre 2025 », range les « impôts sur les sociétés » parmi les « impôts directs »
+[@mfbexec2025t4, p. 12]. Ils y rapportent 420,2 milliards de francs CFA en 2024 et 463,4
+milliards en 2025, soit 11,4 % puis 11,3 % des recettes fiscales du même tableau (calcul,
+@tbl-is-rendement-admin). Le ministère présente le résultat de 2025 comme une réalisation de
+107,7 % de l'objectif de 430,4 milliards, qu'il lie à « la montée en régime des activités
+pétrolières et gazières, la sous-branche extractive affichant une expansion de 77,2 % en 2025 »
+[@mfbexec2025t4, p. 11].
+
+```{python}
+#| label: tbl-is-rendement-admin
+#| tbl-cap: "Impôt sur les sociétés dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_admin("is"))
+```
+
+*Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
+trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). Part : calcul du guide,
+impôt sur les sociétés rapporté aux recettes fiscales du même tableau. Budget général de l'État
+seulement. Ces montants ne se raccordent pas à ceux du @tbl-is-rendement-msfp.
+
+Pour 2024, la seule année commune aux deux présentations, l'annexe 1 du rapport 2024 donne 610,76
+milliards de francs CFA d'impôts sur les sociétés et autres entreprises, le tableau 3 du rapport
+2025 420,2 milliards d'impôts sur les sociétés, pour des recettes fiscales presque identiques
+(3 692,11 et 3 693,3 milliards) [@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux
+rapports n'explique cet écart de périmètre ; les deux séries se lisent chacune pour elle-même.
+<!-- RECHERCHE ir-rendement-nomenclatures : contenu des lignes A1112 (annexe 1) et « Impôts sur les sociétés » (tableau 3) ; voir docs/notes/backlog-fiscalite.md. -->
+
+<!-- TODO (documentaliste) : série budgétaire de l'IS avant 2021 (lois de règlement, DGID), avec l'IMF isolé si publié ; ratio au PIB par segment de base (base 2014, base 2021, non raccordées), renvoi à l'annexe PIB. -->
+
 ## Dans les comptes {#sec-is-comptes}
 
 {{< include ../encadres-comptes/impot-societes.md >}}
 
 ## De l'impôt sur les sociétés au chiffre des comptes {#sec-is-passage-comptes}
 
-Le guide ne chiffre pas encore le produit de l'impôt sur les sociétés. Dans les comptes, l'impôt sur les sociétés se confond avec les autres impôts courants sur le revenu et le patrimoine : en 2022, les sociétés non financières en versent 449 288 millions de francs CFA et les sociétés financières 60 874 millions [@ansd2024secteurs, feuille 0S1001, ligne 45, et feuille 0S1002, ligne 44], soit 510 162 millions (calcul du guide), sur 1 080 828 millions reçus par les administrations publiques (même classeur, feuille 0S1003, ligne 46).
+**Le produit budgétaire des impôts sur les sociétés et la part des sociétés dans l'opération des
+comptes nationaux qui les contient ne se superposent pas.** En 2022, les impôts sur les sociétés
+et autres entreprises rapportent 450,24 milliards de francs CFA au budget général de l'État
+(ligne A1112, @sec-is-rendement) [@mfbexec2022t4, p. 26]. Dans les comptes, l'impôt sur les
+sociétés se confond avec les autres impôts courants sur le revenu et le patrimoine (opération
+D.5) : en 2022, les sociétés non financières en versent 449 288 millions de francs CFA et les
+sociétés financières 60 874 millions [@ansd2024secteurs, feuille 0S1001, ligne 45, et feuille
+0S1002, ligne 44], soit 510 162 millions (calcul du guide), sur 1 080 828 millions reçus par les
+administrations publiques (même classeur, feuille 0S1003, ligne 46).
 
-<!-- TODO (documentaliste) : produit budgétaire de l'IS et de l'IMF en 2022 (loi de règlement, DGID) face aux 510 162 M FCFA de D.5 versés par les sociétés ; part des autres impôts courants (patrimoine, retenues sur revenus de capitaux) dans ce total : source ANSD à trouver. -->
+Le rapport d'exécution couvre le seul budget général de l'État, les comptes l'ensemble des
+administrations publiques ; l'opération D.5 comprend aussi les impôts courants sur le patrimoine.
+L'écart de 60 milliards de francs CFA (calcul) entre les deux montants n'est expliqué par aucune
+des deux sources.
+
+<!-- TODO (documentaliste) : passage de A1112 (450,24 Md, budget général 2022) aux 510 162 M FCFA de D.5 versés par les sociétés (ANSD) : IMF, retenues sur revenus de capitaux, impôts sur le patrimoine, impôts des collectivités, base caisse ou droits constatés ; source ANSD (note méthodologique des comptes des secteurs) à trouver. -->
 
 ## Base législative {.unnumbered}
 

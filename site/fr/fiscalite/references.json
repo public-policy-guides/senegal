@@ -848,6 +848,69 @@
           ]
         ]
       }
+    },
+    {
+      "id": "mfbexec2022t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Date non imprimée en couverture ; fichier mis en ligne sur finances.gouv.sn en avril 2023. Copie de l'Internet Archive (19 novembre 2023).",
+      "URL": "https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf"
+    },
+    {
+      "id": "mfbexec2024t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport d'exécution budgétaire du quatrième trimestre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf"
+    },
+    {
+      "id": "mfbexec2025t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution du budget au 31 décembre 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf"
     }
   ]
 }
