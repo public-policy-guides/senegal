@@ -198,11 +198,13 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   changé en cours d'année n'a pas de sens pour une CGU déjà établie ; (c) 2006-01-01 (année de la loi,
   analogie LFR 2022) — rétroactif sur une CGU 2006 déjà mise en recouvrement. **Recommandé : (a)**
   (changerait si une circulaire DGID d'application fixait l'année d'imposition).
-- [ ] Loi 98-52 (barème par part) : J.O. n° 5838 du 02-01-1999 (Juridoc, notice seule, texte non
-  accessible) ; clause d'effet non lue, date 1999-01-01 conventionnelle des deux côtés.
+- [x] Loi 98-52 (barème par part) : J.O. n° 5838 du 02-01-1999 lu (scan vie-publique.sn) ; art. 3 : art. 104,
+  111-I-1° et 111-I-4° applicables aux revenus perçus à compter du 1er janvier 1999 (26/12).
 - [ ] Bateaux à voiles « au-dessus de 10 tonneaux : 100 000 F » : par tonneau ou forfait, ni le J.O. ni
   le CGI DGID 2025 ne le disent (lacune de source, pas de décision).
-- [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin.
+- [ ] Pages des autres volumes (prestations familiales, SMIG, retraites) : dispositifs sans chemin. 26/12 : SMIG
+  relié (`marche_travail.smig_horaire`, 2023-07-01 ajouté au modèle 0.29.12, PR #145) ; accord 141/139/134.
+  Restent prestations familiales et retraites : le modèle n'a pas de paramètre de prestations (à créer côté modèle).
 
 ## Réconciliation dispositifs / modèle et convention de date (2026-12-09, non commité)
 
@@ -219,7 +221,8 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   Reste : la loi 2015-06 (étape 2015-03-23) est datée de sa promulgation, J.O. non identifié (convention :
   J.O. + délai) — à redater quand le J.O. sera trouvé.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même page _impots_indirects) ; déploiement à la prochaine poussée.
-- [ ] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115).
+- [x] Test modèle impots_indirects/tva.yaml en échec sur master (antérieur à la PR 115). Obsolète au 26/12 : plus
+  de test TVA dans le modèle ; 62 tests YAML et 14 pytest passent (0.29.11).
 
 Fait : `tva.yml` (taux normal 2001-09-24 → 2001-09-21, loi n° 2001-07 du 18-09-2001, JO 6007 du
 18-09-2001, lue ; étape `taux-reduit-2011`, 10 % au 2011-01-01, annonce), `droits-accises.yml`
@@ -286,7 +289,7 @@ pages.yml rouge depuis #46 (avant le renommage ppg-core). Corrigé : arbre du mo
 volume complété (annexe séries longues) ; sous-section « Les sept étapes » dans l'IR ; sources coloniales du
 catalogue sans chemin interne ; golden recapturé (fusion du quotient familial dans l'IR).
 Reports :
-- [ ] Le workflow ne tourne pas sur les PR (push main seulement) : une PR n'est pas contrôlée avant fusion.
+- [x] Le workflow ne tourne pas sur les PR (push main seulement) : une PR n'est pas contrôlée avant fusion.
   Option : ajouter `pull_request` avec déploiement conditionné à `main` (décision : gabarit du socle, huit guides).
   → [x] FAIT le 24/12 : socle #70 (`ppg-deploy install` : `pull_request`, artefact et deploy réservés à main,
   concurrence par référence) ; senegal #53 (premier run PR vert, deploy sauté). Autres guides : à régénérer
