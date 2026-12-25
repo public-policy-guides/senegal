@@ -19,6 +19,45 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
          + dispositif.registre_md(disp, "Les retraites — les agents publics : les textes, date par date", regime=REGIME, ancres="all"))
 ```
 
+## Ce que reçoit et verse le Fonds national de retraite {#sec-retraites-agents_publics-fnr-execution}
+
+Le Fonds national de retraite est un compte d'affectation spéciale du Trésor : ses recettes (les
+cotisations des agents et la part de l'État employeur) et ses dépenses (les pensions civiles et
+militaires, les rentes viagères et quelques remboursements de cotisations) passent par la loi de
+finances. Les rapports trimestriels d'exécution budgétaire du ministère des Finances en donnent
+chaque année la situation au 31 décembre, dans un tableau « Situation d'exécution du FNR ».
+
+```{python}
+#| label: tbl-fnr-execution
+#| tbl-cap: "Recettes, dépenses et solde du Fonds national de retraite, 2018-2025 (milliards de FCFA courants)"
+#| output: asis
+import sys
+sys.path.insert(0, str(racine() / "src"))
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_fnr())
+```
+
+*Note de lecture* : chaque année est lue dans le dernier rapport qui l'imprime (le rapport de
+l'année suivante, qui la reprend en colonne de comparaison) ; 2018 n'est lue que dans le rapport
+de 2019 et 2025 que dans le texte du rapport de 2025, qui ne donne pas d'effectifs. Les recettes du
+régime complémentaire, créé au 1^er^ juillet 2018, sont comprises dans les recettes ; ses dépenses
+restent inférieures au milliard (0,71 milliard en 2022 [@mfbexec2022t4, p. 19], 0,98 milliard en
+2024 [@mfbexec2024t4, p. 18]).
+
+Deux années ont été fortement révisées d'un rapport à l'autre, sans que les rapports disent pourquoi.
+Pour 2019, le rapport de l'année imprime 132,24 milliards de recettes et 107,72 milliards de
+dépenses [@mfbexec2019t4, p. 10] ; celui de 2020, établi « sur la base des ordonnancements »,
+reprend 2019 à 113,4 et 99,1 milliards [@mfbexec2020t4, pp. 18-19]. Pour 2023, les dépenses passent de
+128,229 milliards [@mfbexec2023t4, p. 23] à 139,282 milliards dans le rapport de 2024, qui les
+désigne comme des liquidations [@mfbexec2024t4, p. 18] ; le solde de l'année tombe de 30,3 à
+19,2 milliards. Le tableau retient la dernière publication.
+
+En 2024, le fonds compte 144 543 cotisants pour 75 134 pensionnés, soit 1,92 cotisant par
+allocataire, contre 1,56 en 2019 [@mfbexec2024t4, p. 18 ; @mfbexec2019t4, p. 10]. Le rapport de 2024
+attribue la hausse de l'excédent à celle du nombre de cotisants et à l'élargissement de l'assiette
+à l'indemnité de judicature et à l'indemnité de risque des personnels de santé
+[@mfbexec2024t4, p. 17].
+
 ## Base législative {.unnumbered}
 
 ```{python}

@@ -333,6 +333,157 @@
           ]
         ]
       }
+    },
+    {
+      "id": "mfbexec2019t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            2
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Daté de février 2020 en couverture.",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2020t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Daté de février 2021 en couverture. Copie de l'Internet Archive (17 mai 2021) du fichier mis en ligne sur finances.gouv.sn en avril 2021.",
+      "URL": "http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf"
+    },
+    {
+      "id": "mfbexec2021t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Synthèse de la situation d'exécution du budget, quatrième trimestre 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Document non daté ; date tirée des métadonnées du PDF (31 mars 2022).",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6246d815-18c4-4fa8-9a2f-9b1d0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2022t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Date non imprimée en couverture ; fichier mis en ligne sur finances.gouv.sn en avril 2023. Copie de l'Internet Archive (19 novembre 2023).",
+      "URL": "https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf"
+    },
+    {
+      "id": "mfbexec2023t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie, des Finances et du Plan (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2023",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère de l'Économie, des Finances et du Plan",
+      "publisher-place": "Dakar",
+      "note": "Daté d'avril 2024 en couverture ; ministère de l'Économie, des Finances et du Plan.",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2024t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport d'exécution budgétaire du quatrième trimestre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf"
+    },
+    {
+      "id": "mfbexec2025t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution du budget au 31 décembre 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf"
     }
   ]
 }

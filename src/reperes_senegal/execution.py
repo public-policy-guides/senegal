@@ -27,7 +27,7 @@ RACINE = Path(__file__).resolve().parents[2]
 DETAIL = RACINE / "data" / "seriescache" / "sn-execution-recettes-detail.csv"
 
 # Clé bibliographique du rapport qui imprime chaque millésime (fiscalite/references.json).
-CLES = {"2020-T4": "mfbexec2020t4", "2022-T4": "mfbexec2022t4", "2023-T4": "mfbexec2023t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4",
+CLES = {"2019-T4": "mfbexec2019t4", "2021-T4": "mfbexec2021t4", "2020-T4": "mfbexec2020t4", "2022-T4": "mfbexec2022t4", "2023-T4": "mfbexec2023t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4",
         **{f"PLR-{a}": f"mfbplr{a}" for a in range(2017, 2022)}}
 
 
@@ -136,4 +136,43 @@ def tableau_plr(poste: str, annees=(2017, 2018, 2019, 2020, 2021)) -> str:
         r, t = d[(poste, a)], d[("recettes_fiscales", a)]
         v, vt = float(r["valeur_md"]), float(t["valeur_md"])
         lignes.append(f"| {a} | {_md(v, 2)} | {_md(vt, 2)} | {_md(100 * v / vt)} | {_source(r)} |")
+    return "\n".join(lignes)
+
+
+FNR = RACINE / "data" / "seriescache" / "sn-execution-fnr-detail.csv"
+
+
+def lire_fnr(retenu_seul: bool = True) -> dict[tuple[str, int], dict]:
+    """{(poste, année): ligne} du Fonds national de retraite (table saisie à la main depuis les
+    tableaux « Situation d'exécution du FNR » des rapports T4 ; `retenu=oui` : dernière
+    publication de l'année)."""
+    out: dict[tuple[str, int], dict] = {}
+    with FNR.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if retenu_seul and r["retenu"] != "oui":
+                continue
+            out[(r["poste"], int(r["periode"]))] = r
+    return out
+
+
+def tableau_fnr(annees=range(2018, 2026)) -> str:
+    """Tableau Markdown : recettes (dont régime complémentaire), dépenses (pensions), solde,
+    cotisants et allocataires du FNR. Une case non imprimée est « n.d. »."""
+    d = lire_fnr()
+
+    def cel(poste, a, dec=1):
+        r = d.get((poste, a))
+        if r is None:
+            return "n.d."
+        v = float(r["valeur"])
+        return (_md(v, 0) if r["unite"] == "individus" else _md(v, dec)).replace("-", "\u2212")
+
+    lignes = ["| Année | Recettes<br>(Md FCFA) | dont régime<br>complémentaire | Dépenses<br>(pensions, Md FCFA) "
+              "| Solde<br>(Md FCFA) | Cotisants | Allocataires | Source |",
+              "|---|---:|---:|---:|---:|---:|---:|---|"]
+    for a in annees:
+        r = d[("recettes", a)]
+        lignes.append(f"| {a} | {cel('recettes', a)} | {cel('recettes_complementaire', a)} "
+                      f"| {cel('depenses', a)} | {cel('solde', a)} | {cel('cotisants', a)} "
+                      f"| {cel('allocataires', a)} | {_source(r)} |")
     return "\n".join(lignes)

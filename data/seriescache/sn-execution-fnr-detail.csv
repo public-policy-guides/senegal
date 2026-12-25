@@ -1,0 +1,59 @@
+periode,poste,valeur,valeur_imprimee,unite,document,page_pdf,page_imprimee,millesime,retenu,remarque
+2018,recettes,109.93,"109,93",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,oui,seule publication lue
+2018,depenses,112.28,"112,28",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,oui,seule publication lue
+2018,solde,-2.35,"-2,35",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,oui,seule publication lue
+2019,recettes,132.24,"132,24",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,révisée à 113,4 dans le rapport T4 2020 (écart non expliqué)
+2019,recettes_complementaire,14.39,"14,39",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,
+2019,depenses,107.72,"107,72",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,révisée à 99,1 dans le rapport T4 2020 (écart non expliqué)
+2019,solde,24.52,"24,52",Md,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,révisé à 14,3 dans le rapport T4 2020
+2019,cotisants,107796,"107 796",individus,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,texte sous le tableau 11
+2019,allocataires,69286,"69 286",individus,sn-rapport-execution-budget-2019-t4.pdf,10,10,2019-T4,non,texte sous le tableau 11
+2019,recettes,113.4,"113,4",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,« sur la base des ordonnancements » (p. 18)
+2019,recettes_complementaire,14.4,"14,4",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,
+2019,depenses,99.1,"99,1",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,
+2019,solde,14.3,"14,3",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,
+2019,cotisants,107796,"107 796",individus,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,
+2019,allocataires,69286,"69 286",individus,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,oui,
+2020,recettes,120.8,"120,8",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,non,
+2020,depenses,102.6,"102,6",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,non,
+2020,solde,18.2,"18,2",Md,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,20,19,2020-T4,non,
+2020,recettes,120.798,"120,798",Md,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2020,recettes_complementaire,15.552,"15,552",Md,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2020,depenses,102.594,"102,594",Md,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2020,solde,18.204,"18,204",Md,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2020,cotisants,118034,"118 034",individus,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2020,allocataires,69954,"69 954",individus,sn-rapport-execution-budget-2021-t4.pdf,21,21,2021-T4,oui,
+2021,recettes,133.329,"133,329",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,identique au rapport T4 2021
+2021,recettes_complementaire,17.034,"17,034",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,
+2021,depenses,106.541,"106,541",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,
+2021,solde,26.788,"26,788",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,
+2021,cotisants,124657,"124 657",individus,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,
+2021,allocataires,68561,"68 561",individus,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,oui,
+2022,recettes,147.481,"147,481",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,non,révisée à 147,538 dans le rapport T4 2023
+2022,depenses,117.474,"117,474",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,non,
+2022,solde,30.007,"30,007",Md,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,20,20,2022-T4,non,
+2022,recettes,147.538,"147,538",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2022,recettes_complementaire,19.62,"19,620",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2022,depenses,117.474,"117,474",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2022,solde,30.064,"30,064",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2022,cotisants,130608,"130 608",individus,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2022,allocataires,73079,"73 079",individus,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,oui,
+2023,recettes,158.551,"158,551",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,non,révisée à 158,505 dans le rapport T4 2024
+2023,depenses,128.229,"128,229",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,non,révisée à 139,282 dans le rapport T4 2024 (écart non expliqué)
+2023,solde,30.323,"30,323",Md,sn-rapport-execution-budget-2023-t4.pdf,23,23,2023-T4,non,révisé à 19,223 dans le rapport T4 2024
+2023,recettes,158.505,"158,505",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2023,recettes_complementaire,21.631,"21,631",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2023,depenses,139.282,"139,282",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2023,solde,19.223,"19,223",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2023,cotisants,138048,"138 048",individus,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2023,allocataires,74256,"74 256",individus,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2024,recettes,177.013,"177,013",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,le rapport T4 2025 (p. 32) en déduit une hausse de 8,7 en 2025 : cohérent
+2024,recettes_complementaire,23.863,"23,863",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2024,depenses,141.395,"141,395",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2024,solde,35.618,"35,618",Md,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2024,cotisants,144543,"144 543",individus,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2024,allocataires,75134,"75 134",individus,sn-rapport-execution-budget-2024-t4.pdf,18,18,2024-T4,oui,
+2025,recettes,185.7,"185,7",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte (pas de tableau) : régime de base 159,8 et complémentaire 25,9
+2025,recettes_complementaire,25.9,"25,9",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
+2025,depenses,146.8,"146,8",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
+2025,solde,38.9,"38,9",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
