@@ -27,13 +27,17 @@ etapes:
       partir de 2008) ; l'impôt total est
       plafonné à 50 % du revenu imposable (art. 104). Barème progressif (version 1998) : 0 % jusqu'à
       600 000, puis 18, 22, 25, 28, 30, 35, 40, 45 % et 50 % au-delà de 12 650 000 FCFA par part.
+      Le droit proportionnel frappe les revenus fonciers nets à 20 % (art. 111-I-2) et, depuis les
+      revenus 1999, les bénéfices industriels et commerciaux, agricoles et non commerciaux à 25 % pour
+      la fraction du bénéfice net supérieure à 330 000 FCFA (art. 111-I-4°, alinéa 2). Le salaire net
+      imposable est diminué d'une déduction forfaitaire de 10 % pour frais professionnels (art. 99 c).
     date_effet: "1992-07-09"
     statut: verifie
     textes:
       - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
         jo: J.O. n° 5476 du 11 juillet 1992
       - titre: Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %)
-        article: art. 1 et 2 (CGI art. 104 et 112) ; art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)
+        article: art. 1 et 2 (CGI art. 104, 111-I-1°, 111-I-4° alinéa 2 et 112) ; art. 3 (art. 104, 111-I-1° et 111-I-4° applicables aux revenus perçus à compter du 1er janvier 1999)
         jo: J.O. n° 5838 du 02-01-1999, p. 737-738
         url: https://www.vie-publique.sn/documents/2786/JO-5838-du-02-janvier-1999
         lecture: scan du J.O. lu par OCR, barème de l'art. 112 vérifié sur l'image (p. 738), 26/12/2026
@@ -43,7 +47,7 @@ etapes:
       # Source secondaire (corroboration). Le titre ne commence pas par « Code » : niveau
       # « secondaire paginé ».
       - titre: CGI de 1992 annoté, version consolidée (DGID, 2008)
-        article: art. 112, p. 111-112
+        article: art. 99 c (p. 102), 111-I-2 et 111-I-4° (p. 111-112), 112 (p. 111-112)
         cle: cgi-92-40-consolide
         url: http://www.fiduciasn.com/images/cgi_fondas.pdf
         lecture: PDF lu le 19/12/2026 (juriste), p. PDF 111-112 ; corroboré par le wiki openfisca-senegal et maketaxfair
@@ -444,6 +448,24 @@ parametres:
     chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.salaires_imposables
     valeurs: {"1999-01-01": 0.11, "2013-01-01": null}
     etapes: {"1999-01-01": "cgi-1992#2"}
+  # Rédaction d'origine du CGI de 1992 (loi 92-40) : la version consolidée annotée de la DGID (2008),
+  # qui marque chaque disposition modifiée d'un « (Loi …) », n'en marque aucune pour les art. 99 c et
+  # 111-I-2 (p. PDF 102 et 111). Date conventionnelle, au plus tard : revenus 1993 (J.O. 5476, clause d'effet non lue).
+  - id: abattement_frais_professionnels
+    datation: revenus
+    libelle: Déduction forfaitaire pour frais professionnels sur les salaires (art. 99 c du CGI de 1992)
+    unite: "%"
+    champ: "10 % du revenu brut salarial après l'abattement pour cotisations de retraite ; fondue dans l'abattement de 30 % du CGI de 2012"
+    chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_frais_professionnels
+    valeurs: {"1993-01-01": 0.10, "2013-01-01": null}
+    etapes: {"1993-01-01": "cgi-1992#1"}
+  - id: droit_proportionnel_fonciers
+    datation: revenus
+    libelle: Taux du droit proportionnel sur les revenus fonciers (art. 111-I-2 du CGI de 1992)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.revenus_fonciers
+    valeurs: {"1993-01-01": 0.20, "2013-01-01": null}
+    etapes: {"1993-01-01": "cgi-1992#1"}
   - id: abattement_diplomatique
     datation: revenus
     type: ensemble

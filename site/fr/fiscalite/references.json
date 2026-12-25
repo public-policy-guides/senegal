@@ -755,6 +755,69 @@
       "publisher": "Banque mondiale",
       "number": "Report No. 15874",
       "URL": "https://documents.worldbank.org/curated/en/663491468166776836"
+    },
+    {
+      "id": "cedeao-protocole-a-p1-7-96",
+      "type": "legislation",
+      "title": "Protocole A/P1/7/96 relatif aux conditions d'application du prélèvement communautaire",
+      "title-short": "Protocole A/P1/7/96",
+      "author": [
+        {
+          "literal": "CEDEAO"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            7
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la CEDEAO, vol. 31",
+      "note": "Art. 3 (assiette) et 7 (taux de 0,5 %).",
+      "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/CEDEAO/PROTOCOLE%20ADDITIONNEL/Protocole%20A-P1-7-96%20relatif%20aux%20conditions%20d'application%20Pr%C3%A9l%C3%A8vement%20Communautaire.pdf"
+    },
+    {
+      "id": "omc2003senegal",
+      "type": "report",
+      "title": "Examen des politiques commerciales : Sénégal. Rapport du Secrétariat, chapitre III (politique commerciale, analyse par mesure)",
+      "author": [
+        {
+          "literal": "Organisation mondiale du commerce"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2003
+          ]
+        ]
+      },
+      "number": "WT/TPR/S/119",
+      "publisher": "OMC",
+      "URL": "https://www.wto.org/french/tratop_f/tpr_f/s119-3_f.doc"
+    },
+    {
+      "id": "cedeao2003rapportinterimaire",
+      "type": "report",
+      "title": "2003 Interim Report of the Executive Secretary",
+      "author": [
+        {
+          "literal": "Secrétariat exécutif de la CEDEAO"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            6
+          ]
+        ]
+      },
+      "publisher": "CEDEAO, Abuja",
+      "note": "§ 165-166 : régime définitif du prélèvement communautaire au 1er juillet 2003, décidé au sommet de Dakar de janvier 2003.",
+      "URL": "https://www.ecowas.int/wp-content/uploads/2024/08/ENG.-2003-INTERIM-REPORT-OF-THE-EXECUTIVE-SECRETARY-DR-MOHAMED-IBN-CHAMBAS.-EXECUTIVE-SECRETARIAT-ABUJA-JUNE-2003.pdf"
     }
   ]
 }
