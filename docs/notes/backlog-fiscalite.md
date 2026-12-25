@@ -393,7 +393,20 @@ Reports :
   motifs dit que seul l'époux exerçant la puissance paternelle bénéficiait des parts des enfants ; plafond de
   parts antérieur inconnu. J.O. 6387 non inscrit dans `sources/citations-jo.yml` (inventaire non tenu pour les
   J.O. ajoutés depuis décembre).
-- Reste : dates d'effet « revenus 1997 » et « revenus 2005 » déduites de l'année de la loi ; clauses d'effet des
-  lois 97-11 et 2004-39 non lues au J.O. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide
-  (acte non identifié).
+- Fait (26/12) : clauses d'effet lues au J.O. (scans vie-publique.sn, OCR tesseract). Loi 97-11 du 6 mai 1997,
+  J.O. n° 5742 du 10-05-1997, p. 191-195 : art. 3 (CGI art. 96-I al. 2, tiers des pensions, minimum 1 800 000 F),
+  art. 4 « applicables aux pensions imposables à compter du 1er janvier 1996 » → `abattement_pensions` et
+  `abattement_pensions_minimum` redatés du 1996-01-01 (étape `pensions-1996`). Loi 2004-39 (LF 2005), J.O.
+  n° 6203 du 29-01-2005, p. 74 : art. 22 (CGI art. 99-b, 111-I-1°, 114), « applicable aux revenus perçus à
+  compter du 1er janvier 2005 » → 13,2 % confirmé au 2005-01-01 (étape `salaires-2005`). Loi 98-52, J.O. n° 5838
+  du 02-01-1999, p. 737-738 : barème de l'art. 112 vérifié sur l'image ; l'art. 3 (revenus perçus à compter du
+  1er janvier 1999) nomme les art. 104 et 111, pas l'art. 112 — date 1999 du barème conventionnelle (alignée sur
+  le plafond de l'art. 104). openfisca-senegal PR #139 → 0.29.6 (PyPI). J.O. 5742, 5838, 6203 et 6387 inscrits
+  dans `sources/citations-jo.yml` (PDF dans `corpus/senegal/jo/`). Accord valeur 124/124, date 122/122, texte
+  116/116.
+- Reste : droit proportionnel sur les salaires de l'ancien CGI (art. 111-I-1°) absent du guide et du modèle :
+  0 % jusqu'à 600 000 F puis taux à relire (loi 98-52, J.O. 5838 p. 737, OCR illisible), 0 % / 1 % au-delà de
+  700 000 F à partir des revenus 2005 (LF 2005, art. 22). Abattement forfaitaire de 1 800 000 F sur les pensions
+  d'avant 1996 (art. 96 antérieur) : date et rédaction non établies. Le PCC de la CEDEAO (0,5 %) n'est ni dans
+  le modèle ni dans le guide (acte non identifié).
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).
