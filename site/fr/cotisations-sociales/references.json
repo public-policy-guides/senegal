@@ -18,7 +18,8 @@
       },
       "jurisdiction": "Sénégal",
       "URL": "https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf",
-      "note": "Abroge et remplace la loi n° 73-37 du 31 juillet 1973 et la loi n° 75-50 du 3 avril 1975 (art. 326)."
+      "note": "Abroge et remplace la loi n° 73-37 du 31 juillet 1973 et la loi n° 75-50 du 3 avril 1975 (art. 326).",
+      "title-short": "Loi n° 2026-19 du 3 septembre 2026"
     },
     {
       "id": "codesecu1973",
@@ -38,7 +39,8 @@
       },
       "jurisdiction": "Sénégal",
       "URL": "https://www.vie-publique.sn/documents/6391/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391",
-      "note": "Dans la lignée de la loi n° 66-27 du 18 février 1966 ; IPRES réorganisée par la loi n° 91-33 du 26 juin 1991. Abrogée par la loi n° 2026-19."
+      "note": "Dans la lignée de la loi n° 66-27 du 18 février 1966 ; IPRES réorganisée par la loi n° 91-33 du 26 juin 1991. Abrogée par la loi n° 2026-19.",
+      "title-short": "Loi n° 73-37 du 31 juillet 1973"
     },
     {
       "id": "ccnenseignementprive2018",
@@ -57,7 +59,8 @@
         ]
       },
       "jurisdiction": "Sénégal",
-      "URL": "https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf"
+      "URL": "https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf",
+      "title-short": "Convention collective de l'enseignement privé du 4 janvier 2018"
     },
     {
       "id": "ndamli2026",
