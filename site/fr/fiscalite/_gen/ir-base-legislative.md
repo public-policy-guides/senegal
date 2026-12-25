@@ -5,9 +5,9 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861
 - Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
 - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 du 11 juillet 1992)
-- [Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 1 et 2 (CGI art. 104 et 112) ; art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)](https://www.vie-publique.sn/documents/2786/JO-5838-du-02-janvier-1999) (J.O. n° 5838 du 02-01-1999, p. 737-738)
+- [Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 1 et 2 (CGI art. 104, 111-I-1°, 111-I-4° alinéa 2 et 112) ; art. 3 (art. 104, 111-I-1° et 111-I-4° applicables aux revenus perçus à compter du 1er janvier 1999)](https://www.vie-publique.sn/documents/2786/JO-5838-du-02-janvier-1999) (J.O. n° 5838 du 02-01-1999, p. 737-738)
 - Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 22 (CGI art. 111-I-1°) (J.O. n° 6203 du 29-01-2005, p. 74)
-- [CGI de 1992 annoté, version consolidée (DGID, 2008), art. 112, p. 111-112](http://www.fiduciasn.com/images/cgi_fondas.pdf) [@cgi-92-40-consolide]
+- [CGI de 1992 annoté, version consolidée (DGID, 2008), art. 99 c (p. 102), 111-I-2 et 111-I-4° (p. 111-112), 112 (p. 111-112)](http://www.fiduciasn.com/images/cgi_fondas.pdf) [@cgi-92-40-consolide]
 - [Loi n° 95-06 du 5 janvier 1995 modifiant les dispositions des articles 99 a, 100, 114, 166, 167, 207, 308 et 490 du Code général des impôts, exposé des motifs ; art. 1er (CGI art. 99 a et 114) et 3](https://www.vie-publique.sn/documents/14233/JO-5619-du-04-fevrier-1995) (J.O. n° 5619 du 04-02-1995, p. 77-78)
 - [Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code général des impôts, exposé des motifs ; art. 3 (CGI art. 96-I, alinéa 2) et 4](https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997) (J.O. n° 5742 du 10-05-1997, p. 191-195)
 - [Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code général des impôts, art. 3 (CGI art. 111-3°) et 4, alinéa 2](https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997) (J.O. n° 5742 du 10-05-1997, p. 192 et 195)

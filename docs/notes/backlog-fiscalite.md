@@ -420,18 +420,18 @@ Reports :
   core PR #100 : seules les bandes des `libelles` comptent). openfisca-senegal 0.29.9 (PR #142) et 0.29.10
   (PR #143, loi 2012-31 citée pour la fin des abattements). J.O. 5619 et 5778 inscrits dans
   `sources/citations-jo.yml`. Accord valeur 132/132, date 130/130, texte 125/125.
-- Reste : abattement forfaitaire de 1 800 000 F sur les pensions d'avant 1996 (art. 96 antérieur) : date et
-  rédaction non établies. Revenus fonciers 20 % (art. 111-I-2) et frais professionnels 10 % (art. 99 c) encore
-  datés du 2007 (branche ceq) : aucune des lois 95-06, 97-11, 97-19, 98-52 ni la LF 2005 ne les modifie ;
-  vraisemblablement la rédaction du CGI de 1992 (J.O. 5476, introuvable sur vie-publique.sn) — sans ce J.O.,
-  la date reste conventionnelle. Vérifié le 26/12 : la liste 1992 de vie-publique.sn saute de 5475 (4 juillet)
-  à 5477 (18 juillet) ; les entrées « 500 » (4 juin) et « 561 » (11 avril) sont les 5470 et 5461 mal numérotés.
-  Le 5476 n'y est pas : il faudra une autre source (Archives nationales, DGID, bibliothèque), à défaut la date
-  reste conventionnelle. Le n° et la date (J.O. 5476 du 11 juillet 1992) sont confirmés par les notices
-  Droit-Afrique et BnF. La loi 2004-12 (jo.gouv.sn, article 496) ne modifie pas les art. 96, 99 et 111 (IR). La
-  consolidation de la Librairie numérique africaine exige désormais une connexion. Il ne reste aucune piste
-  gratuite en ligne pour ces trois paramètres, ni pour l'abattement fixe de 1 800 000 F d'avant 1996 (même
-  source). Il faudrait une copie papier ou numérisée du J.O. 5476 (Archives nationales du Sénégal, BnF) :
-  démarche auprès d'un tiers, donc soumise à l'accord de l'utilisateur. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
-  identifié). Piste annexe : l'art. 111-I-4° (BIC, al. 2 modifié par la loi 98-52) n'est pas examiné.
+- **Fait (26/12, suite)** : la version consolidée annotée du CGI de 1992 (DGID 2008, fiduciasn.com, `cgi_fondas.pdf`)
+  marque chaque disposition modifiée d'un « (Loi …) » ; elle n'en marque aucune pour les art. 99 c (p. PDF 102) et
+  111-I-2 (p. PDF 111) : rédaction d'origine de la loi 92-40. openfisca-senegal 0.29.11 (PR #144, PyPI) : fonciers
+  20 % et frais professionnels 10 % datés des revenus 1993 (au plus tard ; J.O. 5476 non lu, décision du 26/12 : pas
+  de démarche), fin du taux foncier au 2013-01-01. Guide : paramètres `abattement_frais_professionnels` et
+  `droit_proportionnel_fonciers` (étape `cgi-1992#1`) ; étape `cgi-1992` complétée de l'art. 111-I-4° al. 2 (BIC,
+  BA, BNC : 25 % au-delà de 330 000 F, loi 98-52, J.O. 5838 p. 738, lu sur l'image ; revenus 1999). Accord valeur
+  136/136, date 134/134, texte 129/129. PCC CEDEAO : l'acte est le protocole A/P1/7/96 (art. 7, 0,5 %), déjà relu dans
+  core-uemoa (note tec-uemoa-cedeao) ; paragraphe du chapitre impôts indirects corrigé (il disait « introduit avec le
+  tarif de 2015 ») : perçu au Sénégal en 2003 au plus tard (OMC WT/TPR/S/119), régime définitif au 1er juillet 2003
+  (rapport intérimaire 2003 du Secrétariat exécutif de la CEDEAO, § 166).
+- Reste (sans décision) : abattement fixe de 1 800 000 F sur les pensions d'avant 1996 (rédaction d'origine de
+  l'art. 96, absente de la consolidation de 2008) ; date de début de perception du PCC au Sénégal ; PCC non chiffré
+  (ni paramètre du modèle ni ligne des tableaux douaniers) ; BIC 25 % / 330 000 F hors modèle (pas de variable).
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).

@@ -253,6 +253,14 @@ _metadonnees:
       http://www.fiduciasn.com/images/cgi_fondas.pdf
     - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
       6706 du 31-12-2012) : fin de l''abattement — revenus 2013'
+  impot-revenu.abattement_frais_professionnels:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 99 c, p. PDF 102
+    - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+      du 11-07-1992, non lu), art. 99 c
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin de l''abattement — revenus 2013'
   impot-revenu.abattement_pensions:
     reference:
     - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
@@ -427,12 +435,26 @@ _metadonnees:
       6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
       2013'
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+    - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+      du 11-07-1992, non lu), art. 111-I-2
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
     - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
       Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
       195
     - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
       l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+  impot-revenu.droit_proportionnel_fonciers:
+    reference:
+    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+    - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+      du 11-07-1992, non lu), art. 111-I-2
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
   impot-revenu.droit_proportionnel_salaires_seuil:
     reference:
     - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
@@ -729,6 +751,9 @@ impot-revenu.abattement_diplomatique:
     '2013-01-01': 0.1
 impot-revenu.abattement_droit_progressif:
   '1995-01-01': 0.15
+  '2013-01-01': null
+impot-revenu.abattement_frais_professionnels:
+  '1993-01-01': 0.1
   '2013-01-01': null
 impot-revenu.abattement_pensions:
   '1996-01-01': 0.33333333333
@@ -1100,7 +1125,8 @@ impot-revenu.droit_proportionnel_capitaux_mobiliers:
   produits_des_comptes:
     '1997-01-01': 0.08
   revenus_fonciers:
-    '2007-01-01': 0.2
+    '1993-01-01': 0.2
+    '2013-01-01': null
   salaires_imposables:
     '1999-01-01': 0.11
     '2013-01-01': null
@@ -1108,6 +1134,9 @@ impot-revenu.droit_proportionnel_capitaux_mobiliers:
     '1999-01-01': 600000
     '2005-01-01': 700000
     '2013-01-01': null
+impot-revenu.droit_proportionnel_fonciers:
+  '1993-01-01': 0.2
+  '2013-01-01': null
 impot-revenu.droit_proportionnel_salaires_seuil:
   '1999-01-01': 600000
   '2005-01-01': 700000
