@@ -1,0 +1,42 @@
+nomenclature,millesime,periode,parent,enfants,valeur_parent,somme_enfants,ecart,tolerance,statut,explication
+administrative,2025-T4,2024,recettes_fiscales,impots_directs+impots_indirects_hors_fsipp+enregistrement_timbre+fsipp+autres_recettes_fiscales,3693.3,3693.2,0.1,0.75,dans_arrondi,
+administrative,2025-T4,2024,impots_directs,is+ir+cfce+irvm_ircm+plus_value_immobiliere,1326.3,1326.3,0,0.3,dans_arrondi,
+administrative,2025-T4,2024,impots_indirects_hors_fsipp,taxes_biens_services+droits_de_porte+pse+cosec+promad,2149.1,2149.1,0,0.3,dans_arrondi,
+administrative,2025-T4,2024,taxes_biens_services,tbs_interieurs+tva_import,1645.5,1645.5,0,0.15,dans_arrondi,
+administrative,2025-T4,2024,tbs_interieurs,tva_interieure_hors_petrole+tva_interieure_petrole+taf+taxe_consommation_hors_petrole+taxe_specifique_petrole+tavem+taxe_assurances+taxe_ciment+csmc+mesures_pres,966.6,931.7,34.9,1,ecart_ligne_non_imprimee,"Total « Taxes sur biens et services intérieurs » supérieur à la somme des 10 lignes imprimées : ligne(s) non imprimée(s) du tableau 3 (hypothèse). Les totaux 2.1 (= intérieur + TVA import) et RECETTES FISCALES, eux, bouclent."
+administrative,2025-T4,2024,tva_import,tva_import_hors_petrole+tva_import_petrole,678.9,678.9,0,0.15,dans_arrondi,
+administrative,2025-T4,2024,droits_de_porte,droit_porte_hors_petrole+droit_porte_petrole,411.2,411.2,0,0.15,dans_arrondi,
+administrative,2025-T4,2024,enregistrement_timbre,enregistrement+timbre,114.4,114.4,0,0.15,dans_arrondi,
+administrative,2025-T4,2025,recettes_fiscales,impots_directs+impots_indirects_hors_fsipp+enregistrement_timbre+fsipp+autres_recettes_fiscales,4087.4,4087.4,0,0.3,dans_arrondi,
+administrative,2025-T4,2025,impots_directs,is+ir+cfce+irvm_ircm+plus_value_immobiliere,1458.5,1458.5,0,0.3,dans_arrondi,
+administrative,2025-T4,2025,impots_indirects_hors_fsipp,taxes_biens_services+droits_de_porte+pse+cosec+promad,2396.2,2396.1,0.1,0.3,dans_arrondi,
+administrative,2025-T4,2025,taxes_biens_services,tbs_interieurs+tva_import,1864.8,1864.8,0,0.15,dans_arrondi,
+administrative,2025-T4,2025,tbs_interieurs,tva_interieure_hors_petrole+tva_interieure_petrole+taf+taxe_consommation_hors_petrole+taxe_specifique_petrole+tavem+taxe_assurances+taxe_ciment+csmc+mesures_pres,1110.2,1076.3,33.9,0.55,ecart_ligne_non_imprimee,"Total « Taxes sur biens et services intérieurs » supérieur à la somme des 10 lignes imprimées : ligne(s) non imprimée(s) du tableau 3 (hypothèse). Les totaux 2.1 (= intérieur + TVA import) et RECETTES FISCALES, eux, bouclent."
+administrative,2025-T4,2025,tva_import,tva_import_hors_petrole+tva_import_petrole,754.6,754.6,0,0.15,dans_arrondi,
+administrative,2025-T4,2025,droits_de_porte,droit_porte_hors_petrole+droit_porte_petrole,434.7,434.7,0,0.15,dans_arrondi,
+administrative,2025-T4,2025,enregistrement_timbre,enregistrement+timbre,108.5,108.5,0,0.15,dans_arrondi,
+msfp_annexe,2022-T4,2021,recettes_fiscales,impots_revenu_benefices+impots_salaires+patrimoine+biens_services+commerce_exterieur+autres_recettes_fiscales,2593.135360944,2593.135360942,0.000000002,0.0000000035,dans_arrondi,
+msfp_annexe,2022-T4,2021,impots_revenu_benefices,ir_personnes_physiques+is+impots_revenu_non_ventilables,771.477928768,771.477928769,-0.000000001,0.000000002,dans_arrondi,
+msfp_annexe,2022-T4,2021,patrimoine,successions_donations+transactions_financieres_capital,55.474567048,55.474567048,0,0.0000000015,dans_arrondi,
+msfp_annexe,2022-T4,2021,biens_services,biens_services_generaux+accises+taxes_services_determines+taxes_utilisation_biens,1293.045866225,1221.094906264,71.950959961,0.0000000025,ecart_ligne_non_imprimee,A114 dépasse A1141 + A1142 + A1144 + A1145 : ligne(s) de A114 non imprimée(s) (ex. A1143) ; hypothèse non vérifiée. Écart non réduit.
+msfp_annexe,2022-T4,2021,biens_services_generaux,tva+impots_chiffre_affaires,933.83400798,913.500845487,20.333162493,0.0000000015,ecart_ligne_non_imprimee,A1141 dépasse A11411 + A11413 : hypothèse (non vérifiée) d'une ligne A11412 existante dans la nomenclature MSFP mais absente de l'annexe. Écart non réduit.
+msfp_annexe,2022-T4,2021,taxes_utilisation_biens,taxes_vehicules+taxes_utilisation_autres,35.216072823,47.5932033,-12.377130477,0.0000000015,incoherence_publication,"Écart égal au montant exact de A11451 (taxes sur les véhicules à moteur), que le sous-total A1145 n'inclut pas (A1145 = A11452) ; résiduel nul. Relu sur la page : défaut de la publication, non corrigé."
+msfp_annexe,2022-T4,2021,commerce_exterieur,douane+taxes_exportation,392.61,392.61,0,0.0000000015,dans_arrondi,
+msfp_annexe,2022-T4,2022,recettes_fiscales,impots_revenu_benefices+impots_salaires+patrimoine+biens_services+commerce_exterieur+autres_recettes_fiscales,3133.953211087,3133.953211087,0,0.0000000035,dans_arrondi,
+msfp_annexe,2022-T4,2022,impots_revenu_benefices,ir_personnes_physiques+is+impots_revenu_non_ventilables,985.342850639,985.342850639,0,0.000000002,dans_arrondi,
+msfp_annexe,2022-T4,2022,patrimoine,successions_donations+transactions_financieres_capital,52.665298087,52.665298087,0,0.0000000015,dans_arrondi,
+msfp_annexe,2022-T4,2022,biens_services,biens_services_generaux+accises+taxes_services_determines+taxes_utilisation_biens,1516.603756611,1418.269634616,98.334121995,0.0000000025,ecart_ligne_non_imprimee,A114 dépasse A1141 + A1142 + A1144 + A1145 : ligne(s) de A114 non imprimée(s) (ex. A1143) ; hypothèse non vérifiée. Écart non réduit.
+msfp_annexe,2022-T4,2022,biens_services_generaux,tva+impots_chiffre_affaires,1025.274966617,995.397179085,29.877787532,0.0000000015,ecart_ligne_non_imprimee,A1141 dépasse A11411 + A11413 : hypothèse (non vérifiée) d'une ligne A11412 existante dans la nomenclature MSFP mais absente de l'annexe. Écart non réduit.
+msfp_annexe,2022-T4,2022,taxes_utilisation_biens,taxes_vehicules+taxes_utilisation_autres,85.370287854,85.370287854,0,0.0000000015,dans_arrondi,
+msfp_annexe,2022-T4,2022,commerce_exterieur,douane+taxes_exportation,497.2,497.2,0,0.0000000015,dans_arrondi,
+msfp_annexe,2024-T4,2024,recettes_fiscales,impots_revenu_benefices+impots_salaires+patrimoine+biens_services+commerce_exterieur+autres_recettes_fiscales,3692.11,3692.11,0,0.035,dans_arrondi,
+msfp_annexe,2024-T4,2024,impots_revenu_benefices,ir_personnes_physiques+is+impots_revenu_non_ventilables,1278.68,1278.68,0,0.02,dans_arrondi,
+msfp_annexe,2024-T4,2024,patrimoine,successions_donations+transactions_financieres_capital,65.79,65.79,0,0.015,dans_arrondi,
+msfp_annexe,2024-T4,2024,biens_services,biens_services_generaux+accises+taxes_services_determines+taxes_utilisation_biens,1750.42,1619.53,130.89,0.52,ecart_ligne_non_imprimee,A114 dépasse A1141 + A1142 + A1144 + A1145 : ligne(s) de A114 non imprimée(s) (ex. A1143) ; hypothèse non vérifiée. Écart non réduit.
+msfp_annexe,2024-T4,2024,biens_services_generaux,tva+impots_chiffre_affaires,1174.6,1141.16,33.44,0.51,ecart_ligne_non_imprimee,A1141 dépasse A11411 + A11413 : hypothèse (non vérifiée) d'une ligne A11412 existante dans la nomenclature MSFP mais absente de l'annexe. Écart non réduit.
+msfp_annexe,2024-T4,2024,taxes_utilisation_biens,taxes_vehicules+taxes_utilisation_autres,93.9,95.1,-1.2,0.015,incoherence_publication,"Écart égal au montant exact de A11451 (taxes sur les véhicules à moteur), que le sous-total A1145 n'inclut pas (A1145 = A11452) ; résiduel nul. Relu sur la page : défaut de la publication, non corrigé."
+msfp_annexe,2024-T4,2024,commerce_exterieur,douane+taxes_exportation,498.36,498.36,0,0.51,dans_arrondi,
+plr,PLR-2021,2021,total_711_712,impots_revenu_benefices+impots_salaires,548.695031882,548.695031882,0,0.0000000015,dans_arrondi,
+plr,PLR-2021,2021,impots_directs,impots_revenu_benefices+impots_salaires+patrimoine+autres_impots_directs,597.173554936,597.173554936,0,0.0000000025,dans_arrondi,
+plr,PLR-2021,2021,impots_indirects,biens_services_interieurs+enregistrement+douane+taxes_exportation+autres_recettes_fiscales,1914.231305007,1914.231305007,0,0.000000003,dans_arrondi,
+plr,PLR-2021,2021,recettes_fiscales,impots_directs+impots_indirects,2511.404859943,2511.404859943,0,0.0000000015,dans_arrondi,

@@ -413,3 +413,369 @@
   caveats:
     - 'Instantané data/seriescache/sn-tofe-long-impots-directs.csv, écrit par scripts/tofe_long.py. Valeurs lues. Fenêtre 1962-1997 : après 1997 les lignes fines du miroir manquent (1998-1999), sont nulles (2001-2006, 2014 et après) ou dépassent les recettes fiscales (2011-2013).'
     - 'Recoupé (verifie, 23/12) : Banque mondiale, Macroeconomic Update Report n° 11041-SE (4 juin 1993), SA Table 44 p. 106 : recettes fiscales des exercices 1981/82-1991/92 = années 1982-1992 de la série à 0,8 Md près, sauf 1986 (185,1 contre 189,1) ; Table 2.7 p. 20 : composition moyenne cohérente. Exercice juillet-juin jusqu''en 1991, budget de transition de 18 mois (juillet 1991-décembre 1992, même rapport p. 37), mais le point 1992 est l''exercice 1991/92 sur douze mois (263,3 Md, Table 44) ; la Banque mondiale publie à part une année civile 1992 (P-6273-SE, 1994, annexe I p. 5) : second semestre 1992 sans point propre ; année civile dès 1993. 1973-1977 : recettes courantes = Banque mondiale 1720a-SE (1979), Table 7 p. 58, exercices 1972/73-1976/77, à 0,1 Md près (1978 : estimation BM 112,1 contre 110,1). Années 1960 : ordres de grandeur proches de BM 212 vol. 3 (1973), Table 6 (exercices 1964/65-1971/72), mais alignement et nomenclature non établis (écarts 1 à 3 Md). 1993 : ventilation atypique (impôts directs 102,5 Md), montants tels que publiés ; totaux 1993-1997 identiques au FMI SCR 00/091 (indice).'
+
+- id: sn.execution_admin_droits_de_porte
+  titre: "Recettes de l'État, 2.2 DROIT DE PORTE (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-droits-de-porte.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_enregistrement_timbre
+  titre: "Recettes de l'État, 3. DROITS ENREGIST. ET TIMBRE (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-enregistrement-timbre.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_enregistrement
+  titre: "Recettes de l'État, Droits d'enregistrements (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-enregistrement.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_ir
+  titre: "Recettes de l'État, Impots sur Ie revenu (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-ir.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_is
+  titre: "Recettes de l'État, Impots sur Ies sociétès (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-is.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_recettes_fiscales
+  titre: "Recettes de l'État, RECETTES FISCALES (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_timbre
+  titre: "Recettes de l'État, Droits de Timbre (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-timbre.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_tva_import
+  titre: "Recettes de l'État, TVA à l'import (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-tva-import.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_tva_interieure_hors_petrole
+  titre: "Recettes de l'État, TVA intérieure hors pétrole (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-tva-interieure-hors-petrole.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_admin_tva_interieure_petrole
+  titre: "Recettes de l'État, TVA intérieure pétrole (administrative), années 2024, 2025"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2025-t4, Tableau 3 « Situation de mobilisation des recettes à fin décembre 2025 », p. 12 (MFB/DGB, Comité de suivi des recettes)"
+      url: https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-admin-tva-interieure-petrole.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_accises
+  titre: "Recettes de l'État, Accises (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-accises.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_douane
+  titre: "Recettes de l'État, Droits de douane et autres droits à l'importation (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-douane.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_ir_personnes_physiques
+  titre: "Recettes de l'État, A la charge des personnes physiques (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-ir-personnes-physiques.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_is
+  titre: "Recettes de l'État, impôts sur les Sociétés et autres entreprises (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-is.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_patrimoine
+  titre: "Recettes de l'État, Impôts sur le patrimoine (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-patrimoine.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_recettes_fiscales
+  titre: "Recettes de l'État, Recettes fiscales (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_tva
+  titre: "Recettes de l'État, Impôts sur la valeur ajoutée (msfp_annexe), années 2021, 2022, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+      url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
+      consulte_le: 2026-12-09
+    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+      url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-msfp-tva.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_biens_services_interieurs
+  titre: "Recettes de l'État, 715 Impôts et taxes intérieurs sur les biens et services (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-biens-services-interieurs.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_douane
+  titre: "Recettes de l'État, 717 Droits et taxes à l'importation (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-douane.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_enregistrement
+  titre: "Recettes de l'État, 716 Droits d'enregistrement et taxes assimilées (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-enregistrement.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_impots_revenu_benefices
+  titre: "Recettes de l'État, 711 Impôts sur le revenu, les bénéfices et gains en capital (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-impots-revenu-benefices.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_patrimoine
+  titre: "Recettes de l'État, 713 impôts sur le patrimoine (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-patrimoine.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.plr_recettes_fiscales
+  titre: "Recettes de l'État, 071 TOTAL RECETTES FISCALES(711+715+716+717+719) (plr), années 2021"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Instantané data/seriescache/sn-plr-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
