@@ -305,7 +305,8 @@ Reports :
 - **Fait** : deux phrases sur la douane fédérale de l'AOF dans `_impots_indirects.qmd` (« Continuités et
   ruptures » des droits de douane), source `cogneau2021taxation` (WP PSE 2021-62, p. 4 et 6, `verifie` sur le PDF),
   renvoi à l'annexe C. Figure `fig-ir-colonial-parts` passée en onglets riches (contrôle `figures_riches`).
-- [ ] **Encadré chiffré « douane de l'AOF »** (taxes sur le commerce extérieur de la fédération, série Cogneau
+- [ ] (28/12 : la raison « rendement actuel non chiffré » est tombée — A1151 chiffré 2019-2024 ; la décision
+  du 23/12 peut être revue, voir les décisions du relais.) **Encadré chiffré « douane de l'AOF »** (taxes sur le commerce extérieur de la fédération, série Cogneau
   1905-1959) : **non retenu pour l'instant** (décision du 23/12). Raisons : le rendement actuel des droits de
   douane n'est pas chiffré (TODO du chapitre : ligne TOFE vide) ; série AOF, pas Sénégal, en F de 1937 par habitant,
   tous les 3 ans, non raccordable après 1960 ; le message tient en une phrase (fait). À rouvrir si l'on rédige
