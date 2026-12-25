@@ -43,6 +43,7 @@ etapes:
       (soit environ 52 500, 55 000 et 57 859 F par mois à 173,33 h). SMAG relevé en une fois à
       213,392 F/h « à compter du 1er janvier 2018 » (art. 2 ; l'art. 6 fixe l'effet du décret au
       1er juin 2018 : discordance du texte, reproduite telle quelle).
+    id: smig-2018
     date_effet: "2018-06-01"
     rupture: true
     statut: verifie
@@ -58,6 +59,7 @@ etapes:
       (taux forfaitaire horaire). Avantages en nature compris, heures supplémentaires et
       remboursements de frais exclus (art. 3) ; retenue pour ration plafonnée à 2 fois (journée)
       ou 1 fois (repas) le taux horaire du SMAG (art. 4).
+    id: smig-2023
     date_effet: "2023-07-01"
     rupture: true
     statut: verifie
@@ -95,3 +97,14 @@ etapes:
         article: art. 54 et 195
         jo: J.O. n° 7931 du 17-09-2026, p. 1612 (art. 54) et 1633 (art. 195)
         url: https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf
+
+# Paramètre chiffré (socle.repere) : SMIG horaire du régime de 40 heures, aux dates d'effet des décrets.
+parametres:
+  - id: smig_horaire
+    libelle: SMIG horaire (régime de 40 heures par semaine)
+    unite: FCFA
+    chemin: marche_travail.smig_horaire
+    valeurs: {"1996-01-01": 209.10, "2018-06-01": 302.890, "2019-01-01": 317.313, "2019-12-01": 333.808,
+              "2023-07-01": 370.526}
+    etapes: {"1996-01-01": smig-1996, "2018-06-01": smig-2018, "2019-01-01": smig-2018, "2019-12-01": smig-2018,
+             "2023-07-01": smig-2023}
