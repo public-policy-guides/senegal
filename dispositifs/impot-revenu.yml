@@ -23,7 +23,8 @@ etapes:
     id: cgi-1992
     nature: >
       Sous le CGI de 1992, l'IR combine un droit proportionnel (cédulaire, art. 111) et un droit
-      progressif par part (art. 112, quotient familial, 5 parts au maximum) ; l'impôt total est
+      progressif par part (art. 105 et 112, quotient familial ; plafond de cinq parts attesté à
+      partir de 2008) ; l'impôt total est
       plafonné à 50 % du revenu imposable (art. 104). Barème progressif (version 1998) : 0 % jusqu'à
       600 000, puis 18, 22, 25, 28, 30, 35, 40, 45 % et 50 % au-delà de 12 650 000 FCFA par part.
     date_effet: "1992-07-09"
@@ -79,6 +80,25 @@ etapes:
         jo: J.O. n° 6291 du 05-08-2006
         url: http://www.jo.gouv.sn/spip.php?article4921
         lecture: transcription du J.O. sur jo.gouv.sn, lue via web.archive.org, 24/12/2026
+
+  - periode: revenus 2008 (quotient familial)
+    id: quotient-2008
+    nature: >
+      Réforme du quotient familial et autonomie fiscale de l'épouse : suppression de l'imposition
+      commune du ménage, chaque époux déclarant ses revenus propres (art. 31). Jusque-là, seul l'époux
+      exerçant la puissance paternelle bénéficiait des parts attribuées pour les enfants ; désormais
+      chaque enfant à charge donne droit, de façon égale, à une demi-part au profit de chacun des
+      parents disposant de revenus (art. 105-II). Une demi-part supplémentaire est attribuée si un
+      seul conjoint a des revenus, le nombre de parts ne pouvant dépasser cinq (art. 105-III).
+      Applicable à compter du 1er janvier 2008 (art. 3).
+    date_effet: "2008-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions du Code général des impôts
+        article: exposé des motifs ; art. 2 (CGI art. 31, 105-II et III, 106, 110) et 3
+        jo: J.O. n° 6387 du 21-01-2008 (numéro spécial), p. 57-60
+        url: https://www.vie-publique.sn/documents/2142/JO-6387-du-21-janvier-2008
+        lecture: scan du J.O. lu par OCR et vérifié (art. 105-II et III p. 58-59, art. 3 p. 60), 25/12/2026
 
   - periode: revenus 2013
     nature: >
@@ -273,12 +293,14 @@ parametres:
     datation: revenus
     libelle: Nombre maximum de parts (art. 174.2 du CGI)
     chemin: nombre_de_parts.limite_max
-    valeurs: {"2013-01-01": 5}
+    valeurs: {"2008-01-01": 5}
+    etapes: {"2008-01-01": quotient-2008}
   - id: demi_part_enfant
     datation: revenus
     libelle: Parts par enfant à charge (art. 174.2 du CGI)
     chemin: nombre_de_parts.par_enfant
-    valeurs: {"2013-01-01": 0.5}
+    valeurs: {"2008-01-01": 0.5}
+    etapes: {"2008-01-01": quotient-2008}
 
   # Abattements sur les salaires et les pensions, réduction des artisans : loi 2012-31, art. 164,
   # 168 et 172, J.O. 6706 du 31-12-2012, p. 1482-1485 (pages_ir_complementaires de

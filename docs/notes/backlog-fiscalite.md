@@ -385,10 +385,14 @@ Reports :
   artisans au 2013-01-01 (absente du CGI de 1992, art. 111 : demi-taux). Guide : IS en convention « revenus »
   (exercice 2012, art. 718), RS et PCS saisis et publiés (étapes `tec-uemoa-2000`, `pcs-2017`), étape 2000 des
   douanes passée à `verifie` sur le règlement 02/97 (art. 7, 8, 11, 14).
-- Reste : `parts_maximum` et `demi_part_enfant` au 2007-01-01 (modèle : 5 et 0,5, date de la branche ceq).
-  Le CGI annoté 2008 donne l'art. 105 dans sa rédaction de la loi 2008-01 du 8 janvier 2008 (p. PDF 109-110) ;
-  la rédaction antérieure n'est pas lue. À trancher : lire la loi 2008-01 (J.O.) et l'art. 105 du CGI de 1992
-  d'origine (loi 92-40, J.O. 5476), puis dater les deux paramètres dans le guide et le modèle.
+- Fait (25/12) : `parts_maximum` et `demi_part_enfant` datés du 2008-01-01 dans le guide (étape `quotient-2008`)
+  et le modèle (PR openfisca-senegal #138, 0.29.5, avec `repartition_marie_conjoint` et `veuf_avec_enfant`) :
+  loi 2008-01 du 8 janvier 2008, art. 2 (CGI art. 105-II et III) et art. 3 (applicable au 1er janvier 2008),
+  J.O. n° 6387 du 21-01-2008 (numéro spécial), p. 57-60, scan vie-publique.sn lu par OCR. Accord valeur 124/124,
+  texte 112/112. Reste : rédaction de l'art. 105 d'avant 2008 (CGI 1992 ; J.O. 5476 introuvable) — l'exposé des
+  motifs dit que seul l'époux exerçant la puissance paternelle bénéficiait des parts des enfants ; plafond de
+  parts antérieur inconnu. J.O. 6387 non inscrit dans `sources/citations-jo.yml` (inventaire non tenu pour les
+  J.O. ajoutés depuis décembre).
 - Reste : dates d'effet « revenus 1997 » et « revenus 2005 » déduites de l'année de la loi ; clauses d'effet des
   lois 97-11 et 2004-39 non lues au J.O. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide
   (acte non identifié).

@@ -394,12 +394,16 @@ _metadonnees:
       (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.demi_part_enfant:
     reference:
+    - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
+      du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.2
       (une demi-part par enfant à charge) (J.O. n° 6706 du 31-12-2012)
   impot-revenu.parts_maximum:
     reference:
+    - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
+      du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.4
@@ -1027,10 +1031,10 @@ impot-revenu.charge_pensions_taux:
 impot-revenu.charge_retraite_taux:
   '2013-01-01': 0.1
 impot-revenu.demi_part_enfant:
-  '2007-01-01': 0.5
+  '2008-01-01': 0.5
   '2013-01-01': 0.5
 impot-revenu.parts_maximum:
-  '2007-01-01': 5
+  '2008-01-01': 5
   '2013-01-01': 5
 impot-revenu.reduction_artisans:
   '2013-01-01': 0.15
