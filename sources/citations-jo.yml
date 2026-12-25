@@ -969,3 +969,66 @@ citations:
   note: 'Texte promulgué (vie-publique.sn, doc. 6377, 4 p. scannées), pas le fascicule du JO (numéro
     non identifié ; probablement le numéro spécial du 30 mars 2018 qui porte aussi la loi
     n° 2018-10). OCR tesseract 200 dpi ; tous les chiffres vérifiés visuellement.'
+- jo_numero: 5742
+  jo_date: 1997-05-10
+  url: https://www.vie-publique.sn/docs/a00670e3-e45a-4aa5-8cf6-4926d731f956/JO-5742-du-10-mai-1997.pdf
+  texte_cite: 'Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code
+    général des impôts : exposé des motifs, art. 3 (CGI art. 96-I al. 2, abattement d''un tiers sur
+    les pensions, minimum 1 800 000 F) et art. 4 (pensions imposables à compter du 1er janvier 1996)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape pensions-1996)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5742-du-10-mai-1997.pdf
+  sha256: 2659fc45866ab4f1ac6a41ec9897a79bec1f5670501cdb3ecd5b085dd278cbe6
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 3
+  page_jo: 191 (exposé des motifs), 192 (art. 3), 195 (art. 4)
+  verifie_le: '2026-12-26'
+  note: Scan sans couche texte (8 p.), OCR tesseract 250 dpi.
+- jo_numero: 5838
+  jo_date: 1999-01-02
+  url: https://www.vie-publique.sn/docs/57d74086-dbc4-4ae7-825b-339188903520/JO-5838-du-02-janvier-1999.pdf
+  texte_cite: 'Loi n° 98-52 du 31 décembre 1998 modifiant les articles 104, 111-I-1°, 111-I-4°
+    alinéa 2 et 112 du CGI : art. 1 (plafond 50 %), art. 2 (barème du droit progressif par part),
+    art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape cgi-1992, texte 2)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5838-du-02-janvier-1999.pdf
+  sha256: afb833f77685edd0e16ffa08f6e8a7e9f01d34c124bc273437fbaac4b60d73f2
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 2
+  page_jo: 737-738
+  verifie_le: '2026-12-26'
+  note: Scan sans couche texte (7 p.), OCR tesseract 250 dpi ; barème et art. 3 vérifiés sur l'image (p. 738). L'art. 3 ne nomme pas l'art. 112.
+- jo_numero: 6203
+  jo_date: 2005-01-29
+  url: https://www.vie-publique.sn/docs/5ff0e34d-16c5-418f-8ffc-4ef305c62f3f/JO-6203-du-29-janvier-2005.pdf
+  texte_cite: 'Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l''année 2005 : art. 22
+    (CGI art. 99-b, 111-I-1° et 114, abattement de 13,2 %, applicable aux revenus perçus à compter du
+    1er janvier 2005)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étapes cgi-1992 et salaires-2005)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6203-du-29-janvier-2005.pdf
+  sha256: f659387d9caeb72a35af8d69a665877dc24962203bd9138353e12925c8c0b38a
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 8
+  page_jo: 74
+  verifie_le: '2026-12-26'
+  note: Scan sans couche texte (48 p.), OCR tesseract 250 dpi. Les numéros 6199 à 6202 et 6198 (deux exemplaires identiques en ligne) ne portent pas la loi.
+- jo_numero: 6387
+  jo_date: 2008-01-21
+  url: https://www.vie-publique.sn/docs/1470ae9a-34f3-4cdf-84e4-d3b126b074ca/JO-6387-du-21-janvier-2008.pdf
+  texte_cite: 'Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions du CGI :
+    art. 2 (CGI art. 105-II et III, quotient familial, plafond de cinq parts) et art. 3 (applicable au
+    1er janvier 2008)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape quotient-2008)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6387-du-21-janvier-2008.pdf
+  sha256: efe1ce44ae85e5a976ee6b96aad62792af74a9a8c047d67f912e249b8d3f0d4c
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_jo: 57-60
+  verifie_le: '2026-12-25'
+  note: Numéro spécial, scan sans couche texte (6 p.), OCR tesseract.

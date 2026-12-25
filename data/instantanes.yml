@@ -246,20 +246,22 @@ _metadonnees:
       a (J.O. n° 6706 du 31-12-2012, p. 1483) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.abattement_pensions:
     reference:
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf
+    - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
+      Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
+      195
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
       6706 du 31-12-2012)
   impot-revenu.abattement_pensions_minimum:
     reference:
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 96
+    - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
+      Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
+      195
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
       6706 du 31-12-2012), art. 164.1
   impot-revenu.abattement_salaires:
     reference:
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf
+    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
       6706 du 31-12-2012)
   impot-revenu.abattement_salaires_plafond:
@@ -277,6 +279,9 @@ _metadonnees:
       % au-delà — revenus 2022'
   impot-revenu.bareme_ir_par_part:
     reference:
+    - Loi n° 98-52 du 31 décembre 1998 modifiant les articles 104, 111-I-1°, 111-I-4°
+      alinéa 2 et 112 du Code général des impôts (J.O. n° 5838 du 02-01-1999), art.
+      1 à 3, p. 737-738
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 104 et 112
     - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
@@ -400,6 +405,24 @@ _metadonnees:
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.2
       (une demi-part par enfant à charge) (J.O. n° 6706 du 31-12-2012)
+  impot-revenu.droit_proportionnel_salaires_seuil:
+    reference:
+    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+      p. 737-738
+    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+      2013'
+  impot-revenu.droit_proportionnel_salaires_taux:
+    reference:
+    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+      p. 737-738
+    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+      2013'
   impot-revenu.parts_maximum:
     reference:
     - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
@@ -677,10 +700,10 @@ impot-revenu.abattement_diplomatique:
   zone_cfa:
     '2013-01-01': 0.1
 impot-revenu.abattement_pensions:
-  '1997-01-01': 0.33333333333
+  '1996-01-01': 0.33333333333
   '2013-01-01': 0.4
 impot-revenu.abattement_pensions_minimum:
-  '1997-01-01': 1800000.0
+  '1996-01-01': 1800000.0
   '2013-01-01': 1800000.0
 impot-revenu.abattement_salaires:
   '2005-01-01': 0.132
@@ -1033,6 +1056,13 @@ impot-revenu.charge_retraite_taux:
 impot-revenu.demi_part_enfant:
   '2008-01-01': 0.5
   '2013-01-01': 0.5
+impot-revenu.droit_proportionnel_salaires_seuil:
+  '1999-01-01': 600000
+  '2005-01-01': 700000
+  '2013-01-01': null
+impot-revenu.droit_proportionnel_salaires_taux:
+  '1999-01-01': 0.11
+  '2013-01-01': null
 impot-revenu.parts_maximum:
   '2008-01-01': 5
   '2013-01-01': 5

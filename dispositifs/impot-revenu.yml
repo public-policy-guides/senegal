@@ -33,16 +33,38 @@ etapes:
       - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts
         jo: J.O. n° 5476 du 11 juillet 1992
       - titre: Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %)
-        article: art. 104 et 112
+        article: art. 1 et 2 (CGI art. 104 et 112) ; art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)
+        jo: J.O. n° 5838 du 02-01-1999, p. 737-738
+        url: https://www.vie-publique.sn/documents/2786/JO-5838-du-02-janvier-1999
+        lecture: scan du J.O. lu par OCR, barème de l'art. 112 vérifié sur l'image (p. 738), 26/12/2026
       - titre: Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires)
-        article: art. 111
-      # Source SECONDAIRE (J.O. de la loi 98-52 non lu ; Juridoc : J.O. n° 5838 du 02-01-1999,
-      # non vérifié). Le titre ne commence pas par « Code » : niveau « secondaire paginé ».
+        article: art. 22 (CGI art. 111-I-1°)
+        jo: J.O. n° 6203 du 29-01-2005, p. 74
+      # Source secondaire (corroboration). Le titre ne commence pas par « Code » : niveau
+      # « secondaire paginé ».
       - titre: CGI de 1992 annoté, version consolidée (DGID, 2008)
         article: art. 112, p. 111-112
         cle: cgi-92-40-consolide
         url: http://www.fiduciasn.com/images/cgi_fondas.pdf
         lecture: PDF lu le 19/12/2026 (juriste), p. PDF 111-112 ; corroboré par le wiki openfisca-senegal et maketaxfair
+
+  - periode: revenus 1996 (pensions)
+    id: pensions-1996
+    nature: >
+      Abattement sur les pensions et rentes viagères porté au tiers de leur montant, sans pouvoir
+      être inférieur à 1 800 000 FCFA (CGI de 1992, art. 96-I, alinéa 2). L'exposé des motifs
+      invoque le changement de parité du franc CFA : malgré l'abattement de 1 800 000 FCFA déjà
+      prévu à l'article 96, l'impôt des retraités percevant une pension d'origine étrangère avait
+      doublé, voire triplé, faute de charges de famille ouvrant droit à des parts. Applicable aux
+      pensions imposables à compter du 1er janvier 1996 (art. 4), soit avec effet rétroactif.
+    date_effet: "1996-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code général des impôts
+        article: exposé des motifs ; art. 3 (CGI art. 96-I, alinéa 2) et 4
+        jo: J.O. n° 5742 du 10-05-1997, p. 191-195
+        url: https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997
+        lecture: scan du J.O. lu par OCR et vérifié (exposé des motifs p. 191, art. 3 p. 192, art. 4 p. 195), 26/12/2026
 
   - periode: 2004 (contribution globale unique)
     id: cgu-2004
@@ -62,6 +84,25 @@ etapes:
         jo: J.O. n° 6149 du 23-02-2004
         url: http://www.jo.gouv.sn/spip.php?article496
         lecture: transcription du J.O. sur jo.gouv.sn, lue via web.archive.org (capture du 20-08-2022), 24/12/2026
+
+  - periode: revenus 2005 (salaires)
+    id: salaires-2005
+    nature: >
+      La loi de finances pour 2005 réécrit trois dispositions de l'impôt sur les salaires : déduction
+      des retenues et cotisations obligatoires de retraite dans la limite de 13,2 % des
+      rémunérations (art. 99-b), droit proportionnel sur les traitements et salaires à 0 % jusqu'à
+      700 000 FCFA de revenu annuel (600 000 FCFA depuis la loi 98-52) et 11 % au-delà
+      (art. 111-I-1°), abattement forfaitaire de 13,2 % représentant ces retenues dans la retenue à
+      la source (art. 114-2°).
+      Applicable aux revenus perçus à compter du 1er janvier 2005 (art. 22).
+    date_effet: "2005-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        article: art. 22 (CGI art. 99-b, 111-I-1° et 114)
+        jo: J.O. n° 6203 du 29-01-2005, p. 74
+        url: https://www.vie-publique.sn/documents/2300/JO-6203-du-29-janvier-2005
+        lecture: scan du J.O. lu par OCR et vérifié (art. 22 p. 74), 26/12/2026
 
   - periode: 2007-2012 (contribution globale unique)
     id: cgu-2007
@@ -239,8 +280,9 @@ parametres:
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.bareme_impot_progressif_par_part
     valeurs:
-      # Version de la loi 98-52 du 31-12-1998, lue dans le CGI annoté DGID 2008 (source
-      # secondaire, texte #4 de l'étape). Date : revenus 1999 (clause d'effet non lue au J.O.).
+      # Version de la loi 98-52 du 31-12-1998, art. 2, lue au J.O. 5838, p. 738 (texte #2 de
+      # l'étape). Date conventionnelle : l'art. 3 rend les art. 104 et 111 applicables aux revenus
+      # perçus à compter du 1er janvier 1999 sans nommer l'art. 112 ; barème daté comme le plafond.
       # Barème 1992-1998 inconnu ; lois 2009-2012 sur l'art. 112 non vérifiées.
       "1999-01-01": [[0, 0.0], [600000, 0.18], [890000, 0.22], [1010000, 0.25],
                      [1410000, 0.28], [2475000, 0.30], [3540000, 0.35], [7650000, 0.40],
@@ -248,7 +290,7 @@ parametres:
       # Code de 2012 : plus de droit progressif par part (barème de l'art. 173, `bareme_ir`).
       "2013-01-01": null
     etapes:
-      "1999-01-01": "cgi-1992#4"
+      "1999-01-01": "cgi-1992#2"
 
   # Charges de famille (CGI 2012, art. 174) : loi 2012-31, J.O. 6706 du 31-12-2012, p. 1485 (table
   # de l'art. 174.1 vérifiée à l'œil sur l'image, pdf 41 ; sources/citations-jo.yml). Inchangées
@@ -314,17 +356,35 @@ parametres:
     champ: "CGI de 1992, art. 114 : abattement forfaitaire de 13,2 % (cotisations de retraite) pour le droit proportionnel ; CGI de 2012 : abattement de 30 %"
     chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_salaire
     valeurs:
-      # 13,2 % : art. 114 modifié par la loi 2004-39 (LF 2005), lu dans le CGI annoté DGID 2008,
-      # p. PDF 114 (texte #4 de cgi-1992). Date : revenus 2005 (clause d'effet non lue au J.O.).
+      # 13,2 % : art. 114 réécrit par la loi 2004-39 (LF 2005), art. 22, applicable aux revenus
+      # perçus à compter du 1er janvier 2005 (J.O. 6203, p. 74 ; étape salaires-2005).
       "2005-01-01": 0.132
       "2013-01-01": 0.30
-    etapes: {"2005-01-01": "cgi-1992#4"}
+    etapes: {"2005-01-01": salaires-2005}
   - id: abattement_salaires_plafond
     datation: revenus
     libelle: Plafond de l'abattement sur les traitements et salaires (art. 168 b du CGI)
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.abattement_salaire_max
     valeurs: {"2013-01-01": 900000}
+  # Droit proportionnel sur les traitements et salaires (CGI de 1992, art. 111-I-1°) : loi 98-52,
+  # art. 2 et 3 (J.O. 5838, p. 737, revenus perçus à compter du 1er janvier 1999) ; seuil porté à
+  # 700 000 F par la LF 2005, art. 22 (J.O. 6203, p. 74). Chiffres vérifiés sur l'image. Supprimé
+  # par le CGI de 2012 (barème unique de l'art. 173).
+  - id: droit_proportionnel_salaires_seuil
+    datation: revenus
+    libelle: Fraction exonérée du droit proportionnel sur les salaires (art. 111-I-1° du CGI de 1992)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.seuil_imposabilite
+    valeurs: {"1999-01-01": 600000, "2005-01-01": 700000, "2013-01-01": null}
+    etapes: {"1999-01-01": "cgi-1992#2", "2005-01-01": salaires-2005}
+  - id: droit_proportionnel_salaires_taux
+    datation: revenus
+    libelle: Taux du droit proportionnel sur les salaires au-delà de la fraction exonérée (art. 111-I-1° du CGI de 1992)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.salaires_imposables
+    valeurs: {"1999-01-01": 0.11, "2013-01-01": null}
+    etapes: {"1999-01-01": "cgi-1992#2"}
   - id: abattement_diplomatique
     datation: revenus
     type: ensemble
@@ -341,18 +401,18 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_directs.abattement_proportionnel.abattement_retraite
     valeurs:
-      # Un tiers : art. 96-I (loi 97-11 du 6 mai 1997), CGI annoté DGID 2008, p. PDF 95 (texte #4
-      # de cgi-1992). Date : revenus 1997 (clause d'effet non lue au J.O.).
-      "1997-01-01": 0.33333333333
+      # Un tiers : art. 96-I, al. 2, réécrit par la loi 97-11 du 6 mai 1997, art. 3 ; art. 4 :
+      # pensions imposables à compter du 1er janvier 1996 (J.O. 5742 ; étape pensions-1996).
+      "1996-01-01": 0.33333333333
       "2013-01-01": 0.40
-    etapes: {"1997-01-01": "cgi-1992#4"}
+    etapes: {"1996-01-01": pensions-1996}
   - id: abattement_pensions_minimum
     datation: revenus
     libelle: Minimum de l'abattement sur les pensions (art. 164 du CGI)
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.abattement_retraite_min
-    valeurs: {"1997-01-01": 1800000, "2013-01-01": 1800000}   # 1997 : même source que abattement_pensions
-    etapes: {"1997-01-01": "cgi-1992#4"}
+    valeurs: {"1996-01-01": 1800000, "2013-01-01": 1800000}   # 1996 : même source que abattement_pensions
+    etapes: {"1996-01-01": pensions-1996}
   - id: reduction_artisans
     datation: revenus
     libelle: Réduction du revenu imposable des artisans et adhérents d'un centre de gestion agréé (art. 172 du CGI)

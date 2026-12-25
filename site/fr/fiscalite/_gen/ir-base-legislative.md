@@ -5,10 +5,12 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861
 - Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33
 - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476 du 11 juillet 1992)
-- Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 104 et 112
-- Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 111
+- [Loi n° 98-52 du 31 décembre 1998 (barème art. 112 ; plafond 50 %), art. 1 et 2 (CGI art. 104 et 112) ; art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)](https://www.vie-publique.sn/documents/2786/JO-5838-du-02-janvier-1999) (J.O. n° 5838 du 02-01-1999, p. 737-738)
+- Loi n° 2004-39 du 28 décembre 2004 (LF 2005, droit proportionnel sur salaires), art. 22 (CGI art. 111-I-1°) (J.O. n° 6203 du 29-01-2005, p. 74)
 - [CGI de 1992 annoté, version consolidée (DGID, 2008), art. 112, p. 111-112](http://www.fiduciasn.com/images/cgi_fondas.pdf) [@cgi-92-40-consolide]
+- [Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du Code général des impôts, exposé des motifs ; art. 3 (CGI art. 96-I, alinéa 2) et 4](https://www.vie-publique.sn/documents/2975/JO-5742-du-10-mai-1997) (J.O. n° 5742 du 10-05-1997, p. 191-195)
 - [Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général des impôts, art. 4 (CGI art. 74 à 83) et 6](http://www.jo.gouv.sn/spip.php?article496) (J.O. n° 6149 du 23-02-2004)
+- [Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005, art. 22 (CGI art. 99-b, 111-I-1° et 114)](https://www.vie-publique.sn/documents/2300/JO-6203-du-29-janvier-2005) (J.O. n° 6203 du 29-01-2005, p. 74)
 - [Loi n° 2006-17 du 30 juin 2006 modifiant certaines dispositions du Code général des impôts, art. 77 ter et 77 quater](http://www.jo.gouv.sn/spip.php?article4921) (J.O. n° 6291 du 05-08-2006)
 - [Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions du Code général des impôts, exposé des motifs ; art. 2 (CGI art. 31, 105-II et III, 106, 110) et 3](https://www.vie-publique.sn/documents/2142/JO-6387-du-21-janvier-2008) (J.O. n° 6387 du 21-01-2008 (numéro spécial), p. 57-60)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174-178 (charges de famille — parts, cas dérogatoires, non-résidents, enfants à charge ; plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602)
