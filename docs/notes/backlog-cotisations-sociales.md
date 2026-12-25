@@ -62,6 +62,6 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
      nationale datée) : conforme à la règle des sources, mais probablement faux de 2004 à 2019 ;
   C. 6 % / 60 000 au 1973-08-04, puis 7 % et 63 000 aux dates du tiers (2003, 2004-01-01) : plus proche du
      réel, mais repose sur un tiers non citable.
-  Recommandation : B pour la valeur de 1973 (vérifiée) avec une note, en attendant la lecture des J.O.
-  2003-2004 ; C si l'utilisateur admet un tiers à titre provisoire ; A si l'on veut éviter tout changement de
-  résultats avant 2020.
+  Recommandation : A en attendant la lecture des J.O. 2003-2004 (B fausserait les années où le modèle sert,
+  enquêtes EHCVM 2018-2022) ; ajouter seulement une note au paramètre sur les valeurs de 1973. Changerait si
+  l'on simulait des années antérieures à 2003 (alors C, à titre provisoire, ou B).
