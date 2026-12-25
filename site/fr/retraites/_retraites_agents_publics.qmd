@@ -52,6 +52,25 @@ reprend 2019 à 113,4 et 99,1 milliards [@mfbexec2020t4, pp. 18-19]. Pour 2023, 
 désigne comme des liquidations [@mfbexec2024t4, p. 18] ; le solde de l'année tombe de 30,3 à
 19,2 milliards. Le tableau retient la dernière publication.
 
+Les projets de loi de règlement, qui arrêtent les comptes définitifs de l'année, donnent d'autres
+montants pour le compte 96.101 « Fonds national de retraite ». Pour 2019, ils confirment le premier
+rapport plutôt que la révision : 107,72 milliards d'ordonnancements pris en charge, à l'arrondi près le
+chiffre du rapport de l'année, et 130,25 milliards de recettes [@mfbplr2019, pp. 36-37]. En 2020 et
+2021, recettes et dépenses y dépassent de 9 à 15 milliards celles des rapports trimestriels ; aucun
+des deux documents ne décrit le passage de l'un à l'autre.
+
+```{python}
+#| label: tbl-fnr-plr
+#| tbl-cap: "Recettes et dépenses du Fonds national de retraite selon les rapports d'exécution et selon les projets de loi de règlement, 2018-2021 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_fnr_plr())
+```
+
+*Note de lecture* : rapports, ligne retenue au tableau précédent ; loi de règlement, montants
+imprimés en francs CFA (réalisations et ordonnancements pris en charge en 2018 et 2019, article
+d'arrêté des soldes des comptes spéciaux du Trésor en 2020 et 2021), arrondis ici au dixième de
+milliard. Les projets de loi de règlement de 2022 et 2023 n'ont pas été trouvés.
+
 En 2024, le fonds compte 144 543 cotisants pour 75 134 pensionnés, soit 1,92 cotisant par
 allocataire, contre 1,56 en 2019 [@mfbexec2024t4, p. 18 ; @mfbexec2019t4, p. 10]. Le rapport de 2024
 attribue la hausse de l'excédent à celle du nombre de cotisants et à l'élargissement de l'assiette

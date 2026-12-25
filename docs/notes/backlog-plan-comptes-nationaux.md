@@ -101,8 +101,9 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     test tests/test_execution_fnr.py (valeurs retrouvées sur la page du PDF, solde bouclé).
   - [ ] FNR, révisions inexpliquées : 2019 (recettes 132,24 → 113,4 ; dépenses 107,72 → 99,1, rapport 2020
     « sur la base des ordonnancements ») ; 2023 (dépenses 128,229 → 139,282, rapport 2024 « liquidations »).
-    Piste : PLR 2019 (compte 96.101 « Fonds national de retraite », au corpus, colonnes non lues) pour trancher
-    l'étape de la dépense. Pas de série FNR au catalogue (tableau rendu par le module, pas de figure).
+    PLR lues (28/12, branche fnr-plr, tableau tbl-fnr-plr) : la PLR 2019 confirme le premier rapport (dépenses
+    107,72 ; recettes 130,25), pas la révision ; en 2020-2021 les PLR dépassent les rapports de 9 à 15 Md
+    (passage non décrit). PLR 2017 : colonnes ambiguës, non versée. Pas de série FNR au catalogue (tableau rendu par le module, pas de figure).
   - [ ] `serie_rendement` des retraites (plan-macro.yml) laissée vide : le FNR seul ne couvre pas l'IPRES.
   Piste (27/12) : rapports d'exécution budgétaire T4 2022, 2024, 2025 et PLR 2021 déjà au corpus de
   sources-afrique-ouest (registre.yml, `sn-rapport-execution-budget-*`) ; T4 2022, p. 2 et annexe 1 : recettes
