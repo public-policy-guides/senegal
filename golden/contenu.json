@@ -17,11 +17,11 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "fa2ce2898b8a26d66ebb503d65883201bf39fb62",
+   "empreinte": "45fd4ceeefe756a38c74455d4d98f3a709d91d31",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "91a3cc16139947a960df904e86e37fc55332700f",
+   "empreinte_titres": "b2e71d9e7936b2fd8dbdeb7cfa5e5e1e25fa5989",
    "figures": 0,
-   "mots_prose": 1217,
+   "mots_prose": 1092,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -30,7 +30,6 @@
     "Salaire minimum interprofessionnel garanti (SMIG) et salaire minimum agricole garanti (SMAG)",
     "Impôt sur le revenu des personnes physiques",
     "Taxe sur la valeur ajoutée",
-    "Droits de douane (tarif extérieur commun)",
     "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
     "Droits d'enregistrement (mutations immobilières, baux, actes de sociétés)",
     "Contributions foncières des propriétés bâties et non bâties, surtaxe foncière",
@@ -281,8 +280,8 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "ca5edbcf76570dc8068ed26bc5d82dd9cf902f21",
-   "empreinte_cellules": "3bd84a21007409f8802c9309eb00a54cef332afb",
+   "empreinte": "70b278013354d00810781fe2f70fafa79ada4ac4",
+   "empreinte_cellules": "8b40d6a16d6cf9a51fb5354d424a9fc988f3596e",
    "empreinte_titres": "bd0d6cc756a18dfdc77bcef54784f404bfb93e0e",
    "figures": 0,
    "mots_prose": 648,
@@ -297,12 +296,12 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "d92c6dee529f5526aa3dd933901493631db51c46",
-   "empreinte_cellules": "a15e4729c6dc60c2ffa55e9a7d2c58e53a19af5a",
+   "empreinte": "1992c555cbe0bc3be020398c7f35f3b05fe4bfc0",
+   "empreinte_cellules": "c979ba9744e6d6756c146eb4740ce26ae8b427d1",
    "empreinte_titres": "d70bf5ce82f9995043732c7de4f508a9ae8c0cff",
    "figures": 1,
-   "mots_prose": 1517,
-   "n_cellules": 129,
+   "mots_prose": 1661,
+   "n_cellules": 153,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
@@ -334,11 +333,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "b92c2f1570ea2a3c9ea73078f0f72eed6e7df636",
-   "empreinte_cellules": "ac3813b92491a201486b1752455ba551b283f9ba",
+   "empreinte": "af23201df911a4c6475d29dda285a70beed85960",
+   "empreinte_cellules": "9426189b3ee98f879f877719976a13ba5b09bc60",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1141,
+   "mots_prose": 1213,
    "n_cellules": 68,
    "titres": [
     "Table des matières",
