@@ -354,3 +354,18 @@ Reports :
   jusqu'en 1959 ; antécédents à chercher dans les textes (Code du travail de l'outre-mer 1952, allocations
   familiales, caisses de retraite de la fin des années 1950).
 
+
+## Accord guide ↔ modèle, composante texte (SOC-10)
+
+- Fait : ppg-core → fea01f2 (PR #59) ; références légales portées par les feuilles du modèle (openfisca-senegal
+  PR #135, 0.29.2, non publiée sur PyPI — 0.29.1 non plus) ; instantané régénéré ; texte 61/111 → 101/111, plus
+  aucun point « le modèle ne cite aucun acte ».
+- Reste 10 points texte en écart (détail : `uv run ppg-agreement --csv /tmp/x.csv`) :
+  - `droit_fixe_societes` 2020 : l'étape « depuis 2020 » cite les lois 2019-17 et 2019-13 ; la 2019-13 retouche
+    l'art. 472 (points 6 et 8), pas le droit fixe de l'art. 471 : côté guide, rattacher la 2019-13 au seul
+    `societes_titres` (citation `#n` de l'étape) après lecture des deux lois au J.O. (TODO déjà noté au dispositif).
+  - `impot-revenu` 2007 (parts_maximum, demi_part_enfant, abattement_salaires, abattement_pensions,
+    abattement_pensions_minimum, reduction_artisans) : le guide cite la loi 2006-17, le modèle seulement la
+    2012-31 ; à ajouter au modèle après vérification de l'article de la 2006-17.
+  - `cgu_forfait_*` 2013 : le guide cite la 2012-31, le modèle 2004-12 et 2006-17 ; ajouter au modèle la 2012-31
+    (article du CGI 2012 sur la CGU) après lecture.

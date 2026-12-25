@@ -162,9 +162,65 @@ _metadonnees:
       2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-douane.bandes:
     reference:
+    - https://www.douanes.sn/fr/node/722
+    - https://www.douanes.sn/sites/default/files/fichiers/doc_51.pdf
     - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
       (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
       1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+  droits-enregistrement.baux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.deces_autres:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.donations_autres:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.droit_fixe_general:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  droits-enregistrement.droit_fixe_societes:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020, art. 28
+      (CGI art. 471-II) (J.O. n° 7247 du 23-12-2019, p. 3300-3301)
+    - Code général des impôts mis à jour (janvier 2025), DGID, art. 471-II (loi n°
+      2019-17 du 20 décembre 2019), pdf p. 234-237 - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+  droits-enregistrement.gratuit_ligne_directe:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.mutation_immeubles:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.societes_titres:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+  droits-enregistrement.ventes_meubles:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   impot-revenu.abattement_diplomatique:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 168
@@ -277,6 +333,34 @@ _metadonnees:
       141-I)
     - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
       141
+  impot-revenu.charge_assurance_vie_par_enfant:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_assurance_vie_plafond:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_assurance_vie_taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_dons_taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_pensions_plafond:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_pensions_taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.charge_retraite_taux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.demi_part_enfant:
     reference:
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
@@ -315,6 +399,80 @@ _metadonnees:
       le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19 du 27
       mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n° 6706 du
       31-12-2012)'
+  impot-revenu.tdv_avion:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_bateau_moteur_20cv:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_bateau_moteur_cv_sup:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_cheval_demi_sang:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_cheval_local:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_cheval_pur_sang:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_employe_maison:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_piscine:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_residence_multiple:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_sejour_jour:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_voilier_3_tonneaux:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
+      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+  impot-revenu.tdv_voilier_plus_10:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
+      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+  impot-revenu.tdv_voilier_tonneau_3_10:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
+      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+  impot-revenu.tdv_voiture_15_20cv:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_voiture_moins_15cv:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_voiture_plus_20cv:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+  impot-revenu.tdv_voiture_usage_pro:
+    reference:
+    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-societes.imf_maximum:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
