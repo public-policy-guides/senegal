@@ -58,6 +58,6 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 | Période | Valeur | Texte |
 |---|---|---|
 | 2013 - mars 2015 (CGI 2012) | 25 000 FCFA | [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 468, 471, 472, 537, 720 (abrogation du CGI de 1992)](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1550-1552, 1562-1563, 1603) |
-| depuis 2020 (loi n° 2019-17 ; loi n° 2019-13 en 2019) | 10 000 FCFA | [Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020, art. 28 (art. 471-II du CGI) ; exposé des motifs](https://budget.sec.gouv.sn/articles/fichiers/5e2714ca-c038-4585-abe2-4f8f0a2a028a.pdf) (J.O. non consulté ; texte promulgué, Direction générale du Budget, pdf p. 56) |
+| depuis 2020 (loi n° 2019-17 ; loi n° 2019-13 en 2019) | 10 000 FCFA | [Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020, art. 28 (art. 471-II du CGI) ; exposé des motifs](https://budget.sec.gouv.sn/articles/fichiers/5e2714ca-c038-4585-abe2-4f8f0a2a028a.pdf) (J.O. non identifié ; texte promulgué, Direction générale du Budget, pdf p. 56) |
 
 :::

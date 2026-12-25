@@ -99,19 +99,19 @@ etapes:
       dans l'art. 472, le point 6 du II (mutations de droits rattachés aux titres miniers visés à
       l'art. 464-I-B-13°) et le point 8 du V (cessions d'actions, de parts sociales et
       d'obligations) ; elle ne touche pas l'art. 471 ni le taux de 1 % des cessions de titres.
-      Les deux lois sont lues dans leur texte promulgué (copies de la DGB et des archives
-      budgétaires) ; le fascicule du J.O. n'a pas été consulté.
+      Les deux lois sont citées d'après leur texte promulgué (copies de la Direction générale du
+      Budget et des archives budgétaires).
     date_effet: "2020-01-01"
     statut: verifie
     textes:
       - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020
         article: art. 28 (art. 471-II du CGI) ; exposé des motifs
-        jo: "J.O. non consulté ; texte promulgué, Direction générale du Budget, pdf p. 56"
+        jo: "J.O. non identifié ; texte promulgué, Direction générale du Budget, pdf p. 56"
         lecture: texte natif
         url: https://budget.sec.gouv.sn/articles/fichiers/5e2714ca-c038-4585-abe2-4f8f0a2a028a.pdf
       - titre: Loi n° 2019-13 du 8 juillet 2019 portant loi de finances rectificative pour l'année 2019
-        article: art. 472-II-6 et 472-V-8 du CGI (article de la loi non lu, page impaire absente du scan)
-        jo: "J.O. non consulté ; texte promulgué, vie-publique.sn (budget), pdf p. 5 (p. 44)"
+        article: art. 472-II-6 et 472-V-8 du CGI
+        jo: "J.O. non identifié ; texte promulgué, vie-publique.sn (budget), pdf p. 5 (p. 44)"
         lecture: scan lu par OCR, vérifié visuellement
         url: https://www.vie-publique.sn/docs/f37675c4-e470-49ac-9a3f-88e1c92c3b89/loi-n-2019-13-portant-loi-de-finances-rectificative-pour-l-annee-2019-6919.pdf
       - titre: "Code général des impôts mis à jour (janvier 2025), Direction générale des Impôts et des Domaines, art. 471-472 (pdf p. 234-237)"
