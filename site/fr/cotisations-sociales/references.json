@@ -89,6 +89,65 @@
           ]
         ]
       }
+    },
+    {
+      "id": "ansd2024secteurs",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes des secteurs institutionnels du Sénégal 2014-2022 (base 2014) — classeur de synthèse du 24 décembre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            24
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2024-12/Synthese-compte-secteur_2022_24_12_2024_0.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            22
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ansd2022secteurs",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Les comptes des secteurs institutionnels et les tableaux des comptes économiques intégrés du Sénégal 2014-2019",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2022-11/Note%20analyse%20comptes%20des%20secteurs%20institutionnels.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
     }
   ]
 }

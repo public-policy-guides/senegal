@@ -16,7 +16,7 @@ La **contribution foncière** frappe les propriétés bâties et non bâties ; s
 
 ## Des contributions foncières au chiffre des comptes {#sec-foncier-passage-comptes}
 
-Le guide ne chiffre pas encore le produit des contributions foncières, perçues au profit des collectivités territoriales. Dans les comptes, elles se fondent dans les autres impôts sur la production : 154 120 millions de francs CFA reçus par les administrations publiques en 2022, versés pour 121 404 millions par les sociétés non financières, 15 818 millions par les sociétés financières et 16 663 millions par les ménages (ANSD, comptes des secteurs institutionnels, classeur du 24 décembre 2024, feuilles 0S1001 à 0S1004, ligne 20 ; feuille 0S1003, ligne 28).
+Le guide ne chiffre pas encore le produit des contributions foncières, perçues au profit des collectivités territoriales. Dans les comptes, elles se fondent dans les autres impôts sur la production : 154 120 millions de francs CFA reçus par les administrations publiques en 2022, versés pour 121 404 millions par les sociétés non financières, 15 818 millions par les sociétés financières et 16 663 millions par les ménages [@ansd2024secteurs, feuilles 0S1001 à 0S1004, ligne 20 ; feuille 0S1003, ligne 28].
 
 <!-- TODO (documentaliste) : produit des contributions foncières en 2022 (comptes des collectivités territoriales, DGCPT ou DGID) et composition de D.29 reçu par S13 selon l'ANSD (autres impôts sur la production que les contributions foncières) ; aucune source lue. -->
 

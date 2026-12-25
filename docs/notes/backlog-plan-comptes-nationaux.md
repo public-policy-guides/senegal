@@ -17,7 +17,7 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   (`sn-tofe-recettes`, `sn-recettes-fiscales`) ; `--etat` : 5 à jour, `depenses-tofe-bceao` **en retard**
   (l'export direct révise D1 2019-2022, 2022 : 5 725,7 → 6 256,9). À décider ici : monter D1 (cache
   `sn-tofe-depenses` à deux sources : 2018-2022 export, le reste miroir) ou rester au miroir.
-  - [ ] `catalog.yml` § `sn.tofe` : dire que `sn-tofe-recettes` 2023 (3 859,8) vient du rapport annuel
+  - [x] (27/12, caveat ajouté au catalogue) `catalog.yml` § `sn.tofe` : dire que `sn-tofe-recettes` 2023 (3 859,8) vient du rapport annuel
     2025 de la BCEAO (annexe A20 ; aussi REF de la LFI 2026), pas d'EDEN (miroir 2025-03-19 : 3 907,8).
   À faire : population à capturer ; `catalog.yml` n'a pas
   de `raw`/`output`, donc `--etat` ne voit que les séries déclarées dans `series`.
@@ -74,13 +74,14 @@ droits-accises, droits-enregistrement, taxe-fonciere, retraites, prestations-fam
 `scripts/encadres_comptes.py` (ANSD secteurs base 2014, année 2022, `--verifier`), 9 encadrés
 `site/fr/encadres-comptes/`, sections `comptes` des 6 plans fiscalité, sections « Dans les comptes »
 et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
-- [ ] **Secteur de l'IPRES et de la CSS** (S13 ou S12) : à trancher (humain). Indice ANSD : note
+- [x] **Secteur de l'IPRES et de la CSS** (S13 ou S12) : tranché le 22/12 (commit cf77f0d, lecture du guide : S13,
+  `secteur_verse: [apu]` renseigné ; à revoir si l'ANSD publie un classement écrit). Case périmée cochée le 27/12. Indice ANSD : note
   « Les comptes des secteurs institutionnels et les TCEI du Sénégal 2014-2019 » (mars 2022, p. 15),
   cotisations « recouvrées par la CSS, l'IPRES et le FNR » rattachées aux cotisations reçues par les
   APU (298,1 Md en 2019 = D.61 S13 du classeur). Puis renseigner `secteur_verse` de retraites et
   prestations-familiales.
-- [ ] Clés bibliographiques à créer : classeur ANSD des secteurs (déc. 2024) et note de mars 2022
-  (cités en clair dans les passages, faute de clé).
+- [x] Clés bibliographiques créées (27/12) : `ansd2024secteurs` (classeur du 24/12/2024) et `ansd2022secteurs`
+  (note de mars 2022 ; « avril 2022 » de plan-macro.yml corrigé : la couverture dit mars) ; 8 passages convertis.
 - [ ] Écart 2022 de 121,4 Md entre D.2 + D.5 reçus par S13 et les recettes fiscales du TOFE : à expliquer.
 - [ ] Montants budgétaires par dispositif (IR, IS, TVA, douane, accises, enregistrement, foncier,
   pensions IPRES/FNR, prestations CSS) : aucun chiffré, donc pas de `MONTANTS_GUIDE`.
