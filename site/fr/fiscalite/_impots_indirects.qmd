@@ -223,6 +223,9 @@ Le tableau 3 du rapport du quatrième trimestre 2025 range parmi les « impôts 
 FSIPP) » une rubrique « 2.2 Droit de porte », partagée entre droit de porte hors pétrole et droit
 de porte pétrole ; il imprime ensuite trois lignes, PSE, COSEC et PROMAD, que son commentaire
 appelle « les autres droits et taxes perçus au cordon douanier » [@mfbexec2025t4, pp. 12 et 16].
+L'annexe « voies et moyens » du projet de loi de finances pour 2025 définit le droit de porte, à
+propos des produits pétroliers, comme « le droit de douane et la redevance statistique »
+[@mfbvm2025, p. 25].
 Ces trois lignes ne sont pas comprises dans le total des droits de porte : celui-ci est la somme
 exacte de ses deux composantes, et ce sont les impôts indirects hors FSIPP qui les incluent
 (calcul sur le tableau).
@@ -263,7 +266,7 @@ milliards de francs CFA, les droits de porte du tableau 3 411,2 milliards, soit 
 moins (calcul) ; les trois prélèvements au cordon douanier y font 92,4 milliards (calcul)
 [@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux rapports n'expose le passage d'une
 ligne à l'autre.
-<!-- TODO (documentaliste) : contenu de la ligne A1151 (droits du TEC, redevance statistique, PCS UEMOA, PC CEDEAO, PSE, COSEC, PROMAD ?) ; écart 2024 A1151 / droits de porte. Piste : annexes « voies et moyens » des PLF 2024-2025 (corpus sources-afrique-ouest : PSE, décret 2011-170, p. 27 ; COSEC perçu au cordon douanier). -->
+<!-- TODO (documentaliste) : contenu de la ligne A1151 (droits du TEC, redevance statistique, PCS UEMOA, PC CEDEAO, PSE, COSEC, PROMAD ?) ; écart 2024 A1151 / droits de porte. Piste : voies et moyens PLF 2024 (PSE, décret 2011-170, p. 27) ; codes 7171, 7172, 7174, 717903, 7198 (voies et moyens 2025). -->
 
 ### Continuités et ruptures
 

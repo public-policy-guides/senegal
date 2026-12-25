@@ -91,8 +91,9 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   2022, p. 15, qui définit les recettes fiscales comme D.21 + D.29 + D.5). Trancheraient : impôts propres des
   collectivités 2022 (DGCPT), note de passage TOFE → S13 de l'ANSD, TOFE des APU consolidées, motif de la
   révision EDEN 3 135,5 → 3 058,7.
-- [ ] Montants budgétaires par dispositif (IR, IS, TVA, douane, accises, enregistrement, foncier,
-  pensions IPRES/FNR, prestations CSS) : aucun chiffré, donc pas de `MONTANTS_GUIDE`.
+- [ ] Montants budgétaires par dispositif : IR, IS, TVA, douane, accises chiffrés (encadrés, 2022),
+  enregistrement (2017-2021 PLR, 2024-2025 tableau 3, pas 2022) ; restent foncier (collectivités, hors
+  budget de l'État), pensions IPRES/FNR, prestations CSS (état au 28/12).
   Piste (27/12) : rapports d'exécution budgétaire T4 2022, 2024, 2025 et PLR 2021 déjà au corpus de
   sources-afrique-ouest (registre.yml, `sn-rapport-execution-budget-*`) ; T4 2022, p. 2 et annexe 1 : recettes
   fiscales 3 133,95 Md, détail par impôt à extraire (extracteur-tableaux) pour les `serie_rendement`.
@@ -127,8 +128,8 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     d'enregistrement et taxes assimilées », 101,77 Md contre 40,19 en 2020) non expliqué.
   - [x] Sigles PSE, COSEC, PROMAD développés (liste des sigles du rapport T4 2025, p. 5).
   - [ ] Contenu de A1151, A1142, A1133-A1134 : aucune table de passage NBE → MSFP dans le corpus
-    (documentaliste, 28/12). Faits utiles non encore cités (pas de clé) : voies et moyens PLF 2025,
-    p. 25-26 : « droit de porte » = droit de douane + redevance statistique ; codes 7171 droit de douane,
+    (documentaliste, 28/12). Cité depuis (clé `mfbvm2025`, p. 25) : « droit de porte » = droit de douane
+    + redevance statistique. Non cités : codes 7171 droit de douane,
     7172 redevance statistique, 7174 COSEC, 717903 PROMAD, 7198 PSE (classé avec le FSIPP 7197, hors
     bloc 717x) ; PSE fixé par le décret 2011-170 (voies et moyens PLF 2024, p. 27).
   - [x] Décision de l'utilisateur (27/12) : le rattachement TVA reste sur l'agrégat des recettes fiscales

@@ -1082,6 +1082,27 @@
       "ISBN": "978-92-1-261223-2",
       "URL": "https://unstats.un.org/unsd/nationalaccount/docs/sna2008fr.pdf",
       "note": "Coauteurs : Fonds monétaire international, Organisation de coopération et de développement économiques, Nations Unies, Banque mondiale."
+    },
+    {
+      "id": "mfbvm2025",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Document d'évaluation des recettes budgétaires de l'État (« voies et moyens 2025 »), annexe au projet de loi de finances pour 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/675c7019-0058-4ce7-a5da-48da0a2a028a/telechargement"
     }
   ]
 }
