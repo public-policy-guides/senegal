@@ -93,7 +93,17 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   révision EDEN 3 135,5 → 3 058,7.
 - [ ] Montants budgétaires par dispositif : IR, IS, TVA, douane, accises chiffrés (encadrés, 2022),
   enregistrement (2017-2021 PLR, 2024-2025 tableau 3, pas 2022) ; restent foncier (collectivités, hors
-  budget de l'État), pensions IPRES/FNR, prestations CSS (état au 28/12).
+  budget de l'État), pensions IPRES, prestations CSS (état au 28/12).
+  - [x] FNR chiffré (28/12, branche fnr-execution) : `data/seriescache/sn-execution-fnr-detail.csv`
+    (saisie des tableaux « Situation d'exécution du FNR » des rapports T4 2019-2025, page et millésime par
+    ligne, dernière publication retenue), `execution.tableau_fnr`, § sec-retraites-agents_publics-fnr-execution,
+    clés mfbexec2019t4 (nouvelle), mfbexec2021t4 (nouvelle, date = métadonnée PDF) au volume retraites ;
+    test tests/test_execution_fnr.py (valeurs retrouvées sur la page du PDF, solde bouclé).
+  - [ ] FNR, révisions inexpliquées : 2019 (recettes 132,24 → 113,4 ; dépenses 107,72 → 99,1, rapport 2020
+    « sur la base des ordonnancements ») ; 2023 (dépenses 128,229 → 139,282, rapport 2024 « liquidations »).
+    Piste : PLR 2019 (compte 96.101 « Fonds national de retraite », au corpus, colonnes non lues) pour trancher
+    l'étape de la dépense. Pas de série FNR au catalogue (tableau rendu par le module, pas de figure).
+  - [ ] `serie_rendement` des retraites (plan-macro.yml) laissée vide : le FNR seul ne couvre pas l'IPRES.
   Piste (27/12) : rapports d'exécution budgétaire T4 2022, 2024, 2025 et PLR 2021 déjà au corpus de
   sources-afrique-ouest (registre.yml, `sn-rapport-execution-budget-*`) ; T4 2022, p. 2 et annexe 1 : recettes
   fiscales 3 133,95 Md, détail par impôt à extraire (extracteur-tableaux) pour les `serie_rendement`.
