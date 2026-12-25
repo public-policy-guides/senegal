@@ -83,6 +83,14 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
 - [x] Clés bibliographiques créées (27/12) : `ansd2024secteurs` (classeur du 24/12/2024) et `ansd2022secteurs`
   (note de mars 2022 ; « avril 2022 » de plan-macro.yml corrigé : la couverture dit mars) ; 8 passages convertis.
 - [ ] Écart 2022 de 121,4 Md entre D.2 + D.5 reçus par S13 et les recettes fiscales du TOFE : à expliquer.
+  27/12 (comptable-national, 30 min) : non expliqué. D.2 + D.5 reçus par S13 = 3 180,1 Md (0S1003) ; recettes
+  fiscales de l'État 2022 = 3 058,7 (EDEN 2026-11-27), 3 135,5 (EDEN 2025-03-19), 3 133,95 (rapport d'exécution
+  budgétaire T4 2022, p. 2, vérifié) ou 3 331,2 (lois de règlement, Cour des comptes, audit 2019-2024, tableau 1
+  p. 11 — à revérifier, fichier non conservé). L'écart ANSD − miroir varie de +22,8 à +192,9 Md (2017-2022) :
+  pas une simple différence de champ. Champ S13 = État + collectivités + sécurité sociale + ODAC (note de mars
+  2022, p. 15, qui définit les recettes fiscales comme D.21 + D.29 + D.5). Trancheraient : impôts propres des
+  collectivités 2022 (DGCPT), note de passage TOFE → S13 de l'ANSD, TOFE des APU consolidées, motif de la
+  révision EDEN 3 135,5 → 3 058,7.
 - [ ] Montants budgétaires par dispositif (IR, IS, TVA, douane, accises, enregistrement, foncier,
   pensions IPRES/FNR, prestations CSS) : aucun chiffré, donc pas de `MONTANTS_GUIDE`.
 - [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
