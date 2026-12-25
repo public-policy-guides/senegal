@@ -404,9 +404,15 @@ Reports :
   le plafond de l'art. 104). openfisca-senegal PR #139 → 0.29.6 (PyPI). J.O. 5742, 5838, 6203 et 6387 inscrits
   dans `sources/citations-jo.yml` (PDF dans `corpus/senegal/jo/`). Accord valeur 124/124, date 122/122, texte
   116/116.
-- Reste : droit proportionnel sur les salaires de l'ancien CGI (art. 111-I-1°) absent du guide et du modèle :
-  0 % jusqu'à 600 000 F puis taux à relire (loi 98-52, J.O. 5838 p. 737, OCR illisible), 0 % / 1 % au-delà de
-  700 000 F à partir des revenus 2005 (LF 2005, art. 22). Abattement forfaitaire de 1 800 000 F sur les pensions
-  d'avant 1996 (art. 96 antérieur) : date et rédaction non établies. Le PCC de la CEDEAO (0,5 %) n'est ni dans
-  le modèle ni dans le guide (acte non identifié).
+- Fait (26/12) : droit proportionnel sur les salaires de l'ancien CGI (art. 111-I-1°) saisi dans le guide
+  (`droit_proportionnel_salaires_seuil`, `droit_proportionnel_salaires_taux`) et daté dans le modèle : 0 % jusqu'à
+  600 000 F et 11 % au-delà pour les revenus perçus à compter du 1er janvier 1999 (loi 98-52, art. 2 et 3,
+  J.O. 5838 p. 737), seuil de 700 000 F pour les revenus 2005 (LF 2005, art. 22, J.O. 6203 p. 74), fin au
+  2013-01-01 (CGI 2012). Chiffres lus sur l'image (l'OCR donnait « 1 % » en 2005). openfisca-senegal PR #140
+  (0.29.7) et #141 (0.29.8, référence 2012-31). Accord valeur 129/129, date 127/127, texte 121/121.
+- Reste : abattement forfaitaire de 1 800 000 F sur les pensions d'avant 1996 (art. 96 antérieur) : date et
+  rédaction non établies. Autres taux de l'art. 111 (revenus fonciers 20 %, capitaux mobiliers) et
+  abattements 10 % / 15 % de l'art. 99 c et 114 encore datés du 2007 (branche ceq) dans le modèle, non saisis
+  dans le guide ; piste : J.O. des lois 95-06 et 97-19 (listing vie-publique.sn par année, OCR, image). Le PCC
+  de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non identifié).
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).

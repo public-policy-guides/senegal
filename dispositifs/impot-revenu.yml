@@ -91,8 +91,9 @@ etapes:
       La loi de finances pour 2005 réécrit trois dispositions de l'impôt sur les salaires : déduction
       des retenues et cotisations obligatoires de retraite dans la limite de 13,2 % des
       rémunérations (art. 99-b), droit proportionnel sur les traitements et salaires à 0 % jusqu'à
-      700 000 FCFA de revenu annuel et 1 % au-delà (art. 111-I-1°), abattement forfaitaire de
-      13,2 % représentant ces retenues dans la retenue à la source (art. 114, 2e tiret).
+      700 000 FCFA de revenu annuel (600 000 FCFA depuis la loi 98-52) et 11 % au-delà
+      (art. 111-I-1°), abattement forfaitaire de 13,2 % représentant ces retenues dans la retenue à
+      la source (art. 114-2°).
       Applicable aux revenus perçus à compter du 1er janvier 2005 (art. 22).
     date_effet: "2005-01-01"
     statut: verifie
@@ -366,6 +367,24 @@ parametres:
     unite: FCFA
     chemin: prelevements_obligatoires.impots_directs.abattement_salaire_max
     valeurs: {"2013-01-01": 900000}
+  # Droit proportionnel sur les traitements et salaires (CGI de 1992, art. 111-I-1°) : loi 98-52,
+  # art. 2 et 3 (J.O. 5838, p. 737, revenus perçus à compter du 1er janvier 1999) ; seuil porté à
+  # 700 000 F par la LF 2005, art. 22 (J.O. 6203, p. 74). Chiffres vérifiés sur l'image. Supprimé
+  # par le CGI de 2012 (barème unique de l'art. 173).
+  - id: droit_proportionnel_salaires_seuil
+    datation: revenus
+    libelle: Fraction exonérée du droit proportionnel sur les salaires (art. 111-I-1° du CGI de 1992)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.seuil_imposabilite
+    valeurs: {"1999-01-01": 600000, "2005-01-01": 700000, "2013-01-01": null}
+    etapes: {"1999-01-01": "cgi-1992#2", "2005-01-01": salaires-2005}
+  - id: droit_proportionnel_salaires_taux
+    datation: revenus
+    libelle: Taux du droit proportionnel sur les salaires au-delà de la fraction exonérée (art. 111-I-1° du CGI de 1992)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_directs.bareme_impot_proportionnel.salaires_imposables
+    valeurs: {"1999-01-01": 0.11, "2013-01-01": null}
+    etapes: {"1999-01-01": "cgi-1992#2"}
   - id: abattement_diplomatique
     datation: revenus
     type: ensemble

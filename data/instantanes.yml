@@ -405,6 +405,24 @@ _metadonnees:
       http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.2
       (une demi-part par enfant à charge) (J.O. n° 6706 du 31-12-2012)
+  impot-revenu.droit_proportionnel_salaires_seuil:
+    reference:
+    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+      p. 737-738
+    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+      2013'
+  impot-revenu.droit_proportionnel_salaires_taux:
+    reference:
+    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+      p. 737-738
+    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+      2013'
   impot-revenu.parts_maximum:
     reference:
     - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
@@ -1038,6 +1056,13 @@ impot-revenu.charge_retraite_taux:
 impot-revenu.demi_part_enfant:
   '2008-01-01': 0.5
   '2013-01-01': 0.5
+impot-revenu.droit_proportionnel_salaires_seuil:
+  '1999-01-01': 600000
+  '2005-01-01': 700000
+  '2013-01-01': null
+impot-revenu.droit_proportionnel_salaires_taux:
+  '1999-01-01': 0.11
+  '2013-01-01': null
 impot-revenu.parts_maximum:
   '2008-01-01': 5
   '2013-01-01': 5
