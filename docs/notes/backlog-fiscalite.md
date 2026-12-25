@@ -424,6 +424,9 @@ Reports :
   rédaction non établies. Revenus fonciers 20 % (art. 111-I-2) et frais professionnels 10 % (art. 99 c) encore
   datés du 2007 (branche ceq) : aucune des lois 95-06, 97-11, 97-19, 98-52 ni la LF 2005 ne les modifie ;
   vraisemblablement la rédaction du CGI de 1992 (J.O. 5476, introuvable sur vie-publique.sn) — sans ce J.O.,
-  la date reste conventionnelle. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
+  la date reste conventionnelle. Vérifié le 26/12 : la liste 1992 de vie-publique.sn saute de 5475 (4 juillet)
+  à 5477 (18 juillet) ; les entrées « 500 » (4 juin) et « 561 » (11 avril) sont les 5470 et 5461 mal numérotés.
+  Le 5476 n'y est pas : il faudra une autre source (Archives nationales, DGID, bibliothèque), à défaut la date
+  reste conventionnelle. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide (acte non
   identifié). Piste annexe : l'art. 111-I-4° (BIC, al. 2 modifié par la loi 98-52) n'est pas examiné.
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).

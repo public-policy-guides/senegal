@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 25,
+ "n_pages": 26,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
@@ -44,7 +44,7 @@
    "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
    "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
    "figures": 0,
-   "mots_prose": 994,
+   "mots_prose": 983,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -92,7 +92,7 @@
    "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
    "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
    "figures": 1,
-   "mots_prose": 852,
+   "mots_prose": 862,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -108,7 +108,7 @@
    "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
    "empreinte_titres": "88b058af94e14f1f1c52241926ed85259fec2ef8",
    "figures": 0,
-   "mots_prose": 493,
+   "mots_prose": 518,
    "n_cellules": 30,
    "titres": [
     "Table des matières",
@@ -140,7 +140,7 @@
    "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
    "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
-   "mots_prose": 1307,
+   "mots_prose": 1332,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -158,7 +158,7 @@
    "empreinte_cellules": "c1f34364f4b57f8f948d6a0ad0ae7523157ce868",
    "empreinte_titres": "1489226a5f01c83e5d97f04c49c68200add86a46",
    "figures": 2,
-   "mots_prose": 511,
+   "mots_prose": 536,
    "n_cellules": 104,
    "titres": [
     "Annexe B — Annexe — Le produit intérieur brut"
@@ -169,7 +169,7 @@
    "empreinte_cellules": "8560c80781dea434f84e430963bde14d8ec9f72e",
    "empreinte_titres": "dce45f37fdb1c3cf9ce06d65a6fd16b7efe6f5fa",
    "figures": 2,
-   "mots_prose": 2386,
+   "mots_prose": 2411,
    "n_cellules": 441,
    "titres": [
     "Table des matières",
@@ -186,7 +186,7 @@
    "empreinte_cellules": "9aed7506e389c7dc75cc1a626a3a43ca2dc59209",
    "empreinte_titres": "0f0bd3308d2303027f560004340639e6e553c431",
    "figures": 0,
-   "mots_prose": 822,
+   "mots_prose": 847,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -202,7 +202,7 @@
    "empreinte_cellules": "d90f5df7a8405d5bc6f5a9917ee060c53b037a4d",
    "empreinte_titres": "da02e9886847c23fc8afa057515137865717903c",
    "figures": 0,
-   "mots_prose": 582,
+   "mots_prose": 607,
    "n_cellules": 146,
    "titres": [
     "Table des matières",
@@ -246,11 +246,11 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "f891b7e2a49cbdbd4db7fd0bc98c7cb3c7bf798a",
-   "empreinte_cellules": "a2b53588f75c54c9d95218542614184da48e41b7",
+   "empreinte": "6ac8f989497987803365b1b62c4dbb1aa52c7029",
+   "empreinte_cellules": "1dc820afb9949dae9746131df1cdffd6de945136",
    "empreinte_titres": "b5ed14d4ec1cc248a874269399adff273d9f8c40",
    "figures": 4,
-   "mots_prose": 7537,
+   "mots_prose": 7380,
    "n_cellules": 912,
    "titres": [
     "Table des matières",
@@ -284,7 +284,7 @@
    "empreinte_cellules": "8b40d6a16d6cf9a51fb5354d424a9fc988f3596e",
    "empreinte_titres": "bd0d6cc756a18dfdc77bcef54784f404bfb93e0e",
    "figures": 0,
-   "mots_prose": 648,
+   "mots_prose": 673,
    "n_cellules": 53,
    "titres": [
     "Table des matières",
@@ -300,7 +300,7 @@
    "empreinte_cellules": "c979ba9744e6d6756c146eb4740ce26ae8b427d1",
    "empreinte_titres": "d70bf5ce82f9995043732c7de4f508a9ae8c0cff",
    "figures": 1,
-   "mots_prose": 1661,
+   "mots_prose": 1686,
    "n_cellules": 153,
    "titres": [
     "Table des matières",
@@ -321,7 +321,7 @@
    "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
    "empreinte_titres": "e00659f7a7cc3c323179d5556bec17ee1e39ec82",
    "figures": 0,
-   "mots_prose": 526,
+   "mots_prose": 551,
    "n_cellules": 48,
    "titres": [
     "Table des matières",
@@ -353,7 +353,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
    "figures": 0,
-   "mots_prose": 291,
+   "mots_prose": 296,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Sénégal",
@@ -368,7 +368,7 @@
    "empreinte_cellules": "44fe7e5481885e3c28a7afd118bf2e6a6b7b08cb",
    "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
    "figures": 1,
-   "mots_prose": 411,
+   "mots_prose": 436,
    "n_cellules": 190,
    "titres": [
     "Table des matières",
@@ -399,7 +399,7 @@
    "empreinte_cellules": "20bba3a1e507543200cbfe26ae0825cff90ab6fd",
    "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
    "figures": 0,
-   "mots_prose": 319,
+   "mots_prose": 344,
    "n_cellules": 25,
    "titres": [
     "Table des matières",
@@ -413,7 +413,7 @@
    "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
-   "mots_prose": 627,
+   "mots_prose": 652,
    "n_cellules": 38,
    "titres": [
     "Table des matières",
@@ -438,6 +438,17 @@
     "Les dispositifs et leurs textes",
     "Le plan du volume",
     "Les sujets limitrophes"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "3192850e49e98fd01116f15affbde9ad5b944c4e",
+   "empreinte_cellules": "a290db5c115f40a3372aa6c6293f6a2e18d0e69b",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 48,
+   "titres": [
+    "Comment ce guide est vérifié"
    ]
   },
   "index.html": {

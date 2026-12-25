@@ -1,0 +1,4 @@
+version: 1
+# Statut de vérification des chapitres (SOC-11), registre public : convention
+# public-policy-guides/core docs/conventions/verification.md. Vide : tous les chapitres en premier jet.
+chapters: {}

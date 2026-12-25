@@ -15,7 +15,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 6706 du 31 décembre 2012 (numéro spécial), pp. 1445-1603.",
-      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf"
+      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf",
+      "title-short": "Loi n° 2012-31 du 31 décembre 2012"
     },
     {
       "id": "diouf2005",
@@ -115,14 +116,16 @@
         ]
       },
       "jurisdiction": "Sénégal",
-      "URL": "https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html"
+      "URL": "https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html",
+      "title-short": "Loi 92-40 du 9 juillet 1992"
     },
     {
       "id": "cgi-92-40-consolide",
       "type": "legislation",
       "title": "Code général des impôts (loi 92-40), version consolidée annotée (art. 104-112)",
       "jurisdiction": "Sénégal",
-      "URL": "http://www.fiduciasn.com/images/cgi_fondas.pdf"
+      "URL": "http://www.fiduciasn.com/images/cgi_fondas.pdf",
+      "title-short": "Code général des impôts (loi 92-40), version consolidée"
     },
     {
       "id": "ansd2018prcn",

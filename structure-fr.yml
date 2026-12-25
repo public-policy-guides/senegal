@@ -26,8 +26,10 @@ site:
   - index
   - comment-constitue
   - {id: contribute, menu: true}
+  - {id: verification, menu: true}
   number_depth: 4
   toc_depth: 4
+  verification: true  # bandeau de statut de vérification (SOC-11, socle:verification)
   freeze: true
 parties:
 - titre: III. Les revenus du travail et de l'activité

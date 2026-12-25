@@ -15,7 +15,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 6706 du 31 décembre 2012 (numéro spécial), pp. 1445-1603.",
-      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf"
+      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf",
+      "title-short": "Loi n° 2012-31 du 31 décembre 2012"
     },
     {
       "id": "diouf2005",
@@ -115,14 +116,16 @@
         ]
       },
       "jurisdiction": "Sénégal",
-      "URL": "https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html"
+      "URL": "https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html",
+      "title-short": "Loi 92-40 du 9 juillet 1992"
     },
     {
       "id": "cgi-92-40-consolide",
       "type": "legislation",
       "title": "Code général des impôts (loi 92-40), version consolidée annotée (art. 104-112)",
       "jurisdiction": "Sénégal",
-      "URL": "http://www.fiduciasn.com/images/cgi_fondas.pdf"
+      "URL": "http://www.fiduciasn.com/images/cgi_fondas.pdf",
+      "title-short": "Code général des impôts (loi 92-40), version consolidée"
     },
     {
       "id": "ansd2018prcn",
@@ -376,7 +379,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 6149 du 23 février 2004 ; transcription du Journal officiel sur jo.gouv.sn (capture web.archive.org du 20 août 2022).",
-      "URL": "http://www.jo.gouv.sn/spip.php?article496"
+      "URL": "http://www.jo.gouv.sn/spip.php?article496",
+      "title-short": "Loi n° 2004-12 du 6 février 2004"
     },
     {
       "id": "loi2006-17",
@@ -393,7 +397,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 6291 du 5 août 2006 ; transcription du Journal officiel sur jo.gouv.sn (capture web.archive.org).",
-      "URL": "http://www.jo.gouv.sn/spip.php?article4921"
+      "URL": "http://www.jo.gouv.sn/spip.php?article4921",
+      "title-short": "Loi n° 2006-17 du 30 juin 2006"
     },
     {
       "id": "loi2018-10",
@@ -410,7 +415,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7082 du 30 mars 2018.",
-      "URL": "https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf"
+      "URL": "https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf",
+      "title-short": "Loi n° 2018-10 du 30 mars 2018"
     },
     {
       "id": "ord2020-002",
@@ -427,7 +433,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7305 du 25 avril 2020.",
-      "URL": "https://www.vie-publique.sn/docs/b41a7dc2-6736-4b6c-8d09-b70ea1751b2f/JO-7305-du-25-avril-2020.pdf"
+      "URL": "https://www.vie-publique.sn/docs/b41a7dc2-6736-4b6c-8d09-b70ea1751b2f/JO-7305-du-25-avril-2020.pdf",
+      "title-short": "Ordonnance n° 002-2020 du 23 avril 2020"
     },
     {
       "id": "lf2020",
@@ -444,7 +451,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7247 du 23 décembre 2019.",
-      "URL": "https://archives.sn/api/fichiers/361de4ff-07ae-4111-accc-304af7b4c06b"
+      "URL": "https://archives.sn/api/fichiers/361de4ff-07ae-4111-accc-304af7b4c06b",
+      "title-short": "Loi n° 2019-17 du 20 décembre 2019"
     },
     {
       "id": "lf2021",
@@ -461,7 +469,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7383 du 24 décembre 2020.",
-      "URL": "https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf"
+      "URL": "https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf",
+      "title-short": "Loi n° 2020-33 du 22 décembre 2020"
     },
     {
       "id": "lfr2022",
@@ -478,7 +487,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7533 du 27 mai 2022.",
-      "URL": "https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf"
+      "URL": "https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf",
+      "title-short": "Loi n° 2022-19 du 27 mai 2022"
     },
     {
       "id": "lf2023",
@@ -495,7 +505,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7585 du 31 décembre 2022.",
-      "URL": "https://www.vie-publique.sn/docs/885f9b56-d4a2-46ce-a715-f598c17e0b29/JO-7585-du-31-decembre-2022.pdf"
+      "URL": "https://www.vie-publique.sn/docs/885f9b56-d4a2-46ce-a715-f598c17e0b29/JO-7585-du-31-decembre-2022.pdf",
+      "title-short": "Loi n° 2022-22 du 19 décembre 2022"
     },
     {
       "id": "lf2024",
@@ -512,7 +523,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7687 du 26 décembre 2023.",
-      "URL": "https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf"
+      "URL": "https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf",
+      "title-short": "Loi n° 2023-18 du 15 décembre 2023"
     },
     {
       "id": "lf2025",
@@ -529,7 +541,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7800 du 13 janvier 2025.",
-      "URL": "https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf"
+      "URL": "https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf",
+      "title-short": "Loi n° 2025-02 du 6 janvier 2025"
     },
     {
       "id": "lfr2025",
@@ -546,7 +559,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7835 du 10 juillet 2025.",
-      "URL": "https://www.vie-publique.sn/docs/692b00a7-9843-4f81-9985-429c9002de2d/JO-7835-du-10-juillet-2025.pdf"
+      "URL": "https://www.vie-publique.sn/docs/692b00a7-9843-4f81-9985-429c9002de2d/JO-7835-du-10-juillet-2025.pdf",
+      "title-short": "Loi n° 2025-10 du 8 juillet 2025"
     },
     {
       "id": "loi2025-17",
@@ -563,7 +577,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7853 du 2 octobre 2025.",
-      "URL": "https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf"
+      "URL": "https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf",
+      "title-short": "Loi n° 2025-17 du 27 septembre 2025"
     },
     {
       "id": "lf2026",
@@ -580,7 +595,8 @@
       },
       "jurisdiction": "Sénégal",
       "note": "J.O. n° 7873 du 8 janvier 2026.",
-      "URL": "https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf"
+      "URL": "https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf",
+      "title-short": "Loi n° 2025-19 du 22 décembre 2025"
     },
     {
       "id": "senegal-compte-definitif",

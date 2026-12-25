@@ -156,6 +156,22 @@
       },
       "prompt": "{file:../core/.pi/agents/correcteur-openfisca.md}"
     },
+    "depouilleur-tiers": {
+      "description": "Générique (socle : tous pays). Dépouille un document de tiers (rapport pays d'un modèle de microsimulation, guide de comparaison, panorama d'un système fiscal) pour en tirer des PISTES : dispositifs, textes officiels présumés, enquêtes. Ne cite jamais le document ; chaque piste part au juriste, qui la vérifie sur le texte officiel. Outils : ppg-tiers add/leads, ppg-check-hidden-sources. Surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "webfetch": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../core/.pi/agents/depouilleur-tiers.md}"
+    },
     "developpeur-socle": {
       "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",
