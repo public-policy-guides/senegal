@@ -1,0 +1,71 @@
+nomenclature,cle,libelle_normalise,poste
+msfp_annexe,A11,Recettes fiscales,recettes_fiscales
+msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices
+msfp_annexe,A1111,Impôts à la charge des personnes physiques (IR),ir_personnes_physiques
+msfp_annexe,A1112,Impôts sur les sociétés et autres entreprises (IS),is
+msfp_annexe,A1113,Impôts sur le revenu non ventilables,impots_revenu_non_ventilables
+msfp_annexe,A112,Impôts sur les salaires et la main-d'œuvre,impots_salaires
+msfp_annexe,A113,Impôts sur le patrimoine,patrimoine
+msfp_annexe,A1133,"Mutations par décès, successions, donations, legs",successions_donations
+msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital
+msfp_annexe,A114,Impôts sur les biens et services,biens_services
+msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux
+msfp_annexe,A11411,Taxe sur la valeur ajoutée,tva
+msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux,impots_chiffre_affaires
+msfp_annexe,A1142,Accises,accises
+msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines
+msfp_annexe,A1145,Taxes sur l'utilisation de biens ou l'exercice d'activités,taxes_utilisation_biens
+msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules
+msfp_annexe,A11452,Autres taxes d'utilisation,taxes_utilisation_autres
+msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur
+msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane
+msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation
+msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales
+administrative,recettes fiscales,Recettes fiscales,recettes_fiscales
+administrative,1. impots directs,Impôts directs,impots_directs
+administrative,impots sur ies sociétès,Impôt sur les sociétés (IS),is
+administrative,impots sur ie revenu,Impôt sur le revenu (IR),ir
+administrative,dont ras ccap,dont retenues à la source CCAP (solde fonction publique),ir_ras_ccap
+administrative,cfce,Contribution forfaitaire à la charge de l'employeur,cfce
+administrative,irvm/ircm,IRVM / IRCM,irvm_ircm
+administrative,taxe sur la plus value immobilière,Taxe sur la plus-value immobilière,plus_value_immobiliere
+administrative,2. impots indirects (hors fsipp),Impôts indirects hors FSIPP,impots_indirects_hors_fsipp
+administrative,2.1 taxes sur biens et services,Taxes sur biens et services (intérieur et import),taxes_biens_services
+administrative,taxes sur biens et services intérieurs,Taxes sur biens et services intérieurs,tbs_interieurs
+administrative,tva intérieure hors pétrole,TVA intérieure hors pétrole,tva_interieure_hors_petrole
+administrative,tva intérieure pétrole,TVA intérieure pétrole,tva_interieure_petrole
+administrative,taxe sur les activités financières (taf),Taxe sur les activités financières,taf
+administrative,taxe sur la consommation hors pétrole,Taxe sur la consommation hors pétrole,taxe_consommation_hors_petrole
+administrative,taxe spécifique pétrole,Taxe spécifique pétrole,taxe_specifique_petrole
+administrative,taxe sur les véhicules et engins à moteur (tavem),TAVEM,tavem
+administrative,taxe sur les contrats d'assurance,Taxe sur les contrats d'assurance,taxe_assurances
+administrative,taxe spéciale sur ie ciment,Taxe spéciale sur le ciment,taxe_ciment
+administrative,csmc (contnb. sp. prcd. min. et carriè),Contribution spéciale sur les produits miniers et carrières,csmc
+administrative,mesures pres,Mesures PRES,mesures_pres
+administrative,tva à l'import,TVA à l'importation,tva_import
+administrative,tva import hors pétrole,TVA import hors pétrole,tva_import_hors_petrole
+administrative,tva import pétrole,TVA import pétrole,tva_import_petrole
+administrative,2.2 droit de porte,Droit de porte,droits_de_porte
+administrative,droit de porte hors pétrole,Droit de porte hors pétrole,droit_porte_hors_petrole
+administrative,droit de porte pétrole,Droit de porte pétrole,droit_porte_petrole
+administrative,pse,Prélèvement PSE,pse
+administrative,cosec,COSEC,cosec
+administrative,promad,PROMAD,promad
+administrative,3. droits enregist. et timbre,Droits d'enregistrement et timbre,enregistrement_timbre
+administrative,droits d'enregistrements,Droits d'enregistrement,enregistrement
+administrative,droits de timbre,Droits de timbre,timbre
+administrative,4. fsipp,FSIPP,fsipp
+administrative,autres recettes fiscales,Autres recettes fiscales,autres_recettes_fiscales
+plr,"711 impôts sur le revenu, les bénéfices et gains en capital","Impôts sur le revenu, bénéfices et gains en capital (IS + IR)",impots_revenu_benefices
+plr,712 impôts sur les salaires et autres rémunérations,Impôts sur les salaires et autres rémunérations,impots_salaires
+plr,total impôts sur revenu et sur salaires(711+712),Total impôts sur revenu et salaires,total_711_712
+plr,713 impôts sur le patrimoine,Impôts sur le patrimoine,patrimoine
+plr,714 autres impôts directs,Autres impôts directs,autres_impots_directs
+plr,total impôts directs (711+ 712+ 713+ 714),Total impôts directs,impots_directs
+plr,715 impôts et taxes intérieurs sur les biens et services,"Impôts et taxes intérieurs sur les biens et services (TVA, accises…)",biens_services_interieurs
+plr,716 droits d'enregistrement et taxes assimilées,Droits d'enregistrement et taxes assimilées,enregistrement
+plr,717 droits et taxes à l'importation,Droits et taxes à l'importation,douane
+plr,718 droits et taxes à l'exportation,Droits et taxes à l'exportation,taxes_exportation
+plr,719 autres recettes fiscales,Autres recettes fiscales,autres_recettes_fiscales
+plr,total impôts indirects (715+716+717+718+719),Total impôts indirects,impots_indirects
+plr,071 total recettes fiscales(711+715+716+717+719),Total recettes fiscales,recettes_fiscales

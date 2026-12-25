@@ -3,7 +3,11 @@
 # Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) au cadre macro.
 # serie_rendement : id de la série de rendement par catégorie dans data/seriescache/.
 # Ligne « Impôts directs » et « Impôts sur le commerce extérieur » : non isolées dans le snapshot
-# TOFE BCEAO EDEN 2018-2022 (valeurs « - ») -> serie_rendement laissée vide (a_reconstituer).
+# TOFE BCEAO EDEN 2018-2022 (valeurs « - »). Depuis le 27/12 : séries par impôt lues dans les
+# rapports d'exécution budgétaire (scripts/execution_recettes.py, catalog.yml famille
+# execution_recettes) : nomenclature MSFP des annexes (2021, 2022, 2024 ; 2023 manque), ou
+# nomenclature administrative du rapport 2025-T4 (2024-2025) quand l'annexe n'isole pas l'impôt.
+# Une série ne mélange jamais deux nomenclatures.
 
 titre: Plan comptes nationaux — Sénégal
 pays: SN
@@ -43,7 +47,7 @@ rattachements:
     categorie: recette_fiscale
     libelle: Impôt sur le revenu
     ligne_tofe: Impôts directs
-    serie_rendement:  # a_reconstituer : ligne « Impôts directs » vide (« - ») dans le TOFE EDEN
+    serie_rendement: sn-execution-msfp-ir-personnes-physiques   # A1111, à la charge des personnes physiques
     # SCN 2008 : D.51 (impôts sur le revenu) ; l'ANSD ne publie que le total D.5.
     operation: D.5
     libelle_operation: Impôts courants sur le revenu, le patrimoine, etc.
@@ -61,6 +65,8 @@ rattachements:
     ligne_tofe: Recettes fiscales
     serie_rendement: sn-recettes-fiscales
     libelles: {rendement: Recettes fiscales}   # la série est l'agrégat, pas la seule TVA
+    # Série propre de la TVA disponible : sn-execution-msfp-tva (A11411 ; 2021, 2022, 2024). Non
+    # branchée : cette série alimente la figure « ce que pèse la fiscalité » (décision au backlog).
     # Le SCN 2008 a une sous-opération propre (D.211, impôts du type TVA) ; l'ANSD ne publie que le total D.21.
     operation: D.21
     libelle_operation: Impôts sur les produits
@@ -76,7 +82,7 @@ rattachements:
     categorie: recette_fiscale
     libelle: Droits de douane (tarif extérieur commun)
     ligne_tofe: Impôts sur le commerce extérieur
-    serie_rendement:  # a_reconstituer : ligne « commerce extérieur » vide (« - ») dans le TOFE EDEN
+    serie_rendement: sn-execution-msfp-douane   # A1151, droits de douane et autres droits à l'importation
     # Le SCN 2008 a une sous-opération propre (D.2121, droits sur les importations) ; l'ANSD ne publie que le total D.21.
     operation: D.21
     libelle_operation: Impôts sur les produits
@@ -92,7 +98,7 @@ rattachements:
     categorie: recette_fiscale
     libelle: Impôt sur les sociétés et impôt minimum forfaitaire
     ligne_tofe: Impôts directs
-    serie_rendement:  # a_reconstituer : ligne « Impôts directs » vide (« - ») dans le TOFE EDEN
+    serie_rendement: sn-execution-msfp-is   # A1112, impôts sur les sociétés et autres entreprises
     # SCN 2008 : D.51 (impôts sur le revenu, ici des sociétés) ; l'ANSD ne publie que le total D.5.
     operation: D.5
     libelle_operation: Impôts courants sur le revenu, le patrimoine, etc.
@@ -108,7 +114,7 @@ rattachements:
     categorie: recette_fiscale
     libelle: Droits d'accises (taxes spécifiques)
     ligne_tofe: Recettes fiscales
-    serie_rendement:  # a_reconstituer : pas de ligne propre dans le TOFE EDEN
+    serie_rendement: sn-execution-msfp-accises   # A1142, accises
     # Le SCN 2008 a une sous-opération propre (D.214, impôts sur des produits déterminés) ; l'ANSD ne publie que le total D.21.
     operation: D.21
     libelle_operation: Impôts sur les produits
@@ -124,7 +130,7 @@ rattachements:
     categorie: recette_fiscale
     libelle: Droits d'enregistrement
     ligne_tofe: Recettes fiscales
-    serie_rendement:  # a_reconstituer
+    serie_rendement: sn-execution-admin-enregistrement   # « Droits d'enregistrements », rapport 2025-T4 (2024-2025)
     # Mutations à titre onéreux, baux, actes de sociétés : impôts sur les transactions (D.214).
     # Les mutations à titre gratuit (pour mémoire dans le dispositif) relèvent des impôts en
     # capital (D.91) : hors de ce rattachement.
