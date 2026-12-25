@@ -392,4 +392,4 @@ Reports :
 - Reste : dates d'effet « revenus 1997 » et « revenus 2005 » déduites de l'année de la loi ; clauses d'effet des
   lois 97-11 et 2004-39 non lues au J.O. Le PCC de la CEDEAO (0,5 %) n'est ni dans le modèle ni dans le guide
   (acte non identifié).
-- PyPI : vérifier que 0.29.4 est publiée (workflow du dépôt) ; le guide n'en dépend pas (instantané figé).
+- openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).
