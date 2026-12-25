@@ -55,6 +55,12 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
 2 250 F (avril 2005), 2 600 F aujourd'hui.
 - [ ] Lire en entier les J.O. 2003-2004 (scans de 27 à 34 Mo, OCR ; sommaires des n° 6141 à 6153 seulement vus,
   sans résultat) pour le décret du plafond ; J.O. 2005 pour l'allocation de 2 250 F ; J.O. 1995-2002 pour le 7 %.
+  Lot du 28/12 (documentaliste, OCR des sommaires p. 1-2 à 200 dpi) : n° 6100-6129, 6131-6140 (2003) et 6154-6167
+  (2004) examinés, plus 6141-6153 déjà vus : AUCUN texte sur le plafond CSS ni le taux PF (faux positifs : prix
+  plafond des hydrocarbures, régies d'avances). Sans PDF sur le site : 6130, 6149, 6151. Restent : 6081-6099
+  (janv.-avr. 2003), 6168-6198 (juil.-déc. 2004), 2002 et 1994-2001 (pour le 7 %). L'absence aux sommaires ne
+  prouve rien (décret non publié, intitulé général « modifiant le décret 75-455 », circulaire CSS). Pistes : texte
+  intégral 250 dpi des décrets de 2004 visant l'art. 137 ; décret SMIG 2003-2004. Option A maintenue.
 - [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
 - [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
   1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
