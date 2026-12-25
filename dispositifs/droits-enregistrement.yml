@@ -86,24 +86,36 @@ etapes:
         lecture: scan lu par OCR, taux vérifiés visuellement
         url: https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
 
-  - periode: depuis 2020 (loi n° 2019-17 ; loi n° 2019-13 en 2019)
+  - id: lf-2020
+    periode: depuis 2020 (loi n° 2019-17 ; loi n° 2019-13 en 2019)
     nature: >
-      Selon le CGI consolidé de la DGID (janvier 2025, art. 471-II annoté « Loi n° 2019-17 du
-      20 décembre 2019 ») : le droit fixe de 25 000 F est ramené à 10 000 F (constitution et
-      prorogation de sociétés au capital au plus égal à 100 millions, donations et successions
-      sans droit proportionnel significatif) par la loi de finances pour 2020, donc au 1er janvier
-      2020 ; la loi n° 2019-13 du 8 juillet 2019 retouche les points 6 (droits rattachés aux
-      titres miniers) et 8 (cessions d'actions, de parts et d'obligations à 1 %) de l'art. 472.
-      Ces règles reposent sur le Code consolidé de la DGID ; le texte des deux lois au J.O. n'est
-      pas cité ici.
-    # TODO : lire les lois 2019-17 et 2019-13 au JO (JO 2019 non moissonnés).
+      Le droit fixe de 25 000 F est ramené à 10 000 F pour les actes de formation et de
+      prorogation de sociétés ou de GIE au capital au plus égal à 100 millions, et pour les
+      donations et déclarations de succession qui n'ouvrent pas de droit proportionnel ou en
+      ouvrent moins de 10 000 F (art. 471-II réécrit par l'art. 28 de la loi de finances pour
+      2020 ; « faciliter davantage la création d'entreprises », exposé des motifs). Pas de clause
+      d'effet propre : date retenue, le 1er janvier 2020 (année de la loi de finances). Auparavant,
+      la loi de finances rectificative pour 2019 (loi n° 2019-13 du 8 juillet 2019) avait réécrit,
+      dans l'art. 472, le point 6 du II (mutations de droits rattachés aux titres miniers visés à
+      l'art. 464-I-B-13°) et le point 8 du V (cessions d'actions, de parts sociales et
+      d'obligations) ; elle ne touche pas l'art. 471 ni le taux de 1 % des cessions de titres.
+      Les deux lois sont lues dans leur texte promulgué (copies de la DGB et des archives
+      budgétaires) ; le fascicule du J.O. n'a pas été consulté.
     date_effet: "2020-01-01"
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020
+        article: art. 28 (art. 471-II du CGI) ; exposé des motifs
+        jo: "J.O. non consulté ; texte promulgué, Direction générale du Budget, pdf p. 56"
+        lecture: texte natif
+        url: https://budget.sec.gouv.sn/articles/fichiers/5e2714ca-c038-4585-abe2-4f8f0a2a028a.pdf
+      - titre: Loi n° 2019-13 du 8 juillet 2019 portant loi de finances rectificative pour l'année 2019
+        article: art. 472-II-6 et 472-V-8 du CGI (article de la loi non lu, page impaire absente du scan)
+        jo: "J.O. non consulté ; texte promulgué, vie-publique.sn (budget), pdf p. 5 (p. 44)"
+        lecture: scan lu par OCR, vérifié visuellement
+        url: https://www.vie-publique.sn/docs/f37675c4-e470-49ac-9a3f-88e1c92c3b89/loi-n-2019-13-portant-loi-de-finances-rectificative-pour-l-annee-2019-6919.pdf
       - titre: "Code général des impôts mis à jour (janvier 2025), Direction générale des Impôts et des Domaines, art. 471-472 (pdf p. 234-237)"
         url: https://www.dgid.sn/storage/docs/CGI-2025.pdf
-      - titre: Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l'année 2020
-      - titre: Loi n° 2019-13 du 8 juillet 2019 portant loi de finances rectificative pour 2019
 
   - periode: 2022 - 2026
     nature: >
@@ -180,6 +192,9 @@ parametres:
     champ: capital au plus égal à 100 millions FCFA
     unite: FCFA
     valeurs: {"2013-01-04": 25000, "2020-01-01": 10000}
+    # La loi n° 2019-13 (texte 2 de l'étape) ne touche que l'art. 472 (societes_titres, taux
+    # inchangé) : le point 2020 n'est rattaché qu'à la loi n° 2019-17.
+    etapes: {"2020-01-01": lf-2020#1}
   - id: droit_fixe_general
     chemin: prelevements_obligatoires.impots_indirects.droits_enregistrement.droit_fixe_general
     libelle: Droit fixe, actes non tarifés
