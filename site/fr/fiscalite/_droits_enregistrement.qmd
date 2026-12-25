@@ -22,15 +22,17 @@ d'enregistrement [@bceaoeden]. Le ministère des Finances et du Budget publie ch
 rapport d'exécution du budget de l'État ; ceux du quatrième trimestre donnent les recouvrements de
 l'année entière, pour le seul **budget général** de l'État, selon deux nomenclatures qui ne se
 raccordent pas, présentées au chapitre de l'impôt sur le revenu
-([le rendement](_impot_revenu.html#sec-ir-rendement)) [@mfbexec2022t4, p. 26 ;
-@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11].
+([le rendement](_impot_revenu.html#sec-ir-rendement)) [@mfbexec2020t4, p. 21 ;
+@mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11].
 
-### L'annexe 1 des rapports, sans ligne des droits d'enregistrement, 2021-2024
+### L'annexe 1 des rapports, sans ligne des droits d'enregistrement, 2019-2024
 
-L'annexe 1 codée des rapports de 2022 et de 2024 n'a pas de ligne des droits d'enregistrement.
+L'annexe 1 codée des rapports de 2020, 2022, 2023 et 2024 n'a pas de ligne des droits
+d'enregistrement.
 Elle range sous les impôts sur le patrimoine (A113) une ligne A1133, « impôts sur les mutations par
 décès, les successions, les donations », et une ligne A1134, « impôts sur les transactions
-financières et en capital » [@mfbexec2022t4, p. 26] ; les rapports ne disent pas que ces lignes
+financières et en capital » [@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ; @mfbexec2023t4,
+p. 28] ; les rapports ne disent pas que ces lignes
 correspondent aux droits d'enregistrement décrits dans ce chapitre, et le guide ne les y identifie
 pas.
 

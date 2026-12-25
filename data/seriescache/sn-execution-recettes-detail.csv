@@ -1,150 +1,337 @@
-periode,valeur_md,valeur_imprimee,unite_imprimee,decimales,nomenclature,code,libelle_imprime,poste,document,page_pdf,page_imprimee,millesime,statut
-2024,3693.3,"3 693,3",Md,1,administrative,,RECETTES FISCALES,recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,1326.3,"1 326,3",Md,1,administrative,,1. IMPOTS DIRECTS,impots_directs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,420.2,"420,2",Md,1,administrative,,Impots sur Ies sociétès,is,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,747.7,"747,7",Md,1,administrative,,Impots sur Ie revenu,ir,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,51.1,"51,1",Md,1,administrative,,dont RAS CCAP,ir_ras_ccap,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,50.5,"50,5",Md,1,administrative,,CFCE,cfce,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,95.9,"95,9",Md,1,administrative,,IRVM/IRCM,irvm_ircm,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,12,"12,0",Md,1,administrative,,Taxe sur la plus value immobilière,plus_value_immobiliere,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,2149.1,"2 149,1",Md,1,administrative,,2. IMPOTS INDIRECTS (hors FSIPP),impots_indirects_hors_fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,1645.5,"1 645,5",Md,1,administrative,,2.1 TAXES SUR BIENS ET SERVICES,taxes_biens_services,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,966.6,"966,6",Md,1,administrative,,Taxes sur biens et services intérieurs,tbs_interieurs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,431.2,"431,2",Md,1,administrative,,TVA intérieure hors pétrole,tva_interieure_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,26.5,"26,5",Md,1,administrative,,TVA intérieure pétrole,tva_interieure_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,116.4,"116,4",Md,1,administrative,,Taxe sur les activités financières (TAF),taf,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,95.1,"95,1",Md,1,administrative,,Taxe sur la consommation hors pétrole,taxe_consommation_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,208,"208,0",Md,1,administrative,,Taxe spécifique pétrole,taxe_specifique_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,17.9,"17,9",Md,1,administrative,,Taxe sur les véhicules et engins à moteur (TAVEM),tavem,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,14.5,"14,5",Md,1,administrative,,Taxe sur les contrats d'assurance,taxe_assurances,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,21.3,"21,3",Md,1,administrative,,Taxe spéciale sur Ie ciment,taxe_ciment,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,0.8,"0,8",Md,1,administrative,,CSMC (Contnb. sp. prcd. min. et carriè),csmc,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,,.,Md,0,administrative,,Mesures PRES,mesures_pres,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,678.9,"678,9",Md,1,administrative,,TVA à l'import,tva_import,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,486.3,"486,3",Md,1,administrative,,Tva import hors pétrole,tva_import_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,192.6,"192,6",Md,1,administrative,,Tva import pétrole,tva_import_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,411.2,"411,2",Md,1,administrative,,2.2 DROIT DE PORTE,droits_de_porte,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,352.6,"352,6",Md,1,administrative,,Droit de porte hors pétrole,droit_porte_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,58.6,"58,6",Md,1,administrative,,Droit de porte pétrole,droit_porte_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,18.7,"18,7",Md,1,administrative,,PSE,pse,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,27.8,"27,8",Md,1,administrative,,COSEC,cosec,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,45.9,"45,9",Md,1,administrative,,PROMAD,promad,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,114.4,"114,4",Md,1,administrative,,3. DROITS ENREGIST. ET TIMBRE,enregistrement_timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,83.1,"83,1",Md,1,administrative,,Droits d'enregistrements,enregistrement,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,31.3,"31,3",Md,1,administrative,,Droits de Timbre,timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,103.4,"103,4",Md,1,administrative,,4. FSIPP,fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2024,,.,Md,0,administrative,,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,4087.4,"4 087,4",Md,1,administrative,,RECETTES FISCALES,recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,1458.5,"1 458,5",Md,1,administrative,,1. IMPOTS DIRECTS,impots_directs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,463.4,"463,4",Md,1,administrative,,Impots sur Ies sociétès,is,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,789.3,"789,3",Md,1,administrative,,Impots sur Ie revenu,ir,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,53,"53,0",Md,1,administrative,,dont RAS CCAP,ir_ras_ccap,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,59.7,"59,7",Md,1,administrative,,CFCE,cfce,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,133.4,"133,4",Md,1,administrative,,IRVM/IRCM,irvm_ircm,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,12.7,"12,7",Md,1,administrative,,Taxe sur la plus value immobilière,plus_value_immobiliere,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,2396.2,"2 396,2",Md,1,administrative,,2. IMPOTS INDIRECTS (hors FSIPP),impots_indirects_hors_fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,1864.8,"1 864,8",Md,1,administrative,,2.1 TAXES SUR BIENS ET SERVICES,taxes_biens_services,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,1110.2,"1 110,2",Md,1,administrative,,Taxes sur biens et services intérieurs,tbs_interieurs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,566.7,"566,7",Md,1,administrative,,TVA intérieure hors pétrole,tva_interieure_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,15.7,"15,7",Md,1,administrative,,TVA intérieure pétrole,tva_interieure_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,123.2,"123,2",Md,1,administrative,,Taxe sur les activités financières (TAF),taf,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,98.4,"98,4",Md,1,administrative,,Taxe sur la consommation hors pétrole,taxe_consommation_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,215.3,"215,3",Md,1,administrative,,Taxe spécifique pétrole,taxe_specifique_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,18.1,"18,1",Md,1,administrative,,Taxe sur les véhicules et engins à moteur (TAVEM),tavem,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,13.9,"13,9",Md,1,administrative,,Taxe sur les contrats d'assurance,taxe_assurances,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,20.6,"20,6",Md,1,administrative,,Taxe spéciale sur Ie ciment,taxe_ciment,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,0.2,"0,2",Md,1,administrative,,CSMC (Contnb. sp. prcd. min. et carriè),csmc,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,4.2,"4,2",Md,1,administrative,,Mesures PRES,mesures_pres,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,754.6,"754,6",Md,1,administrative,,TVA à l'import,tva_import,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,522.4,"522,4",Md,1,administrative,,Tva import hors pétrole,tva_import_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,232.2,"232,2",Md,1,administrative,,Tva import pétrole,tva_import_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,434.7,"434,7",Md,1,administrative,,2.2 DROIT DE PORTE,droits_de_porte,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,377.5,"377,5",Md,1,administrative,,Droit de porte hors pétrole,droit_porte_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,57.2,"57,2",Md,1,administrative,,Droit de porte pétrole,droit_porte_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,22.1,"22,1",Md,1,administrative,,PSE,pse,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,20.2,"20,2",Md,1,administrative,,COSEC,cosec,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,54.3,"54,3",Md,1,administrative,,PROMAD,promad,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,108.5,"108,5",Md,1,administrative,,3. DROITS ENREGIST. ET TIMBRE,enregistrement_timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,76.8,"76,8",Md,1,administrative,,Droits d'enregistrements,enregistrement,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,31.7,"31,7",Md,1,administrative,,Droits de Timbre,timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,111.1,"111,1",Md,1,administrative,,4. FSIPP,fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2025,13.1,"13,1",Md,1,administrative,,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu
-2021,2593.135360944,2 593 135 360 944,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,771.477928768,771 477 928 768,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,424.106252498,424 106 252 498,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,340.457858032,340 457 858 032,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,6.913818239,6 913 818 239,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,33.062512137,33 062 512 137,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,55.474567048,55 474 567 048,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,6.019642796,6 019 642 796,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2021,49.454924252,49 454 924 252,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,1293.045866225,1 293 045 866 225,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,933.83400798,933 834 007 980,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,913.500845487,913 500 845 487,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,,-,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2021,252.044825461,252 044 825 461,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,,-,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,35.216072823,35 216 072 823,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2021,12.377130477,12 377 130 477,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,35.216072823,35 216 072 823,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,392.61,392 610 000 000,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,392.61,392 610 000 000,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,,-,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2021,47.464486764,47 464 486 764,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,3133.953211087,3 133 953 211 087,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,985.342850639,985 342 850 639,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,525.083819814,525 083 819 814,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,450.242025574,450 242 025 574,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,10.017005251,10 017 005 251,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,38.238699093,38 238 699 093,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,52.665298087,52 665 298 087,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,3.818966952,3 818 966 952,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2022,48.846331135,48 846 331 135,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,1516.603756611,1 516 603 756 611,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,1025.274966617,1 025 274 966 617,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,995.397179085,995 397 179 085,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,0,0,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2022,307.624380145,307 624 380 145,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,0,0,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,85.370287854,85 370 287 854,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte
-2022,0.955780446,955 780 446,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,84.414507408,84 414 507 408,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,0,0,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2022,43.902606657,43 902 606 657,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu
-2024,3692.11,"3 692,11",Md,2,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,1278.68,"1 278,68",Md,2,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,659.22,"659,22",Md,2,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,610.76,"610,76",Md,2,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,8.7,"8,70",Md,2,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,45.11,"45,11",Md,2,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,65.79,"65,79",Md,2,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,7.09,"7,09",Md,2,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte
-2024,58.7,"58,70",Md,2,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,1750.42,"1 750,42",Md,2,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,1174.6,"1 174,60",Md,2,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,1141.16,"1 141,16",Md,2,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,,-,Md,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte
-2024,351.03,"351,03",Md,2,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,,-,Md,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,93.9,"93,90",Md,2,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte
-2024,1.2,"1,20",Md,2,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,93.9,"93,90",Md,2,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,498.36,"498,36",Md,2,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,498.36,"498,36",Md,2,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,,-,Md,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2024,53.75,"53,75",Md,2,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu
-2021,179.6622126,179 662 212 600,F CFA,0,plr,,"711 Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,369.032819282,369 032 819 282,F CFA,0,plr,,712 Impôts sur les salaires et autres rémunérations,impots_salaires,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,548.695031882,548 695 031 882,F CFA,0,plr,,Total impôts sur revenu et sur salaires(711+712),total_711_712,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,47.403042758,47 403 042 758,F CFA,0,plr,,713 impôts sur le patrimoine,patrimoine,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,1.075480296,1 075 480 296,F CFA,0,plr,,714 Autres impôts directs,autres_impots_directs,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,597.173554936,597 173 554 936,F CFA,0,plr,,TOTAL Impôts directs (711+ 712+ 713+ 714),impots_directs,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,1290.455835497,1 290 455 835 497,F CFA,0,plr,,715 Impôts et taxes intérieurs sur les biens et services,biens_services_interieurs,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,101.772675323,101 772 675 323,F CFA,0,plr,,716 Droits d'enregistrement et taxes assimilées,enregistrement,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,450.035929539,450 035 929 539,F CFA,0,plr,,717 Droits et taxes à l'importation,douane,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,0.003291693,3 291 693,F CFA,0,plr,,718 Droits et taxes à l'exportation,taxes_exportation,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,71.963572955,71 963 572 955,F CFA,0,plr,,719 Autres recettes fiscales,autres_recettes_fiscales,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,1914.231305007,1 914 231 305 007,F CFA,0,plr,,Total impôts indirects (715+716+717+718+719),impots_indirects,sn-plr-2021.pdf,30,30,PLR-2021,lu
-2021,2511.404859943,2 511 404 859 943,F CFA,0,plr,,071 TOTAL RECETTES FISCALES(711+715+716+717+719),recettes_fiscales,sn-plr-2021.pdf,30,30,PLR-2021,lu
+periode,valeur_md,valeur_imprimee,unite_imprimee,decimales,nomenclature,code,libelle_imprime,poste,document,page_pdf,page_imprimee,millesime,statut,retenu,remarque
+2024,3693.3,"3 693,3",Md,1,administrative,,RECETTES FISCALES,recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,1326.3,"1 326,3",Md,1,administrative,,1. IMPOTS DIRECTS,impots_directs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,420.2,"420,2",Md,1,administrative,,Impots sur Ies sociétès,is,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,747.7,"747,7",Md,1,administrative,,Impots sur Ie revenu,ir,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,51.1,"51,1",Md,1,administrative,,dont RAS CCAP,ir_ras_ccap,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,50.5,"50,5",Md,1,administrative,,CFCE,cfce,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,95.9,"95,9",Md,1,administrative,,IRVM/IRCM,irvm_ircm,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,12,"12,0",Md,1,administrative,,Taxe sur la plus value immobilière,plus_value_immobiliere,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,2149.1,"2 149,1",Md,1,administrative,,2. IMPOTS INDIRECTS (hors FSIPP),impots_indirects_hors_fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,1645.5,"1 645,5",Md,1,administrative,,2.1 TAXES SUR BIENS ET SERVICES,taxes_biens_services,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,966.6,"966,6",Md,1,administrative,,Taxes sur biens et services intérieurs,tbs_interieurs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,431.2,"431,2",Md,1,administrative,,TVA intérieure hors pétrole,tva_interieure_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,26.5,"26,5",Md,1,administrative,,TVA intérieure pétrole,tva_interieure_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,116.4,"116,4",Md,1,administrative,,Taxe sur les activités financières (TAF),taf,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,95.1,"95,1",Md,1,administrative,,Taxe sur la consommation hors pétrole,taxe_consommation_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,208,"208,0",Md,1,administrative,,Taxe spécifique pétrole,taxe_specifique_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,17.9,"17,9",Md,1,administrative,,Taxe sur les véhicules et engins à moteur (TAVEM),tavem,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,14.5,"14,5",Md,1,administrative,,Taxe sur les contrats d'assurance,taxe_assurances,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,21.3,"21,3",Md,1,administrative,,Taxe spéciale sur Ie ciment,taxe_ciment,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,0.8,"0,8",Md,1,administrative,,CSMC (Contnb. sp. prcd. min. et carriè),csmc,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,,.,Md,0,administrative,,Mesures PRES,mesures_pres,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,678.9,"678,9",Md,1,administrative,,TVA à l'import,tva_import,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,486.3,"486,3",Md,1,administrative,,Tva import hors pétrole,tva_import_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,192.6,"192,6",Md,1,administrative,,Tva import pétrole,tva_import_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,411.2,"411,2",Md,1,administrative,,2.2 DROIT DE PORTE,droits_de_porte,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,352.6,"352,6",Md,1,administrative,,Droit de porte hors pétrole,droit_porte_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,58.6,"58,6",Md,1,administrative,,Droit de porte pétrole,droit_porte_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,18.7,"18,7",Md,1,administrative,,PSE,pse,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,27.8,"27,8",Md,1,administrative,,COSEC,cosec,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,45.9,"45,9",Md,1,administrative,,PROMAD,promad,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,114.4,"114,4",Md,1,administrative,,3. DROITS ENREGIST. ET TIMBRE,enregistrement_timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,83.1,"83,1",Md,1,administrative,,Droits d'enregistrements,enregistrement,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,31.3,"31,3",Md,1,administrative,,Droits de Timbre,timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,103.4,"103,4",Md,1,administrative,,4. FSIPP,fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2024,,.,Md,0,administrative,,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,4087.4,"4 087,4",Md,1,administrative,,RECETTES FISCALES,recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,1458.5,"1 458,5",Md,1,administrative,,1. IMPOTS DIRECTS,impots_directs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,463.4,"463,4",Md,1,administrative,,Impots sur Ies sociétès,is,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,789.3,"789,3",Md,1,administrative,,Impots sur Ie revenu,ir,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,53,"53,0",Md,1,administrative,,dont RAS CCAP,ir_ras_ccap,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,59.7,"59,7",Md,1,administrative,,CFCE,cfce,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,133.4,"133,4",Md,1,administrative,,IRVM/IRCM,irvm_ircm,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,12.7,"12,7",Md,1,administrative,,Taxe sur la plus value immobilière,plus_value_immobiliere,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,2396.2,"2 396,2",Md,1,administrative,,2. IMPOTS INDIRECTS (hors FSIPP),impots_indirects_hors_fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,1864.8,"1 864,8",Md,1,administrative,,2.1 TAXES SUR BIENS ET SERVICES,taxes_biens_services,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,1110.2,"1 110,2",Md,1,administrative,,Taxes sur biens et services intérieurs,tbs_interieurs,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,566.7,"566,7",Md,1,administrative,,TVA intérieure hors pétrole,tva_interieure_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,15.7,"15,7",Md,1,administrative,,TVA intérieure pétrole,tva_interieure_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,123.2,"123,2",Md,1,administrative,,Taxe sur les activités financières (TAF),taf,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,98.4,"98,4",Md,1,administrative,,Taxe sur la consommation hors pétrole,taxe_consommation_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,215.3,"215,3",Md,1,administrative,,Taxe spécifique pétrole,taxe_specifique_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,18.1,"18,1",Md,1,administrative,,Taxe sur les véhicules et engins à moteur (TAVEM),tavem,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,13.9,"13,9",Md,1,administrative,,Taxe sur les contrats d'assurance,taxe_assurances,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,20.6,"20,6",Md,1,administrative,,Taxe spéciale sur Ie ciment,taxe_ciment,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,0.2,"0,2",Md,1,administrative,,CSMC (Contnb. sp. prcd. min. et carriè),csmc,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,4.2,"4,2",Md,1,administrative,,Mesures PRES,mesures_pres,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,754.6,"754,6",Md,1,administrative,,TVA à l'import,tva_import,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,522.4,"522,4",Md,1,administrative,,Tva import hors pétrole,tva_import_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,232.2,"232,2",Md,1,administrative,,Tva import pétrole,tva_import_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,434.7,"434,7",Md,1,administrative,,2.2 DROIT DE PORTE,droits_de_porte,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,377.5,"377,5",Md,1,administrative,,Droit de porte hors pétrole,droit_porte_hors_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,57.2,"57,2",Md,1,administrative,,Droit de porte pétrole,droit_porte_petrole,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,22.1,"22,1",Md,1,administrative,,PSE,pse,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,20.2,"20,2",Md,1,administrative,,COSEC,cosec,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,54.3,"54,3",Md,1,administrative,,PROMAD,promad,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,108.5,"108,5",Md,1,administrative,,3. DROITS ENREGIST. ET TIMBRE,enregistrement_timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,76.8,"76,8",Md,1,administrative,,Droits d'enregistrements,enregistrement,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,31.7,"31,7",Md,1,administrative,,Droits de Timbre,timbre,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,111.1,"111,1",Md,1,administrative,,4. FSIPP,fsipp,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2025,13.1,"13,1",Md,1,administrative,,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2025-t4.pdf,12,12,2025-T4,lu,oui,
+2018,1980.94,"1 980,94",Md,2,annexe_2019,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,602.18,"602,18",Md,2,annexe_2019,A111,"Impôts sur le revenu, les bénéfices et les gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,280.64,"280,64",Md,2,annexe_2019,,dont Impôt sur les sociétés,is,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,312.47,"312,47",Md,2,annexe_2019,,dont Impôt sur le revenu des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,36.39,"36,39",Md,2,annexe_2019,,dont CCAP,ccap,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,5.28,"5,28",Md,2,annexe_2019,A112,Impôts sur les salaires et la main-d'œuvre,impots_salaires,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,39.27,"39,27",Md,2,annexe_2019,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,1009,"1 009,00",Md,2,annexe_2019,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,330.72,"330,72",Md,2,annexe_2019,,dont TVA intérieure,tva_interieure,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,397.07,"397,07",Md,2,annexe_2019,,dont TVA à l`importation,tva_importation,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,16.8,"16,80",Md,2,annexe_2019,,dont FSIPP,fsipp,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,289.24,"289,24",Md,2,annexe_2019,A115,Impôts sur le commerce extérieur et les transactions internationales,commerce_exterieur,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2018,35.97,"35,97",Md,2,annexe_2019,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,2410.01,"2 410,01",Md,2,annexe_2019,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,710.59,"710,59",Md,2,annexe_2019,A111,"Impôts sur le revenu, les bénéfices et les gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,349.96,"349,96",Md,2,annexe_2019,,dont Impôt sur les sociétés,is,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,352.19,"352,19",Md,2,annexe_2019,,dont Impôt sur le revenu des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,40.76,"40,76",Md,2,annexe_2019,,dont CCAP,ccap,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,8.95,"8,95",Md,2,annexe_2019,A112,Impôts sur les salaires et la main-d'œuvre,impots_salaires,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,40.04,"40,04",Md,2,annexe_2019,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,1231.08,"1 231,08",Md,2,annexe_2019,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,389.85,"389,85",Md,2,annexe_2019,,dont TVA intérieure,tva_interieure,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,477.32,"477,32",Md,2,annexe_2019,,dont TVA à l`importation,tva_importation,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,22.3,"22,30",Md,2,annexe_2019,,dont FSIPP,fsipp,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,381.64,"381,64",Md,2,annexe_2019,A115,Impôts sur le commerce extérieur et les transactions internationales,commerce_exterieur,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,37.7,"37,70",Md,2,annexe_2019,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2019-t4.pdf,13,,2019-T4,lu,oui,"en-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4)"
+2019,2410.167,"2410,167",Md,3,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,710.593,"710,593",Md,3,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,352.187,"352,187",Md,3,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,349.962,"349,962",Md,3,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,8.444,"8,444",Md,3,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,8.952,"8,952",Md,3,msfp_annexe,A112,Impôts sur les salaires et la main-d'oeuvre,impots_salaires,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,40.199,"40,199",Md,3,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,3.876,"3,876",Md,3,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,36.323,"36,323",Md,3,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,1231.081,"1231,081",Md,3,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,902.077,"902,077",Md,3,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,867.17,"867,170",Md,3,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,0,"0,000",Md,3,msfp_annexe,A11413,Iimpôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,177.414,"177,414",Md,3,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,0,"0,000",Md,3,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,79.272,"79,272",Md,3,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,12.846,"12,846",Md,3,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,69.33,"69,330",Md,3,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,381.638,"381,638",Md,3,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,381.638,"381,638",Md,3,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,0,"0,000",Md,3,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2019,37.704,"37,704",Md,3,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,2368.842,"2368,842",Md,3,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,717.193,"717,193",Md,3,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,354.323,"354,323",Md,3,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,353.879,"353,879",Md,3,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,8.991,"8,991",Md,3,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,7.996,"7,996",Md,3,msfp_annexe,A112,Impôts sur les salaires et la main-d'oeuvre,impots_salaires,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,42.206,"42,206",Md,3,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,6.62,"6,620",Md,3,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,35.585,"35,585",Md,3,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,1221.5,"1221,500",Md,3,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,821.891,"821,891",Md,3,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,798.689,"798,689",Md,3,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,0,"0,000",Md,3,msfp_annexe,A11413,Iimpôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,243.074,"243,074",Md,3,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,0,"0,000",Md,3,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,77.212,"77,212",Md,3,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,12.738,"12,738",Md,3,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,68.137,"68,137",Md,3,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,345.238,"345,238",Md,3,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,345.238,"345,238",Md,3,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,0,"0,000",Md,3,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2020,34.708,"34,708",Md,3,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2020-t4-ia20210517.pdf,22,21,2020-T4,lu,oui,
+2021,2593.135360944,2 593 135 360 944,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,771.477928768,771 477 928 768,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,424.106252498,424 106 252 498,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,340.457858032,340 457 858 032,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,6.913818239,6 913 818 239,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,33.062512137,33 062 512 137,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,55.474567048,55 474 567 048,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,6.019642796,6 019 642 796,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2021,49.454924252,49 454 924 252,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,1293.045866225,1 293 045 866 225,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,933.83400798,933 834 007 980,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,913.500845487,913 500 845 487,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,,-,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2021,252.044825461,252 044 825 461,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,,-,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,35.216072823,35 216 072 823,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2021,12.377130477,12 377 130 477,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,35.216072823,35 216 072 823,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,392.61,392 610 000 000,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,392.61,392 610 000 000,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,,-,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2021,47.464486764,47 464 486 764,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,3133.953211087,3 133 953 211 087,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,985.342850639,985 342 850 639,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,525.083819814,525 083 819 814,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,450.242025574,450 242 025 574,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,10.017005251,10 017 005 251,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,38.238699093,38 238 699 093,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,52.665298087,52 665 298 087,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,3.818966952,3 818 966 952,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2022,48.846331135,48 846 331 135,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,1516.603756611,1 516 603 756 611,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,1025.274966617,1 025 274 966 617,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,995.397179085,995 397 179 085,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,0,0,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2022,307.624380145,307 624 380 145,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,0,0,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,85.370287854,85 370 287 854,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,corrige_couche_texte,oui,
+2022,0.955780446,955 780 446,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,84.414507408,84 414 507 408,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,0,0,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,43.902606657,43 902 606 657,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2022-t4-ia20231119.pdf,26,26,2022-T4,lu,oui,
+2022,3133.953211087,3 133 953 211 087,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,985.342850639,985 342 850 639,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,525.083819814,525 083 819 814,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,450.242025574,450 242 025 574,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,10.017005251,10 017 005 251,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,38.238699093,38 238 699 093,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,52.665298087,52 665 298 087,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,3.818966952,3 818 966 952,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,48.846331135,48 846 331 135,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,1516.603756611,1 516 603 756 611,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,1025.274966617,1 025 274 966 617,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,995.397179085,995 397 179 085,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,,-,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,307.624380145,307 624 380 145,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,,-,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,85.370287854,85 370 287 854,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,0.955780446,955 780 446,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,84.414507408,84 414 507 408,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,497.2,497 200 000 000,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,non,
+2022,,-,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2022,43.902606657,43 902 606 657,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,non,
+2023,3490.28093025,3 490 280 930 250,F CFA,0,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,1152.293924442,1 152 293 924 442,F CFA,0,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,633.127833986,633 127 833 986,F CFA,0,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,508.976546399,508 976 546 399,F CFA,0,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,10.189544057,10 189 544 057,F CFA,0,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,41.193873606,41 193 873 606,F CFA,0,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,65.127727253,65 127 727 253,F CFA,0,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,6.909938235,6 909 938 235,F CFA,0,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,58.217789018,58 217 789 018,F CFA,0,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,1718.147383279,1 718 147 383 279,F CFA,0,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,1201.622956735,1 201 622 956 735,F CFA,0,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,1164.575557105,1 164 575 557 105,F CFA,0,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,,-,F CFA,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,290.014183433,290 014 183 433,F CFA,0,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,,-,F CFA,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,89.636362684,89 636 362 684,F CFA,0,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,1.306278664,1 306 278 664,F CFA,0,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,89.636362684,89 636 362 684,F CFA,0,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,463.507063608,463 507 063 608,F CFA,0,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,463.507063608,463 507 063 608,F CFA,0,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,corrige_couche_texte,oui,
+2023,,-,F CFA,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,50.010958063,50 010 958 063,F CFA,0,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2023-t4.pdf,28,28,2023-T4,lu,oui,
+2023,3490.28,"3 490,28",Md,2,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,1152.29,"1 152,29",Md,2,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,633.13,"633,13",Md,2,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,508.98,"508,98",Md,2,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,10.19,"10,19",Md,2,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,41.19,"41,19",Md,2,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,65.13,"65,13",Md,2,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,6.91,"6,91",Md,2,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv) ; libellé recollé"
+2023,58.22,"58,22",Md,2,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,1718.15,"1 718,15",Md,2,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,1201.62,"1 201,62",Md,2,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,1164.58,"1 164,58",Md,2,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,,-,Md,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv) ; libellé recollé"
+2023,290.01,"290,01",Md,2,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,,-,Md,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,89.64,"89,64",Md,2,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv) ; libellé recollé"
+2023,1.31,"1,31",Md,2,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,89.64,"89,64",Md,2,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,463.51,"463,51",Md,2,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,463.51,"463,51",Md,2,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,,-,Md,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2023,50.01,"50,01",Md,2,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,entete_corrige,non,"colonne imprimée « TRIM_3_2024 » : erreur d'en-tête, valeurs identiques à l'année 2023 de l'annexe 2023-T4 (contrôle ligne à ligne : comparaisons.csv)"
+2024,3692.11,"3 692,11",Md,2,msfp_annexe,A11,Recettes fiscales,recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,1278.68,"1 278,68",Md,2,msfp_annexe,A111,"Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,659.22,"659,22",Md,2,msfp_annexe,A1111,A la charge des personnes physiques,ir_personnes_physiques,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,610.76,"610,76",Md,2,msfp_annexe,A1112,impôts sur les Sociétés et autres entreprises,is,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,8.7,"8,70",Md,2,msfp_annexe,A1113,Non ventilables,impots_revenu_non_ventilables,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,45.11,"45,11",Md,2,msfp_annexe,A112,Impôts sur les salaires et la main-d’œuvre,impots_salaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,65.79,"65,79",Md,2,msfp_annexe,A113,Impôts sur le patrimoine,patrimoine,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,7.09,"7,09",Md,2,msfp_annexe,A1133,"Impôts sur les mutations par décès, les successions, les donations entre vifs et les legs",successions_donations,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte,oui,
+2024,58.7,"58,70",Md,2,msfp_annexe,A1134,Impôts sur les transactions financières et en capital,transactions_financieres_capital,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,1750.42,"1 750,42",Md,2,msfp_annexe,A114,Impôts sur les biens et services,biens_services,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,1174.6,"1 174,60",Md,2,msfp_annexe,A1141,Impôts généraux sur les biens et services,biens_services_generaux,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,1141.16,"1 141,16",Md,2,msfp_annexe,A11411,Impôts sur la valeur ajoutée,tva,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,,-,Md,0,msfp_annexe,A11413,Impôts sur le chiffre d'affaires et autres impôts généraux sur les biens et services,impots_chiffre_affaires,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte,oui,
+2024,351.03,"351,03",Md,2,msfp_annexe,A1142,Accises,accises,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,,-,Md,0,msfp_annexe,A1144,Taxes sur des services déterminés,taxes_services_determines,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,93.9,"93,90",Md,2,msfp_annexe,A1145,Taxes sur l'utilisation ou la permission d'utiliser des biens ou d'exercer des activités,taxes_utilisation_biens,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,corrige_couche_texte,oui,
+2024,1.2,"1,20",Md,2,msfp_annexe,A11451,Taxes sur les véhicules à moteur,taxes_vehicules,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,93.9,"93,90",Md,2,msfp_annexe,A11452,Autres,taxes_utilisation_autres,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,498.36,"498,36",Md,2,msfp_annexe,A115,Impôts sur le commerce extérieur et les transactions,commerce_exterieur,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,498.36,"498,36",Md,2,msfp_annexe,A1151,Droits de douane et autres droits à l'importation,douane,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,,-,Md,0,msfp_annexe,A1152,Taxes à l'exportation,taxes_exportation,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2024,53.75,"53,75",Md,2,msfp_annexe,A116,Autres recettes fiscales,autres_recettes_fiscales,sn-rapport-execution-budget-2024-t4.pdf,23,23,2024-T4,lu,oui,
+2017,248.25938376,248 259 383 760,F CFA,0,plr,,"711 Impôts sur le revenu,les bénéfices et gains en capital",impots_revenu_benefices,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,301.863185411,301 863 185 411,F CFA,0,plr,,712 Impots sur les salaires et autres rémunérations,impots_salaires,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,550.122569171,550 122 569 171,F CFA,0,plr,,Total impôts sur revenu et sur salaires(711+712),total_711_712,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,25.403382211,25 403 382 211,F CFA,0,plr,,713 impots sur le patrimoine,patrimoine,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,0.655746363,655 746 363,F CFA,0,plr,,714 Autres impôts directs,autres_impots_directs,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,576.181697745,576 181 697 745,F CFA,0,plr,,TOTAL Impôts directs (711+ 712+ 713+ 714),impots_directs,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,909.785177175,909 785 177 175,F CFA,0,plr,,715 Impots et taxes intérieurs sur les biens et services,biens_services_interieurs,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,42.527704065,42 527 704 065,F CFA,0,plr,,716 Droits de timbre et d'enregistrement,enregistrement,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,261.325186289,261 325 186 289,F CFA,0,plr,,717 Droits et taxes à l'importation,douane,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,2.890618689,2 890 618 689,F CFA,0,plr,,718 Droits et taxes à l'exportation,taxes_exportation,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,46.843649788,46 843 649 788,F CFA,0,plr,,719 Autres recettes fiscales,autres_recettes_fiscales,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,1263.372336006,1 263 372 336 006,F CFA,0,plr,,Total impots indirects (715+716+717+718+719),impots_indirects,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2017,1839.554033751,1 839 554 033 751,F CFA,0,plr,,071 TOTAL RECETTES FISCALES(711+715+716+717+719),recettes_fiscales,sn-plr-2017.pdf,36,36,PLR-2017,lu,oui,
+2018,255.686831968,255 686 831 968,F CFA,0,plr,,"711 Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-plr-2018.pdf,26,26,PLR-2018,corrige_couche_texte,oui,
+2018,351.636779292,351 636 779 292,F CFA,0,plr,,712 Impôts sur les salaires et autres rémunérations,impots_salaires,sn-plr-2018.pdf,26,26,PLR-2018,corrige_couche_texte,oui,
+2018,607.32361126,607 323 611 260,F CFA,0,plr,,Total impôts sur revenu et sur salaires(711+712),total_711_712,sn-plr-2018.pdf,26,26,PLR-2018,corrige_couche_texte,oui,
+2018,27.248259122,27 248 259 122,F CFA,0,plr,,713 impôts sur le patrimoine,patrimoine,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,0.591967343,591 967 343,F CFA,0,plr,,714 Autres impôts directs,autres_impots_directs,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,635.163837725,635 163 837 725,F CFA,0,plr,,TOTAL Impôts directs (711+ 712+ 713+ 714),impots_directs,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,969.191393998,969 191 393 998,F CFA,0,plr,,715 Impôts et taxes intérieurs sur les biens et services,biens_services_interieurs,sn-plr-2018.pdf,26,26,PLR-2018,corrige_couche_texte,oui,
+2018,46.341917925,46 341 917 925,F CFA,0,plr,,716 Droits de timbre et d'enregistrement,enregistrement,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,294.947061142,294 947 061 142,F CFA,0,plr,,717 Droits et taxes à l'importation,douane,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,0.000835075,835 075,F CFA,0,plr,,718 Droits et taxes à l'exportation,taxes_exportation,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,35.00299795,35 002 997 950,F CFA,0,plr,,719 Autres recettes fiscales,autres_recettes_fiscales,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,1345.48420609,1 345 484 206 090,F CFA,0,plr,,Total impôts indirects (715+716+717+718+719),impots_indirects,sn-plr-2018.pdf,26,26,PLR-2018,lu,oui,
+2018,1980.648043815,1 980 648 043 815,F CFA,0,plr,,071 TOTAL RECETTES FISCALES (711+715+716+717+719),recettes_fiscales,sn-plr-2018.pdf,26,26,PLR-2018,corrige_couche_texte,oui,
+2019,210.810285717,210 810 285 717,F CFA,0,plr,,"711 Impôts sur le revenu,les bénéfices et gains en capital",impots_revenu_benefices,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,417.087491137,417 087 491 137,F CFA,0,plr,,712 Impots sur les salaires et autres rémunérations,impots_salaires,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,627.897776854,627 897 776 854,F CFA,0,plr,,Total impôts sur revenu et sur salaires(711+712),total_711_712,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,30.875918359,30 875 918 359,F CFA,0,plr,,713 impots sur le patrimoine,patrimoine,sn-plr-2019.pdf,27,27,PLR-2019,lu,oui,
+2019,0.906884033,906 884 033,F CFA,0,plr,,714 Autres impôts directs,autres_impots_directs,sn-plr-2019.pdf,27,27,PLR-2019,lu,oui,
+2019,659.680579246,659 680 579 246,F CFA,0,plr,,TOTAL Impôts directs (711+ 712+ 713+ 714),impots_directs,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,1236.701257775,1 236 701 257 775,F CFA,0,plr,,715 Impots et taxes intérieurs sur les biens et services,biens_services_interieurs,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,49.609772855,49 609 772 855,F CFA,0,plr,,716 Droits de timbre et d'enregistrement,enregistrement,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,381.852609003,381 852 609 003,F CFA,0,plr,,717 Droits et taxes à l'importation,douane,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,0.011641568,11 641 568,F CFA,0,plr,,718 Droits et taxes à l'exportation,taxes_exportation,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,30.278549103,30 278 549 103,F CFA,0,plr,,719 Autres recettes fiscales,autres_recettes_fiscales,sn-plr-2019.pdf,27,27,PLR-2019,lu,oui,
+2019,1698.453830304,1 698 453 830 304,F CFA,0,plr,,Total impots indirects (715+716+717+718+719),impots_indirects,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2019,2358.13440955,2 358 134 409 550,F CFA,0,plr,,071 TOTAL RECETTES FISCALES(711+715+716+717+71 9),recettes_fiscales,sn-plr-2019.pdf,27,27,PLR-2019,corrige_couche_texte,oui,
+2020,273.450128314,273 450 128 314,F CFA,0,plr,,TOTAL 0 711 (0711) 305 455 172 000 294 409 810 000 - 294 409 810 000 273 450 128 314,impots_revenu_benefices,sn-plr-2020.pdf,35,,PLR-2020,lu,oui,
+2020,407.032290269,407 032 290 269,F CFA,0,plr,,TOTAL 0 712 (0712) 407 500 000 000 339 235 790 000 - 339 235 790 000 407 032 290 269,impots_salaires,sn-plr-2020.pdf,35,,PLR-2020,lu,oui,
+2020,33.270548226,33 270 548 226,F CFA,0,plr,,TOTAL 0 713 (0713) 34 180 305 000 34 132 500 000 - 34 132 500 000 33 270 548 226,patrimoine,sn-plr-2020.pdf,35,,PLR-2020,lu,oui,
+2020,0.871134881,871 134 881,F CFA,0,plr,,TOTAL 0 714 (0714) - - - - 871 134 881,autres_impots_directs,sn-plr-2020.pdf,36,36,PLR-2020,lu,oui,
+2020,714.62410169,714 624 101 690,F CFA,0,plr,,"TOTAL IMPOTS DIRECTS (0711,0712,0713, 0714) 747 135 477 000 667 778 100 000 - 667 778 100 000 714 624 101 690",impots_directs,sn-plr-2020.pdf,36,36,PLR-2020,corrige_couche_texte,oui,
+2020,1159.397571012,1 159 397 571 012,F CFA,0,plr,,TOTAL 0 715 (0715) 1 336 831 176 000 1 111 993 465 000 - 1 111 993 465 000 1 159 397 571 012,biens_services_interieurs,sn-plr-2020.pdf,37,37,PLR-2020,lu,oui,
+2020,40.193493009,40 193 493 009,F CFA,0,plr,,TOTAL 0 716 (0716) 54 477 112 000 53 511 727 000 - 53 511 727 000 40 193 493 009,enregistrement,sn-plr-2020.pdf,38,38,PLR-2020,lu,oui,
+2020,366.446593857,366 446 593 857,F CFA,0,plr,,TOTAL 0 717 (0717) 379 674 600 000 271 146 405 000 - 271 146 405 000 366 446 593 857,douane,sn-plr-2020.pdf,38,38,PLR-2020,lu,oui,
+2020,2.184079769,2 184 079 769,F CFA,0,plr,,TOTAL 0 718 L'IMPORTATION (0718) 5 000 000 000 - - - 2 184 079 769,taxes_exportation,sn-plr-2020.pdf,38,38,PLR-2020,lu,oui,
+2020,99.144631192,99 144 631 192,F CFA,0,plr,,TOTAL 0 719 (0719) 151 881 635 000 248 367 519 000 - 248 367 519 000 99 144 631 192,autres_recettes_fiscales,sn-plr-2020.pdf,39,39,PLR-2020,lu,oui,
+2020,1667.366368839,1 667 366 368 839,F CFA,0,plr,,"TOTAL IMPOTS INDIRECTS (0715,0716,0717, 0718,0719) 1 927 864 523 000 1 685 019 116 000 - 1 685 019 116 000 1 667 366 368 839",impots_indirects,sn-plr-2020.pdf,39,39,PLR-2020,corrige_couche_texte,oui,
+2020,2381.990470529,2 381 990 470 529,F CFA,0,plr,,TOTAL RECETTES FISCALES (071) 2 675 000 000 000 2 352 797 216 000 - 2 352 797 216 000 2 381 990 470 529,recettes_fiscales,sn-plr-2020.pdf,39,39,PLR-2020,lu,oui,
+2021,179.6622126,179 662 212 600,F CFA,0,plr,,"711 Impôts sur le revenu, les bénéfices et gains en capital",impots_revenu_benefices,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,369.032819282,369 032 819 282,F CFA,0,plr,,712 Impôts sur les salaires et autres rémunérations,impots_salaires,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,548.695031882,548 695 031 882,F CFA,0,plr,,Total impôts sur revenu et sur salaires(711+712),total_711_712,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,47.403042758,47 403 042 758,F CFA,0,plr,,713 impôts sur le patrimoine,patrimoine,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,1.075480296,1 075 480 296,F CFA,0,plr,,714 Autres impôts directs,autres_impots_directs,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,597.173554936,597 173 554 936,F CFA,0,plr,,TOTAL Impôts directs (711+ 712+ 713+ 714),impots_directs,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,1290.455835497,1 290 455 835 497,F CFA,0,plr,,715 Impôts et taxes intérieurs sur les biens et services,biens_services_interieurs,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,101.772675323,101 772 675 323,F CFA,0,plr,,716 Droits d'enregistrement et taxes assimilées,enregistrement,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,450.035929539,450 035 929 539,F CFA,0,plr,,717 Droits et taxes à l'importation,douane,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,0.003291693,3 291 693,F CFA,0,plr,,718 Droits et taxes à l'exportation,taxes_exportation,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,71.963572955,71 963 572 955,F CFA,0,plr,,719 Autres recettes fiscales,autres_recettes_fiscales,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,1914.231305007,1 914 231 305 007,F CFA,0,plr,,Total impôts indirects (715+716+717+718+719),impots_indirects,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,
+2021,2511.404859943,2 511 404 859 943,F CFA,0,plr,,071 TOTAL RECETTES FISCALES(711+715+716+717+719),recettes_fiscales,sn-plr-2021.pdf,30,30,PLR-2021,lu,oui,

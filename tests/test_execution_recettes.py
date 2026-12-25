@@ -94,3 +94,53 @@ def test_sous_lignes_tableau3_additives():
         assert round(d[("droit_porte_hors_petrole", a)] + d[("droit_porte_petrole", a)], 1) == d[("droits_de_porte", a)]
         assert round(d[("enregistrement", a)] + d[("timbre", a)], 1) == d[("enregistrement_timbre", a)]
         assert round(d[("tva_import_hors_petrole", a)] + d[("tva_import_petrole", a)], 1) == d[("tva_import", a)]
+
+
+def test_annexe_2019_et_2020_valeurs_figees():
+    # rapport 2020-T4, annexe 1, p. 22 du fichier (21 imprimée), milliards à 3 décimales
+    assert val("msfp_annexe", "2020-T4", "2019", "ir_personnes_physiques")["valeur_imprimee"] == "352,187"
+    assert val("msfp_annexe", "2020-T4", "2020", "recettes_fiscales")["valeur_md"] == "2368.842"
+    assert val("msfp_annexe", "2020-T4", "2020", "recettes_fiscales")["page_pdf"] == "22"
+    # rapport 2019-T4, annexe 1, p. 13 : en-tête « millions », valeurs en milliards (marqué)
+    r = val("annexe_2019", "2019-T4", "2018", "recettes_fiscales")
+    assert r["valeur_md"] == "1980.94" and "milliards" in r["remarque"] and r["page_pdf"] == "13"
+    assert val("annexe_2019", "2019-T4", "2019", "ir_personnes_physiques")["valeur_md"] == "352.19"
+
+
+def test_2023_et_entete_trim_3_2024_corrige():
+    # rapport 2023-T4, annexe 1, p. 28 du fichier : F CFA
+    r = val("msfp_annexe", "2023-T4", "2023", "recettes_fiscales")
+    assert r["valeur_imprimee"] == "3 490 280 930 250" and r["valeur_md"] == "3490.28093025" and r["retenu"] == "oui"
+    # rapport 2024-T4, p. 23 : colonne imprimée « TRIM_3_2024 » = année 2023 (erreur d'en-tête)
+    e = val("msfp_annexe", "2024-T4", "2023", "recettes_fiscales")
+    assert e["statut"] == "entete_corrige" and e["retenu"] == "non" and e["valeur_md"] == "3490.28"
+    assert "TRIM_3_2024" in e["remarque"]
+    cmp_ = list(csv.DictReader(open(CTRL.with_name("sn-execution-recettes-comparaisons.csv"), encoding="utf-8")))
+    c23 = [x for x in cmp_ if x["comparee"] == "2024-T4" and x["periode"] == "2023"]
+    assert len(c23) >= 19 and all(x["statut"] == "dans_arrondi" for x in c23)  # toutes les lignes A11…A116
+
+
+def test_revisions_2019_signalees():
+    cmp_ = list(csv.DictReader(open(CTRL.with_name("sn-execution-recettes-comparaisons.csv"), encoding="utf-8")))
+    ecarts = {(x["periode"], x["poste"]) for x in cmp_ if x["statut"] == "ecart"}
+    assert ecarts == {("2019", "patrimoine"), ("2019", "recettes_fiscales")}  # 2019-T4 vs 2020-T4 : A113 révisé de 0,159 Md
+
+
+def test_plr_2017_2021():
+    # recouvrements, ligne « 071 TOTAL RECETTES FISCALES » ; 2020 : « TOTAL RECETTES FISCALES (071) »
+    attendu = {"2017": ("1 839 554 033 751", "36"), "2018": ("1 980 648 043 815", "26"), "2019": ("2 358 134 409 550", "27"),
+               "2020": ("2 381 990 470 529", "39"), "2021": ("2 511 404 859 943", "30")}
+    for an, (v, page) in attendu.items():
+        r = val("plr", f"PLR-{an}", an, "recettes_fiscales")
+        assert r["valeur_imprimee"] == v and r["page_pdf"] == page, an
+    assert val("plr", "PLR-2020", "2020", "douane")["valeur_imprimee"] == "366 446 593 857"
+
+
+def test_plr_rubriques_identiques_chaque_annee():
+    par = {}
+    for r in lignes():
+        if r["nomenclature"] == "plr":
+            par.setdefault(r["millesime"], set()).add(r["poste"])
+    communs = {"impots_revenu_benefices", "impots_salaires", "patrimoine", "autres_impots_directs", "biens_services_interieurs",
+               "enregistrement", "douane", "taxes_exportation", "autres_recettes_fiscales", "recettes_fiscales"}
+    assert all(communs <= p for p in par.values()) and len(par) == 5

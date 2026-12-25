@@ -54,22 +54,20 @@ Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le
 La pression fiscale au sens large (recettes totales et dons rapportées au PIB) est présentée dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
-#### La TVA, nomenclature de l'annexe 1 des rapports d'exécution budgétaire, 2021-2024 {#sec-tva-rendement-execution}
+#### La TVA, nomenclature de l'annexe 1 des rapports d'exécution budgétaire, 2019-2024 {#sec-tva-rendement-execution}
 
-**La TVA est le premier impôt du budget général de l'État : de 914 milliards de francs CFA en
-2021 à 1 141 milliards en 2024 dans la nomenclature de l'annexe 1, soit près d'un tiers des
+**La TVA est le premier impôt du budget général de l'État : de 867 milliards de francs CFA en
+2019 à 1 141 milliards en 2024 dans la nomenclature de l'annexe 1, soit près d'un tiers des
 recettes fiscales ; le tableau 3 du rapport 2025 la ventile entre TVA intérieure et TVA à
 l'import, sans en imprimer le total.**
 
 Le ministère des Finances et du Budget publie chaque trimestre un rapport d'exécution du budget de
 l'État ; ceux du quatrième trimestre donnent les recouvrements de l'année entière, pour le seul
-**budget général** de l'État [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ;
-@mfbexec2025t4, p. 11]. Ils emploient deux nomenclatures qui ne se raccordent pas, présentées au
+**budget général** de l'État [@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ;
+@mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11]. Ils emploient deux nomenclatures qui ne se raccordent pas, présentées au
 chapitre de l'impôt sur le revenu ([le rendement](_impot_revenu.html#sec-ir-rendement)) : l'annexe 1
-codée des rapports de 2022 et de 2024 (années 2021, 2022 et 2024), le tableau 3 administratif du
-rapport de 2025 (années 2024 et 2025). Le rapport du quatrième trimestre 2023 n'est pas
-disponible : l'année 2023 manque à la série.
-<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+codée des rapports de 2020, 2022, 2023 et 2024 (années 2019 à 2024, sans interruption), le
+tableau 3 administratif du rapport de 2025 (années 2024 et 2025).
 
 Dans l'annexe 1, « Situation détaillée d'exécution des recettes internes du budget général », les
 impôts sur les biens et services (A114) comprennent les impôts généraux sur les biens et services
@@ -79,7 +77,7 @@ douane comme la TVA intérieure ; la ventilation du tableau 3, ci-dessous, porte
 
 ```{python}
 #| label: tbl-tva-rendement-msfp
-#| tbl-cap: "Impôts sur la valeur ajoutée (ligne A11411) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| tbl-cap: "Impôts sur la valeur ajoutée (ligne A11411) dans les recettes du budget général de l'État, 2019-2024 (milliards de FCFA courants)"
 #| output: asis
 sys.path.insert(0, str(racine() / "src"))
 from reperes_senegal import execution as _exe
@@ -87,16 +85,19 @@ Markdown(_exe.tableau_msfp("tva"))
 ```
 
 *Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
-quatrième trimestre (A11 recettes fiscales, A11411 impôts sur la valeur ajoutée) ; le rapport
-2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part : calcul du guide, A11411
-rapporté à A11 de la même année et du même rapport. n.d. : non disponible. Budget général de
-l'État seulement. Ces montants ne se raccordent pas à ceux du @tbl-tva-rendement-admin.
+quatrième trimestre (A11 recettes fiscales, A11411 impôts sur la valeur ajoutée) : 2019 et 2020
+dans le rapport 2020 (p. 21), 2021 et 2022 dans le rapport 2022 (p. 26), 2023 dans le rapport 2023
+(p. 28), 2024 dans le rapport 2024 (p. 23) ; montants arrondis ici à 0,01 milliard. Part : calcul
+du guide, A11411 rapporté à A11 de la même année et du même rapport. Budget général de l'État
+seulement. Ces montants ne se raccordent pas à ceux du @tbl-tva-rendement-admin.
 
-**De 2021 à 2024, le produit de la TVA croît moins vite que l'ensemble des recettes fiscales.**
-Il passe de 913,50 milliards de francs CFA en 2021 à 995,40 milliards en 2022 (+9,0 %, calcul),
-quand les recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5], puis à 1 141,16
-milliards en 2024. Sa part dans les recettes fiscales du budget général revient ainsi de 35,2 %
-en 2021 à 31,8 % en 2022 et 30,9 % en 2024 (calcul, @tbl-tva-rendement-msfp). Ce sont des
+**De 2019 à 2024, le produit de la TVA croît moins vite que l'ensemble des recettes fiscales :
++31,6 % contre +53,2 % (calcul).** Il recule de 867,17 milliards de francs CFA en 2019 à
+798,69 milliards en 2020 (−7,9 %, calcul), passe à 913,50 milliards en 2021 et 995,40 milliards
+en 2022 (+9,0 %, calcul), quand les recettes fiscales progressent de 20,9 % [@mfbexec2022t4, p. 5],
+puis à 1 164,58 milliards en 2023, avant de revenir à 1 141,16 milliards en 2024 (−2,0 %, calcul).
+Sa part dans les recettes fiscales du budget général revient ainsi de 36,0 % en 2019 à 35,2 % en
+2021, 31,8 % en 2022, 33,4 % en 2023 et 30,9 % en 2024 (calcul, @tbl-tva-rendement-msfp). Ce sont des
 agrégats de recettes en francs courants, rapportés aux recettes fiscales plutôt qu'à un indice de
 prix.
 
@@ -167,8 +168,8 @@ définitif [@cedeao2003rapportinterimaire]. La date à laquelle le Sénégal a c
 ### Le rendement {#sec-douane-rendement}
 
 **Les droits de douane ne sont pas chiffrés dans le TOFE publié par la BCEAO, mais les rapports
-d'exécution budgétaire du ministère des Finances et du Budget en donnent le produit : de 393
-milliards de francs CFA en 2021 à 498 milliards en 2024 dans la nomenclature de l'annexe 1,
+d'exécution budgétaire du ministère des Finances et du Budget en donnent le produit : de 382
+milliards de francs CFA en 2019 à 498 milliards en 2024 dans la nomenclature de l'annexe 1,
 435 milliards de droits de porte en 2025 dans celle du tableau 3, qui imprime à part trois
 prélèvements perçus au cordon douanier.**
 
@@ -177,36 +178,38 @@ ligne **« Impôts sur le commerce extérieur »** du [TOFE](_glossaire.html#g-t
 ligne fine est **vide** (« - ») dans le TOFE détaillé BCEAO EDEN 2018-2022 [@bceaoeden]. Les
 rapports du quatrième trimestre du ministère des Finances et du Budget donnent en revanche les
 recouvrements de l'année entière pour le seul **budget général** de l'État, selon deux
-nomenclatures qui ne se raccordent pas (@sec-tva-rendement-execution) ; l'année 2023 manque, le
-rapport du quatrième trimestre 2023 n'étant pas disponible.
-<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+nomenclatures qui ne se raccordent pas (@sec-tva-rendement-execution) ; l'annexe 1 couvre sans
+interruption les années 2019 à 2024.
 
-#### Les droits à l'importation, nomenclature de l'annexe 1, 2021-2024
+#### Les droits à l'importation, nomenclature de l'annexe 1, 2019-2024
 
 Dans l'annexe 1 des rapports, les impôts sur le commerce extérieur et les transactions
 internationales (A115) se partagent entre la ligne A1151 « Droits de douane et autres droits à
-l'importation » et la ligne A1152 « Taxes à l'exportation », vide ou nulle sur les trois années
-[@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23]. Les rapports ne disent pas quels droits et
+l'importation » et la ligne A1152 « Taxes à l'exportation », vide ou nulle sur les six années
+[@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23]. Les rapports ne disent pas quels droits et
 prélèvements la ligne A1151 regroupe.
 
 ```{python}
 #| label: tbl-douane-rendement-msfp
-#| tbl-cap: "Droits de douane et autres droits à l'importation (ligne A1151) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| tbl-cap: "Droits de douane et autres droits à l'importation (ligne A1151) dans les recettes du budget général de l'État, 2019-2024 (milliards de FCFA courants)"
 #| output: asis
 Markdown(_exe.tableau_msfp("douane"))
 ```
 
 *Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
 quatrième trimestre (A11 recettes fiscales, A1151 droits de douane et autres droits à
-l'importation). Le rapport 2022 imprime les autres lignes au franc près, mais celle-ci en montants
-ronds (392 610 000 000 et 497 200 000 000 francs CFA). Part : calcul du guide, A1151 rapporté à
-A11 de la même année et du même rapport. n.d. : non disponible. Budget général de l'État
-seulement.
+l'importation) : 2019 et 2020 dans le rapport 2020 (p. 21), 2021 et 2022 dans le rapport 2022
+(p. 26), 2023 dans le rapport 2023 (p. 28), 2024 dans le rapport 2024 (p. 23). Le rapport 2022
+imprime les autres lignes au franc près, mais celle-ci en montants ronds (392 610 000 000 et
+497 200 000 000 francs CFA). Part : calcul du guide, A1151 rapporté à A11 de la même année et du
+même rapport. Budget général de l'État seulement.
 
 **Les droits à l'importation fournissent un peu moins du sixième des recettes fiscales du budget
-général.** Leur produit passe de 392,61 milliards de francs CFA en 2021 à 497,20 milliards en 2022
-(+26,6 %, calcul), puis 498,36 milliards en 2024 ; leur part dans les recettes fiscales est de
-15,1 %, 15,9 % puis 13,5 % (calcul, @tbl-douane-rendement-msfp). Ce sont des agrégats de recettes
+général.** Leur produit recule de 381,64 milliards de francs CFA en 2019 à 345,24 milliards en
+2020 (−9,5 %, calcul), passe à 392,61 milliards en 2021 et 497,20 milliards en 2022 (+26,6 %,
+calcul), revient à 463,51 milliards en 2023 (−6,8 %, calcul), puis atteint 498,36 milliards en
+2024 ; leur part dans les recettes fiscales est de 15,8 % en 2019, 14,6 % en 2020, 15,1 % en 2021,
+15,9 % en 2022, 13,3 % en 2023 et 13,5 % en 2024 (calcul, @tbl-douane-rendement-msfp). Ce sont des agrégats de recettes
 en francs courants, rapportés aux recettes fiscales plutôt qu'à un indice de prix.
 
 #### Les droits de porte, nomenclature administrative du tableau 3, 2024-2025

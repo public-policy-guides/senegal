@@ -915,7 +915,7 @@ millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
 **Le produit de l'impôt sur le revenu des personnes physiques n'apparaît pas dans le tableau des
 opérations financières de l'État publié par la BCEAO, mais les rapports d'exécution budgétaire du
 ministère des Finances et du Budget le chiffrent, selon deux nomenclatures qui ne se raccordent
-pas : de 424 milliards de francs CFA en 2021 à 659 milliards en 2024 dans la première, 789
+pas : de 352 milliards de francs CFA en 2019 à 659 milliards en 2024 dans la première, 789
 milliards en 2025 dans la seconde.**
 
 Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Dans le tableau des
@@ -925,10 +925,10 @@ fiscales, sur la ligne « Impôts directs » ; dans la version détaillée publi
 revanche, chaque trimestre, un rapport d'exécution du budget de l'État dont les tableaux de
 recettes détaillent le produit des grands impôts. Les rapports du quatrième trimestre donnent les
 recouvrements cumulés de l'année entière, pour le seul **budget général** de l'État, que nomme
-le titre de leurs tableaux de recettes [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ;
-@mfbexec2025t4, p. 11].
+le titre de leurs tableaux de recettes [@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ;
+@mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 11].
 
-### Les impôts à la charge des personnes physiques, nomenclature de l'annexe 1, 2021-2024
+### Les impôts à la charge des personnes physiques, nomenclature de l'annexe 1, 2019-2024
 
 L'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
 général », classe les recettes par nature selon une nomenclature codée : les recettes fiscales
@@ -939,14 +939,15 @@ sociétés et autres entreprises » (A1112) et impôts « non ventilables » (A1
 ce chapitre ; les rapports ne disent pas quels impôts elle regroupe exactement.
 <!-- RECHERCHE ir-rendement-nomenclatures : contenu des lignes A1111 (annexe 1) et « Impôts sur le revenu » (tableau 3) ; voir docs/notes/backlog-fiscalite.md. -->
 Le rapport du
-quatrième trimestre 2022 imprime les années 2021 et 2022, en francs CFA ; celui du quatrième
-trimestre 2024, l'année 2024, en milliards [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23]. Le
-rapport du quatrième trimestre 2023 n'est pas disponible : l'année 2023 manque à la série.
-<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+quatrième trimestre 2020 imprime les années 2019 et 2020, en milliards ; celui du quatrième
+trimestre 2022, les années 2021 et 2022, en francs CFA ; celui du quatrième trimestre 2023,
+l'année 2023, en francs CFA ; celui du quatrième trimestre 2024, l'année 2024, en milliards
+[@mfbexec2020t4, p. 21 ; @mfbexec2022t4, p. 26 ; @mfbexec2023t4, p. 28 ; @mfbexec2024t4, p. 23].
+La série est ainsi continue de 2019 à 2024.
 
 ```{python}
 #| label: tbl-ir-rendement-msfp
-#| tbl-cap: "Impôts à la charge des personnes physiques (ligne A1111) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| tbl-cap: "Impôts à la charge des personnes physiques (ligne A1111) dans les recettes du budget général de l'État, 2019-2024 (milliards de FCFA courants)"
 #| output: asis
 from reperes_senegal import execution as _exe
 Markdown(_exe.tableau_msfp("ir_personnes_physiques"))
@@ -954,15 +955,19 @@ Markdown(_exe.tableau_msfp("ir_personnes_physiques"))
 
 *Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
 quatrième trimestre (nomenclature codée : A11 recettes fiscales, A1111 impôts à la charge des
-personnes physiques) ; le rapport 2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part :
-calcul du guide, A1111 rapporté à A11 de la même année et du même rapport. n.d. : non disponible.
-Budget général de l'État seulement.
+personnes physiques) : 2019 et 2020 dans le rapport 2020 (p. 21), 2021 et 2022 dans le rapport 2022
+(p. 26), 2023 dans le rapport 2023 (p. 28), 2024 dans le rapport 2024 (p. 23) ; montants arrondis
+ici à 0,01 milliard. Part : calcul du guide, A1111 rapporté à A11 de la même année et du même
+rapport. Budget général de l'État seulement.
 
-**De 2021 à 2024, le produit des impôts à la charge des personnes physiques progresse plus vite
-que l'ensemble des recettes fiscales.** Il passe de 424,11 milliards de francs CFA en 2021 à
-525,08 milliards en 2022 et 659,22 milliards en 2024, et sa part dans les recettes fiscales du
-budget général de 16,4 % à 16,8 % puis 17,9 % (calcul, @tbl-ir-rendement-msfp). De 2021 à 2022, la
-hausse est de 23,8 % (calcul), celle des recettes fiscales de 20,9 % [@mfbexec2022t4, p. 5]. Les
+**De 2019 à 2024, le produit des impôts à la charge des personnes physiques progresse plus vite
+que l'ensemble des recettes fiscales.** Quasi stable en 2019 et 2020 (352,19 puis 354,32 milliards
+de francs CFA), il passe à 424,11 milliards en 2021, 525,08 milliards en 2022, 633,13 milliards en
+2023 et 659,22 milliards en 2024, soit +87,2 % sur la période quand les recettes fiscales
+progressent de 53,2 % (calcul). Sa part dans les recettes fiscales du budget général s'élève de
+14,6 % en 2019 à 16,4 % en 2021, 18,1 % en 2023, puis 17,9 % en 2024 (calcul,
+@tbl-ir-rendement-msfp). De 2021 à 2022, la hausse est de 23,8 % (calcul), celle des recettes
+fiscales de 20,9 % [@mfbexec2022t4, p. 5]. Les
 revenus de 2022 sont aussi les premiers soumis à la tranche à 43 % (@sec-ir-reforme-2022) ; ces
 montants ne permettent pas d'attribuer une part de la hausse à la réforme. Les montants sont en francs courants : ce
 sont des agrégats de recettes, que le chapitre rapporte aux recettes fiscales plutôt qu'à un

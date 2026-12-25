@@ -564,218 +564,560 @@
     - 'Nomenclature administrative (impôts directs / indirects / enregistrement et timbre / FSIPP), réalisations 2024 et 2025 seulement, en Md à une décimale. Le tableau n''imprime pas de total TVA ni d''accises : seules les lignes imprimées sont versées. Libellés OCR défectueux (« Impots sur Ie revenu », etc.) normalisés par data/execution-recettes-libelles.csv.'
     - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
-- id: sn.execution_msfp_accises
-  titre: "Recettes de l'État, Accises (msfp_annexe), années 2021, 2022, 2024"
+- id: sn.execution_annexe2019_autres_recettes_fiscales
+  titre: "Recettes de l'État, Autres recettes fiscales (annexe_2019), années 2018, 2019"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-autres-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_biens_services
+  titre: "Recettes de l'État, Impôts sur les biens et services (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-biens-services.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_ccap
+  titre: "Recettes de l'État, dont CCAP (libellé imprimé ; ligne « dont », non additive) (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-ccap.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_commerce_exterieur
+  titre: "Recettes de l'État, Impôts sur le commerce extérieur et les transactions internationales (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-commerce-exterieur.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_fsipp
+  titre: "Recettes de l'État, dont FSIPP (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-fsipp.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_impots_revenu_benefices
+  titre: "Recettes de l'État, Impôts sur le revenu, les bénéfices et les gains en capital (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-impots-revenu-benefices.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_impots_salaires
+  titre: "Recettes de l'État, Impôts sur les salaires et la main-d'œuvre (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-impots-salaires.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_ir_personnes_physiques
+  titre: "Recettes de l'État, dont impôt sur le revenu des personnes physiques (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-ir-personnes-physiques.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_is
+  titre: "Recettes de l'État, dont impôt sur les sociétés (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-is.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_patrimoine
+  titre: "Recettes de l'État, Impôts sur le patrimoine (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-patrimoine.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_recettes_fiscales
+  titre: "Recettes de l'État, Recettes fiscales (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_tva_importation
+  titre: "Recettes de l'État, dont TVA à l'importation (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-tva-importation.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_annexe2019_tva_interieure
+  titre: "Recettes de l'État, dont TVA intérieure (annexe_2019), années 2018, 2019"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2019-t4, Annexe 1 « Situation trimestrielle d'exécution des recettes budgétaires en cumul au quatrième trimestre 2019 », p. 13 du fichier (MFB/DGB, février 2020)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Instantané data/seriescache/sn-execution-annexe2019-tva-interieure.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
+    - 'Nomenclature « annexe_2019 » (rapport 2019-T4 seul : lignes « dont IS / IR / CCAP / TVA intérieure / TVA à l''importation / FSIPP », A111-A116), colonnes TRIM_4_2018 et TRIM_4_2019 (cumuls annuels ; les colonnes trimestrielles ne sont pas versées). Jamais mélangée à msfp_annexe : l''année 2019 de cette annexe est comparée, poste par poste, à l''année 2019 de l''annexe 2020-T4 (comparaisons.csv) ; A113 révisé de 40,04 à 40,199 et A11 de 2 410,01 à 2 410,167, autres lignes dans l''arrondi.'
+    - 'En-tête imprimé « en millions FCFA » mais valeurs en milliards (A11 2018 = 1 980,94 ; le TOFE donne 1 990,4) : unité corrigée, signalée dans la colonne remarque de la table longue. Les lignes « dont » ne s''additionnent pas à A111/A114 (CCAP inclus dans IS/IR ; TVA et FSIPP partie de A114).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+
+- id: sn.execution_msfp_accises
+  titre: "Recettes de l'État, Accises (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
+  unite: milliards FCFA courants
+  perimetre: Sénégal, budget général de l'État (recettes internes)
+  frequence: A
+  famille: execution_recettes
+  sources:
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-accises.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_douane
-  titre: "Recettes de l'État, Droits de douane et autres droits à l'importation (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, Droits de douane et autres droits à l'importation (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-douane.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_ir_personnes_physiques
-  titre: "Recettes de l'État, A la charge des personnes physiques (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, A la charge des personnes physiques (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-ir-personnes-physiques.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_is
-  titre: "Recettes de l'État, impôts sur les Sociétés et autres entreprises (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, impôts sur les Sociétés et autres entreprises (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-is.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_patrimoine
-  titre: "Recettes de l'État, Impôts sur le patrimoine (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, Impôts sur le patrimoine (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-patrimoine.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_recettes_fiscales
-  titre: "Recettes de l'État, Recettes fiscales (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, Recettes fiscales (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.execution_msfp_tva
-  titre: "Recettes de l'État, Impôts sur la valeur ajoutée (msfp_annexe), années 2021, 2022, 2024"
+  titre: "Recettes de l'État, Impôts sur la valeur ajoutée (msfp_annexe), années 2019, 2020, 2021, 2022, 2023, 2024"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-rapport-execution-budget-2022-t4 (Annexe 1, p. 26 imprimée) et sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), MFB/DGB-DEES-DGCPT, rapports trimestriels d'exécution budgétaire"
+    - nom: "sn-rapport-execution-budget-2020-t4 (copie Internet Archive 2021-05-17), Annexe 1, p. 21 imprimée (p. 22 du fichier), MFB/DGB"
+      url: http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2022-t4 (copie Internet Archive 2023-11-19), Annexe 1, p. 26 imprimée, MFB/DGB"
       url: https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf
       consulte_le: 2026-12-09
-    - nom: "sn-rapport-execution-budget-2024-t4 (Annexe 1, p. 23), copie vie-publique.sn"
+    - nom: "sn-rapport-execution-budget-2023-t4, Annexe 1, p. 28 (MEFP/DGB, avril 2024)"
+      url: https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-rapport-execution-budget-2024-t4, Annexe 1, p. 23 (copie vie-publique.sn), MFB"
       url: https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-execution-msfp-tva.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général. 2021 et 2022 lus dans le rapport 2022-T4 (en F CFA, converti en Md ; valeur imprimée dans la table longue), 2024 dans le rapport 2024-T4 (en Md, colonne TRIM_4_2024). 2023 : rapport non traité. Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*) ni avec le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature MSFP (codes A1…), recettes internes du budget général : 2019 et 2020 lus dans le rapport 2020-T4 (Md à 3 décimales, colonnes T4_2019 et T4_2020), 2021 et 2022 dans le rapport 2022-T4 (F CFA, converti en Md), 2023 dans le rapport 2023-T4 (F CFA), 2024 dans le rapport 2024-T4 (Md). Ne pas fusionner avec la nomenclature administrative (sn-execution-admin-*), annexe_2019 ni le PLR (sn-plr-*) : champs et totaux différents (RF 2024 : 3 692,11 ici, 3 693,3 en nomenclature administrative).'
+    - 'Constat : la colonne imprimée « TRIM_3_2024 » de l''annexe 1 du rapport 2024-T4 reproduit l''année 2023 de l''annexe 2023-T4 (19 lignes A11-A116 identiques à l''arrondi du rapport 2024-T4) : lue comme 2023, statut entete_corrige, retenu=non (pas source de la série). 2022 : annexes 2022-T4 et 2023-T4 identiques sur les 19 lignes (série : 2022-T4).'
+    - 'Rapport 2021-T4 non utilisé : chiffres tronqués en bord de page par pdftotext, et année 2021 révisée dans le rapport 2022-T4 (A11 2 583,57 dans l''un, 2 593,14 dans l''autre) ; la série retient 2022-T4. 2019 : le rapport 2020-T4 révise l''année 2019 du rapport 2019-T4 (A11 2 410,167 contre 2 410,01 ; A113 40,199 contre 40,04).'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_biens_services_interieurs
-  titre: "Recettes de l'État, 715 Impôts et taxes intérieurs sur les biens et services (plr), années 2021"
+  titre: "Recettes de l'État, 715 Impôts et taxes intérieurs sur les biens et services (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-biens-services-interieurs.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_douane
-  titre: "Recettes de l'État, 717 Droits et taxes à l'importation (plr), années 2021"
+  titre: "Recettes de l'État, 717 Droits et taxes à l'importation (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-douane.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_enregistrement
-  titre: "Recettes de l'État, 716 Droits d'enregistrement et taxes assimilées (plr), années 2021"
+  titre: "Recettes de l'État, 716 Droits d'enregistrement et taxes assimilées (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-enregistrement.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_impots_revenu_benefices
-  titre: "Recettes de l'État, 711 Impôts sur le revenu, les bénéfices et gains en capital (plr), années 2021"
+  titre: "Recettes de l'État, 711 Impôts sur le revenu, les bénéfices et gains en capital (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-impots-revenu-benefices.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_patrimoine
-  titre: "Recettes de l'État, 713 impôts sur le patrimoine (plr), années 2021"
+  titre: "Recettes de l'État, 713 impôts sur le patrimoine (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-patrimoine.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
 
 - id: sn.plr_recettes_fiscales
-  titre: "Recettes de l'État, 071 TOTAL RECETTES FISCALES(711+715+716+717+719) (plr), années 2021"
+  titre: "Recettes de l'État, 071 TOTAL RECETTES FISCALES(711+715+716+717+719) (plr), années 2017, 2018, 2019, 2020, 2021"
   unite: milliards FCFA courants
   perimetre: Sénégal, budget général de l'État (recettes internes)
   frequence: A
   famille: execution_recettes
   sources:
-    - nom: "sn-plr-2021, projet de loi de règlement 2021, Annexe I « Situation d'exécution des recettes du budget général », p. 30 sur 98 (colonne Recouvrements)"
+    - nom: "sn-plr-2017, projet de loi de règlement 2017, annexe « Développement des recettes du budget général » / Annexe I, p. 36 (« Développement des recettes du budget général ») du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/5b3fa3ac-af3c-4c34-9e78-5f240a610b4d/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2018, projet de loi de règlement 2018, annexe « Développement des recettes du budget général » / Annexe I, p. 26 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2019, projet de loi de règlement 2019, annexe « Développement des recettes du budget général » / Annexe I, p. 27 du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2020, projet de loi de règlement 2020, annexe « Développement des recettes du budget général » / Annexe I, p. 35-39 (totaux « TOTAL 0 71x » de l'annexe I par compte) du fichier (colonne Recouvrements / Réalisations)"
+      url: https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement
+      consulte_le: 2026-12-25
+    - nom: "sn-plr-2021, projet de loi de règlement 2021, annexe « Développement des recettes du budget général » / Annexe I, p. 30 du fichier (colonne Recouvrements / Réalisations)"
       url: https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement
       consulte_le: 2026-12-09
   caveats:
     - 'Instantané data/seriescache/sn-plr-recettes-fiscales.csv, dérivé de la table longue data/seriescache/sn-execution-recettes-detail.csv (valeur imprimée, page du fichier, millésime par ligne), écrit par scripts/execution_recettes.py. Valeurs lues, jamais calculées.'
-    - 'Nomenclature du projet de loi de règlement (711-719), recouvrements 2021 uniquement, en F CFA converti en Md. Total recettes fiscales 2021 = 2 511,4 Md, différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
-    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv). Lignes dont le libellé a été recollé sur deux lignes de la couche texte : statut corrige_couche_texte dans la table longue.'
+    - 'Nomenclature du projet de loi de règlement (rubriques 711-719, mêmes codes dans les cinq documents ; libellés variables, p. ex. 716 « Droits de timbre et d''enregistrement » en 2017-2019, « Droits d''enregistrement et taxes assimilées » en 2021), recouvrements 2017-2021, en F CFA converti en Md. 2020 : l''annexe I est détaillée par compte, on lit les totaux « TOTAL 0 71x » ; pas de ligne « 711+712 » ; le libellé imprimé du total 0 718 (« …à l''importation ») est une erreur de la publication (718 = exportations).'
+    - 'Total recettes fiscales PLR (2021 : 2 511,4 Md) différent de celui de l''annexe 2022-T4 (2 593,1) : nomenclatures et champs différents, ne pas fusionner. 711 = IS + IR sans ventilation ; 715 = TVA, accises et autres taxes intérieures sans ventilation.'
+    - 'Contrôles : data/controles/sn-execution-recettes-controles.csv (écarts expliqués : data/controles/sn-execution-recettes-exceptions.csv) ; comparaisons entre millésimes : data/controles/sn-execution-recettes-comparaisons.csv. Lignes dont le libellé a été recollé sur plusieurs lignes de la couche texte : statut corrige_couche_texte dans la table longue.'

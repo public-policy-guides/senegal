@@ -850,6 +850,28 @@
       }
     },
     {
+      "id": "mfbexec2020t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Daté de février 2021 en couverture. Copie de l'Internet Archive (17 mai 2021) du fichier mis en ligne sur finances.gouv.sn en avril 2021.",
+      "URL": "http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf"
+    },
+    {
       "id": "mfbexec2022t4",
       "type": "report",
       "author": [
@@ -869,6 +891,28 @@
       "publisher-place": "Dakar",
       "note": "Date non imprimée en couverture ; fichier mis en ligne sur finances.gouv.sn en avril 2023. Copie de l'Internet Archive (19 novembre 2023).",
       "URL": "https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf"
+    },
+    {
+      "id": "mfbexec2023t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie, des Finances et du Plan (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2023",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère de l'Économie, des Finances et du Plan",
+      "publisher-place": "Dakar",
+      "note": "Daté d'avril 2024 en couverture ; ministère de l'Économie, des Finances et du Plan.",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement"
     },
     {
       "id": "mfbexec2024t4",

@@ -6,7 +6,10 @@ millésime par ligne ; écrite par `scripts/execution_recettes.py`). Deux nomenc
 mélangées ni raccordées :
 
 - `msfp_annexe` : annexe 1 « Situation détaillée d'exécution des recettes internes du budget
-  général » (codes A11, A1111, A1112…), rapports T4 2022 (années 2021 et 2022) et T4 2024 (2024) ;
+  général » (codes A11, A1111, A1112…), rapports T4 2020 (années 2019 et 2020), T4 2022 (2021 et 2022),
+  T4 2023 (2023) et T4 2024 (2024). Une période lue dans plusieurs rapports : la ligne `retenu=oui`
+  de la table longue seule est utilisée (la colonne « TRIM_3_2024 » du rapport T4 2024 est l'année
+  2023, erreur d'en-tête : `retenu=non`) ;
 - `administrative` : tableau 3 « Situation de mobilisation des recettes » du rapport T4 2025
   (années 2024 et 2025).
 
@@ -22,7 +25,7 @@ RACINE = Path(__file__).resolve().parents[2]
 DETAIL = RACINE / "data" / "seriescache" / "sn-execution-recettes-detail.csv"
 
 # Clé bibliographique du rapport qui imprime chaque millésime (fiscalite/references.json).
-CLES = {"2022-T4": "mfbexec2022t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4"}
+CLES = {"2020-T4": "mfbexec2020t4", "2022-T4": "mfbexec2022t4", "2023-T4": "mfbexec2023t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4"}
 
 
 def lire(nomenclature: str) -> dict[tuple[str, int], dict]:
@@ -30,7 +33,7 @@ def lire(nomenclature: str) -> dict[tuple[str, int], dict]:
     out = {}
     with DETAIL.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            if r["nomenclature"] == nomenclature:
+            if r["nomenclature"] == nomenclature and r["retenu"] == "oui":
                 out[(r["poste"], int(r["periode"]))] = r
     return out
 
@@ -44,9 +47,9 @@ def _source(r: dict) -> str:
     return f"[@{CLES[r['millesime']]}, p. {r['page_imprimee']}]"
 
 
-def tableau_msfp(poste: str, annees=(2021, 2022, 2023, 2024)) -> str:
+def tableau_msfp(poste: str, annees=(2019, 2020, 2021, 2022, 2023, 2024)) -> str:
     """Tableau Markdown : produit du poste MSFP, recettes fiscales (A11), part (calcul).
-    Une année sans rapport disponible (2023) est une ligne « non disponible »."""
+    Une année sans rapport disponible est une ligne « non disponible »."""
     d = lire("msfp_annexe")
     lignes = ["| Année | Produit<br>(Md FCFA courants) | Recettes fiscales (A11)<br>(Md FCFA courants) "
               "| Part<br>(%, calcul) | Source |",
