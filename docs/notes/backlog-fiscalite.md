@@ -210,7 +210,10 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 - **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
 - [x] PR modèle https://github.com/openfisca/openfisca-senegal/pull/115 (0.15.0, FUSIONNÉE le 10/12, 8d6e5e7 ; dispositif accises redaté 2013-01-04, 21 chemins ajoutés accises/IS/foncier, instantané recapturé, 0 écart) : accises CGI 2012 redatées 2013-01-04 (loi 70-14, art. 2 ; art. 718 ne couvre que IR/IS/salaires) ; foncier reste 2013-01-01 (règle 2). Après fusion : instantané, dispositifs droits-accises.
-- [ ] Paramètres CSS (AT/MP, prestations familiales, code 1973) datés 2013-01-01 sans lien avec le CGI : à redater.
+- [x] Paramètres CSS (AT/MP, prestations familiales, code 1973) datés 2013-01-01 sans lien avec le CGI : à redater.
+  27/12 : openfisca-senegal 0.29.13 (PR #146, PyPI) : les valeurs 2013-01-01 étaient des doublons (même valeur),
+  retirées ; `taux_maximum` AT/MP (5 %) daté du 1973-08-04 comme `taux_minimum`. Suite (PF 6 → 7 %, plafond
+  60 000 → 63 000) : backlog-cotisations-sociales.md § « Dates des taux CSS ».
 - [x] Sans chemin : droits-enregistrement (9 paramètres) — versés au modèle 0.23.0 (PR openfisca-senegal #126,
   24/12), chemins ajoutés, 0 conflit.
 - [x] Date des droits d'enregistrement du CGI 2012 : 2012-12-31 dans le dispositif ET le modèle, alors que la

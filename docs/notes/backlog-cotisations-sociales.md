@@ -44,3 +44,24 @@ relèvement à 60 ans (2015) ; loi 81-52 et loi 2002-08 (FNR : 12 %/23 %, annuit
 non lues ; décrets d'application du Code de 2026 ; accises : tabac 2013-2017 (40 % supprimé ?),
 LF 2019-2020 non contrôlées, cosmétiques 2013-2019. Sites bloqués : ipres.sn, fnr.sn,
 drh.finances.gouv.sn (503), sentresor.org (maintenance), jo.gouv.sn, budget.sec.gouv.sn.
+
+## Dates des taux CSS (27/12)
+
+Modèle (openfisca-senegal 0.29.13) : `css.prestations_familiales.taux` = 7 % et `plafond_mensuel` = 63 000 F
+depuis 1950-01-01 (date de la branche ceq), alors que la loi 73-37 fixe 6 % (art. 142) et 60 000 F (art. 137)
+au 1973 (vérifié, J.O. n° 4308). Aucun texte national de relèvement trouvé (deux recherches bornées du 27/12).
+Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citable) : 7 % dès l'édition
+2002-2003 ; plafond 63 000 F « last adjusted in January 2004 » (éd. 2004-2005) ; allocation 1 600 F (2003),
+2 250 F (avril 2005), 2 600 F aujourd'hui.
+- [ ] Lire en entier les J.O. 2003-2004 (scans de 27 à 34 Mo, OCR ; sommaires des n° 6141 à 6153 seulement vus,
+  sans résultat) pour le décret du plafond ; J.O. 2005 pour l'allocation de 2 250 F ; J.O. 1995-2002 pour le 7 %.
+- [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
+- [ ] **Décision (utilisateur)** : valeurs du modèle avant le relèvement. Options :
+  A. statu quo (7 % / 63 000 dès 1950) : aucune date inventée, mais faux pour 1973 au moins ;
+  B. 6 % / 60 000 au 1973-08-04, 7 % / 63 000 « au plus tard » au 2020-03-07 (J.O. n° 7279, seule source
+     nationale datée) : conforme à la règle des sources, mais probablement faux de 2004 à 2019 ;
+  C. 6 % / 60 000 au 1973-08-04, puis 7 % et 63 000 aux dates du tiers (2003, 2004-01-01) : plus proche du
+     réel, mais repose sur un tiers non citable.
+  Recommandation : B pour la valeur de 1973 (vérifiée) avec une note, en attendant la lecture des J.O.
+  2003-2004 ; C si l'utilisateur admet un tiers à titre provisoire ; A si l'on veut éviter tout changement de
+  résultats avant 2020.
