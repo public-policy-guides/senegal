@@ -96,6 +96,25 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
   Piste (27/12) : rapports d'exécution budgétaire T4 2022, 2024, 2025 et PLR 2021 déjà au corpus de
   sources-afrique-ouest (registre.yml, `sn-rapport-execution-budget-*`) ; T4 2022, p. 2 et annexe 1 : recettes
   fiscales 3 133,95 Md, détail par impôt à extraire (extracteur-tableaux) pour les `serie_rendement`.
+  Fait (27/12, branche recettes-par-impot) : `scripts/execution_recettes.py` → table longue
+  `data/seriescache/sn-execution-recettes-detail.csv` (149 lignes) + 22 séries (familles `sn-execution-msfp-*`
+  : annexes 1 des rapports 2022-T4 p. 26 et 2024-T4 p. 23, années 2021, 2022, 2024 ; `sn-execution-admin-*` :
+  tableau 3 du rapport 2025-T4 p. 12, années 2024-2025 ; `sn-plr-*` : PLR 2021 annexe I p. 30), au catalogue.
+  `serie_rendement` branchées : IR (A1111), IS (A1112), douane (A1151), accises (A1142), enregistrement
+  (administrative). Contrôles : `data/controles/sn-execution-recettes-controles.csv` (totaux bouclés ; A1145
+  n'inclut pas A11451 en 2021 et 2024 ; A1141 et A114 dépassent leurs sous-postes imprimés).
+  Reste :
+  - [x] Rendement IR et IS rendu (27/12, branche rendement-ir-is) : § sec-ir-rendement et sec-is-rendement,
+    clés `mfbexec2022t4`, `mfbexec2024t4`, `mfbexec2025t4`, module `reperes_senegal.execution`, encadrés
+    « Dans les comptes » IR/IS chiffrés (crochet `guide_amounts`, scripts/encadres_montants.py).
+  - [ ] Rendre de même la TVA, la douane, les accises et l'enregistrement dans leurs chapitres.
+  - [ ] DÉCISION : brancher `sn-execution-msfp-tva` sur le rattachement TVA ? Il alimente aujourd'hui la
+    figure « ce que pèse la fiscalité » (agrégat des recettes fiscales, 2018-2022) ; basculer remplacerait
+    l'agrégat par 3 points de TVA. Recommandation : garder l'agrégat et ajouter une série TVA à part.
+  - [ ] 2023 manquant (rapport T4 2023 non trouvé) ; rapports T4 2019-2021 et PLR 2018-2020/2022-2023 à
+    capturer (écriture dans ~/data : accord requis).
+  - [ ] Périmètres MSFP ≠ administratifs, à instruire : 2024, IS 610,76 (A1112) contre 420,2 ; douane
+    498,36 (A1151) contre droits de porte 411,2 (+ PSE 18,7, COSEC 27,8, PROMAD 45,9 = 503,6, pas égal).
 - [ ] Rattachements à confirmer : taxe-fonciere en D.29 (part D.59 possible), droits-enregistrement
   en D.21 (mutations à titre gratuit en D.91, exclues). `ppg-generate` réécrit les figures du barème IR et
   du rendement (couleurs) sans changement de source : écarts du socle installé, non retenus.

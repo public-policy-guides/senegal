@@ -73,7 +73,9 @@ les retraités, l'employeur ou la caisse le retient à la source à chaque paiem
   en part du revenu imposable (@sec-ir-calcul).
 - **La famille** : depuis 2013, le nombre de parts ne divise plus le revenu, il fixe une réduction
   d'impôt pour [charge de famille](#g-charge-de-famille) (@sec-ir-famille).
-- **Le rendement** propre de l'impôt n'est pas isolé dans les comptes publiés (@sec-ir-rendement).
+- **Le rendement** : les impôts à la charge des personnes physiques rapportent 659 milliards de
+  FCFA au budget général de l'État en 2024, 17,9 % de ses recettes fiscales (calcul) ; une autre
+  nomenclature donne 789 milliards d'impôt sur le revenu en 2025 (@sec-ir-rendement).
 
 ## La mise en place : de la capitation au Code de 1992 {#sec-ir-mise-en-place}
 
@@ -910,15 +912,99 @@ millions de FCFA ; le régime est fermé au-delà de 50 millions, art. 135).
 
 ## Le rendement {#sec-ir-rendement}
 
-**Le rendement propre de l'impôt sur le revenu n'est pas isolé dans les comptes publiés
-disponibles ici.** Dans le tableau des opérations financières de l'État ([TOFE](#g-tofe)), l'impôt
-sur le revenu relève des recettes fiscales, sur la ligne « Impôts directs » ; dans la version
-détaillée publiée par la BCEAO pour 2018 à 2022, cette ligne est vide [@bceaoeden]. Faute de
-série, aucun montant n'est donné : seul l'agrégat des recettes fiscales est chiffré, au chapitre
-des [impôts indirects](_impots_indirects.html#sec-tva-rendement), et le cadre des comptes
-nationaux est exposé dans l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+**Le produit de l'impôt sur le revenu des personnes physiques n'apparaît pas dans le tableau des
+opérations financières de l'État publié par la BCEAO, mais les rapports d'exécution budgétaire du
+ministère des Finances et du Budget le chiffrent, selon deux nomenclatures qui ne se raccordent
+pas : de 424 milliards de francs CFA en 2021 à 659 milliards en 2024 dans la première, 789
+milliards en 2025 dans la seconde.**
 
-<!-- TODO (documentaliste) : série budgétaire du produit de l'IR (lois de finances et lois de règlement, annexes « évaluation des recettes », rapports DGID), au moins depuis 2013, avec les réformes de 2013 et 2022 marquées ; puis ratio au PIB par segment de base (base 2014, base 2021, non raccordées ; numérateur budgétaire), renvoi à l'annexe PIB ; rapports extérieurs (FMI, articles IV) séparés. -->
+Le **rendement** d'un impôt est le montant qu'il rapporte au budget. Dans le tableau des
+opérations financières de l'État ([TOFE](#g-tofe)), l'impôt sur le revenu relève des recettes
+fiscales, sur la ligne « Impôts directs » ; dans la version détaillée publiée par la BCEAO pour
+2018 à 2022, cette ligne est vide [@bceaoeden]. Le ministère des Finances et du Budget publie en
+revanche, chaque trimestre, un rapport d'exécution du budget de l'État dont les tableaux de
+recettes détaillent le produit des grands impôts. Les rapports du quatrième trimestre donnent les
+recouvrements cumulés de l'année entière, pour le seul **budget général** de l'État, que nomme
+le titre de leurs tableaux de recettes [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23 ;
+@mfbexec2025t4, p. 11].
+
+### Les impôts à la charge des personnes physiques, nomenclature de l'annexe 1, 2021-2024
+
+L'annexe 1 des rapports, « Situation détaillée d'exécution des recettes internes du budget
+général », classe les recettes par nature selon une nomenclature codée : les recettes fiscales
+(A11) comprennent les impôts sur le revenu, les bénéfices et les gains en capital (A111), que le
+rapport partage entre impôts « à la charge des personnes physiques » (A1111), impôts « sur les
+sociétés et autres entreprises » (A1112) et impôts « non ventilables » (A1113)
+[@mfbexec2022t4, p. 26]. La ligne A1111 est la plus proche de l'impôt sur le revenu décrit dans
+ce chapitre ; les rapports ne disent pas quels impôts elle regroupe exactement.
+<!-- RECHERCHE ir-rendement-nomenclatures : contenu des lignes A1111 (annexe 1) et « Impôts sur le revenu » (tableau 3) ; voir docs/notes/backlog-fiscalite.md. -->
+Le rapport du
+quatrième trimestre 2022 imprime les années 2021 et 2022, en francs CFA ; celui du quatrième
+trimestre 2024, l'année 2024, en milliards [@mfbexec2022t4, p. 26 ; @mfbexec2024t4, p. 23]. Le
+rapport du quatrième trimestre 2023 n'est pas disponible : l'année 2023 manque à la série.
+<!-- RECHERCHE ir-rendement-2023 : rapport trimestriel d'exécution budgétaire du quatrième trimestre 2023 (MFB) ; voir docs/notes/backlog-fiscalite.md. -->
+
+```{python}
+#| label: tbl-ir-rendement-msfp
+#| tbl-cap: "Impôts à la charge des personnes physiques (ligne A1111) dans les recettes du budget général de l'État, 2021-2024 (milliards de FCFA courants)"
+#| output: asis
+from reperes_senegal import execution as _exe
+Markdown(_exe.tableau_msfp("ir_personnes_physiques"))
+```
+
+*Note de lecture* : montants recouvrés au 31 décembre, lus dans l'annexe 1 des rapports du
+quatrième trimestre (nomenclature codée : A11 recettes fiscales, A1111 impôts à la charge des
+personnes physiques) ; le rapport 2022 les imprime en francs CFA, arrondis ici à 0,01 milliard. Part :
+calcul du guide, A1111 rapporté à A11 de la même année et du même rapport. n.d. : non disponible.
+Budget général de l'État seulement.
+
+**De 2021 à 2024, le produit des impôts à la charge des personnes physiques progresse plus vite
+que l'ensemble des recettes fiscales.** Il passe de 424,11 milliards de francs CFA en 2021 à
+525,08 milliards en 2022 et 659,22 milliards en 2024, et sa part dans les recettes fiscales du
+budget général de 16,4 % à 16,8 % puis 17,9 % (calcul, @tbl-ir-rendement-msfp). De 2021 à 2022, la
+hausse est de 23,8 % (calcul), celle des recettes fiscales de 20,9 % [@mfbexec2022t4, p. 5]. Les
+revenus de 2022 sont aussi les premiers soumis à la tranche à 43 % (@sec-ir-reforme-2022) ; ces
+montants ne permettent pas d'attribuer une part de la hausse à la réforme. Les montants sont en francs courants : ce
+sont des agrégats de recettes, que le chapitre rapporte aux recettes fiscales plutôt qu'à un
+indice de prix.
+
+### L'impôt sur le revenu, nomenclature administrative du tableau 3, 2024-2025
+
+Le rapport du quatrième trimestre 2025 adopte une autre présentation. Son tableau 3, « Situation
+de mobilisation des recettes à fin décembre 2025 », range les recettes fiscales sous quatre
+rubriques : « impôts directs », dont les « impôts sur les sociétés » et les « impôts sur le
+revenu », impôts indirects, droits d'enregistrement et de timbre, et FSIPP ; il compare les
+réalisations de 2025 à l'objectif de la seconde loi de finances rectificative et aux réalisations
+de 2024 [@mfbexec2025t4, p. 12]. Dans cette présentation, l'impôt sur le revenu rapporte 747,7
+milliards de francs CFA en 2024 et 789,3 milliards en 2025, soit 20,2 % puis 19,3 % des recettes
+fiscales (calcul, @tbl-ir-rendement-admin).
+
+```{python}
+#| label: tbl-ir-rendement-admin
+#| tbl-cap: "Impôt sur le revenu dans les recettes du budget général de l'État, nomenclature administrative, 2024-2025 (milliards de FCFA courants)"
+#| output: asis
+Markdown(_exe.tableau_admin("ir", "ir_ras_ccap", "RAS CCAP"))
+```
+
+*Note de lecture* : réalisations à fin décembre, lues dans le tableau 3 du rapport du quatrième
+trimestre 2025 (source imprimée : MFB/DGB, Comité de suivi des recettes). RAS CCAP : retenues à
+la source sur les salaires de la fonction publique payés par la solde, recouvrées par le Centre
+comptable André Peytavin ; elles sont comprises dans l'impôt sur le revenu. Part : calcul du
+guide, impôt sur le revenu rapporté aux recettes fiscales du même tableau. Budget général de
+l'État seulement. Ces montants ne se raccordent pas à ceux du @tbl-ir-rendement-msfp.
+
+Les deux présentations ne mesurent pas la même chose. Pour 2024, la seule année qu'elles ont en
+commun, l'annexe 1 du rapport 2024 donne 659,22 milliards de francs CFA à la charge des personnes
+physiques, le tableau 3 du rapport 2025 747,7 milliards d'impôt sur le revenu, alors que les
+recettes fiscales des deux tableaux coïncident presque (3 692,11 et 3 693,3 milliards)
+[@mfbexec2024t4, p. 23 ; @mfbexec2025t4, p. 12]. Aucun des deux rapports n'expose le passage
+d'une nomenclature à l'autre : les deux séries se lisent chacune pour elle-même, et la
+progression de 2024 à 2025 ne se compare qu'à l'intérieur du tableau 3. Le ministère y présente
+les 789,3 milliards de 2025 comme une réalisation de 92,7 % de l'objectif de 851,6 milliards,
+dont 53,0 milliards de retenues à la source sur les salaires de la fonction publique
+[@mfbexec2025t4, pp. 12-13].
+
+<!-- TODO (documentaliste) : série budgétaire du produit de l'IR avant 2021 (lois de règlement, annexes « évaluation des recettes », rapports DGID), au moins depuis 2013, avec la réforme de 2013 marquée ; correspondance entre la ligne A1111 et l'« impôt sur le revenu » du tableau 3 (contenu de chaque ligne : retenues sur salaires, BIC des personnes physiques, CGU ?) ; puis ratio au PIB par segment de base (base 2014, base 2021, non raccordées ; numérateur budgétaire), renvoi à l'annexe PIB ; rapports extérieurs (FMI, articles IV) séparés. -->
 
 ## Dans les comptes {#sec-ir-comptes}
 
@@ -926,9 +1012,24 @@ nationaux est exposé dans l'[annexe comptes nationaux](_annexe_comptes_nation.h
 
 ## De l'impôt sur le revenu au chiffre des comptes {#sec-ir-passage-comptes}
 
-Le guide ne chiffre pas l'impôt sur le revenu : la ligne « Impôts directs » du TOFE publié par la BCEAO est vide pour 2018 à 2022 [@bceaoeden]. Les comptes ne l'isolent pas non plus. En 2022, les administrations publiques reçoivent 1 080 828 millions de francs CFA d'impôts courants sur le revenu et le patrimoine ; l'ANSD ne détaille pas cette opération par impôt. Les ménages en versent 558 040 millions, les sociétés non financières 449 288 millions, les sociétés financières 60 874 millions et le reste du monde 12 626 millions [@ansd2024secteurs, feuilles 0S1001 à 0S1004 et 0S2].
+**Le produit budgétaire de l'impôt sur le revenu et l'impôt que les comptes nationaux font
+payer aux ménages sont de même ordre de grandeur en 2022, sans se superposer.** En 2022, les
+impôts à la charge des personnes physiques rapportent 525,08 milliards de francs CFA au budget
+général de l'État (ligne A1111, @sec-ir-rendement) [@mfbexec2022t4, p. 26]. La même année, les
+administrations publiques reçoivent 1 080 828 millions de francs CFA d'impôts courants sur le
+revenu et le patrimoine (opération D.5) ; l'ANSD ne détaille pas cette opération par impôt. Les
+ménages en versent 558 040 millions, les sociétés non financières 449 288 millions, les sociétés
+financières 60 874 millions et le reste du monde 12 626 millions [@ansd2024secteurs, feuilles
+0S1001 à 0S1004 et 0S2].
 
-<!-- TODO (documentaliste) : produit budgétaire de l'IR 2022 (loi de règlement 2022, annexes « évaluation des recettes », DGID) pour le comparer aux 558 040 M FCFA de D.5 versés par les ménages ; dire ce que D.5 des ménages englobe en plus (minimum fiscal, impôts courants sur le patrimoine) ou en moins (retenue à la source des salariés imputée ailleurs ?), source ANSD à trouver. Clé bibliographique à créer pour le classeur ANSD des secteurs (aucune dans references.json). -->
+Les deux montants de 2022, 525,08 milliards pour la ligne budgétaire et 558,0 milliards pour les
+ménages dans les comptes, ne mesurent pas la même chose, et aucune source identifiée ne passe de
+l'un à l'autre. Les champs diffèrent : le rapport d'exécution couvre le seul budget général de
+l'État, les comptes l'ensemble des administrations publiques (secteur S13) ; l'opération D.5, « impôts courants sur
+le revenu, le patrimoine, etc. », comprend aussi les impôts courants sur le patrimoine. L'écart de
+33 milliards de francs CFA (calcul) n'est expliqué par aucune des deux sources.
+
+<!-- TODO (documentaliste) : passage de A1111 (525,08 Md, budget général 2022) à D.5 versé par les ménages (558 040 M FCFA, ANSD) : impôts des collectivités territoriales et des autres unités de S13, impôts courants sur le patrimoine, minimum fiscal, imputation des retenues à la source, base caisse ou droits constatés ; source ANSD (note méthodologique des comptes des secteurs) à trouver. -->
 
 ## Base législative {.unnumbered}
 

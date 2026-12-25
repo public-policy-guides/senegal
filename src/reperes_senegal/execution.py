@@ -1,0 +1,82 @@
+"""Recettes du budget général de l'État par impôt, lues dans les rapports trimestriels d'exécution
+budgétaire du MFB (rapports du quatrième trimestre).
+
+Lit la table longue `data/seriescache/sn-execution-recettes-detail.csv` (valeur imprimée, page,
+millésime par ligne ; écrite par `scripts/execution_recettes.py`). Deux nomenclatures, jamais
+mélangées ni raccordées :
+
+- `msfp_annexe` : annexe 1 « Situation détaillée d'exécution des recettes internes du budget
+  général » (codes A11, A1111, A1112…), rapports T4 2022 (années 2021 et 2022) et T4 2024 (2024) ;
+- `administrative` : tableau 3 « Situation de mobilisation des recettes » du rapport T4 2025
+  (années 2024 et 2025).
+
+Les parts dans les recettes fiscales sont un calcul (poste / recettes fiscales de la même
+nomenclature et du même rapport) ; les montants sont lus, jamais calculés.
+"""
+from __future__ import annotations
+
+import csv
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parents[2]
+DETAIL = RACINE / "data" / "seriescache" / "sn-execution-recettes-detail.csv"
+
+# Clé bibliographique du rapport qui imprime chaque millésime (fiscalite/references.json).
+CLES = {"2022-T4": "mfbexec2022t4", "2024-T4": "mfbexec2024t4", "2025-T4": "mfbexec2025t4"}
+
+
+def lire(nomenclature: str) -> dict[tuple[str, int], dict]:
+    """{(poste, année): ligne} pour une nomenclature."""
+    out = {}
+    with DETAIL.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["nomenclature"] == nomenclature:
+                out[(r["poste"], int(r["periode"]))] = r
+    return out
+
+
+def _md(v: float, dec: int = 1) -> str:
+    s = f"{v:,.{dec}f}".replace(",", "\u202f").replace(".", ",")
+    return s
+
+
+def _source(r: dict) -> str:
+    return f"[@{CLES[r['millesime']]}, p. {r['page_imprimee']}]"
+
+
+def tableau_msfp(poste: str, annees=(2021, 2022, 2023, 2024)) -> str:
+    """Tableau Markdown : produit du poste MSFP, recettes fiscales (A11), part (calcul).
+    Une année sans rapport disponible (2023) est une ligne « non disponible »."""
+    d = lire("msfp_annexe")
+    lignes = ["| Année | Produit<br>(Md FCFA courants) | Recettes fiscales (A11)<br>(Md FCFA courants) "
+              "| Part<br>(%, calcul) | Source |",
+              "|---|---:|---:|---:|---|"]
+    for a in annees:
+        r, t = d.get((poste, a)), d.get(("recettes_fiscales", a))
+        if r is None or t is None:
+            lignes.append(f"| {a} | n.d. | n.d. | n.d. | rapport du quatrième trimestre {a} non disponible |")
+            continue
+        v, vt = float(r["valeur_md"]), float(t["valeur_md"])
+        lignes.append(f"| {a} | {_md(v, 2)} | {_md(vt, 2)} | {_md(100 * v / vt)} | {_source(r)} |")
+    return "\n".join(lignes)
+
+
+def tableau_admin(poste: str, dont: str | None = None, lib_dont: str = "",
+                  annees=(2024, 2025)) -> str:
+    """Tableau Markdown : produit du poste administratif (et une ligne « dont »), recettes
+    fiscales de la même nomenclature, part (calcul)."""
+    d = lire("administrative")
+    tete = "| Année | Produit<br>(Md FCFA courants) |"
+    if dont:
+        tete += f" dont {lib_dont}<br>(Md FCFA courants) |"
+    tete += " Recettes fiscales<br>(Md FCFA courants) | Part<br>(%, calcul) | Source |"
+    lignes = [tete, "|---|" + "---:|" * (4 if dont else 3) + "---|"]
+    for a in annees:
+        r, t = d[(poste, a)], d[("recettes_fiscales", a)]
+        v, vt = float(r["valeur_md"]), float(t["valeur_md"])
+        cel = f"| {a} | {_md(v)} |"
+        if dont:
+            cel += f" {_md(float(d[(dont, a)]['valeur_md']))} |"
+        cel += f" {_md(vt)} | {_md(100 * v / vt)} | {_source(r)} |"
+        lignes.append(cel)
+    return "\n".join(lignes)
