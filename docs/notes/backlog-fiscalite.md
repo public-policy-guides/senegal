@@ -368,7 +368,10 @@ Reports :
     pas de point texte avant la première valeur du guide (111 → 105 points).
   - `cgu_forfait_*` 2013 : le modèle cite la loi 2012-31, art. 141 (p. 1478) et 720 (abrogation de la loi 92-40,
     p. 1603) (openfisca-senegal PR #136, 0.29.3, publiée sur PyPI).
-- Reste 1 point : `droit_fixe_societes` 2020. L'étape « depuis 2020 » cite les lois 2019-17 et 2019-13. Or la
-  2019-13 retouche l'art. 472 (points 6 et 8), pas le droit fixe de l'art. 471. À faire côté guide : rattacher la
-  2019-13 au seul `societes_titres` (citation `#n` de l'étape), après lecture des deux lois au J.O. (TODO déjà
-  noté au dispositif).
+- Fait (25/12) : texte 105/105, verrou relevé. `droit_fixe_societes` 2020 rattaché (champ `etapes`, texte 1 de
+  l'étape de 2020) à la seule loi 2019-17. Lois lues dans leur texte promulgué : 2019-17, art. 28 (art. 471-II,
+  10 000 F ; copie DGB, pdf p. 56) ; 2019-13 (LFR 2019, scan vie-publique.sn, pdf p. 5 = p. 44) : réécrit
+  seulement l'art. 472-II-6 et 472-V-8, pas l'art. 471. Étape de 2020 passée à `verifie`.
+  - Reste (mineur) : fascicules du J.O. non consultés (J.O. n° 7247 du 23-12-2019 pour la 2019-17, cité par le
+    modèle ; J.O. de la 2019-13 non identifié) ; numéro de l'article de la 2019-13 qui modifie le CGI non lu
+    (pages impaires absentes du scan). Corpus J.O. local sans 2019.
