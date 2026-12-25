@@ -57,3 +57,13 @@ periode,poste,valeur,valeur_imprimee,unite,document,page_pdf,page_imprimee,mille
 2025,recettes_complementaire,25.9,"25,9",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
 2025,depenses,146.8,"146,8",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
 2025,solde,38.9,"38,9",Md,sn-rapport-execution-budget-2025-t4.pdf,32,32,2025-T4,oui,texte
+2018,depenses,109.643844737,"109 643 844 737",F,sn-plr-2018.pdf,34,34,PLR-2018,non,PLR : ordonnancements pris en charge (compte 96.101)
+2018,recettes,110.477430128,"110 477 430 128",F,sn-plr-2018.pdf,35,35,PLR-2018,non,PLR : réalisations (compte 96.101)
+2019,depenses,107.721280994,"107 721 280 994",F,sn-plr-2019.pdf,36,36,PLR-2019,non,PLR : ordonnancements pris en charge (compte 96.101) ; égal au rapport T4 2019
+2019,recettes,130.249425594,"130 249 425 594",F,sn-plr-2019.pdf,37,37,PLR-2019,non,PLR : réalisations (compte 96.101)
+2020,recettes,135.140202233,"135 140 202 233",F,sn-plr-2020.pdf,31,31,PLR-2020,non,PLR : article d'arrêté des soldes des comptes spéciaux
+2020,depenses,114.187962673,"114 187 962 673",F,sn-plr-2020.pdf,31,31,PLR-2020,non,PLR : article d'arrêté des soldes des comptes spéciaux
+2020,solde,20.95223956,"20 952 239 560",F,sn-plr-2020.pdf,31,31,PLR-2020,non,
+2021,recettes,145.145533335,"145 145 533 335",F,sn-plr-2021.pdf,26,26,PLR-2021,non,PLR : article d'arrêté des soldes des comptes spéciaux
+2021,depenses,116.024323904,"116 024 323 904",F,sn-plr-2021.pdf,26,26,PLR-2021,non,PLR : article d'arrêté des soldes des comptes spéciaux
+2021,solde,29.121209431,"29 121 209 431",F,sn-plr-2021.pdf,26,26,PLR-2021,non,

@@ -21,6 +21,7 @@ nomenclature et du même rapport) ; les montants sont lus, jamais calculés.
 from __future__ import annotations
 
 import csv
+from collections import defaultdict
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
@@ -175,4 +176,27 @@ def tableau_fnr(annees=range(2018, 2026)) -> str:
         lignes.append(f"| {a} | {cel('recettes', a)} | {cel('recettes_complementaire', a)} "
                       f"| {cel('depenses', a)} | {cel('solde', a)} | {cel('cotisants', a)} "
                       f"| {cel('allocataires', a)} | {_source(r)} |")
+    return "\n".join(lignes)
+
+
+def tableau_fnr_plr(annees=(2018, 2019, 2020, 2021)) -> str:
+    """Tableau Markdown : recettes et dépenses du FNR selon les rapports trimestriels (ligne retenue)
+    et selon les projets de loi de règlement (compte 96.101), écart (calcul)."""
+    tout = defaultdict(dict)
+    with FNR.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            tout[(r["poste"], int(r["periode"]))][r["millesime"]] = r
+    lignes = ["| Année | Recettes,<br>rapports | Recettes,<br>loi de règlement | Dépenses,<br>rapports "
+              "| Dépenses,<br>loi de règlement | Sources |",
+              "|---|---:|---:|---:|---:|---|"]
+    for a in annees:
+        cel, src = [], []
+        for poste in ("recettes", "depenses"):
+            d = tout[(poste, a)]
+            rap = next(r for r in d.values() if r["retenu"] == "oui")
+            plr = d[f"PLR-{a}"]
+            cel += [_md(float(rap["valeur"])), _md(float(plr["valeur"]))]
+            src += [_source(rap), _source(plr)]
+        src = list(dict.fromkeys(src))
+        lignes.append(f"| {a} | " + " | ".join(cel) + " | " + " ; ".join(s.strip("[]") for s in src).join("[]") + " |")
     return "\n".join(lignes)
