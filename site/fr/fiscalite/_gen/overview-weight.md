@@ -7,7 +7,7 @@
 ![](_gen/fig/fiscalite-weight.png){fig-alt="Ce que pèse la fiscalité du Sénégal : recettes fiscales en % du PIB, des recettes totales et dons et des dépenses totales du TOFE"}
 
 ::: {.figure-source}
-Source : BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), ANSD — CN_Edition_1999_2023_vf.xlsx (édition déc. 2024), BCEAO EDEN (mêmes valeurs 2018-2022, à ± 0,05 Md près) — PIB base 2014 (SCN 2008) ; 1999-2013 rétropolés ; 2023 semi-définitif
+Source : BCEAO EDEN (TOFE, ligne KKKFP1004A0AP), BCEAO EDEN, BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), ANSD — CN_Edition_1999_2023_vf.xlsx (édition déc. 2024), BCEAO EDEN (mêmes valeurs 2018-2022, à ± 0,05 Md près) — PIB base 2014 (SCN 2008) ; 1999-2013 rétropolés ; 2023 semi-définitif
 :::
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
@@ -165,6 +165,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
+**Recettes fiscales (TOFE)**
+
+- BCEAO EDEN (TOFE, ligne KKKFP1004A0AP) · consulté le 2026-11-27 · [lien ↗](https://edenpub.bceao.int/)
+- *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
+
+**Recettes totales et dons (TOFE)**
+
+- BCEAO EDEN · consulté le 2026-11-27 · [lien ↗](https://edenpub.bceao.int/)
+- *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
+
 **Dépenses totales et prêts nets de l'État (TOFE, ligne D1)**
 
 - BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19) · consulté le 2026-12-09 · [lien ↗](https://api.db.nomics.world/v22/series/BCEAO/TOFE/KKKFP1023A0AP)

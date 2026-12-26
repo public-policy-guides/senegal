@@ -1,6 +1,6 @@
 """Extraction des séries macro du Sénégal depuis BCEAO EDEN, via `ppg_core_uemoa`.
 
-    uv run reperes-sn-eden --serie sn.tofe --debut 2018 --fin 2022 -o corpus/tofe.csv
+    uv run reperes-sn-eden --serie sn.tofe_recettes --debut 2018 --fin 2022 -o corpus/tofe.csv
     uv run reperes-sn-eden --tableau 3 --debut 2010 --fin 2023
 """
 
@@ -16,7 +16,7 @@ from . import pays
 
 
 def extraire_serie(serie_id: str, debut: int, fin: int, freq: str = "A") -> list[list[str]]:
-    """Extrait une série du catalogue (ex. 'sn.tofe') pour le Sénégal."""
+    """Extrait une série du catalogue (ex. 'sn.tofe_recettes') pour le Sénégal."""
     idtab = pays.TABLEAUX_EDEN[serie_id]
     return eden.extract_countries([pays.ISO], idtab=idtab, start=debut, end=fin, freq=freq)
 
