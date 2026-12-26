@@ -1,0 +1,12 @@
+# Figure-data — généré le 2026-12-26
+# séries : sn-recettes-fiscales, sn-tofe-recettes, sn-tofe-depenses, sn-pib-nominal-normalisation
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Recettes fiscales du Sénégal : en % du PIB (base 2021 depuis 2014) et des recettes totales et dons du TOFE
+Année,"Recettes fiscales, prix courants (Md FCFA)",En % des recettes totales et dons,En % des dépenses totales et prêts nets,En % du PIB
+2018,1990.4,82.1,68.6,13.5
+2019,2410.0,86.4,60.3,15.1
+2020,2368.2,83.3,54.8,14.9
+2021,2594.1,87.1,57.4,15.0
+2022,3058.7,88.2,53.4,15.9
