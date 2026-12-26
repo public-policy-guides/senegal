@@ -497,5 +497,6 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   au chapitre accises, clé `loi2025-17`) ; les trois taxes nouvelles ne sont décrites nulle part (choix éditorial :
   encadré « mesures de 2025 » dans impôts indirects, à faire avec le rédacteur sur la base du J.O.).
 - [ ] À la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
-  enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 et 7922-7938 à capturer (accord ~/data).
+  enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 absents de vie-publique.sn ; 7922-7935 lus dans /tmp le 26/12 (rien), capture au
+  corpus = DÉCISION (relais) ; 7936-7938 absents du site.
 
