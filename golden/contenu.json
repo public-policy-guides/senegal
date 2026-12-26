@@ -312,11 +312,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "977798563c5120bb2b21b2fbed2a7e9fd89ac362",
-   "empreinte_cellules": "361021a491e83ced42729fe06a5573d14fa15afb",
+   "empreinte": "d278fd21b97a24c19f58106797f170464dd20975",
+   "empreinte_cellules": "b3d284a1c9ba1cc0fc9b8084bd7b47721945fd40",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 4923,
+   "mots_prose": 5081,
    "n_cellules": 319,
    "titres": [
     "Table des matières",
@@ -354,11 +354,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "376563ef727b9749e0dca9ddbf8634eebf33ab3e",
-   "empreinte_cellules": "aea23e0658f68c9d0c98a636db503d80d700268e",
+   "empreinte": "80b8a05002d1b0757b92284a301f6af4e7c30e30",
+   "empreinte_cellules": "d1f0a9fea4e0b1cca86158b68cd874353c57caad",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1351,
+   "mots_prose": 1509,
    "n_cellules": 68,
    "titres": [
     "Table des matières",
