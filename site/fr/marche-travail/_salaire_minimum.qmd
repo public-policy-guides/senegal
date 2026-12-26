@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
 
-Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers.
+Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers : 209,10 F de l'heure à partir de janvier 1996 [@decret96-154], puis, après plus de vingt-deux ans sans revalorisation, 302,890 F en juin 2018, 317,313 F en janvier 2019 et 333,808 F en décembre 2019 [@decret2019-103], enfin 370,526 F depuis juillet 2023 [@decret2023-1710].
 
 ## Le montant dans le temps
 

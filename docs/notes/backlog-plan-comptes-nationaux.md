@@ -62,12 +62,12 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   - [ ] Volumes (table 1.2) : captures UNdata inutilisables (colonne « Base Year » à la place de la valeur),
     signalé à core-uemoa le 26/12 ; à reprendre après nouvelle capture.
   - [ ] Table 4.5 (S13, 1990-2006 et 2014-2022) non capturée (session sources ; écriture ~/data).
-  - Socle : core #197 rend bloquant `uncited-volumes` (site/fr/marche-travail sans clé) et `cross-checks`
+  - [x] Socle core #197 (PR « socle-197-citations ») : marche-travail cite les décrets SMIG 96-154, 2019-103, 2023-1710 ; `cross-checks` : WDI et WEO déclarés `controle_de: sn.pib_nominal` (0,5 %). Ancien report : `uncited-volumes` et `cross-checks`
     (déclarer `controle_de`/`tolerance` au catalogue, p. ex. WDI/EDEN contre sn.pib_nominal). À traiter à la
     prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
   - Règle roadmap (Q83 a) : SHA256SUMS d'un corpus supprimé par la session qui tient le dossier, après
     provenance.csv + `ppg-catalog check` propre + core #195 ; accord de l'auteur à chaque suppression. Le guide ne
-    tient aucun dossier de ~/data : sans objet ici sauf délégation.
+    tient aucun dossier de ~/data : sans objet ici sauf délégation. Suppressions suspendues par roadmap le 26/12 (data-guard laisse passer `rm`).
 
 ## Notes d'environnement
 
