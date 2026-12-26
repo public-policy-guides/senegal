@@ -154,7 +154,7 @@
   caveats:
     - 'Snapshot data/seriescache/sn-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : 1960-1989 ancienne base non identifiée, non raccordée (saut 1989-1990 de +45 %, WDI/EDEN ≈ 1,48 en 1985) ; 1990-1998 segment révisé au millésime 2022-10-21, origine non documentée (écarts irréguliers de −6 % à +7 % avec WDI) ; 1999-2021 base 2014 = ANSD à l''unité ; 2022-2023 millésime antérieur à l''édition ANSD de déc. 2024 ; 2024 (20 365,6) estimation BCEAO non qualifiée.'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
-    - 'Segment ancien identifié (26/12, scripts/undata_pib.py, data/controles/sn-pib-undata-controles.csv) : 1979-1989 = SCN 1968, série UNdata 30, à ±0,5 Md près ; 1970-1978 = série UNdata 20 relevée de 0,4 à 0,8 %. Le saut de 1990 est donc le passage du SCN 1968 à un segment plus récent.'
+    - 'Segment ancien identifié (26/12, d'après les comptes transmis aux Nations unies) : 1979-1989 = SCN 1968, série UNdata 30, à ±0,5 Md près ; 1970-1978 = série UNdata 20 relevée de 0,4 à 0,8 %. Le saut de 1990 est donc le passage du SCN 1968 à un segment plus récent.'
 
 - id: sn.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
@@ -196,7 +196,7 @@
       url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686
       consulte_le: 2026-12-26
   caveats:
-    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn68-s20.csv, écrit par scripts/undata_pib.py depuis les pages capturées dans ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/undata/. 1970-1979.'
+    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn68-s20.csv (pages UNdata capturées le 26/12/2026). 1970-1979.'
     - 'UNdata rediffuse les comptes transmis par le Sénégal à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base.'
     - 'Égale au segment EDEN 1970-1978 relevé de 0,4 à 0,8 % ; PIB = somme des emplois vérifiée chaque année.'
 
@@ -212,7 +212,7 @@
       url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686
       consulte_le: 2026-12-26
   caveats:
-    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn68-s30.csv, écrit par scripts/undata_pib.py depuis les pages capturées dans ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/undata/. 1979-2000.'
+    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn68-s30.csv (pages UNdata capturées le 26/12/2026). 1979-2000.'
     - 'UNdata rediffuse les comptes transmis par le Sénégal à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base.'
     - 'Égale à EDEN 1979-1989 à ±0,5 Md ; au-delà de 1989, EDEN passe à un autre segment (1990 : 2 139,3 contre 1 551,5 ici). Chevauche la série 100 (SCN 1993) sur 1996-2000 : rapport SCN 1993 / SCN 1968 de 1,07 à 1,13.'
 
@@ -228,9 +228,9 @@
       url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686
       consulte_le: 2026-12-26
   caveats:
-    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn93.csv, écrit par scripts/undata_pib.py depuis les pages capturées dans ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/undata/. 1996-2014.'
+    - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn93.csv (pages UNdata capturées le 26/12/2026). 1996-2014.'
     - 'UNdata rediffuse les comptes transmis par le Sénégal à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base.'
-    - 'Chevauche la base 2014 de l''ANSD sur 1999-2014 : rapport base 2014 / série 100 de 1,226 (1999) à 1,333 (2001), 1,265 en moyenne (data/controles/sn-pib-undata-raccord.csv). La série 1000 de la même table (SCN 2008, 1999-2024) est la base 2014 de l''ANSD (sn.pib_nominal) à l''arrondi.'
+    - 'Chevauche la base 2014 de l''ANSD sur 1999-2014 : rapport base 2014 / série 100 de 1,226 (1999) à 1,333 (2001), 1,265 en moyenne. La série 1000 de la même table (SCN 2008, 1999-2024) est la base 2014 de l''ANSD (sn.pib_nominal) à l''arrondi.'
 
 - id: sn.ansd_s1_base2014
   titre: Comptes non financiers, S1 Économie totale (base 2014, SCN 2008)
