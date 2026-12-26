@@ -1,0 +1,9 @@
+# PIB des comptes des secteurs institutionnels de l'ANSD (base 2014, 2014-2022) : les cotisations sociales
+# reçues par les administrations publiques (D.61, cache sn-ansd-s13-base2014) se rapportent au PIB de la même
+# base et du même producteur, exception « même publication » de la décision Q87 a (26/12) : jamais au PIB de
+# normalisation (base 2021 dès 2014). Lu par la figure « Ce que pèsent les cotisations sociales »
+# (structure-fr.yml, volume cotisations-sociales, weight.plan).
+titre: PIB des comptes des secteurs (base 2014) — Sénégal
+pays: SN
+serie_pib: sn-pib-nominal
+unite: Md FCFA

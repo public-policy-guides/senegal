@@ -126,3 +126,16 @@ Markdown(quarto.figure_tabs(
 
 Ces écarts ne sont pas constants d'une année à l'autre : un niveau de PIB ne vaut que dans sa
 base. C'est pourquoi les séries sont montrées ensemble, sans raccord.
+
+## Le PIB retenu pour les ratios {#sec-pib-normalisation}
+
+Pour rapporter une grandeur au PIB, le guide retient pour chaque année **la base officielle la plus
+récente qui la couvre**, sans coefficient de raccord : la base 2021 de 2014 à 2025, la base 2014
+de 1999 à 2013, puis les bases 1999 (1996-1998), 1987 (1979-1995) et 1977 (1970-1978). Le
+passage d'une base à l'autre est une **rupture**, mesurée l'année où elle se produit : +20,5 % en
+2014 (base 2021 contre base 2014), +22,6 % en 1999 (base 2014 contre base 1999), +8,9 % en 1996
+(base 1999 contre base 1987) et +0,7 % en 1979 (base 1987 contre base 1977). Un ratio au PIB ne se
+compare pas d'un côté à l'autre d'une rupture. Quand l'ANSD publiera la rétropolation de la base
+2021 sur 1999-2013, qu'elle annonce [@ansd2026retro, p. 23], elle remplacera la base 2014 sur ces
+années. Seule exception : un chiffre tiré d'un document qui donne aussi son PIB (recettes et PIB
+d'une même publication) garde le PIB de ce document.

@@ -11,13 +11,15 @@
 
 titre: Plan comptes nationaux — Sénégal
 pays: SN
-# PIB nominal par base (ANSD) : les ratios sont calculés à l'intérieur d'une base, jamais raccordés.
-# base_pib : base retenue par la vue « rendement » (bloc du chapitre des impôts indirects) ; les
-# ratios ne sont jamais raccordés entre bases.
-series_pib:
-  2014: sn-pib-nominal
-  2021: sn-pib-nominal-base2021
-base_pib: 2014
+# PIB de normalisation (décision de l'auteur du 26/12, Q87 a) : pour chaque année, la base officielle la plus
+# récente qui la couvre (2021 sur 2014-2025, 2014 sur 1999-2013, 1999, 1987, 1977 avant), sans coefficient de
+# raccord ; la colonne `base` du cache porte les ruptures, et les vues rendent un ratio par base.
+# Exception (Q87 a, point 3) : un relevé documentaire garde le PIB de son document (`serie_pib` du rattachement) ;
+# les comptes des secteurs (base 2014) ont leur propre plan, plan-comptes-secteurs.yml.
+serie_pib: sn-pib-nominal-normalisation
+# base_pib : base des lignes de rendement sans base (séries budgétaires) ; elles commencent toutes après 2014.
+# Une ligne antérieure à 2014 serait ignorée (le socle ne lit pas encore la base de la période : signalé).
+base_pib: 2021
 serie_tofe: sn-tofe-recettes
 # Opérations des comptes (P9, 22/12) : ANSD, comptes des secteurs institutionnels, base 2014,
 # millésime du 24/12/2024 (cache sn-ansd-s1…s2-base2014, catalogue sn.ansd_*). L'ANSD ne publie

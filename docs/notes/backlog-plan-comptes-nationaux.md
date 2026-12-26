@@ -54,6 +54,18 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     raccordée ni « PIB de normalisation » (options D/D′ écartées pour l'affichage). Quand l'ANSD publiera sa
     rétropolation 1999-2013 en base 2021, l'ajouter à la figure (elle prendra la place de la base 2014 sur
     ces années si elle est « la rétropolée » la plus récente — à confirmer alors).
+  - [x] **Q87 a (auteur, 26/12)** : (1) affichage = #100 ; (2) ratios au PIB sur `sn-pib-nominal-normalisation`
+    (scripts/undata_pib.py ; 2021 sur 2014-2025, 2014 sur 1999-2013, 1999, 1987, 1977 ; colonne base = ruptures,
+    ampleur au catalogue et dans l'annexe PIB § sec-pib-normalisation) : `plan-macro.yml` passe de `series_pib`
+    à `serie_pib` (+ `base_pib: 2021` pour les lignes budgétaires sans base) ; figures « poids de la
+    fiscalité », « rendement fiscal » et `fig-recettes-pib` en base 2021 dès 2014 (recettes fiscales/PIB 2022 :
+    17,6 → 15,9 %) ; (3) cotisations S13 (comptes des secteurs, base 2014) gardent le PIB base 2014 :
+    `plan-comptes-secteurs.yml` (weight.plan du volume cotisations-sociales).
+  - [ ] Socle (à signaler à core) : avec un `serie_pib` multi-base, les lignes de rendement sans base sont
+    toutes divisées par le PIB de `base_pib` ; il faudrait prendre la base de la période (sinon une série
+    budgétaire antérieure à 2014 perd ses ratios). Sans effet aujourd'hui (séries budgétaires ≥ 2015).
+  - [ ] Quand l'ANSD publiera la rétropolation 1999-2013 en base 2021 (annoncée, note de sept. 2026 p. 23) :
+    la capturer, remplacer le segment base 2014 de la normalisation et l'ajouter à la figure longue.
     Contrôle CI (26/12) : EDEN Sénégal avant 1985 non décalé dans le temps (colle à UNdata série 20 à
     l'année près, +0,4 à +0,8 %).
   - [x] Volumes (table 1.2, recapturée par core-uemoa, Q84 a ; lecteur core #198) : `sn-pib-volume-undata-*`

@@ -113,10 +113,10 @@ def _num(cell):
         return None
 
 base = racine() / "data" / "seriescache"
-pib = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal", base)}
+pib_lignes = cache.lire("sn-pib-nominal-normalisation", base)
+pib = {l["periode"]: _num(l["valeur"]) for l in pib_lignes}
+base_de = {l["periode"]: l["base"] for l in pib_lignes}
 tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-tofe-recettes", base)}
-
-pib21 = {l["periode"]: _num(l["valeur"]) for l in cache.lire("sn-pib-nominal-base2021", base)}
 
 import pandas as pd
 from ppg_core import figtools_riche as fr
@@ -127,34 +127,37 @@ for a in sorted(set(pib) & set(tofe)):
     if rp is None or pp in (None, 0):
         continue
     r = 100.0 * rp / pp
-    p21 = pib21.get(a)
     annees.append(int(a)); ratios.append(r)
     lignes.append({"Année": a, "Recettes totales et dons (Md FCFA)": round(rp, 1),
-                   "PIB base 2014 (Md FCFA)": round(pp, 1), "En % du PIB base 2014": round(r, 1),
-                   "En % du PIB base 2021": round(100.0 * rp / p21, 1) if p21 else None})
+                   "PIB (Md FCFA)": round(pp, 1), "Base du PIB": base_de[a],
+                   "En % du PIB": round(r, 1)})
 table = pd.DataFrame(lignes)
+bases = sorted({l["Base du PIB"] for l in lignes})
 
 fig = quarto.figure_serie(annees, ratios, xlabel="Année",
                           ylabel="Recettes totales et dons (% du PIB)") if annees else None
 sources = ("- Recettes : BCEAO EDEN, TOFE du Sénégal, ligne « Recettes totales et dons » [@bceaoeden].\n"
-           "- PIB nominal : ANSD, comptes nationaux en base 2014 [@ansd2024cn] et en base 2021 "
-           "[@ansd2026cn].")
+           "- PIB nominal : ANSD, comptes nationaux, base la plus récente qui couvre l'année "
+           "(base 2021 depuis 2014) [@ansd2026cn].")
 periode = f"{annees[0]}-{annees[-1]}" if annees else "—"
 Markdown(quarto.figure_tabs(
     fig, table, slug="recettes-pib", generated="{{< meta date >}}",
-    series_ids=("sn-pib-nominal", "sn-pib-nominal-base2021"),
-    caption=f"Recettes totales et dons de l'État en % du PIB, {periode} (graphique : base 2014)",
+    series_ids=("sn-tofe-recettes", "sn-pib-nominal-normalisation"),
+    caption=f"Recettes totales et dons de l'État en % du PIB, {periode} (PIB en base {', '.join(bases)})",
     sources_md=sources,
-    note_lecture=(f"Ratio calculé pour les seules années couvertes par les deux séries ({periode}), "
-                  "dans chaque base de PIB séparément. Inclut les dons : majorant du taux de "
-                  "pression fiscale."),
+    note_lecture=(f"Ratio calculé pour les seules années couvertes par les deux séries ({periode}). "
+                  "Le PIB de chaque année est celui de la base officielle la plus récente qui la "
+                  "couvre. Inclut les dons : majorant du taux de pression fiscale."),
 ))
 ```
 
-::: {.callout-important title="Un ratio par base de PIB"}
-Un ratio ne vaut qu'**à l'intérieur d'une [base](_glossaire.html#g-annee-de-base)** : le
-[changement de base](_glossaire.html#g-rebasing) de novembre 2025 relève le dénominateur et
-abaisse donc le ratio d'environ un septième. Les deux colonnes ne se raccordent pas.
+::: {.callout-important title="Un PIB par période, des ruptures marquées"}
+Un ratio ne vaut qu'**à l'intérieur d'une [base](_glossaire.html#g-annee-de-base)** : chaque année
+est rapportée au PIB de la base officielle la plus récente qui la couvre (base 2021 depuis 2014,
+base 2014 de 1999 à 2013, bases plus anciennes avant), sans coefficient de raccord. Le
+[changement de base](_glossaire.html#g-rebasing) de novembre 2025 relève le dénominateur d'environ
+un septième et abaisse donc le ratio d'autant par rapport à la base 2014 ; un ratio ne se compare
+pas d'un côté à l'autre d'une rupture de base.
 :::
 
 ## Limites des séries {.unnumbered}
