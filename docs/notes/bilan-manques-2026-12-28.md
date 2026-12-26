@@ -1,7 +1,7 @@
 # Bilan chronologique des manques — Sénégal (guide, modèle, lab), 28/12/2026
 
 Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (repères socio-fiscaux), au **modèle**
-(openfisca-senegal 0.29.16) et au **lab** (instances publique et protégée). Sources : backlogs du guide
+(openfisca-senegal 0.29.17) et au **lab** (instances publique et protégée). Sources : backlogs du guide
 (`docs/notes/backlog-*.md`), `docs/notes/depouillement-ir-tva-2020-2026.md`, backlog de deploy
 (`public-policy-labs/deploy/docs/notes/backlog.md`), vérifications du 28/12 sur le modèle.
 « En sommeil » = sans source trouvée après recherches bornées ; « décision » = tranchée par l'utilisateur.
@@ -36,6 +36,8 @@ Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (r
     toute année ≥ 2013. Bloquait l'inversion net → brut de l'EHCVM 2021 (LAB-24). **Corrigé dans 0.29.16** (PR #149, PyPI) : formule
     CGI 2012 exacte ; au passage, la branche « cadre » (toutes années) appliquait le barème des cotisations au lieu
     de son inverse → résultats changés pour les cadres sur l'ESPS 2011 (deploy prévenu pour Q23).
+  - **Test par année** (0.29.17, PR #150, leçon 1 appliquée) : toutes les variables calculent pour 2011-2025 dans
+    les deux modes ; il a corrigé la réduction famille avant 2013 et le calcul direct (revenus bruts non déclarés).
   - Pas de paramètre de prestation (familiales, retraites) : rien à créer sans texte daté.
   - Indépendants : CGU seule ; BIC hors modèle (décision A du 28/12).
 - **Lab** : EHCVM Sénégal 2021 bloquée (bogue ci-dessus, puis harmonisation TaxeIneq : transferts publics, CGU,
