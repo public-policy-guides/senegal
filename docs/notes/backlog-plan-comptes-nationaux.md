@@ -79,8 +79,14 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   - [x] Annexe PIB : § `sec-pib-undata` (figure `fig-pib-nominal-undata`, quatre bases côte à côte, sans
     raccord), clé `unsdsna` (fiscalite/references.json). Aucune série raccordée tant que la DÉCISION ci-dessus
     n'est pas prise.
-  - [ ] Reports Q119 : rapport de surveillance multilatérale BCEAO, revues FMI 2023-2025, rapprochement des T4
-    2022-2024 avec le tableau 14 ; 2018 révisé introuvable.
+  - [ ] Reports Q119 : rapport de surveillance multilatérale BCEAO, revues FMI 2023-2025 ; 2018 révisé introuvable.
+    Rapprochement des T4 avec le tableau 14 FAIT (27/12, lecture seule) : « II TOTAL DEPENSES DU BUDGET GENERAL »
+    exécuté (RTEB T4, tableau de synthèse) 2021 : 3 943,69 (p. 4) ; 2022 : 4 832,17 (p. 2) ; 2023 : 4 824,95
+    (p. 5) ; 2024 : 6 506,15 (p. 4, dont 146,30 d'arriérés de subventions à l'énergie) ; contre « Total dépenses et
+    prêts nets » du tableau 14 : 5 133 ; 6 257 ; 6 609 ; 6 674. Écarts : 1 189 ; 1 425 ; 1 784 ; 168 Md (2024 :
+    2,5 %). Le budget général seul exclut les comptes spéciaux, mais ceux-ci (≈ 110 Md en 2019) n'expliquent pas
+    les écarts de 2021-2023. Lecture probable, NON SOURCÉE : dépenses hors budget révélées par l'audit (Cour des
+    comptes, 2025) ; ne rien écrire au guide sans le rapport de la Cour (tableaux des dépenses non retracées).
   - [x] Table 4.5 (S13) capturée par core-uemoa (26/12). Lue (`ppg-undata-sna tidy -g 405 -c 686`) : série 1000
     (2014-2022) = classeur ANSD 0S1003 (D.61 identique au million : 178 244 … 310 738) ; séries 30 (1990-1998)
     et 100 (1996-2006) sans D.61, D.1, D.2 ni D.5 (seulement B.1g, B.2g, D.29, D.4, D.7, B.5g, B.6g, B.8g).
@@ -89,6 +95,10 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     incohérent après 2018 (D1 > D2 de 572 à 1 173 Md, lignes 2023 = 2022), soldes d'avant l'audit de la Cour
     des comptes ; B.9 du S13 sans rapport stable avec le solde TOFE (ne pas l'utiliser comme déficit). À
     vérifier : `sn-tofe-recettes` / `sn-tofe-depenses` (plan-macro.yml) touchés ou non par ces défauts.
+    Recettes VÉRIFIÉES (27/12) : sn-tofe-recettes (EDEN) contre sn-mfb-tofe-recettes (tableau 14) : 2019 2 789,1 /
+    2 789 ; 2020 2 842,7 / 2 820 ; 2021 2 979,4 / 3 045 ; 2022 3 469 / 3 469 ; 2023 3 859,8 / 3 860 ; écart
+    ≤ 2,2 %, pas de rupture : le défaut ne touche que les dépenses (réglé par Q119 c). EDEN s'arrête en 2023,
+    le tableau 14 donne 2024 (4 005) : décision Q120 au relais.
     Constat (26/12) : 2023 ≠ 2022 dans les deux caches (défaut « 2023 = 2022 » absent) ; mais `sn-tofe-depenses`
     saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
     double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4
