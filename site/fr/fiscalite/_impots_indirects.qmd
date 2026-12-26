@@ -281,6 +281,42 @@ moitié [@cogneau2021taxation, p. 4].
 
 {{< include _gen/indirects-douane-chronologie.md >}}
 
+## Les prélèvements institués en 2025 {#sec-indirects-2025}
+
+La loi n° 2025-17 du 27 septembre 2025, publiée au Journal officiel du 2 octobre 2025, modifie le
+Code général des impôts pour financer le Plan de redressement économique et social. Son exposé des
+motifs vise deux objectifs : atteindre « l'importance de plus en plus croissante des transactions
+numériques dans le volume global des flux financiers » et « agir sur certains comportements et
+consommations à risque comme les jeux de hasard, l'alcool et le tabac » [@loi2025-17, p. 1272].
+Outre le relèvement des taxes sur les alcools (65 %, 40 % pour les boissons produites localement)
+et sur les tabacs (100 %), présenté avec les droits d'accises (@sec-accises), elle crée ou modifie
+quatre prélèvements [@loi2025-17, pp. 1272-1274].
+
+- **La taxe sur les opérations de transfert d'argent** (art. 395 à 399 ter du Code) frappe les
+  transferts réalisés « par tout moyen ou support technique laissant trace », téléphonie mobile,
+  paiements par carte et transfert postal compris. Elle est due par les opérateurs de transfert, les
+  banques, les établissements financiers et les institutions de microfinance, au taux de 0,5 % du
+  montant transféré, sans pouvoir dépasser 2 000 francs par transaction. En sont exonérés les dépôts
+  en numéraire, les retraits d'espèces de 20 000 francs au plus en vingt-quatre heures, les virements
+  bancaires, les transferts de l'État et des collectivités territoriales, et ceux qui paient des
+  salaires ou des bourses d'études.
+- **Le prélèvement sur les paiements reçus par transfert d'argent** (art. 220 ter) retient 0,5 % de
+  chaque paiement reçu par un commerçant disposant d'un code marchand auprès d'un opérateur de
+  transfert.
+- **Les jeux de hasard** supportent une taxe de 20 % sur les revenus des opérateurs (art. 212 quater)
+  et un prélèvement de 20 % sur les gains versés aux joueurs (art. 212 quinquies), tous deux retenus
+  par la structure qui détient le monopole des jeux.
+- **Le droit de timbre des quittances** (art. 516) est fixé à 1 % du montant des paiements en
+  espèces, sauf pour des produits énumérés par arrêté du ministre des Finances ; les reçus de dépôts
+  d'espèces dans une banque ou un établissement financier paient un timbre de 200 francs.
+
+**En 2025, ces mesures rapportent 4,2 milliards de francs CFA**, inscrits sur une seule ligne
+« Mesures PRES » du tableau des recettes [@mfbexec2025t4, p. 12]. Le rapport d'exécution les
+ventile : 1,64 milliard pour la taxe sur les revenus des opérateurs de jeux de hasard, 0,76 milliard
+pour le prélèvement sur les gains de jeux, 0,68 milliard pour le prélèvement sur les paiements par
+transfert d'argent et 1,16 milliard pour la taxe sur les transferts d'argent ; il attend la « montée
+en puissance de leur rendement » à partir de 2026 [@mfbexec2025t4, p. 16].
+
 ## Dans les comptes {#sec-indirects-comptes}
 
 {{< include ../encadres-comptes/tva.md >}}

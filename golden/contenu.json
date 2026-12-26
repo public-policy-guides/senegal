@@ -312,11 +312,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "1944d8ba67cabeeb1f42d490be16dbd416dbc6b0",
+   "empreinte": "977798563c5120bb2b21b2fbed2a7e9fd89ac362",
    "empreinte_cellules": "361021a491e83ced42729fe06a5573d14fa15afb",
-   "empreinte_titres": "07ca715a8fb1bdd46e1acf890d4e198e8c2f42bc",
+   "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 4209,
+   "mots_prose": 4703,
    "n_cellules": 319,
    "titres": [
     "Table des matières",
@@ -331,8 +331,9 @@
     "2.2.1.1 Les droits à l'importation, nomenclature de l'annexe 1, 2019-2024",
     "2.2.1.2 Les droits de porte, nomenclature administrative du tableau 3, 2024-2025",
     "2.2.2 Continuités et ruptures",
-    "2.3 Dans les comptes",
-    "2.4 Des recettes fiscales au chiffre des comptes",
+    "2.3 Les prélèvements institués en 2025",
+    "2.4 Dans les comptes",
+    "2.5 Des recettes fiscales au chiffre des comptes",
     "Base législative"
    ]
   },
@@ -357,7 +358,7 @@
    "empreinte_cellules": "aea23e0658f68c9d0c98a636db503d80d700268e",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1336,
+   "mots_prose": 1351,
    "n_cellules": 68,
    "titres": [
     "Table des matières",

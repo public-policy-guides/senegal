@@ -490,7 +490,8 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
 
 ## Mesures fiscales 2025 non documentées (bilan 2024-2026, 26/12)
 
-- [ ] Loi 2025-17 du 27-09-2025 (J.O. 7853, pp. 1273-1274, effet 04-10-2025) : taxe sur les transferts d'argent
+- [x] Fait (26/12, § sec-indirects-2025 des impôts indirects, textes vus sur l'image du J.O. 7853 ; produit
+  2025 de 4,2 Md, RTEB T4 2025 pp. 12 et 16). Ancien report : loi 2025-17 du 27-09-2025 (J.O. 7853, pp. 1273-1274, effet 04-10-2025) : taxe sur les transferts d'argent
   (0,5 %, plafond 2 000 F, art. 395-399 ter), jeux de hasard (art. 212 quater, quinquies), timbre des quittances
   (art. 516), assiette de la taxe sur les véhicules (art. 439), tabac 100 % et alcool 65 %/40 % (déjà
   au chapitre accises, clé `loi2025-17`) ; les trois taxes nouvelles ne sont décrites nulle part (choix éditorial :
