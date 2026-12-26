@@ -1,5 +1,5 @@
-series: [sn-tofe-depenses, sn-pib-nominal]
+series: [sn-recettes-fiscales, sn-tofe-recettes, sn-tofe-depenses, sn-pib-nominal]
 sources: []
 fiches: []
 caveats: []
-generated: 2026-12-18
+generated: 2026-12-26

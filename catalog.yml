@@ -35,7 +35,7 @@
     - Révision par rapport à la base 2014 de +13,5 % (2021) à +20,5 % (2014), +16,7 % en moyenne
       2014-2021, conforme à la note de rétropolation de l'ANSD (sept. 2026).
 
-- id: sn.pib_constant
+- id: sn.pib_volume
   titre: PIB en volume (base 2014)
   unite: milliards FCFA (prix de référence 2014)
   perimetre: Sénégal
@@ -51,9 +51,9 @@
       consulte_le: 2026-11-27
   caveats:
     - 'Instantané sn-pib-volume (1999-2023, 2023 semi-définitif), rafraîchi par scripts/ansd_pib.py (2026-12-04). Contrôle : volume 2014 = PIB nominal 2014 (9 775,0), comme il se doit à l''année de référence ; valeurs identiques à l''extraction indépendante sources-afrique-ouest/scripts/ansd_cn_series.py.'
-    - 'N''en tirer que des croissances en volume ; ne pas raccorder à la base 2021 (sn.pib_constant_base2021). Le PIB à prix constants d''EDEN (tableau 17) n''est pas aux prix de l''année de base et saute aux raccords de base : non retenu.'
+    - 'N''en tirer que des croissances en volume ; ne pas raccorder à la base 2021 (sn.pib_volume_base2021). Le PIB à prix constants d''EDEN (tableau 17) n''est pas aux prix de l''année de base et saute aux raccords de base : non retenu.'
 
-- id: sn.pib_constant_base2021
+- id: sn.pib_volume_base2021
   titre: PIB en volume (base 2021)
   unite: milliards FCFA (prix de l'année précédente chaînés, référence 2021)
   perimetre: Sénégal
@@ -68,8 +68,8 @@
     - 'Instantané sn-pib-volume-base2021 (2014-2025 ; 2014-2020 rétropolés, 2025 provisoire), rafraîchi par scripts/ansd_pib.py (2026-12-04). Contrôle : volume 2021 = PIB nominal 2021 (17 315,8).'
     - 'Volumes chaînés : non additifs (la somme des composantes ne vaut pas le PIB hors année de référence). Ne pas raccorder à la base 2014.'
 
-- id: sn.tofe
-  titre: Tableau des opérations financières de l'État
+- id: sn.tofe_recettes
+  titre: Recettes totales et dons (TOFE)
   unite: milliards FCFA
   perimetre: Sénégal (administration centrale)
   frequence: A
@@ -99,6 +99,18 @@
       (dépenses +13 %, déficit +21 %). Ne pas combiner ces ratios avec le PIB base 2021
       (sources-afrique-ouest/docs/notes/uemoa-rsesm-2025.md).'
 
+- id: sn.recettes_fiscales
+  titre: Recettes fiscales (TOFE)
+  unite: milliards FCFA
+  perimetre: Sénégal (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO EDEN (TOFE, ligne KKKFP1004A0AP)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - 'Snapshot data/seriescache/sn-recettes-fiscales.csv, capture EDEN directe du 2026-11-27 ; 2018-2022 ; mêmes réserves de millésime que sn.tofe_recettes (2022 : 3 058,7 contre 3 135,5 dans le miroir DBnomics).'
+
 - id: sn.tofe_depenses
   titre: Dépenses totales et prêts nets de l'État (TOFE, ligne D1)
   unite: milliards FCFA
@@ -114,7 +126,7 @@
   caveats:
     - 'Snapshot : data/seriescache/sn-tofe-depenses.csv (1962-2024), écrit par socle.connecteurs.interface.vers_cache avec ppg_core_uemoa.dbnomics_bceao.connector("2") (EDEN en 404 depuis le 2026-12-03). Dénominateur depenses_etat de plan-macro.yml.'
     - 'Écart avec la capture EDEN directe du 2026-11-27, plus récente : 2018 identique (2 902,9), mais 2019 4 139,7 contre 3 994,7 ici, 2020 4 137,5 contre 4 318,5, 2021 4 729,8 contre 4 520,8, 2022 6 256,9 contre 5 725,7 (+9 %). Révisions post-audit de la Cour des comptes probables, non documentées. Le miroir est gardé pour avoir une série d''un seul millésime ; sn-tofe-recettes, elle, prend 2022 de la capture directe : les ratios dépenses/recettes de 2022 mêlent deux millésimes. À reprendre quand EDEN répondra de nouveau.'
-    - 'Dans ce millésime, plusieurs lignes 2023 du TOFE recopient 2022 (voir sn.tofe) ; 2024 antérieur à la révision du RSESM de décembre 2025 (dépenses totales 33,6 % du PIB). Millésimes antérieurs non comparés.'
+    - 'Dans ce millésime, plusieurs lignes 2023 du TOFE recopient 2022 (voir sn.tofe_recettes) ; 2024 antérieur à la révision du RSESM de décembre 2025 (dépenses totales 33,6 % du PIB). Millésimes antérieurs non comparés.'
 
 - id: sn.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
@@ -280,7 +292,7 @@
   caveats:
     - 'Snapshot data/seriescache/sn-pib-volume-undata-scn93.csv (pages UNdata capturées le 26/12/2026). 1996-2014. Année de base lue dans la colonne « Base Year » de la table.'
     - 'Série brute, aux prix de sa propre année de base, jamais raccordée : n''en tirer de croissance qu''à l''intérieur de la série.'
-    - 'La série 1000 de la même table (SCN 2008, prix de 2014) est le PIB en volume base 2014 de l''ANSD (sn.pib_constant) à l''arrondi sur 1999-2021 ; 2022-2023 diffèrent de 0,02 % au plus (autre millésime).'
+    - 'La série 1000 de la même table (SCN 2008, prix de 2014) est le PIB en volume base 2014 de l''ANSD (sn.pib_volume) à l''arrondi sur 1999-2021 ; 2022-2023 diffèrent de 0,02 % au plus (autre millésime).'
 
 - id: sn.ansd_s1_base2014
   titre: Comptes non financiers, S1 Économie totale (base 2014, SCN 2008)

@@ -25,7 +25,7 @@ def test_registre_senegal_valide():
 def test_catalogue_valide():
     series = charger_catalogue(RACINE / "catalog.yml")
     ids = {s.id for s in series}
-    assert {"sn.pib_nominal", "sn.tofe", "sn.ipc"} <= ids
+    assert {"sn.pib_nominal", "sn.tofe_recettes", "sn.ipc"} <= ids
     # toute série dont une source est EDEN a un tableau EDEN associé, sauf les séries longues
     # (famille pib_nominal_long), lues dans le miroir DBnomics et non dans EDEN en direct
     for s in series:
@@ -40,7 +40,7 @@ def test_pays_constantes():
 def test_cablage_eden():
     # la fonction existe et référence un idTab connu (pas d'appel réseau ici)
     assert callable(extraire_serie)
-    assert pays.TABLEAUX_EDEN["sn.tofe"] == "2"
+    assert pays.TABLEAUX_EDEN["sn.tofe_recettes"] == "2"
 
 
 def test_ipc_escalier_constants():

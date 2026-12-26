@@ -74,6 +74,12 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     provenance.csv + `ppg-catalog check` propre + core #195 ; accord de l'auteur à chaque suppression. Le guide ne
     tient aucun dossier de ~/data : sans objet ici sauf délégation. (Suspension du 26/12 levée le même jour.) Corpus `corpus/senegal` : tenu par la session sources ; le guide y a seulement copié des rapports (27/12).
 
+- [x] (26/12, nettoyage, `ppg-sanity`) ids du catalogue alignés sur les caches : `sn.pib_constant` →
+  `sn.pib_volume`, `sn.pib_constant_base2021` → `sn.pib_volume_base2021`, `sn.tofe` → `sn.tofe_recettes`,
+  entrée `sn.recettes_fiscales` créée ; les lignes Source des figures « poids de la fiscalité » et « rendement »
+  citent désormais les recettes. Restent signalés « orphelins » par ppg-sanity les deux tables longues
+  `sn-execution-recettes-detail` et `sn-execution-fnr-detail` (pas des séries) : signalé à core.
+
 ## Notes d'environnement
 
 - `socle.plan` n'est pas dans la version du socle épinglée par `uv.lock` (git) : build fait avec

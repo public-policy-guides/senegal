@@ -8,8 +8,9 @@ CODE_EDEN = "K"  # cf. ppg_core_uemoa.connectors.eden.COUNTRIES["SN"]
 # Tableaux EDEN utiles, par identifiant de série du catalogue.
 TABLEAUX_EDEN = {
     "sn.pib_nominal": "3",
-    "sn.pib_constant": "17",
-    "sn.tofe": "2",
+    "sn.pib_volume": "17",
+    "sn.tofe_recettes": "2",
+    "sn.recettes_fiscales": "2",  # même tableau A_2, ligne KKKFP1004A0AP
     "sn.tofe_depenses": "2",  # même tableau A_2 (TOFE), ligne D1
     "sn.ipc": "5",
 }
