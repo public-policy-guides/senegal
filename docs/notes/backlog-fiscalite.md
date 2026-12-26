@@ -496,7 +496,11 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   (art. 516), assiette de la taxe sur les véhicules (art. 439), tabac 100 % et alcool 65 %/40 % (déjà
   au chapitre accises, clé `loi2025-17`) ; les trois taxes nouvelles ne sont décrites nulle part (choix éditorial :
   encadré « mesures de 2025 » dans impôts indirects, à faire avec le rédacteur sur la base du J.O.).
-- [ ] À la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
+- [x] LFR 2026 : mise en vigueur par le décret n° 2026-2416 du 19-11-2026 (rejet de l'Assemblée) ; documentée le
+  26/12 (PR lfr-2026-decret). Restent : (a) openfisca-senegal, IMF par service (1 M/10 M, 500 k/5 M, 250 k/5 M)
+  si une variable de service d'immatriculation existe, sinon note au paramètre ; (b) publication du décret au
+  J.O. (n° postérieur à 7939) pour la référence officielle ; (c) capture du décret dans le corpus (~/data,
+  DÉCISION). Ancien report : à la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
   enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 absents de vie-publique.sn ; 7922-7935 lus dans /tmp le 26/12 (rien), capture au
   corpus = DÉCISION (relais) ; 7936-7938 absents du site.
 

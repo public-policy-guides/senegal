@@ -126,7 +126,10 @@ etapes:
       corrélatif du 9° du V de l'art. 472 (LF 2024) ; extension aux mutations et cessions
       « directes ou indirectes » des actes à enregistrer (art. 464, LF 2024), délai d'enregistrement
       fixé à trente jours (art. 464-I-B, LF 2025). Aucune
-      modification des art. 471-472 dans la LFR 2025, la loi n° 2025-17 ni la LF 2026.
+      modification des art. 471-472 dans la LFR 2025, la loi n° 2025-17 ni la LF 2026. Le projet
+      de LFR 2026, mis en vigueur par le décret n° 2026-2416 du 19 novembre 2026, réécrit l'art. 537
+      (publicité foncière) sans en changer les tarifs : droits fixes de 30 000, 20 000 et 5 000 F,
+      0,80 % pour les inscriptions, 1 % de remboursement des frais d'immatriculation (art. 31).
     date_effet: "2022-05-29"
     statut: verifie
     textes:
@@ -142,6 +145,10 @@ etapes:
         article: art. 37 (art. 464-I-B, délai de trente jours)
         jo: J.O. n° 7800 du 13-01-2025, p. 37-38
         lecture: scan lu par OCR
+      - titre: Projet de loi de finances rectificative pour l'année 2026, mis en vigueur par le décret n° 2026-2416 du 19 novembre 2026
+        article: art. 31 (art. 537 du CGI)
+        lecture: texte natif, p. 23 ; décret (scan) lu par OCR, vérifié visuellement
+        url: https://www.vie-publique.sn/docs/76752759-9aea-4190-832a-f6cbe6aa19f3/projet-loi-finances-rectificative-plfr-2026-senegal.pdf
 
 # Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Le taux de 15 %
 # d'avant 2013 n'est pas saisi (barème de 1992 non consulté). La réécriture de l'art. 472 par la
