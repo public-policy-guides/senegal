@@ -46,19 +46,22 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     1000 = ANSD base 2014 à l'arrondi 1999-2023 ; série 30 = EDEN 1979-1989 à ±0,5 Md ; PIB = somme des emplois) ;
     diagnostic de raccord `sn-pib-undata-raccord.csv` ; test `tests/test_undata_pib.py`. La « base non identifiée »
     d'EDEN avant 1990 est le SCN 1968 (caveat ajouté).
-  - [ ] **DÉCISION (utilisateur)** : série longue raccordée (méthode B, ppg-splice) — quelle base de référence ?
-    Contexte : le guide juxtapose bases 2014 et 2021 par choix (04/12, « jamais raccordées ») ; D1 B dit « la base
-    la plus récente fait foi ». Rapport base 2021 / base 2014 : 1,205 (2014) → 1,108 (2022), écart 8 % ; base 2014
-    / SCN 1993 : 1,226 (1999) à 1,333 (2001), écart 8,7 %.
-    A. Référence base 2014 (1970-2023), ancre = moyenne des années communes ; base 2021 laissée à côté.
-       + garde la juxtaposition 2014/2021 du guide, un seul raccord fragile de moins ; − s'arrête en 2023, contraire
-       à la lettre de D1 B.
-    B. Référence base 2021 (1970-2025), chaînage complet. + conforme à D1 B, va jusqu'en 2025 ; − enchaîne trois
-       coefficients (≈ 1,6 au total avant 1996) et un raccord 2014/2021 dont le rapport dérive de 8 % ; renverse le
-       choix du 04/12.
-    C. Rien de raccordé : segments bruts seulement (état atteint). + aucun chiffre fabriqué ; − pas de série continue.
-    Recommandation : A, avec l'ancre « moyenne » (dispersion 5,4 % contre 8,7 % à l'ancre la plus ancienne) ;
-    B deviendrait préférable si l'ANSD publiait une rétropolation de la base 2021 avant 2014.
+  - [ ] **DÉCISION (utilisateur, Q86 chez roadmap)** : PIB long. Remarque de l'auteur (26/12) : « trouver les
+    changements de base et reconstruire le PIB qui va servir à normaliser ; sinon garder toutes les séries,
+    préférer celle des comptes nationaux à la bonne base ». Faits : rétropolations officielles ANSD = base 2021
+    sur 2014-2020 (Note_Analyse_Retropolation_MAJ-1_26-09-2026, p. 23 : extension annoncée à 1999-2013) et
+    base 2014 sur 1999-2013 (ansd2018retro) ; bases 1999, 1987, 1977 connues par UNdata seulement ; rapports
+    entre bases non constants (2021/2014 : 1,205 → 1,108 ; 2014/1999 : 1,23-1,33 ; 1999/1987 : 1,07-1,13).
+    Option révisée envoyée à roadmap :
+    D. « PIB de normalisation » par période, sans coefficient : 2014-2025 base 2021, 1999-2013 base 2014,
+       1996-1998 base 1999, 1979-1995 base 1987, 1970-1978 base 1977 ; ruptures marquées (ampleur publiée) ;
+       segment 1999-2013 remplacé quand l'ANSD publiera sa rétropolation en base 2021. + chiffres officiels
+       seuls, une valeur par année ; − 4 ruptures, ratios du guide 2014-2023 à repasser en base 2021.
+    D′. D + série raccordée (méthode B) pour les seules tendances longues, étiquetée « calculée ».
+    C. Toutes les séries, la bonne base par usage, pas de série de normalisation.
+    Recommandation : D (remplace l'ancienne recommandation A).
+    Contrôle CI (26/12) : EDEN Sénégal avant 1985 non décalé dans le temps (colle à UNdata série 20 à
+    l'année près, +0,4 à +0,8 %).
   - [x] Volumes (table 1.2, recapturée par core-uemoa, Q84 a ; lecteur core #198) : `sn-pib-volume-undata-*`
     (prix de 1977, 1987, 1999) au catalogue (famille `pib_volume_long`) ; série 1000 = `sn-pib-volume` à
     l'arrondi 1999-2021, ≤ 0,02 % en 2022-2023 (autre millésime). Années de base (colonne « Base Year ») :
