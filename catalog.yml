@@ -154,7 +154,7 @@
   caveats:
     - 'Snapshot data/seriescache/sn-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : 1960-1989 ancienne base non identifiée, non raccordée (saut 1989-1990 de +45 %, WDI/EDEN ≈ 1,48 en 1985) ; 1990-1998 segment révisé au millésime 2022-10-21, origine non documentée (écarts irréguliers de −6 % à +7 % avec WDI) ; 1999-2021 base 2014 = ANSD à l''unité ; 2022-2023 millésime antérieur à l''édition ANSD de déc. 2024 ; 2024 (20 365,6) estimation BCEAO non qualifiée.'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
-    - 'Segment ancien identifié (26/12, d'après les comptes transmis aux Nations unies) : 1979-1989 = SCN 1968, série UNdata 30, à ±0,5 Md près ; 1970-1978 = série UNdata 20 relevée de 0,4 à 0,8 %. Le saut de 1990 est donc le passage du SCN 1968 à un segment plus récent.'
+    - 'Segment ancien identifié (26/12, d''après les comptes transmis aux Nations unies) : 1979-1989 = SCN 1968, série UNdata 30, à ±0,5 Md près ; 1970-1978 = série UNdata 20 relevée de 0,4 à 0,8 %. Le saut de 1990 est donc le passage du SCN 1968 à un segment plus récent.'
 
 - id: sn.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
