@@ -54,6 +54,19 @@ CEQ, pas le modèle pays ; rien à créer dans openfisca-senegal. Réserves : J.
 7922-7938 (2026) absents ; LFR 2026 non votée à notre connaissance ; taux CSS AT/maladie 2024-2026 non vérifiés ;
 annexe fiscale du PLF 2027 non lue. Côté guide : ces taxes de 2025 ne sont pas documentées (report au backlog).
 
+Compléments du 26/12 (après-midi) :
+- **J.O. 7857-7871 (oct.-déc. 2025)** : absents du listing de vie-publique.sn (dernier numéro 2025 en ligne :
+  7856). **J.O. 7922-7935 (août-sept. 2026)** en ligne (7936-7938 absents), lus dans /tmp (sommaires p. 1-2,
+  OCR 200 dpi ; 7931 et 7932 ont une couche texte) : aucune loi de finances ni modification du CGI ou des
+  cotisations ; seul texte fiscal, l'arrêté conjoint n° 019972 du 17-07-2026 fixant la liste des matériels et
+  prestations agricoles exonérés de TVA (art. 361, al. 26 du CGI), J.O. 7933, p. 1726 (liste d'exonération,
+  taux inchangé ; OCR du sommaire, non vu sur l'image). Non capturés dans le corpus (écriture ~/data : décision).
+- **Taux CSS AT/MP et maladie (IPM) 2024-2026** : la loi 2026-19 (J.O. 7932) abroge la loi 73-37 et la loi
+  75-50 (art. 326) et renvoie les taux à un arrêté du ministre (art. 74) ; aucun arrêté de taux trouvé dans les
+  sommaires lus. Modèle inchangé (AT 1 à 5 % ; IPM 2 % + 2 % au minimum, plafond 250 000 F depuis 2013).
+- **Taxes de 2025** (transferts d'argent, jeux, timbre des quittances) : documentées (§ sec-indirects-2025,
+  PR #106) ; produit 2025 : 4,2 Md (RTEB T4 2025, pp. 12 et 16).
+
 ## 2. 2013-2023 : le CGI de 2012
 
 - **Guide**
