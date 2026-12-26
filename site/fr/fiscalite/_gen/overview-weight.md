@@ -6,12 +6,14 @@
 
 ![](_gen/fig/fiscalite-weight.png){fig-alt="Ce que pèse la fiscalité du Sénégal : recettes fiscales en % du PIB, des recettes totales et dons et des dépenses totales du TOFE"}
 
-::: {.figure-source}
-Source : BCEAO EDEN (TOFE, ligne KKKFP1004A0AP), BCEAO EDEN, BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés), UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977) — PIB base par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978
+::: {.figure-source .chronologie-repliable titre="Sources (6 notices)"}
+Source : BCEAO EDEN (TOFE, ligne KKKFP1004A0AP), BCEAO EDEN, BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets », ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés), UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977) — PIB base par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978
 :::
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
 Les parts et les ratios au PIB sont calculés à partir du montant observé en prix courants ; un ratio n'est donné que l'année où ses deux séries existent.
+
+Rupture de série en 2019 : dépenses totales et prêts nets : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO.
 :::
 
 ## 📊 Données
@@ -127,10 +129,10 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px">En % du PIB</th>
     </tr></thead><tbody>
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">1990.4</td><td style="border:1px solid #ddd;padding:8px">82.1</td><td style="border:1px solid #ddd;padding:8px">68.6</td><td style="border:1px solid #ddd;padding:8px">13.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2410.0</td><td style="border:1px solid #ddd;padding:8px">86.4</td><td style="border:1px solid #ddd;padding:8px">60.3</td><td style="border:1px solid #ddd;padding:8px">15.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2368.2</td><td style="border:1px solid #ddd;padding:8px">83.3</td><td style="border:1px solid #ddd;padding:8px">54.8</td><td style="border:1px solid #ddd;padding:8px">14.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2594.1</td><td style="border:1px solid #ddd;padding:8px">87.1</td><td style="border:1px solid #ddd;padding:8px">57.4</td><td style="border:1px solid #ddd;padding:8px">15.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">3058.7</td><td style="border:1px solid #ddd;padding:8px">88.2</td><td style="border:1px solid #ddd;padding:8px">53.4</td><td style="border:1px solid #ddd;padding:8px">15.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2410.0</td><td style="border:1px solid #ddd;padding:8px">86.4</td><td style="border:1px solid #ddd;padding:8px">51.7</td><td style="border:1px solid #ddd;padding:8px">15.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2368.2</td><td style="border:1px solid #ddd;padding:8px">83.3</td><td style="border:1px solid #ddd;padding:8px">56.7</td><td style="border:1px solid #ddd;padding:8px">14.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2594.1</td><td style="border:1px solid #ddd;padding:8px">87.1</td><td style="border:1px solid #ddd;padding:8px">50.5</td><td style="border:1px solid #ddd;padding:8px">15.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">3058.7</td><td style="border:1px solid #ddd;padding:8px">88.2</td><td style="border:1px solid #ddd;padding:8px">48.9</td><td style="border:1px solid #ddd;padding:8px">15.9</td></tr>
 </tbody></table></div><script>document.getElementById("itables_fiscalite_weight")?.removeAttribute("hidden");document.getElementById("itables_fiscalite_weight_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
@@ -144,7 +146,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3, 4]}],
-          "data_json": "[[\"2018\", [\"1990.4\", 1990.4], [\"82.1\", 82.1], [\"68.6\", 68.6], [\"13.5\", 13.5]], [\"2019\", [\"2410.0\", 2410.0], [\"86.4\", 86.4], [\"60.3\", 60.3], [\"15.1\", 15.1]], [\"2020\", [\"2368.2\", 2368.2], [\"83.3\", 83.3], [\"54.8\", 54.8], [\"14.9\", 14.9]], [\"2021\", [\"2594.1\", 2594.1], [\"87.1\", 87.1], [\"57.4\", 57.4], [\"15.0\", 15.0]], [\"2022\", [\"3058.7\", 3058.7], [\"88.2\", 88.2], [\"53.4\", 53.4], [\"15.9\", 15.9]]]",
+          "data_json": "[[\"2018\", [\"1990.4\", 1990.4], [\"82.1\", 82.1], [\"68.6\", 68.6], [\"13.5\", 13.5]], [\"2019\", [\"2410.0\", 2410.0], [\"86.4\", 86.4], [\"51.7\", 51.7], [\"15.1\", 15.1]], [\"2020\", [\"2368.2\", 2368.2], [\"83.3\", 83.3], [\"56.7\", 56.7], [\"14.9\", 14.9]], [\"2021\", [\"2594.1\", 2594.1], [\"87.1\", 87.1], [\"50.5\", 50.5], [\"15.0\", 15.0]], [\"2022\", [\"3058.7\", 3058.7], [\"88.2\", 88.2], [\"48.9\", 48.9], [\"15.9\", 15.9]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
           "order": [],
@@ -180,6 +182,11 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19) · consulté le 2026-12-09 · [lien ↗](https://api.db.nomics.world/v22/series/BCEAO/TOFE/KKKFP1023A0AP)
 - *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
 
+**Dépenses totales et prêts nets de l'État (TOFE révisé du MFB, 2019-2024)**
+
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets » · consulté le 2026-12-26 · [lien ↗](https://www.economie.gouv.sn/sites/default/files/2026-04/SENEGAL_Developpements_economiques_recents_et_Perspectives.pdf)
+- *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
+
 **PIB nominal de normalisation (base officielle la plus récente pour chaque année)**
 
 - ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés) · consulté le 2026-12-03 · [lien ↗](https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021)
@@ -188,6 +195,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 
 - BCEAO EDEN (années 2018-2022)
 - BCEAO, base EDEN, via DBnomics (BCEAO/TOFE) (années 2018-2022)
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets » (années 2019-2022)
 - ANSD, comptes nationaux base 2021, 2014-2025 (sept. 2026) (années 2018-2022)
 :::
 
