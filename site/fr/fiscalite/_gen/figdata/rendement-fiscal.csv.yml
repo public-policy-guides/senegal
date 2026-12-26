@@ -1,4 +1,4 @@
-series: [sn-recettes-fiscales, sn-tofe-recettes, sn-tofe-depenses, sn-mfb-tofe-depenses, sn-pib-nominal-normalisation]
+series: [sn-recettes-fiscales, sn-tofe-recettes, sn-mfb-tofe-recettes, sn-tofe-depenses, sn-mfb-tofe-depenses, sn-pib-nominal-normalisation]
 sources: []
 fiches: []
 caveats: []
