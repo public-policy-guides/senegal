@@ -79,6 +79,8 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   - [x] Annexe PIB : § `sec-pib-undata` (figure `fig-pib-nominal-undata`, quatre bases côte à côte, sans
     raccord), clé `unsdsna` (fiscalite/references.json). Aucune série raccordée tant que la DÉCISION ci-dessus
     n'est pas prise.
+  - [ ] Reports Q119 : rapport de surveillance multilatérale BCEAO, revues FMI 2023-2025, rapprochement des T4
+    2022-2024 avec le tableau 14 ; 2018 révisé introuvable.
   - [x] Table 4.5 (S13) capturée par core-uemoa (26/12). Lue (`ppg-undata-sna tidy -g 405 -c 686`) : série 1000
     (2014-2022) = classeur ANSD 0S1003 (D.61 identique au million : 178 244 … 310 738) ; séries 30 (1990-1998)
     et 100 (1996-2006) sans D.61, D.1, D.2 ni D.5 (seulement B.1g, B.2g, D.29, D.4, D.7, B.5g, B.6g, B.8g).
@@ -99,7 +101,8 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     Confirmé par core-uemoa (comptes-nationaux-longs.md § 6, verifie) : tableau 2 d'EDEN incohérent après 2018
     (D1 > D2 de 572 à 1 173 Md, prêts nets nuls, mélange de millésimes probable) ; le FMI (CR 22/8, tableau 4,
     GFSM 2001) reprend le solde TOFE mais donne ses propres dépenses (copies web.archive.org, non capturées).
-  - [ ] **Q119 c (auteur, 26/12)** : vue « en % des dépenses de l'État » arrêtée à 2018 ; chercher la cause du
+  - [x] **Q119 c (auteur, 26/12)** — FAIT le 26/12 (PR #112-#114) : `depenses_etat` en segments (EDEN ≤ 2018,
+    `sn-mfb-tofe-depenses` ≥ 2019, rupture affichée, courbe interrompue ; core #247-#250), golden recapturé. : vue « en % des dépenses de l'État » arrêtée à 2018 ; chercher la cause du
     saut 2019 et une autre source, rouvrir la vue si une source tient. En cours : option `fin` d'un dénominateur
     demandée à core (26/12), puis « segments » (EDEN ≤ 2018, MFB ≥ 2019, rupture affichée) : à brancher dans
     plan-macro.yml dès fusion.
