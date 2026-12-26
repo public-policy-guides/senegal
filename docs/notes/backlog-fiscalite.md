@@ -1,5 +1,8 @@
 # Backlog — fiscalité (IR, TVA) et compta nationale
 
+> Dates : les mentions du 27/12 au 31/12/2026 sont des étiquettes de session erronées (vérifié le
+> 26/12/2026 : aucun commit après cette date) ; l'historique git fait foi pour dater une entrée.
+
 Ouvert le 2026-12-03. Détail du dépouillement : `depouillement-ir-tva-2020-2026.md`.
 
 ## Fait (2026-12-03, non commité)
@@ -477,3 +480,10 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   expliqués.
 - Les mêmes rapports isolent TVA, douane et accises (`sn-execution-msfp-*`) : le rendement propre
   des chapitres TVA / douane / accises reste « non chiffré » dans le texte ; chantier à ouvrir.
+
+## Règle commune des modèles (roadmap, 26/12/2026)
+
+- [ ] REVENUS = entrées fournies par l'injecteur d'enquête ; IMPÔTS INDIRECTS (TVA, accises) = cadre CEQ
+  (consommation × taux effectifs), pas le modèle pays (exemple : openfisca-cote-d-ivoire 2.4.0, #123,
+  `tests/test_years.py` avec `OUTSIDE_MODEL`). À appliquer à openfisca-senegal quand on touche à `test_years`
+  ou aux revenus ; une variable de revenu sans formule pour certaines années se déclare en entrée. Pas d'urgence.

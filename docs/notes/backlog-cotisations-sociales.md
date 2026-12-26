@@ -1,5 +1,8 @@
 # Backlog — cotisations sociales & quotient familial
 
+> Dates : les mentions du 27/12 au 31/12/2026 sont des étiquettes de session erronées (vérifié le
+> 26/12/2026 : aucun commit après cette date) ; l'historique git fait foi pour dater une entrée.
+
 Ajouts (non committés, git laissé prêt pour relecture humaine) :
 
 - Volume `fiscalite` : nouveau chapitre `_quotient_familial.qmd` (parts, art. 174-178 CGI ;
@@ -77,6 +80,21 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   63 000 F est postérieur à 1999 (cohérent avec « janvier 2004 »). Éditions antérieures à 1999 absentes de la
   Wayback (index CDX en échec) ; HathiTrust (éd. 1989-1997, documents fédéraux) non essayé. Le code consolidé de
   vie-publique.sn (`code-securite-social-senegal.pdf`) ne donne aucun taux (fixés par décret). Option A inchangée.
+- [x] SSPTW 1987-1997 (archive.org, plein texte OCR `…/<id>_djvu.txt`, tiers non citable ; documentaliste,
+  26/12) : PF employeur **6 %** dans les éd. 1987 (`socialsecuritypr00unit`), 1989 (`_0`), 1991 (`_1`), 1993
+  (`_2`, plafond 60 000 F, loi 1973 seule) ; **7 %** en 1995 (`ssptw1995`, OCR « 796 », à confirmer sur l'image)
+  et 1997 (`_3`, 60 000 F, « 1973 and 1991 »). Relèvement donc **vers 1993-1995** (dévaluation de janvier 1994 :
+  piste la plus forte). Mécanisme (vérifié, Code consolidé vie-publique.sn, art. 137 et 142 réd. loi 97-05,
+  pp. 21-22) : depuis 1997, taux PF/AT et plafond fixés par le **conseil d'administration** dans la limite d'un
+  **arrêté conjoint** ; d'où l'absence de décret en 2003-2005 (acte = arrêté ou délibération). Décret 75-455 =
+  IPRES (NATLEX 14570), hors sujet. Reports : éd. 1975-1985 non lues ; NATLEX bloqué (403) ; texte « 1991 »
+  non identifié ; arrêtés conjoints post-1997 (taux maximum, plafond 63 000 F).
+- [x] Lots J.O. 1993-1995 (documentaliste, 26/12, sommaires p. 1-3 à 200 dpi) : 1994 entier (n° 5559-5614 sauf
+  5572 absent du listing), 1995 entier (5522, 5615-5668 ; 5638 mal océrisé), 1993 n° 4946, 5501-5551 (5510,
+  5523, 5534 absents ; 5552-5558 non conclus) : AUCUN texte sur le taux PF. Pistes non suivies : loi 93-23 du
+  2-9-1993 « portant modification de taux… » (n° 5539, probablement fiscale) ; arrêté interministériel 4953
+  MTE-DTSS (n° 5644, rentes AT 1994, hors sujet) ; corps des numéros (l'acte peut être un arrêté non cité au
+  sommaire) ; délibérations du conseil d'administration de la CSS. Quatre lots nuls : EN SOMMEIL.
 - [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
   1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
   A. statu quo (7 % / 63 000 dès 1950) : aucune date inventée, mais faux pour 1973 au moins ;

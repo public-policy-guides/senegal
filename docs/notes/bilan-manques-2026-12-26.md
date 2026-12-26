@@ -1,4 +1,7 @@
-# Bilan chronologique des manques — Sénégal (guide, modèle, lab), 28/12/2026
+# Bilan chronologique des manques — Sénégal (guide, modèle, lab), 26/12/2026 (fichier daté du 28/12 par erreur, renommé le 26/12)
+
+> Dates : les mentions du 27/12 au 31/12/2026 sont des étiquettes de session erronées (vérifié le
+> 26/12/2026 : aucun commit après cette date) ; l'historique git fait foi pour dater une entrée.
 
 Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (repères socio-fiscaux), au **modèle**
 (openfisca-senegal 0.29.17) et au **lab** (instances publique et protégée). Sources : backlogs du guide
