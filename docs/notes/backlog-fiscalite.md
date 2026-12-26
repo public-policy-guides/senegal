@@ -305,7 +305,7 @@ Reports :
 - **Fait** : deux phrases sur la douane fédérale de l'AOF dans `_impots_indirects.qmd` (« Continuités et
   ruptures » des droits de douane), source `cogneau2021taxation` (WP PSE 2021-62, p. 4 et 6, `verifie` sur le PDF),
   renvoi à l'annexe C. Figure `fig-ir-colonial-parts` passée en onglets riches (contrôle `figures_riches`).
-- [ ] (28/12 : la raison « rendement actuel non chiffré » est tombée — A1151 chiffré 2019-2024 ; la décision
+- [x] Décision de l'utilisateur (28/12) : option A, statu quo (encadré non rédigé). (28/12 : la raison « rendement actuel non chiffré » est tombée — A1151 chiffré 2019-2024 ; la décision
   du 23/12 peut être revue, voir les décisions du relais.) **Encadré chiffré « douane de l'AOF »** (taxes sur le commerce extérieur de la fédération, série Cogneau
   1905-1959) : **non retenu pour l'instant** (décision du 23/12). Raisons : le rendement actuel des droits de
   douane n'est pas chiffré (TODO du chapitre : ligne TOFE vide) ; série AOF, pas Sénégal, en F de 1937 par habitant,
@@ -447,7 +447,7 @@ Reports :
   BIC dans openfisca-senegal est une extension du modèle, pas une correction → à trancher (DÉCISION : A. ne rien
   faire, le guide documente le taux ; B. variable `benefices_industriels_commerciaux` et droit proportionnel 25 %
   de l'ancien CGI, sans donnée d'enquête pour l'alimenter ; recommandation A tant qu'aucune simulation ne vise les
-  indépendants avant 2013).
+  indépendants avant 2013). Décision de l'utilisateur (28/12) : option A, rien à faire.
 - openfisca-senegal 0.29.4 publiée sur PyPI (25/12) ; guide : PR #63 fusionnée (main 02393a3).
 
 ## Rendement de l'IR et de l'IS par les rapports d'exécution budgétaire du MFB (branche `rendement-ir-is`, non commité)

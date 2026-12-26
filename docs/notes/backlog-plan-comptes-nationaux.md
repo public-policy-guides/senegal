@@ -156,7 +156,7 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     ligne IS ; code 7149 « autres impôts directs » (LFI 2024 138,3 Md) peut-être rattaché à A1112 ; total
     des impôts directs 1 326,3 (tableau 3) contre A111+A112+A113 = 1 389,6 (reclassement). Non lus :
     commentaires IS des rapports T4 2024/2025, voies et moyens 2024 (détail 7149), PLFR 2026, LFI
-    2021-2022, décret de nomenclature budgétaire. Voie directe : DPB du MFB (envoi à un tiers : accord).
+    2021-2022, décret de nomenclature budgétaire. Voie directe : DPB du MFB (envoi à un tiers) : Décision de l'utilisateur (28/12) : pas d'envoi ; en sommeil.
 - [x] Rattachements confirmés (28/12) par le SCN 2008 (clé `scn2008`, version française) : taxe-fonciere en
   D.29 (§ 7.97 b ; propriétaires-occupants compris, § 8.63 a ; reste en D.59), droits-enregistrement en D.21
   (§ 7.96 d ; successions et donations en D.91, § 10.207). Nuance : timbres résiduels (documents officiels,
