@@ -24,6 +24,36 @@ Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (r
 - **Lab** : public sn en 0.29.15 (cas types 2023) ; protégé sn en 0.29.10 jusqu'à Q23 (alignement après le 02/01).
   Aucune microdonnée postérieure à 2021.
 
+### Bilan des paramètres 2024-2026 (26/12, juriste, demande de roadmap)
+
+Lus : LF 2024 (loi 2023-18, J.O. 7687), LF 2025 (loi 2025-02), loi 2025-17 du 27-09-2025 (J.O. 7853 du
+02-10-2025, pp. 1273-1274, effet 04-10-2025), LF 2026 (loi 2025-19, J.O. 7873) ; projet de LFR 2026, PLF 2027,
+DPBEP 2027-2029, rapport annexé à la LFI 2026 (corpus `west-africa/corpus/senegal`). Statut : « vérifié » = lu
+dans la loi publiée ; « projet » = PLFR/PLF non voté (rien à créer).
+
+| Impôt | 2024-2026 | Statut | Modèle (openfisca-senegal 0.29.18) |
+|---|---|---|---|
+| IR, TVA | aucune mesure (barème, 18 %) | vérifié (dépouillement 2020-2026) | à jour |
+| IS 30 %, CGU, IRVM/IRC, contribution foncière | aucune mesure trouvée | — | à jour par défaut |
+| IMF | projet LFR 2026 art. 28 (planchers/plafonds par service) | projet | 2012 seulement |
+| Tabac | 70 % au 15-01-2025, 100 % au 04-10-2025 (art. 434) | vérifié (loi 2025-17, art. 7) | à jour |
+| Alcool | 65 %, 40 % local (art. 413) | vérifié (loi 2025-17, art. 6) | à jour |
+| Véhicules (art. 439) | taxe étendue à tous les véhicules importés | vérifié (loi 2025-17, art. 8) | assiette non modélisée |
+| Timbre des quittances (art. 516) | 1 % en espèces (2025) ; projet : 0 sous 100 000 F | vérifié / projet | pas de paramètre |
+| Transferts d'argent (art. 395-399 ter) | 0,5 % plafonné à 2 000 F (2025) ; projet : abrogée, contribution 8-10 % du CA | vérifié / projet | pas de paramètre |
+| Jeux de hasard (art. 212 quater, quinquies) | 20 % et prélèvement de 20 % sur les gains (2025) | vérifié (loi 2025-17, art. 2-3) | pas de paramètre |
+| Enregistrement (art. 537) | projet : droits fixes et 0,80 % | projet | 2015 |
+| IPRES | 14 % / 6 %, plafonds 432 000 et 1 296 000 F | annoncé (DPBEP, tabl. 13, p. 76) | 2022-06-01, cohérent |
+| CSS PF | plafond 63 000 F | annoncé (DPBEP) | cohérent |
+| SMIG | aucun décret après le 2023-1710 trouvé (tiers : aucun) | absence constatée, non prouvée | 2023-07-01 |
+
+Conclusion : **année sûre = 2025** pour l'impôt direct et les cotisations (aucun changement 2024-2026 trouvé
+dans les lois lues) ; pour les accises, 2025 change le 04-10-2025 (tabac). Les taxes nouvelles de 2025
+(transferts d'argent, jeux, timbre) sont des impôts indirects : règle commune des modèles (roadmap, 26/12) = cadre
+CEQ, pas le modèle pays ; rien à créer dans openfisca-senegal. Réserves : J.O. 7857-7871 (oct.-déc. 2025) et
+7922-7938 (2026) absents ; LFR 2026 non votée à notre connaissance ; taux CSS AT/maladie 2024-2026 non vérifiés ;
+annexe fiscale du PLF 2027 non lue. Côté guide : ces taxes de 2025 ne sont pas documentées (report au backlog).
+
 ## 2. 2013-2023 : le CGI de 2012
 
 - **Guide**
