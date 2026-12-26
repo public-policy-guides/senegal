@@ -69,7 +69,14 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   l'allocation 2 250 F, le plafond ni le taux PF (faux positifs : prix plafond, régies, nominations d'inspecteurs).
   Pistes non suivies : 2006-2007, actes CSS (conseil d'administration, circulaire), plein texte mars-juin 2005,
   n° 6231 ailleurs. Trois lots nuls : en sommeil (recherche plein texte = chantier lourd, à rouvrir sur demande).
-- [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
+- [x] Archives SSPTW (29/12) : ssa.gov refuse (403) ; édition 1999 lue sur la Wayback Machine
+  (`web.archive.org/web/2005id_/http://www.ssa.gov/policy/docs/progdesc/ssptw/1999/senegal.pdf`, p. 312, tiers non
+  citable) : PF **7 %** employeur, plafond **60 000 F**/mois (PF et AT/MP), allocation 1 000 F (750 F au-delà du
+  6e enfant), « Current laws: 1973 and 1991 » (1991 = loi 91-33, statut de la CSS, déjà cité). Donc : le 7 % est
+  antérieur à 1999 (relèvement entre 1974 et 1998, à chercher dans les J.O. 1974-1998, pas en 2003-2004) ; le
+  63 000 F est postérieur à 1999 (cohérent avec « janvier 2004 »). Éditions antérieures à 1999 absentes de la
+  Wayback (index CDX en échec) ; HathiTrust (éd. 1989-1997, documents fédéraux) non essayé. Le code consolidé de
+  vie-publique.sn (`code-securite-social-senegal.pdf`) ne donne aucun taux (fixés par décret). Option A inchangée.
 - [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
   1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
   A. statu quo (7 % / 63 000 dès 1950) : aucune date inventée, mais faux pour 1973 au moins ;
