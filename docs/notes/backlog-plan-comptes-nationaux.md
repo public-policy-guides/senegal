@@ -79,7 +79,18 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   - [x] Annexe PIB : § `sec-pib-undata` (figure `fig-pib-nominal-undata`, quatre bases côte à côte, sans
     raccord), clé `unsdsna` (fiscalite/references.json). Aucune série raccordée tant que la DÉCISION ci-dessus
     n'est pas prise.
-  - [ ] Table 4.5 (S13, 1990-2006 et 2014-2022) non capturée (session sources ; écriture ~/data).
+  - [x] Table 4.5 (S13) capturée par core-uemoa (26/12). Lue (`ppg-undata-sna tidy -g 405 -c 686`) : série 1000
+    (2014-2022) = classeur ANSD 0S1003 (D.61 identique au million : 178 244 … 310 738) ; séries 30 (1990-1998)
+    et 100 (1996-2006) sans D.61, D.1, D.2 ni D.5 (seulement B.1g, B.2g, D.29, D.4, D.7, B.5g, B.6g, B.8g).
+    Rien à brancher : pas de cotisations S13 avant 2014.
+  - [ ] Prudence TOFE EDEN (core-uemoa, 26/12, comptes-nationaux-longs.md § 6) : millésime 2025-03-19
+    incohérent après 2018 (D1 > D2 de 572 à 1 173 Md, lignes 2023 = 2022), soldes d'avant l'audit de la Cour
+    des comptes ; B.9 du S13 sans rapport stable avec le solde TOFE (ne pas l'utiliser comme déficit). À
+    vérifier : `sn-tofe-recettes` / `sn-tofe-depenses` (plan-macro.yml) touchés ou non par ces défauts.
+    Constat (26/12) : 2023 ≠ 2022 dans les deux caches (défaut « 2023 = 2022 » absent) ; mais `sn-tofe-depenses`
+    saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
+    double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4
+    (dépenses totales) ou au TOFE DPEE ; ne pas corriger sans source.
   - [x] Socle core #197 (PR « socle-197-citations ») : marche-travail cite les décrets SMIG 96-154, 2019-103, 2023-1710 ; `cross-checks` : WDI et WEO déclarés `controle_de: sn.pib_nominal` (0,5 %). Ancien report : `uncited-volumes` et `cross-checks`
     (déclarer `controle_de`/`tolerance` au catalogue, p. ex. WDI/EDEN contre sn.pib_nominal). À traiter à la
     prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
