@@ -153,10 +153,20 @@ et de passage dans 8 chapitres fr. Écartés : pib, smig. Reste :
     498,36 (A1151) contre droits de porte 411,2 (+ PSE 18,7, COSEC 27,8, PROMAD 45,9 = 503,6, pas égal).
     Instruction du 28/12 (documentaliste, corpus seul) : INDÉCIDABLE, aucun rapport n'expose le passage.
     Pistes non vérifiées : A1112 « impôts sur les sociétés et autres entreprises » plus large que la
-    ligne IS ; code 7149 « autres impôts directs » (LFI 2024 138,3 Md) peut-être rattaché à A1112 ; total
+    ligne IS ; total
     des impôts directs 1 326,3 (tableau 3) contre A111+A112+A113 = 1 389,6 (reclassement). Non lus :
     commentaires IS des rapports T4 2024/2025, voies et moyens 2024 (détail 7149), PLFR 2026, LFI
     2021-2022, décret de nomenclature budgétaire. Voie directe : DPB du MFB (envoi à un tiers) : Décision de l'utilisateur (28/12) : pas d'envoi ; en sommeil.
+    Instruction du 28/12 (suite, documentaliste, vérifié) : piste 7149 INVALIDÉE — 138,30 Md est la
+    projection 2026 (voies et moyens PLF 2025, tableau p. 17 : « 7149 – Autres impôts directs 0 | 3,90 |
+    138,30 | 182,11 » pour 2024-2027) ; 714 = 0,06 Md en LFI 2024 (voies et moyens PLF 2024, p. 14 : CGU, CGF,
+    autres). Le rapport T4 2024 ne commente pas l'IS ; aucun tableau NBE → MSFP dans les voies et moyens
+    2021, 2022, 2024, PLFR 2026. Calcul (non preuve) : A1111 659,22 < IR 747,7 du tableau 3 (−88,5) et
+    A1112 − IS = +190,6 : reclassement probable entre A1111, A1112 et IRVM/IRCM (95,9), CFCE (50,5), non
+    établi. Douane : PSE+COSEC+PROMAD (cordon douanier, T4 2025 p. 15-16) + droits de porte = 503,6 contre
+    A1151 498,36 ; aucune combinaison partielle ne tombe juste ; écart 5,2 Md inexpliqué. IS et douane :
+    INDÉCIDABLE sur le corpus. Le rapport T4 2024 n'a pas de tableau par impôt hors de l'annexe 1 (vérifié) :
+    pas de comparaison de révisions possible. En sommeil (DPB : pas d'envoi, décision du 28/12).
 - [x] Rattachements confirmés (28/12) par le SCN 2008 (clé `scn2008`, version française) : taxe-fonciere en
   D.29 (§ 7.97 b ; propriétaires-occupants compris, § 8.63 a ; reste en D.59), droits-enregistrement en D.21
   (§ 7.96 d ; successions et donations en D.91, § 10.207). Nuance : timbres résiduels (documents officiels,
