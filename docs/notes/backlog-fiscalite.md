@@ -499,8 +499,9 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
 - [x] LFR 2026 : mise en vigueur par le décret n° 2026-2416 du 19-11-2026 (rejet de l'Assemblée) ; documentée le
   26/12 (PR lfr-2026-decret). Restent : (a) openfisca-senegal, IMF par service (1 M/10 M, 500 k/5 M, 250 k/5 M)
   si une variable de service d'immatriculation existe, sinon note au paramètre ; (b) publication du décret au
-  J.O. (n° postérieur à 7939) pour la référence officielle ; (c) capture du décret dans le corpus (~/data,
-  DÉCISION). Ancien report : à la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
-  enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 absents de vie-publique.sn ; 7922-7935 lus dans /tmp le 26/12 (rien), capture au
-  corpus = DÉCISION (relais) ; 7936-7938 absents du site.
+  J.O. (n° postérieur à 7939) pour la référence officielle ; (c) capture : FAITE le 26/12 (option A de l'utilisateur),
+  décret → corpus/senegal/sn-decret-2026-2416-lfr-2026.pdf, J.O. 7922-7930 et 7933-7935 →
+  official-gazettes/senegal/2026 (ppg-collect, provenance.csv) ; registre west-africa PR #13. Reste : OCR et
+  indexation FTS de ces 12 scans dans corpus_cache.db (calcul long, non lancé). Ancien report : à la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
+  enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 absents de vie-publique.sn ; 7922-7935 lus le 26/12 (rien), capturés le 26/12 ; 7936-7938 absents du site.
 

@@ -60,7 +60,7 @@ Compléments du 26/12 (après-midi) :
   OCR 200 dpi ; 7931 et 7932 ont une couche texte) : aucune loi de finances ni modification du CGI ou des
   cotisations ; seul texte fiscal, l'arrêté conjoint n° 019972 du 17-07-2026 fixant la liste des matériels et
   prestations agricoles exonérés de TVA (art. 361, al. 26 du CGI), J.O. 7933, p. 1726 (liste d'exonération,
-  taux inchangé ; OCR du sommaire, non vu sur l'image). Non capturés dans le corpus (écriture ~/data : décision).
+  taux inchangé ; OCR du sommaire, non vu sur l'image). Capturés le 26/12 (accord de l'utilisateur, option A).
 - **Taux CSS AT/MP et maladie (IPM) 2024-2026** : la loi 2026-19 (J.O. 7932) abroge la loi 73-37 et la loi
   75-50 (art. 326) et renvoie les taux à un arrêté du ministre (art. 74) ; aucun arrêté de taux trouvé dans les
   sommaires lus. Modèle inchangé (AT 1 à 5 % ; IPM 2 % + 2 % au minimum, plafond 250 000 F depuis 2013).
