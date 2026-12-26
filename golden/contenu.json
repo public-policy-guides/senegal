@@ -136,11 +136,11 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "1acaa35d7f741736b27f0e025824af8d601e6b5e",
-   "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
+   "empreinte": "393d52541bfc26ed2f7aa54c1dcda4bed13c2123",
+   "empreinte_cellules": "d37bef8fb836ba39bbc16a52b2c2375ddb2fbdea",
    "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
-   "mots_prose": 1417,
+   "mots_prose": 1509,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -154,17 +154,18 @@
    ]
   },
   "fr/fiscalite/_annexe_pib.html": {
-   "empreinte": "7b4db24258c7547ffbd8412a537a6f9e7d666d33",
+   "empreinte": "833c07fb1fceecb93ffcfeec439cc00d9c9a04b8",
    "empreinte_cellules": "73bc3d4f26172827e3d18a480a80a55584ddee58",
-   "empreinte_titres": "7e9e615457c6b1bc6ac21e0eae192804a3deafcd",
+   "empreinte_titres": "2db4db6661a02a9be7d3dac129a05d0c86eb05b8",
    "figures": 3,
-   "mots_prose": 1196,
+   "mots_prose": 1368,
    "n_cellules": 446,
    "titres": [
     "Table des matières",
     "Annexe B — Annexe — Le produit intérieur brut",
     "B.1 Les bases 2014 et 2021",
-    "B.2 Le PIB sur longue période : toutes les bases ensemble"
+    "B.2 Le PIB sur longue période : toutes les bases ensemble",
+    "B.3 Le PIB retenu pour les ratios"
    ]
   },
   "fr/fiscalite/_annexe_series_longues.html": {
@@ -311,11 +312,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "b019a6428a6c83ad0055deff2d911de53475415a",
-   "empreinte_cellules": "04362c8a350b384f0c13d7c5cf8eb4113ab50df5",
+   "empreinte": "1944d8ba67cabeeb1f42d490be16dbd416dbc6b0",
+   "empreinte_cellules": "361021a491e83ced42729fe06a5573d14fa15afb",
    "empreinte_titres": "07ca715a8fb1bdd46e1acf890d4e198e8c2f42bc",
    "figures": 1,
-   "mots_prose": 4145,
+   "mots_prose": 4209,
    "n_cellules": 319,
    "titres": [
     "Table des matières",
@@ -352,11 +353,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "af23201df911a4c6475d29dda285a70beed85960",
-   "empreinte_cellules": "9426189b3ee98f879f877719976a13ba5b09bc60",
+   "empreinte": "376563ef727b9749e0dca9ddbf8634eebf33ab3e",
+   "empreinte_cellules": "aea23e0658f68c9d0c98a636db503d80d700268e",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1269,
+   "mots_prose": 1336,
    "n_cellules": 68,
    "titres": [
     "Table des matières",

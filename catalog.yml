@@ -35,6 +35,24 @@
     - Révision par rapport à la base 2014 de +13,5 % (2021) à +20,5 % (2014), +16,7 % en moyenne
       2014-2021, conforme à la note de rétropolation de l'ANSD (sept. 2026).
 
+- id: sn.pib_nominal_normalisation
+  titre: PIB nominal de normalisation (base officielle la plus récente pour chaque année)
+  unite: milliards FCFA
+  perimetre: Sénégal
+  frequence: A
+  base: "par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978"
+  famille: pib_nominal_normalisation
+  sources:
+    - nom: ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés)
+      url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
+      consulte_le: 2026-12-03
+    - nom: UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977)
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-nominal-normalisation.csv. Dénominateur des ratios au PIB (décision de l''auteur du 26/12, Q87 a) : chaque année prend la base officielle la plus récente qui la couvre, sans coefficient de raccord. Un segment est remplacé dès qu''une rétropolation officielle paraît (l''ANSD annonce celle de 1999-2013 en base 2021).'
+    - 'Ruptures (ampleur mesurée l''année de la rupture, à titre d''information) : 2014, base 2021 contre base 2014, +20,5 % ; 1999, base 2014 contre base 1999, +22,6 % ; 1996, base 1999 contre base 1987, +8,9 % ; 1979, base 1987 contre base 1977, +0,7 %. Aucun ratio ni aucune croissance ne se compare d''un côté à l''autre d''une rupture.'
+
 - id: sn.pib_volume
   titre: PIB en volume (base 2014)
   unite: milliards FCFA (prix de référence 2014)

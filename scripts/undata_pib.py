@@ -85,6 +85,29 @@ def agregats(dossier: Path, groupe: int = 101) -> dict[tuple[str, str], dict[int
     return out
 
 
+# (fichier du cache, base) par ordre de priorité : la base la plus récente d'abord.
+NORMALISATION = [("sn-pib-nominal-base2021", "2021"), ("sn-pib-nominal", "2014"),
+                 ("sn-pib-nominal-undata-scn93", "1999"), ("sn-pib-nominal-undata-scn68-s30", "1987"),
+                 ("sn-pib-nominal-undata-scn68-s20", "1977")]
+
+
+def normalisation() -> None:
+    """Écrit `sn-pib-nominal-normalisation` (base officielle la plus récente pour chaque année)."""
+    lignes: dict[int, dict] = {}
+    for nom, base in NORMALISATION:
+        with open(CACHE / f"{nom}.csv", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                y = int(r["periode"])
+                if y not in lignes:
+                    lignes[y] = {"periode": y, "valeur": r["valeur"], "base": base, "source": r["source"]}
+    _ecrire(CACHE / "sn-pib-nominal-normalisation.csv", [lignes[y] for y in sorted(lignes)],
+            ["periode", "valeur", "base", "source"])
+    bornes: dict[str, list[int]] = {}
+    for y in sorted(lignes):
+        bornes.setdefault(lignes[y]["base"], []).append(y)
+    print("sn-pib-nominal-normalisation : " + " ; ".join(f"base {b} {min(a)}-{max(a)}" for b, a in bornes.items()))
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--dossier", type=Path, default=DEFAUT)
@@ -171,6 +194,10 @@ def main(argv: list[str] | None = None) -> int:
             ["option", "ancre", "segment", "statut", "annees_communes", "coefficient", "ratio_min", "ratio_max",
              "ecart_max_pct"])
     print(f"raccord : {len(diag)} lignes de diagnostic (aucune série raccordée écrite)")
+
+    # 4. PIB de normalisation par période (décision Q87 a, 26/12) : chaque année prend la base officielle la plus
+    # récente qui la couvre, sans coefficient ; la colonne base porte la rupture.
+    normalisation()
     return 1 if n_ecart and any(r["controle"] != "PIB = P.3 + P.5 + P.6 - P.7" and r["statut"] == "ecart"
                                 for r in ctl) else 0
 

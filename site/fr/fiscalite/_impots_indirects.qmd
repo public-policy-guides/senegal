@@ -47,7 +47,7 @@ budgétaire du ministère des Finances et du Budget, pour la TVA plus bas
 (@sec-tva-rendement-execution), pour les droits de douane, les droits d'accises, les droits
 d'enregistrement, l'impôt sur le revenu et l'impôt sur les sociétés dans leurs sections. On présente d'abord le rendement des recettes fiscales et sa part dans les
 **recettes totales** et dans le **PIB**, pour les seules années où **les deux séries existent**.
-Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD en base 2014 [@ansd2024cn] ; le montant observé, en prix courants, figure dans l'onglet Données.
+Les recettes viennent du TOFE du Sénégal publié par la BCEAO [@bceaoeden], le PIB nominal des comptes nationaux de l'ANSD dans la base la plus récente qui couvre l'année, la base 2021 depuis 2014 [@ansd2026cn] ; le montant observé, en prix courants, figure dans l'onglet Données.
 
 {{< include _gen/indirects-tva-rendement.md >}}
 
