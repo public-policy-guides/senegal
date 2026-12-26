@@ -9,7 +9,8 @@ nationale. Pour le Sénégal, la table 1.1 (emplois du PIB, prix courants) conti
 - série 100 (SCN 1993) : 1996-2014 (la série « base 1999 », que le guide n'avait pas pu lire ailleurs) ;
 - série 1000 (SCN 2008) : 1999-2024, égale à la base 2014 de l'ANSD (`sn-pib-nominal`) à l'arrondi.
 
-Le script écrit les trois anciennes séries **brutes** (chacune dans sa base, sans raccord) dans
+Années de base (colonne « Base Year » de la table 1.2) : 1977, 1987, 1999 et 2014. Le script écrit les trois
+anciennes séries **brutes**, en valeur (table 1.1) et en volume (table 1.2), (chacune dans sa base, sans raccord) dans
 `data/seriescache/`, et deux fichiers de contrôle dans `data/controles/` :
 
 - `sn-pib-undata-controles.csv` : égalité série 1000 = ANSD base 2014, séries SCN 1968 face à EDEN, identité
@@ -43,11 +44,19 @@ URL = "https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a6
 SOURCE = "UNdata, National Accounts Official Country Data, table 1.1, Sénégal, série {s} ({sna}), capture du 2026-12-26"
 
 # série UNdata -> (fichier, libellé de base)
+# Années de base : colonne « Base Year » de la table 1.2 (20 : 1977, 30 : 1987, 100 : 1999, 1000 : 2014).
 ANCIENNES = {
-    "20": ("sn-pib-nominal-undata-scn68-s20", "SCN 1968, série UNdata 20 (base non publiée)"),
-    "30": ("sn-pib-nominal-undata-scn68-s30", "SCN 1968, série UNdata 30 (base non publiée)"),
-    "100": ("sn-pib-nominal-undata-scn93", "SCN 1993, série UNdata 100 (base 1999)"),
+    "20": ("sn-pib-nominal-undata-scn68-s20", "SCN 1968, base 1977 (série UNdata 20)"),
+    "30": ("sn-pib-nominal-undata-scn68-s30", "SCN 1968, base 1987 (série UNdata 30)"),
+    "100": ("sn-pib-nominal-undata-scn93", "SCN 1993, base 1999 (série UNdata 100)"),
 }
+VOLUMES = {
+    "20": ("sn-pib-volume-undata-scn68-s20", "SCN 1968, prix de 1977 (série UNdata 20)"),
+    "30": ("sn-pib-volume-undata-scn68-s30", "SCN 1968, prix de 1987 (série UNdata 30)"),
+    "100": ("sn-pib-volume-undata-scn93", "SCN 1993, prix de 1999 (série UNdata 100)"),
+}
+SOURCE_VOL = ("UNdata, National Accounts Official Country Data, table 1.2, Sénégal, série {s} ({sna}), "
+              "capture du 2026-12-26")
 TOLERANCE = 0.15  # milliards : arrondi au dixième des deux côtés, plus marge
 
 
@@ -64,10 +73,10 @@ def _ecrire(chemin: Path, lignes: list[dict], champs: list[str]) -> None:
         w.writerows(lignes)
 
 
-def agregats(dossier: Path) -> dict[tuple[str, str], dict[int, float]]:
-    """{(série, code SCN): {année: milliards FCFA}} pour la table 1.1."""
+def agregats(dossier: Path, groupe: int = 101) -> dict[tuple[str, str], dict[int, float]]:
+    """{(série, code SCN): {année: milliards FCFA}} pour la table 1.1 (101) ou 1.2 (102)."""
     out: dict[tuple[str, str], dict[int, float]] = {}
-    for r in tidy(dossier, 101, 686):
+    for r in tidy(dossier, groupe, 686):
         if r["value"] is None or r["currency"] != "CFA franc":
             continue
         if r["code"] == "P.3" and r["item"] != "Final consumption expenditure":
@@ -91,6 +100,14 @@ def main(argv: list[str] | None = None) -> int:
                  for y, v in sorted(pib.items())],
                 ["periode", "valeur", "base", "source"])
         print(f"{nom}: {min(pib)}-{max(pib)}")
+    vol = agregats(a.dossier, 102)
+    for s, (nom, base) in VOLUMES.items():
+        pib = vol[(s, "B.1*g")]
+        _ecrire(CACHE / f"{nom}.csv",
+                [{"periode": y, "valeur": f"{v:.1f}", "base": base, "source": SOURCE_VOL.format(s=s, sna=sna[s])}
+                 for y, v in sorted(pib.items())],
+                ["periode", "valeur", "base", "source"])
+        print(f"{nom}: {min(pib)}-{max(pib)}")
 
     # 2. contrôles
     ansd14 = _lire_cache("sn-pib-nominal")
@@ -102,6 +119,15 @@ def main(argv: list[str] | None = None) -> int:
             ctl.append({"controle": "serie 1000 = ANSD base 2014", "serie": "1000", "annee": y,
                         "valeur": f"{v:.1f}", "reference": f"{ansd14[y]:.1f}", "ecart": f"{e:.1f}",
                         "statut": "ok" if abs(e) <= TOLERANCE else "ecart"})
+    vol14 = _lire_cache("sn-pib-volume")
+    for y, v in sorted(vol[("1000", "B.1*g")].items()):
+        if y in vol14:
+            e = v - vol14[y]
+            # 2022-2023 : millésime UNdata autre que l'édition ANSD de déc. 2024 (écart ≤ 0,02 %)
+            ok = abs(e) <= TOLERANCE or (y >= 2022 and abs(e) <= 0.0002 * vol14[y])
+            ctl.append({"controle": "volume serie 1000 = ANSD base 2014", "serie": "1000", "annee": y,
+                        "valeur": f"{v:.1f}", "reference": f"{vol14[y]:.1f}", "ecart": f"{e:.1f}",
+                        "statut": "ok" if ok else "ecart"})
     for s in ("20", "30"):
         for y, v in sorted(ag[(s, "B.1*g")].items()):
             if y in eden and y < 1990:

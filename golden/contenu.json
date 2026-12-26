@@ -154,14 +154,17 @@
    ]
   },
   "fr/fiscalite/_annexe_pib.html": {
-   "empreinte": "4e807bb6eb81eb64caffaf6e92a87819807b41da",
-   "empreinte_cellules": "c1f34364f4b57f8f948d6a0ad0ae7523157ce868",
-   "empreinte_titres": "1489226a5f01c83e5d97f04c49c68200add86a46",
-   "figures": 2,
-   "mots_prose": 536,
-   "n_cellules": 104,
+   "empreinte": "42cc37ddaa1a8abf77c18dcdb182af5807a58636",
+   "empreinte_cellules": "c1bcf6a3ea0b7ac76879d52ebcccb11fbe204d2e",
+   "empreinte_titres": "b3ad05f60d9408dd4c488686ef55bb475b73d649",
+   "figures": 3,
+   "mots_prose": 1070,
+   "n_cellules": 379,
    "titres": [
-    "Annexe B — Annexe — Le produit intérieur brut"
+    "Table des matières",
+    "Annexe B — Annexe — Le produit intérieur brut",
+    "B.1 Les bases 2014 et 2021",
+    "B.2 Avant 1999 : les comptes transmis aux Nations unies"
    ]
   },
   "fr/fiscalite/_annexe_series_longues.html": {
