@@ -91,6 +91,23 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
     double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4
     (dépenses totales) ou au TOFE DPEE ; ne pas corriger sans source.
+    Piste (26/12, 15 min) : RTEB T4 2019, p. de synthèse (ligne 85 du texte) : TOTAL DEPENSES exécuté = 3 998,75 Md
+    (budget général 3 888,53 + comptes spéciaux 110,23), proche de l'EDEN 2019 (3 994,7) ; 2020 : 3 909,83 (RTEB
+    T4 2020) contre 4 318,5 (EDEN), donc pas une simple bascule au périmètre budgétaire. Indécidable sans le TOFE
+    DPEE (dépenses totales et prêts nets 2018-2020). Effet : figures « en % des dépenses de l'État »
+    (rendement-fiscal, fiscalite-weight) sous-estimées dès 2019 si l'EDEN est gonflé.
+    Confirmé par core-uemoa (comptes-nationaux-longs.md § 6, verifie) : tableau 2 d'EDEN incohérent après 2018
+    (D1 > D2 de 572 à 1 173 Md, prêts nets nuls, mélange de millésimes probable) ; le FMI (CR 22/8, tableau 4,
+    GFSM 2001) reprend le solde TOFE mais donne ses propres dépenses (copies web.archive.org, non capturées).
+  - [ ] **DÉCISION (auteur)** : dénominateur `depenses_etat` après 2018.
+    A. statu quo avec avertissement dans la légende (zéro travail ; chiffre probablement faux publié).
+    B. remplacer 2019-2024 par les dépenses totales des rapports d'exécution T4 (corpus déjà capturé, source
+       nationale) : périmètre budgétaire (budget général + comptes spéciaux), pas « dépenses totales et prêts nets »
+       du TOFE : rupture de champ à 2019 à signaler.
+    C. arrêter la vue « en % des dépenses de l'État » à 2018 tant qu'un TOFE cohérent (DPEE, ou FMI CR capturé)
+       manque.
+    Recommandation : C (pas de chiffre douteux publié, pas de rupture de champ) ; B si l'auteur tient à la vue
+    récente ; changerait si le TOFE DPEE 2019-2024 devient lisible.
   - [x] Socle core #197 (PR « socle-197-citations ») : marche-travail cite les décrets SMIG 96-154, 2019-103, 2023-1710 ; `cross-checks` : WDI et WEO déclarés `controle_de: sn.pib_nominal` (0,5 %). Ancien report : `uncited-volumes` et `cross-checks`
     (déclarer `controle_de`/`tolerance` au catalogue, p. ex. WDI/EDEN contre sn.pib_nominal). À traiter à la
     prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
