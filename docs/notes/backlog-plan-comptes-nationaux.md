@@ -59,15 +59,20 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     C. Rien de raccordé : segments bruts seulement (état atteint). + aucun chiffre fabriqué ; − pas de série continue.
     Recommandation : A, avec l'ancre « moyenne » (dispersion 5,4 % contre 8,7 % à l'ancre la plus ancienne) ;
     B deviendrait préférable si l'ANSD publiait une rétropolation de la base 2021 avant 2014.
-  - [ ] Volumes (table 1.2) : captures UNdata inutilisables (colonne « Base Year » à la place de la valeur),
-    signalé à core-uemoa le 26/12 ; à reprendre après nouvelle capture.
+  - [x] Volumes (table 1.2, recapturée par core-uemoa, Q84 a ; lecteur core #198) : `sn-pib-volume-undata-*`
+    (prix de 1977, 1987, 1999) au catalogue (famille `pib_volume_long`) ; série 1000 = `sn-pib-volume` à
+    l'arrondi 1999-2021, ≤ 0,02 % en 2022-2023 (autre millésime). Années de base (colonne « Base Year ») :
+    20 → 1977, 30 → 1987, 100 → 1999, 1000 → 2014 (libellés du catalogue mis à jour).
+  - [x] Annexe PIB : § `sec-pib-undata` (figure `fig-pib-nominal-undata`, quatre bases côte à côte, sans
+    raccord), clé `unsdsna` (fiscalite/references.json). Aucune série raccordée tant que la DÉCISION ci-dessus
+    n'est pas prise.
   - [ ] Table 4.5 (S13, 1990-2006 et 2014-2022) non capturée (session sources ; écriture ~/data).
   - [x] Socle core #197 (PR « socle-197-citations ») : marche-travail cite les décrets SMIG 96-154, 2019-103, 2023-1710 ; `cross-checks` : WDI et WEO déclarés `controle_de: sn.pib_nominal` (0,5 %). Ancien report : `uncited-volumes` et `cross-checks`
     (déclarer `controle_de`/`tolerance` au catalogue, p. ex. WDI/EDEN contre sn.pib_nominal). À traiter à la
     prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
   - Règle roadmap (Q83 a) : SHA256SUMS d'un corpus supprimé par la session qui tient le dossier, après
     provenance.csv + `ppg-catalog check` propre + core #195 ; accord de l'auteur à chaque suppression. Le guide ne
-    tient aucun dossier de ~/data : sans objet ici sauf délégation. Suppressions suspendues par roadmap le 26/12 (data-guard laisse passer `rm`).
+    tient aucun dossier de ~/data : sans objet ici sauf délégation. (Suspension du 26/12 levée le même jour.) Corpus `corpus/senegal` : tenu par la session sources ; le guide y a seulement copié des rapports (27/12).
 
 ## Notes d'environnement
 

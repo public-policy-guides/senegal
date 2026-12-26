@@ -24,6 +24,31 @@ serie 1000 = ANSD base 2014,1000,2020,14119.4,14119.4,0.0,ok
 serie 1000 = ANSD base 2014,1000,2021,15261.1,15261.1,0.0,ok
 serie 1000 = ANSD base 2014,1000,2022,17330.1,17330.1,0.0,ok
 serie 1000 = ANSD base 2014,1000,2023,18619.5,18619.5,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,1999,5884.3,5884.3,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2000,6113.0,6113.0,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2001,6376.6,6376.6,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2002,6380.9,6380.9,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2003,6737.9,6737.9,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2004,7050.8,7050.8,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2005,7354.7,7354.7,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2006,7526.1,7526.1,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2007,7738.9,7738.9,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2008,8025.4,8025.4,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2009,8246.3,8246.3,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2010,8525.9,8525.9,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2011,8639.7,8639.7,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2012,8985.5,8985.5,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2013,9202.3,9202.3,-0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2014,9775.0,9775.0,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2015,10397.4,10397.4,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2016,11058.3,11058.3,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2017,11877.4,11877.4,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2018,12614.9,12614.9,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2019,13196.9,13196.9,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2020,13374.0,13374.0,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2021,14249.2,14249.2,0.0,ok
+volume serie 1000 = ANSD base 2014,1000,2022,14799.9,14797.9,2.0,ok
+volume serie 1000 = ANSD base 2014,1000,2023,15430.0,15427.9,2.1,ok
 SCN 1968 face a EDEN avant 1990,20,1970,240.1,241.5,-1.4,ok
 SCN 1968 face a EDEN avant 1990,20,1971,247.2,248.4,-1.2,ok
 SCN 1968 face a EDEN avant 1990,20,1972,273.6,275.1,-1.5,ok

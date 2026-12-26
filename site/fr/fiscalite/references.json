@@ -1103,6 +1103,26 @@
       "publisher": "Direction générale du Budget",
       "publisher-place": "Dakar",
       "URL": "https://budget.sec.gouv.sn/documents/public_download/675c7019-0058-4ce7-a5da-48da0a2a028a/telechargement"
+    },
+    {
+      "id": "unsdsna",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "Nations unies, Division de statistique"
+        }
+      ],
+      "title": "National Accounts Official Country Data (UNdata), tables 1.1 et 1.2 — Sénégal",
+      "URL": "https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            26
+          ]
+        ]
+      }
     }
   ]
 }

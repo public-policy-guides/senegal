@@ -189,11 +189,11 @@
     - 'Snapshot data/seriescache/sn-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). 1999-2023 = ANSD base 2014 ; avant 1999, rétropolation FMI (1990 : 1 927 contre 2 139 dans EDEN et 2 012 dans WDI).'
 
 - id: sn.pib_nominal_undata_scn68_s20
-  titre: PIB nominal, SCN 1968 (UNdata, série 20)
+  titre: PIB nominal, SCN 1968, base 1977 (UNdata, série 20)
   unite: milliards FCFA
   perimetre: Sénégal
   frequence: A
-  base: "SCN 1968, série UNdata 20"
+  base: "SCN 1968, base 1977 (série UNdata 20)"
   famille: pib_nominal_long
   sources:
     - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Sénégal, série 20
@@ -205,11 +205,11 @@
     - 'Égale au segment EDEN 1970-1978 relevé de 0,4 à 0,8 % ; PIB = somme des emplois vérifiée chaque année.'
 
 - id: sn.pib_nominal_undata_scn68_s30
-  titre: PIB nominal, SCN 1968 (UNdata, série 30)
+  titre: PIB nominal, SCN 1968, base 1987 (UNdata, série 30)
   unite: milliards FCFA
   perimetre: Sénégal
   frequence: A
-  base: "SCN 1968, série UNdata 30"
+  base: "SCN 1968, base 1987 (série UNdata 30)"
   famille: pib_nominal_long
   sources:
     - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Sénégal, série 30
@@ -225,7 +225,7 @@
   unite: milliards FCFA
   perimetre: Sénégal
   frequence: A
-  base: "SCN 1993, série UNdata 100 (base 1999)"
+  base: "SCN 1993, base 1999 (série UNdata 100)"
   famille: pib_nominal_long
   sources:
     - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Sénégal, série 100
@@ -235,6 +235,52 @@
     - 'Snapshot data/seriescache/sn-pib-nominal-undata-scn93.csv (pages UNdata capturées le 26/12/2026). 1996-2014.'
     - 'UNdata rediffuse les comptes transmis par le Sénégal à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base.'
     - 'Chevauche la base 2014 de l''ANSD sur 1999-2014 : rapport base 2014 / série 100 de 1,226 (1999) à 1,333 (2001), 1,265 en moyenne. La série 1000 de la même table (SCN 2008, 1999-2024) est la base 2014 de l''ANSD (sn.pib_nominal) à l''arrondi.'
+
+- id: sn.pib_volume_undata_scn68_s20
+  titre: PIB en volume, SCN 1968, prix de 1977 (UNdata, série 20)
+  unite: milliards FCFA (prix de l'année de base)
+  perimetre: Sénégal
+  frequence: A
+  base: "SCN 1968, prix de 1977 (série UNdata 20)"
+  famille: pib_volume_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.2 (groupe 102), Sénégal, série 20
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a102%3bcountry_code%3a686
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-volume-undata-scn68-s20.csv (pages UNdata capturées le 26/12/2026). 1970-1979. Année de base lue dans la colonne « Base Year » de la table.'
+    - 'Série brute, aux prix de sa propre année de base, jamais raccordée : n''en tirer de croissance qu''à l''intérieur de la série.'
+
+- id: sn.pib_volume_undata_scn68_s30
+  titre: PIB en volume, SCN 1968, prix de 1987 (UNdata, série 30)
+  unite: milliards FCFA (prix de l'année de base)
+  perimetre: Sénégal
+  frequence: A
+  base: "SCN 1968, prix de 1987 (série UNdata 30)"
+  famille: pib_volume_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.2 (groupe 102), Sénégal, série 30
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a102%3bcountry_code%3a686
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-volume-undata-scn68-s30.csv (pages UNdata capturées le 26/12/2026). 1979-2000. Année de base lue dans la colonne « Base Year » de la table.'
+    - 'Série brute, aux prix de sa propre année de base, jamais raccordée : n''en tirer de croissance qu''à l''intérieur de la série.'
+
+- id: sn.pib_volume_undata_scn93
+  titre: PIB en volume, SCN 1993, prix de 1999 (UNdata, série 100)
+  unite: milliards FCFA (prix de l'année de base)
+  perimetre: Sénégal
+  frequence: A
+  base: "SCN 1993, prix de 1999 (série UNdata 100)"
+  famille: pib_volume_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.2 (groupe 102), Sénégal, série 100
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a102%3bcountry_code%3a686
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/sn-pib-volume-undata-scn93.csv (pages UNdata capturées le 26/12/2026). 1996-2014. Année de base lue dans la colonne « Base Year » de la table.'
+    - 'Série brute, aux prix de sa propre année de base, jamais raccordée : n''en tirer de croissance qu''à l''intérieur de la série.'
+    - 'La série 1000 de la même table (SCN 2008, prix de 2014) est le PIB en volume base 2014 de l''ANSD (sn.pib_constant) à l''arrondi sur 1999-2021 ; 2022-2023 diffèrent de 0,02 % au plus (autre millésime).'
 
 - id: sn.ansd_s1_base2014
   titre: Comptes non financiers, S1 Économie totale (base 2014, SCN 2008)
