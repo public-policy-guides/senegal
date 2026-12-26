@@ -157,6 +157,8 @@
     - 'Segment ancien identifié (26/12, d''après les comptes transmis aux Nations unies) : 1979-1989 = SCN 1968, série UNdata 30, à ±0,5 Md près ; 1970-1978 = série UNdata 20 relevée de 0,4 à 0,8 %. Le saut de 1990 est donc le passage du SCN 1968 à un segment plus récent.'
 
 - id: sn.pib_nominal_wdi
+  controle_de: sn.pib_nominal
+  tolerance: 0.5
   titre: PIB nominal, série longue Banque mondiale (WDI)
   unite: milliards FCFA
   perimetre: Sénégal
@@ -171,6 +173,8 @@
     - 'Snapshot data/seriescache/sn-pib-nominal-wdi.csv. 1960-2025, sans saut en 1990. 1999-2023 = ANSD base 2014 (sn.pib_nominal) ; avant 1999, proche de l''ancien segment EDEN 1990-1998 (base 1999 / SCN 93 probable) et rétropolé au-delà par la Banque mondiale (méthode de raccord non documentée). 2024-2025 : estimations, à ne pas prendre.'
 
 - id: sn.pib_nominal_weo
+  controle_de: sn.pib_nominal
+  tolerance: 0.5
   titre: PIB nominal, série longue FMI (WEO avril 2026)
   unite: milliards FCFA
   perimetre: Sénégal

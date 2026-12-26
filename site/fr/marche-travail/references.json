@@ -274,6 +274,60 @@
       ],
       "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
       "URL": "https://edenpub.bceao.int/"
+    },
+    {
+      "id": "decret96-154",
+      "type": "legislation",
+      "title": "Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels et agricoles garantis",
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            2,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "container-title": "Journal officiel n° 5676 du 24 février 1996, p. 99-100",
+      "URL": "https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf",
+      "title-short": "Décret n° 96-154"
+    },
+    {
+      "id": "decret2019-103",
+      "type": "legislation",
+      "title": "Décret n° 2019-103 du 16 janvier 2019 fixant les salaires minima interprofessionnel et agricole garantis",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            16
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "container-title": "Journal officiel n° 7183 du 1er juin 2019, p. 965-966",
+      "URL": "https://www.vie-publique.sn/docs/83be1bcf-5a98-4ab9-ba06-d99a13de6b26/JO-7183-du-01-juin-2019.pdf",
+      "title-short": "Décret n° 2019-103"
+    },
+    {
+      "id": "decret2023-1710",
+      "type": "legislation",
+      "title": "Décret n° 2023-1710 du 7 août 2023 fixant le SMIG et le SMAG",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            8,
+            7
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "container-title": "Journal officiel n° 7653 du 19 août 2023, p. 1026-1027",
+      "URL": "https://www.vie-publique.sn/docs/415116f6-662a-470c-8d17-011222e59ac9/JO-7653-du-19-aout-2023.pdf",
+      "title-short": "Décret n° 2023-1710"
     }
   ]
 }
