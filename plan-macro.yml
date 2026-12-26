@@ -17,8 +17,8 @@ pays: SN
 # Exception (Q87 a, point 3) : un relevé documentaire garde le PIB de son document (`serie_pib` du rattachement) ;
 # les comptes des secteurs (base 2014) ont leur propre plan, plan-comptes-secteurs.yml.
 serie_pib: sn-pib-nominal-normalisation
-# base_pib : base des lignes de rendement sans base (séries budgétaires) ; elles commencent toutes après 2014.
-# Une ligne antérieure à 2014 serait ignorée (le socle ne lit pas encore la base de la période : signalé).
+# base_pib : base des lignes de rendement sans base (séries budgétaires) quand elle couvre la période ; sinon le
+# socle prend la base la plus récente qui la couvre (core #217).
 base_pib: 2021
 serie_tofe: sn-tofe-recettes
 # Opérations des comptes (P9, 22/12) : ANSD, comptes des secteurs institutionnels, base 2014,

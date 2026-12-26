@@ -1,5 +1,8 @@
 # Backlog — période coloniale (avant 1960) dans les repères Sénégal
 
+> Dates : les mentions du 27/12 au 31/12/2026 sont des étiquettes de session erronées (vérifié le
+> 26/12/2026 : aucun commit après cette date) ; l'historique git fait foi pour dater une entrée.
+
 Ouvert à partir du chantier tunisien (`../tunisia/docs/notes/backlog-periode-coloniale.md`) et de la note
 `~/projets/sources-afrique-ouest/docs/notes/cogneau-finances-coloniales.md`. **Plan validé par l'humain**
 (recommandations Q1-Q3 suivies) ; rien n'est encore engagé dans `site/`.

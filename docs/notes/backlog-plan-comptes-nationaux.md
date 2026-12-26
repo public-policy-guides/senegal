@@ -1,5 +1,8 @@
 # Backlog — plan « comptes nationaux » (macro)
 
+> Dates : les mentions du 27/12 au 31/12/2026 sont des étiquettes de session erronées (vérifié le
+> 26/12/2026 : aucun commit après cette date) ; l'historique git fait foi pour dater une entrée.
+
 Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
 `site/comptes-nationaux-plan.qmd`, `plan-macro.yml`).
 
@@ -61,7 +64,8 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     fiscalité », « rendement fiscal » et `fig-recettes-pib` en base 2021 dès 2014 (recettes fiscales/PIB 2022 :
     17,6 → 15,9 %) ; (3) cotisations S13 (comptes des secteurs, base 2014) gardent le PIB base 2014 :
     `plan-comptes-secteurs.yml` (weight.plan du volume cotisations-sociales).
-  - [ ] Socle (à signaler à core) : avec un `serie_pib` multi-base, les lignes de rendement sans base sont
+  - [x] Socle, fait (core #217, ppg-core 2257c27, 26/12 : base_pib si elle couvre la période, sinon la base
+    la plus récente qui la couvre). Ancien report : avec un `serie_pib` multi-base, les lignes de rendement sans base sont
     toutes divisées par le PIB de `base_pib` ; il faudrait prendre la base de la période (sinon une série
     budgétaire antérieure à 2014 perd ses ratios). Sans effet aujourd'hui (séries budgétaires ≥ 2015).
   - [ ] Quand l'ANSD publiera la rétropolation 1999-2013 en base 2021 (annoncée, note de sept. 2026 p. 23) :
