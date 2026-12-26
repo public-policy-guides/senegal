@@ -61,6 +61,10 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   (janv.-avr. 2003), 6168-6198 (juil.-déc. 2004), 2002 et 1994-2001 (pour le 7 %). L'absence aux sommaires ne
   prouve rien (décret non publié, intitulé général « modifiant le décret 75-455 », circulaire CSS). Pistes : texte
   intégral 250 dpi des décrets de 2004 visant l'art. 137 ; décret SMIG 2003-2004. Option A maintenue.
+  Lot 2 du 28/12 (documentaliste, même méthode) : n° 6081-6099 (2003) et 6168-6198 (2004), 50 sommaires, AUCUN
+  texte (faux positifs : prix plafond des hydrocarbures 6171, 6086, 6087, 6096, 6099). Couverture : 6081-6198 sauf
+  6130, 6149, 6151 (sans PDF). Restent : J.O. 2005 (2 250 F), 2002 et 1994-2001 (7 %), texte intégral des décrets
+  2004. Rendement nul sur deux lots : en sommeil.
 - [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
 - [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
   1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
