@@ -1,7 +1,7 @@
 # Bilan chronologique des manques — Sénégal (guide, modèle, lab), 28/12/2026
 
 Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (repères socio-fiscaux), au **modèle**
-(openfisca-senegal 0.29.15) et au **lab** (instances publique et protégée). Sources : backlogs du guide
+(openfisca-senegal 0.29.16) et au **lab** (instances publique et protégée). Sources : backlogs du guide
 (`docs/notes/backlog-*.md`), `docs/notes/depouillement-ir-tva-2020-2026.md`, backlog de deploy
 (`public-policy-labs/deploy/docs/notes/backlog.md`), vérifications du 28/12 sur le modèle.
 « En sommeil » = sans source trouvée après recherches bornées ; « décision » = tranchée par l'utilisateur.
@@ -33,7 +33,9 @@ Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (r
 - **Modèle**
   - **Bogue bloquant (vérifié le 28/12)** : `salaire_brut` (`inversion.py`) n'a qu'une formule, celle de
     l'ancien CGI, qui lit `abattement_forfaitaire` (sans valeur depuis 2013) → `ParameterNotFoundError` pour
-    toute année ≥ 2013. Bloque l'inversion net → brut de l'EHCVM 2021 (LAB-24). Correctif en cours.
+    toute année ≥ 2013. Bloquait l'inversion net → brut de l'EHCVM 2021 (LAB-24). **Corrigé dans 0.29.16** (PR #149, PyPI) : formule
+    CGI 2012 exacte ; au passage, la branche « cadre » (toutes années) appliquait le barème des cotisations au lieu
+    de son inverse → résultats changés pour les cadres sur l'ESPS 2011 (deploy prévenu pour Q23).
   - Pas de paramètre de prestation (familiales, retraites) : rien à créer sans texte daté.
   - Indépendants : CGU seule ; BIC hors modèle (décision A du 28/12).
 - **Lab** : EHCVM Sénégal 2021 bloquée (bogue ci-dessus, puis harmonisation TaxeIneq : transferts publics, CGU,
