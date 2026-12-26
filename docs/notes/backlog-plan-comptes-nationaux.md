@@ -38,6 +38,37 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
   1999-2023) et `sn-pib-nominal-base2021` (2014-2025) depuis l'ANSD ; ratio recettes/PIB affiché
   par base. `socle.plan` (`serie_pib`) ne connaît encore qu'une série de PIB : le rendre multi-base.
 
+- **Comptes nationaux longs (chantier core-uemoa, Q63 a, D4 : intégration au guide)** (26/12, branche
+  `pib-long-undata`) :
+  - [x] `scripts/undata_pib.py` (ppg-undata-sna, table 1.1) : séries brutes `sn-pib-nominal-undata-scn68-s20`
+    (1970-1979), `-scn68-s30` (1979-2000), `-scn93` (SCN 1993, base 1999, 1996-2014), au catalogue (famille
+    `pib_nominal_long`) ; contrôles `data/controles/sn-pib-undata-controles.csv` (123 lignes, 0 écart : série
+    1000 = ANSD base 2014 à l'arrondi 1999-2023 ; série 30 = EDEN 1979-1989 à ±0,5 Md ; PIB = somme des emplois) ;
+    diagnostic de raccord `sn-pib-undata-raccord.csv` ; test `tests/test_undata_pib.py`. La « base non identifiée »
+    d'EDEN avant 1990 est le SCN 1968 (caveat ajouté).
+  - [ ] **DÉCISION (utilisateur)** : série longue raccordée (méthode B, ppg-splice) — quelle base de référence ?
+    Contexte : le guide juxtapose bases 2014 et 2021 par choix (04/12, « jamais raccordées ») ; D1 B dit « la base
+    la plus récente fait foi ». Rapport base 2021 / base 2014 : 1,205 (2014) → 1,108 (2022), écart 8 % ; base 2014
+    / SCN 1993 : 1,226 (1999) à 1,333 (2001), écart 8,7 %.
+    A. Référence base 2014 (1970-2023), ancre = moyenne des années communes ; base 2021 laissée à côté.
+       + garde la juxtaposition 2014/2021 du guide, un seul raccord fragile de moins ; − s'arrête en 2023, contraire
+       à la lettre de D1 B.
+    B. Référence base 2021 (1970-2025), chaînage complet. + conforme à D1 B, va jusqu'en 2025 ; − enchaîne trois
+       coefficients (≈ 1,6 au total avant 1996) et un raccord 2014/2021 dont le rapport dérive de 8 % ; renverse le
+       choix du 04/12.
+    C. Rien de raccordé : segments bruts seulement (état atteint). + aucun chiffre fabriqué ; − pas de série continue.
+    Recommandation : A, avec l'ancre « moyenne » (dispersion 5,4 % contre 8,7 % à l'ancre la plus ancienne) ;
+    B deviendrait préférable si l'ANSD publiait une rétropolation de la base 2021 avant 2014.
+  - [ ] Volumes (table 1.2) : captures UNdata inutilisables (colonne « Base Year » à la place de la valeur),
+    signalé à core-uemoa le 26/12 ; à reprendre après nouvelle capture.
+  - [ ] Table 4.5 (S13, 1990-2006 et 2014-2022) non capturée (session sources ; écriture ~/data).
+  - Socle : core #197 rend bloquant `uncited-volumes` (site/fr/marche-travail sans clé) et `cross-checks`
+    (déclarer `controle_de`/`tolerance` au catalogue, p. ex. WDI/EDEN contre sn.pib_nominal). À traiter à la
+    prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
+  - Règle roadmap (Q83 a) : SHA256SUMS d'un corpus supprimé par la session qui tient le dossier, après
+    provenance.csv + `ppg-catalog check` propre + core #195 ; accord de l'auteur à chaque suppression. Le guide ne
+    tient aucun dossier de ~/data : sans objet ici sauf délégation.
+
 ## Notes d'environnement
 
 - `socle.plan` n'est pas dans la version du socle épinglée par `uv.lock` (git) : build fait avec

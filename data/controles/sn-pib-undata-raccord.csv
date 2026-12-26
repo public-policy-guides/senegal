@@ -1,0 +1,19 @@
+option,ancre,segment,statut,annees_communes,coefficient,ratio_min,ratio_max,ecart_max_pct
+reference base 2021,earliest,ansd-base2021,used,,1.00000,,,
+reference base 2021,earliest,ansd-base2014,used,2014-2023,1.20544,1.10773,1.20544,8.11
+reference base 2021,earliest,undata-100,used,1999-2014,1.47817,1.47817,1.60692,8.71
+reference base 2021,earliest,undata-30,used,1996-2000,1.60949,1.57823,1.67225,3.90
+reference base 2021,earliest,undata-20,used,1979-1979,1.62000,1.62000,1.62000,0.00
+reference base 2021,mean,ansd-base2021,used,,1.00000,,,
+reference base 2021,mean,ansd-base2014,used,2014-2023,1.15889,1.10773,1.20544,4.42
+reference base 2021,mean,undata-100,used,1999-2014,1.46932,1.42109,1.55972,6.15
+reference base 2021,mean,undata-30,used,1996-2000,1.59071,1.56877,1.60767,1.38
+reference base 2021,mean,undata-20,used,1979-1979,1.60110,1.60110,1.60110,0.00
+reference base 2014,earliest,ansd-base2014,used,,1.00000,,,
+reference base 2014,earliest,undata-100,used,1999-2014,1.22625,1.22625,1.33306,8.71
+reference base 2014,earliest,undata-30,used,1996-2000,1.33519,1.30925,1.38725,3.90
+reference base 2014,earliest,undata-20,used,1979-1979,1.34391,1.34391,1.34391,0.00
+reference base 2014,mean,ansd-base2014,used,,1.00000,,,
+reference base 2014,mean,undata-100,used,1999-2014,1.26461,1.22625,1.33306,5.41
+reference base 2014,mean,undata-30,used,1996-2000,1.37051,1.35021,1.38725,1.48
+reference base 2014,mean,undata-20,used,1979-1979,1.37946,1.37946,1.37946,0.00
