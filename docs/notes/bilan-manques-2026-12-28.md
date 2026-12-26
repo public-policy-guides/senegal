@@ -1,0 +1,87 @@
+# Bilan chronologique des manques — Sénégal (guide, modèle, lab), 28/12/2026
+
+Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (repères socio-fiscaux), au **modèle**
+(openfisca-senegal 0.29.15) et au **lab** (instances publique et protégée). Sources : backlogs du guide
+(`docs/notes/backlog-*.md`), `docs/notes/depouillement-ir-tva-2020-2026.md`, backlog de deploy
+(`public-policy-labs/deploy/docs/notes/backlog.md`), vérifications du 28/12 sur le modèle.
+« En sommeil » = sans source trouvée après recherches bornées ; « décision » = tranchée par l'utilisateur.
+
+## 1. 2024-2026 : la période courante
+
+- **Guide**
+  - J.O. absents du corpus : n° 7857-7871 (oct.-déc. 2025) et 7922-7938 (juil.-oct. 2026) ; une loi fiscale de
+    fin 2025 ou une LFR 2026 peut s'y trouver (téléchargement dans ~/data : accord requis).
+  - Veille des LF 2024-2026 faite pour l'IR et la TVA seulement (aucune modification du barème ni du taux) ;
+    pas pour l'IS, les accises, l'enregistrement, la taxe foncière, les cotisations.
+  - Montants : séries administratives 2024-2025 et MSFP 2019-2024 ; **baisse de la TVA en 2024 inexpliquée** ;
+    périmètres MSFP ≠ administratifs (IS 610,76 contre 420,2 ; douane 498,36 contre 503,6) **indécidables** sur le
+    corpus (pas de table de passage NBE → MSFP ; envoi à la DPB refusé, décision du 28/12).
+- **Modèle** : paramètres de 2022-2023 prolongés sans veille des LF 2024-2026 hors IR/TVA ; dernier SMIG au
+  2023-07-01. Année « sûre » des cas types : **2023** (réponse à Q22).
+- **Lab** : public sn en 0.29.15 (cas types 2023) ; protégé sn en 0.29.10 jusqu'à Q23 (alignement après le 02/01).
+  Aucune microdonnée postérieure à 2021.
+
+## 2. 2013-2023 : le CGI de 2012
+
+- **Guide**
+  - Corpus J.O. **2016-2019 absent** (le corpus saute de 2015 à 2020) : LF 2020 (loi 2019-17) et LFR 2020 non lues.
+  - Date d'effet du barème IR de la LFR 2022 conventionnelle (revenus 2022 ; pas de clause d'effet).
+  - Écart 2022 de 121,4 Md entre impôts reçus par les APU (comptes nationaux) et recettes du TOFE : inexpliqué.
+  - PLR 2022-2023 introuvables ; révisions inexpliquées du FNR (2019, 2023) ; rubrique 716 en 2021.
+  - Prestations familiales et pensions : **montants sans texte identifié** (allocation 2 600 F aujourd'hui ;
+    pensions IPRES) ; `serie_rendement` des retraites vide.
+- **Modèle**
+  - **Bogue bloquant (vérifié le 28/12)** : `salaire_brut` (`inversion.py`) n'a qu'une formule, celle de
+    l'ancien CGI, qui lit `abattement_forfaitaire` (sans valeur depuis 2013) → `ParameterNotFoundError` pour
+    toute année ≥ 2013. Bloque l'inversion net → brut de l'EHCVM 2021 (LAB-24). Correctif en cours.
+  - Pas de paramètre de prestation (familiales, retraites) : rien à créer sans texte daté.
+  - Indépendants : CGU seule ; BIC hors modèle (décision A du 28/12).
+- **Lab** : EHCVM Sénégal 2021 bloquée (bogue ci-dessus, puis harmonisation TaxeIneq : transferts publics, CGU,
+  secteurs = questions aux coauteurs du 07/01) ; pas de builder SEN 2018 ; **note de généalogie de l'EHCVM**
+  préalable à toute mise en ligne (règle du 26/12) ; mise en ligne provisoire refusée (décision (a) du 26/12).
+
+## 3. 1993-2012 : l'ancien CGI (loi 92-40)
+
+- **Guide**
+  - J.O. 5476 (CGI 1992) non lu (pas de démarche, décision du 26/12) → dates « au plus tard » : fonciers 20 % et
+    frais professionnels 10 % (revenus 1993), abattements de la loi 95-06 (revenus 1995) ; abattement fixe de
+    1 800 000 F d'avant 1996 indécidable.
+  - Prélèvement communautaire de solidarité (PCC) : « 2003 au plus tard ».
+  - CSS : textes du plafond PF 63 000 F (≈ 2004), du taux PF 7 % (avant 2003) et de l'allocation 1 600 → 2 250 F
+    (2005) **introuvables** : sommaires des J.O. 6081-6257 (2003-2005) lus sans résultat (sauf 6130, 6149, 6151,
+    6231 sans PDF) ; restent le plein texte, 2006-2007, 1994-2002.
+- **Modèle** : PF 7 % / 63 000 F datés de 1950 (convention de la branche ceq ; statu quo A du 27/12, les valeurs
+  de 1973 sont en note) ; BIC 25 % de l'ancien CGI hors modèle (décision A).
+- **Lab** : le protégé calcule sur l'**ESPS 2011 harmonisée TaxeIneq** (fichiers dérivés et détenus, pas le lot
+  brut de l'ANSD) : généalogie à documenter ; 2011 relève de l'ancien CGI, moins bien daté que 2013+.
+
+## 4. 1960-1992 : des indépendances au CGI de 1992
+
+- **Guide** : détail des recettes par impôt absent (les données de Cogneau ne donnent que des codes de source ;
+  pistes publiques : ICTD/UNU-WIDER GRD 1980+, BCEAO, archives du FMI 1961-1979) ; impôts directs 1993 non
+  ventilés ; J.O. 1994-2002 non lus pour le 7 %. Chantier en pause (rendement faible).
+- **Modèle** : rien avant 1973 sauf dates conventionnelles ; valeurs de la loi 73-37 (PF 6 %, 60 000 F) en note
+  seulement.
+- **Lab** : sans objet (pas d'enquête).
+
+## 5. Période coloniale
+
+- **Guide** : backlog vide ; encadré chiffré « douane de l'AOF » non rédigé (décision A du 28/12 : série fédérale,
+  unités non comparables).
+- **Modèle, lab** : sans objet.
+
+## Leçons transposables aux autres pays
+
+1. **Tester chaque formule sur chaque année d'enquête** : un paramètre qui s'éteint (valeur `null`) casse
+   silencieusement toute formule non découpée par régime (cas de `salaire_brut`). Un test « calcul de toutes les
+   variables d'entrée pour chaque année d'enquête » attraperait ce cas ; à mettre au socle des modèles.
+2. **Trous du corpus J.O. d'abord** : dresser la couverture par année avant toute veille ; les trous (ici 2016-2019,
+   fins 2025-2026) font les « dates au plus tard ».
+3. **Recherche par sommaires = plafond de rendement** : trois lots nuls ne prouvent pas l'absence ; noter
+   « en sommeil » et la voie lourde restante (plein texte) plutôt que relancer.
+4. **Montants budgétaires** : la présentation MSFP des rapports d'exécution et le tableau administratif ne se
+   raccordent pas sans table de passage ; le documenter comme indécidable au lieu de forcer un rapprochement.
+5. **Année sûre des cas types** par pays (sn 2023, ci 2024, ml 2016-2026) : la dériver des dates des derniers
+   textes vérifiés, pas de l'année courante.
+6. **Généalogie des enquêtes** avant tout choix de lot (règle du 26/12) : les labs protégés tournent sur des bases
+   harmonisées dérivées.
