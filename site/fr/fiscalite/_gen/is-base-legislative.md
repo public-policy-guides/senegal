@@ -17,3 +17,5 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n° 2025-02 du 06 janvier 2025 (LF 2025) (J.O. n° 7800 du 13-01-2025)
 - Loi n° 2025-17 du 27 septembre 2025 modifiant le CGI (J.O. n° 7853 du 02-10-2025, p. 1272-1274)
 - Loi n° 2025-19 du 22 décembre 2025 (LF 2026) (J.O. n° 7873 du 08-01-2026)
+- [Décret n° 2026-2416 du 19 novembre 2026 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026, art. 1er (mise en vigueur du projet déposé le 18 septembre 2026) ; rapport de présentation](https://www.archives.sn/api/fichiers/f1333d2a-06f6-434f-8fbe-ab40b26f01aa?download=1)
+- [Projet de loi de finances rectificative pour l'année 2026 (déposé le 18 septembre 2026), art. 28 (art. 40 du CGI)](https://www.vie-publique.sn/docs/76752759-9aea-4190-832a-f6cbe6aa19f3/projet-loi-finances-rectificative-plfr-2026-senegal.pdf)

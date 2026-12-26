@@ -205,11 +205,11 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "a6a633081fc01a245919882f79635fa265fa733f",
-   "empreinte_cellules": "3aea90a56693b4c449fed547236388b401b7a6de",
+   "empreinte": "a4ee8d4443ff579567676cf00594b60f212a8dfa",
+   "empreinte_cellules": "b9d740577c233c7ef5ae50cfd361dc4ba0046091",
    "empreinte_titres": "b4e20b56dc2681244a08526f656a07df747a2ac6",
    "figures": 0,
-   "mots_prose": 1682,
+   "mots_prose": 1709,
    "n_cellules": 206,
    "titres": [
     "Table des matières",
@@ -293,12 +293,12 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "d034b09110cb2ad9fb992dafb92b6021ab33eb34",
-   "empreinte_cellules": "03f1e76a9f900a78ef6d6c7d166e50df3507fd85",
+   "empreinte": "6833bce976928166384fc0722181055d1c80a618",
+   "empreinte_cellules": "86a63db119a42ee744fee2f4fdde826f3854c315",
    "empreinte_titres": "3a03ac57c624706ad073d414ef053b007a90f8d1",
    "figures": 0,
-   "mots_prose": 1752,
-   "n_cellules": 103,
+   "mots_prose": 1808,
+   "n_cellules": 107,
    "titres": [
     "Table des matières",
     "3 L'impôt sur les sociétés",
@@ -316,7 +316,7 @@
    "empreinte_cellules": "361021a491e83ced42729fe06a5573d14fa15afb",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 4703,
+   "mots_prose": 4923,
    "n_cellules": 319,
    "titres": [
     "Table des matières",

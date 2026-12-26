@@ -1123,6 +1123,42 @@
           ]
         ]
       }
+    },
+    {
+      "id": "decret2026-2416",
+      "type": "legislation",
+      "title": "Décret n° 2026-2416 du 19 novembre 2026 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "Pris en application de l'article 68, alinéa 5 de la Constitution, après le rejet du projet par l'Assemblée nationale le 3 novembre 2026 ; rapport de présentation joint. Scan (4 p.) diffusé par archives.sn (vie-publique.sn).",
+      "URL": "https://www.archives.sn/api/fichiers/f1333d2a-06f6-434f-8fbe-ab40b26f01aa?download=1",
+      "title-short": "Décret n° 2026-2416 du 19 novembre 2026"
+    },
+    {
+      "id": "plfr2026",
+      "type": "bill",
+      "title": "Projet de loi de finances rectificative pour l'année 2026",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "Déposé à l'Assemblée nationale le 18 septembre 2026 ; mis en vigueur par le décret n° 2026-2416 du 19 novembre 2026.",
+      "URL": "https://www.vie-publique.sn/docs/76752759-9aea-4190-832a-f6cbe6aa19f3/projet-loi-finances-rectificative-plfr-2026-senegal.pdf",
+      "title-short": "Projet de LFR 2026"
     }
   ]
 }

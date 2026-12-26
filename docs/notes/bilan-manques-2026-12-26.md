@@ -67,6 +67,16 @@ Compléments du 26/12 (après-midi) :
 - **Taxes de 2025** (transferts d'argent, jeux, timbre des quittances) : documentées (§ sec-indirects-2025,
   PR #106) ; produit 2025 : 4,2 Md (RTEB T4 2025, pp. 12 et 16).
 
+- **LFR 2026 EN VIGUEUR** (constat du 26/12, après le bilan ci-dessus) : rejetée par l'Assemblée le 03-11-2026,
+  mise en vigueur par le **décret n° 2026-2416 du 19-11-2026** (Constitution, art. 68 al. 5 ; scan de 4 p. sur
+  archives.sn, SHA256 b08bfb25…, lu par OCR). Le projet annexé est celui déposé le 18-09-2026 =
+  `sn-plfr-2026.pdf` du corpus (métadonnées du PDF). Mesures fiscales (art. 27-31) : TTA abrogée ;
+  art. 220 ter → contribution de solidarité économique des opérateurs de monnaie électronique (8/9/10 % du CA) ;
+  IMF (art. 40) : min./max. par service (1 M/10 M GE ; 500 k/5 M ME ; 250 k/5 M DSF) ; timbre des quittances :
+  dispense ≤ 100 000 F, 1 % au-delà ; art. 537 réécrit à tarifs inchangés. Documenté : § sec-indirects-2025,
+  étapes `lfr-2026` (IS) et 2022-2026 (enregistrement). Le « projet » du tableau ci-dessus est donc en vigueur.
+  Modèle : IMF à un seul min./max. (500 k/5 M, valeurs des moyennes entreprises) ; mise à jour au backlog.
+
 ## 2. 2013-2023 : le CGI de 2012
 
 - **Guide**

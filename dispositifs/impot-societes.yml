@@ -89,7 +89,8 @@ etapes:
   - periode: exercices 2020-2026 (régime général)
     nature: >
       Aucune modification des art. 36 (taux 30 %) ni 38-40 (IMF) dans les lois de finances
-      pour 2021 à 2026, la LFR 2022, la LFR 2025 et la loi n° 2025-17 modifiant le CGI. La LF 2020
+      pour 2021 à 2026, la LFR 2022, la LFR 2025 et la loi n° 2025-17 modifiant le CGI (pour l'IMF
+      depuis le 19 novembre 2026, voir l'étape suivante). La LF 2020
       (loi n° 2019-17, JO de décembre 2019) n'y est pas comprise.
     # TODO : contrôler la LF 2020 (loi 2019-17) sur les art. 36-40 ; contrôle fait sur le corpus local (volets fiscaux lus ou balayés en plein texte).
     date_effet: "2021-01-01"
@@ -110,6 +111,31 @@ etapes:
         jo: J.O. n° 7853 du 02-10-2025, p. 1272-1274
       - titre: Loi n° 2025-19 du 22 décembre 2025 (LF 2026)
         jo: J.O. n° 7873 du 08-01-2026
+
+  - periode: depuis le 19 novembre 2026 (LFR 2026 mise en vigueur par décret)
+    id: lfr-2026
+    nature: >
+      L'art. 28 du projet de loi de finances rectificative pour 2026, mis en vigueur par le décret
+      n° 2026-2416 du 19 novembre 2026 après son rejet par l'Assemblée nationale (Constitution,
+      art. 68, al. 5), réécrit l'art. 40 : IMF toujours à 0,5 % du chiffre d'affaires hors taxes de
+      l'année précédente, mais minimum et maximum selon le service d'immatriculation, 1 000 000 et
+      10 000 000 F (grandes entreprises), 500 000 et 5 000 000 F (moyennes entreprises), 250 000 et
+      5 000 000 F (services de la Direction des services fiscaux). Taux de l'IS inchangé. Les
+      paramètres imf_minimum et imf_maximum (un seul minimum et un seul maximum) ne portent pas ces
+      trois tranches : valeurs du CGI 2012 conservées, celles des moyennes entreprises.
+    # Date : mise en vigueur du décret (19-11-2026) ; le projet ne fixe pas l'exercice d'application de
+    # l'art. 40 nouveau (IMF assis sur le chiffre d'affaires de l'année précédente).
+    date_effet: "2026-11-19"
+    statut: verifie
+    textes:
+      - titre: Décret n° 2026-2416 du 19 novembre 2026 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026
+        article: art. 1er (mise en vigueur du projet déposé le 18 septembre 2026) ; rapport de présentation
+        lecture: scan lu par OCR, vérifié visuellement
+        url: https://www.archives.sn/api/fichiers/f1333d2a-06f6-434f-8fbe-ab40b26f01aa?download=1
+      - titre: Projet de loi de finances rectificative pour l'année 2026 (déposé le 18 septembre 2026)
+        article: art. 28 (art. 40 du CGI)
+        lecture: texte natif, p. 21-22
+        url: https://www.vie-publique.sn/docs/76752759-9aea-4190-832a-f6cbe6aa19f3/projet-loi-finances-rectificative-plfr-2026-senegal.pdf
 
 # Valeurs saisies d'après les textes des étapes (socle.repere) ; elles font foi. Datation « revenus » :
 # 1er janvier de l'exercice dont le résultat est imposé (art. 718 : exercices clos au 31 décembre 2012,
