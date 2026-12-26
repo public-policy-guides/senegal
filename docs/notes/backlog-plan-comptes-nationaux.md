@@ -93,7 +93,7 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
     double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4
     (dépenses totales) ou au TOFE DPEE ; ne pas corriger sans source.
-    Piste (26/12, 15 min) : RTEB T4 2019, p. de synthèse (ligne 85 du texte) : TOTAL DEPENSES exécuté = 3 998,75 Md
+    Piste (26/12, 15 min) : RTEB T4 2019, page de synthèse, ligne « TOTAL DEPENSES » : TOTAL DEPENSES exécuté = 3 998,75 Md
     (budget général 3 888,53 + comptes spéciaux 110,23), proche de l'EDEN 2019 (3 994,7) ; 2020 : 3 909,83 (RTEB
     T4 2020) contre 4 318,5 (EDEN), donc pas une simple bascule au périmètre budgétaire. Indécidable sans le TOFE
     DPEE (dépenses totales et prêts nets 2018-2020). Effet : figures « en % des dépenses de l'État »
