@@ -98,7 +98,8 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     Recettes VÉRIFIÉES (27/12) : sn-tofe-recettes (EDEN) contre sn-mfb-tofe-recettes (tableau 14) : 2019 2 789,1 /
     2 789 ; 2020 2 842,7 / 2 820 ; 2021 2 979,4 / 3 045 ; 2022 3 469 / 3 469 ; 2023 3 859,8 / 3 860 ; écart
     ≤ 2,2 %, pas de rupture : le défaut ne touche que les dépenses (réglé par Q119 c). EDEN s'arrête en 2023,
-    le tableau 14 donne 2024 (4 005) : décision Q120 au relais.
+    le tableau 14 donne 2024 (4 005). DÉCISION Q120 (utilisateur) : A. segmenter les recettes comme les
+    dépenses (EDEN ≤ 2018, MFB ≥ 2019), recommandé ; B. statu quo ; C. MFB pour 2024 seul.
     Constat (26/12) : 2023 ≠ 2022 dans les deux caches (défaut « 2023 = 2022 » absent) ; mais `sn-tofe-depenses`
     saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
     double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4
