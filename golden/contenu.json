@@ -140,7 +140,7 @@
    "empreinte_cellules": "326d70ed58f29688eb67a9780aa67a6c03afbc61",
    "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
-   "mots_prose": 1390,
+   "mots_prose": 1417,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -154,17 +154,17 @@
    ]
   },
   "fr/fiscalite/_annexe_pib.html": {
-   "empreinte": "42cc37ddaa1a8abf77c18dcdb182af5807a58636",
-   "empreinte_cellules": "c1bcf6a3ea0b7ac76879d52ebcccb11fbe204d2e",
-   "empreinte_titres": "b3ad05f60d9408dd4c488686ef55bb475b73d649",
+   "empreinte": "7b4db24258c7547ffbd8412a537a6f9e7d666d33",
+   "empreinte_cellules": "73bc3d4f26172827e3d18a480a80a55584ddee58",
+   "empreinte_titres": "7e9e615457c6b1bc6ac21e0eae192804a3deafcd",
    "figures": 3,
-   "mots_prose": 1070,
-   "n_cellules": 379,
+   "mots_prose": 1196,
+   "n_cellules": 446,
    "titres": [
     "Table des matières",
     "Annexe B — Annexe — Le produit intérieur brut",
     "B.1 Les bases 2014 et 2021",
-    "B.2 Avant 1999 : les comptes transmis aux Nations unies"
+    "B.2 Le PIB sur longue période : toutes les bases ensemble"
    ]
   },
   "fr/fiscalite/_annexe_series_longues.html": {
@@ -315,7 +315,7 @@
    "empreinte_cellules": "04362c8a350b384f0c13d7c5cf8eb4113ab50df5",
    "empreinte_titres": "07ca715a8fb1bdd46e1acf890d4e198e8c2f42bc",
    "figures": 1,
-   "mots_prose": 4089,
+   "mots_prose": 4145,
    "n_cellules": 319,
    "titres": [
     "Table des matières",
@@ -356,7 +356,7 @@
    "empreinte_cellules": "9426189b3ee98f879f877719976a13ba5b09bc60",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1213,
+   "mots_prose": 1269,
    "n_cellules": 68,
    "titres": [
     "Table des matières",

@@ -74,15 +74,18 @@ comptes nationaux. Une série de PIB ne doit pas être raccordée à travers un 
 tout ratio au PIB se lit à l'intérieur d'une base.
 :::
 
-## Avant 1999 : les comptes transmis aux Nations unies {#sec-pib-undata}
+## Le PIB sur longue période : toutes les bases ensemble {#sec-pib-undata}
 
-Les comptes plus anciens ne sont plus diffusés par l'ANSD, mais le Sénégal les a transmis, série par
-série, à la Division de statistique des Nations unies, qui les rediffuse avec leur système et leur
-année de base [@unsdsna]. Trois séries précèdent la base 2014 : deux selon le SCN 1968, en
-**base 1977** (1970-1979) et en **base 1987** (1979-2000), et une selon le SCN 1993, en
-**base 1999** (1996-2014). Pour la période où elles se recouvrent, la série la plus récente de
-cette source reproduit la base 2014 de l'ANSD à l'arrondi près, et la série en base 1987 reproduit
-les années 1979-1989 de la base EDEN de la BCEAO [@bceaoeden].
+Pour remonter avant 1999, on montre **toutes les séries des comptes nationaux ensemble**, chacune
+dans sa base, et, pour chaque base, la version rétropolée quand elle existe : la base 2021 avec sa
+rétropolation 2014-2020 [@ansd2026retro], la base 2014 avec sa rétropolation 1999-2013
+[@ansd2018retro]. Les comptes plus anciens ne sont plus diffusés par l'ANSD, mais le Sénégal les a
+transmis, série par série, à la Division de statistique des Nations unies, qui les rediffuse avec
+leur système et leur année de base [@unsdsna] : deux séries selon le SCN 1968, en **base 1977**
+(1970-1979) et en **base 1987** (1979-2000), et une selon le SCN 1993, en **base 1999**
+(1996-2014). Pour la période où elles se recouvrent, la série la plus récente de cette source
+reproduit la base 2014 de l'ANSD à l'arrondi près, et la série en base 1987 reproduit les années
+1979-1989 de la base EDEN de la BCEAO [@bceaoeden].
 
 ```{python}
 #| echo: false
@@ -92,7 +95,8 @@ import matplotlib.pyplot as plt
 segments = [("sn-pib-nominal-undata-scn68-s20", "SCN 1968, base 1977", ":"),
             ("sn-pib-nominal-undata-scn68-s30", "SCN 1968, base 1987", "-."),
             ("sn-pib-nominal-undata-scn93", "SCN 1993, base 1999", "--"),
-            ("sn-pib-nominal", "SCN 2008, base 2014 (ANSD)", "-")]
+            ("sn-pib-nominal", "SCN 2008, base 2014 (ANSD)", "-"),
+            ("sn-pib-nominal-base2021", "SCN 2008, base 2021 (ANSD)", "-")]
 fig, ax = plt.subplots(figsize=(7.5, 4.5))
 colonnes = {}
 for ident, libelle, style in segments:
@@ -107,15 +111,18 @@ table = pd.DataFrame({"Année": annees, **{f"{k} (Md FCFA)": [round(c[a], 1) if 
 Markdown(quarto.figure_tabs(
     fig, table, slug="pib-nominal-undata",
     series_ids=tuple(s[0] for s in segments), generated="{{< meta date >}}",
-    caption=f"PIB nominal du Sénégal dans ses bases successives, {annees[0]}-{annees[-1]}, en milliards de FCFA (séries non raccordées)",
+    caption=f"PIB nominal du Sénégal dans ses cinq bases successives, {annees[0]}-{annees[-1]}, en milliards de FCFA (séries non raccordées)",
     sources_md=("- Nations unies, Division de statistique, comptes officiels transmis par le Sénégal, "
                 "table 1.1 [@unsdsna].\n"
-                "- Base 2014 : ANSD, édition de décembre 2024 [@ansd2024cn]."),
+                "- Base 2014 : ANSD, édition de décembre 2024 [@ansd2024cn] ; 1999-2013 rétropolés "
+                "[@ansd2018retro].\n"
+                "- Base 2021 : ANSD, septembre 2026 [@ansd2026cn] ; 2014-2020 rétropolés [@ansd2026retro]."),
     note_lecture=("Chaque courbe reste dans sa base. Là où deux bases se recouvrent, l'écart mesure "
-                  "le changement de base : la base 2014 dépasse la base 1999 de 23 % à 33 % selon "
-                  "l'année (1999-2014), la base 1999 dépasse la base 1987 de 7 % à 13 % (1996-2000)."),
+                  "le changement de base : la base 2021 dépasse la base 2014 de 11 % à 21 % "
+                  "(2014-2023), la base 2014 la base 1999 de 23 % à 33 % (1999-2014), la base 1999 "
+                  "la base 1987 de 7 % à 13 % (1996-2000)."),
 ))
 ```
 
 Ces écarts ne sont pas constants d'une année à l'autre : un niveau de PIB ne vaut que dans sa
-base. C'est pourquoi les séries sont montrées côte à côte, sans raccord.
+base. C'est pourquoi les séries sont montrées ensemble, sans raccord.

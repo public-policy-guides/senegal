@@ -44,7 +44,9 @@ la série au catalogue.
 Pour situer le PIB sur plusieurs décennies, trois diffuseurs publient des séries longues. Elles sont
 montrées **côte à côte, sans raccord** : chaque série garde sa source, et la série de la BCEAO est
 découpée selon ses segments de base. Elles servent à lire des ordres de grandeur, jamais à calculer
-une croissance ou un ratio d'un segment à l'autre.
+une croissance ou un ratio d'un segment à l'autre. Sur longue période, la référence reste celle des comptes nationaux eux-mêmes,
+montrés toutes bases ensemble dans l'[annexe PIB](_annexe_pib.html#sec-pib-undata) ; les trois séries
+ci-dessous servent de comparaison.
 
 ```{python}
 #| echo: false
