@@ -172,7 +172,7 @@
   caveats:
     - 'Instantané data/seriescache/sn-mfb-tofe-recettes.csv, écrit par scripts/mfb_tofe.py (corpus west-africa/corpus/senegal/sn-developpements-economiques-recents-2026-04.pdf). Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement (2025e, LFI et projections laissées).'
     - 'Série d''un seul millésime, cohérente en interne (recettes − dépenses = solde imprimé à ±1 près, sauf 2021 : −2 088 calculé contre −2 067 imprimé, écart du document ; tests/test_mfb_tofe.py). Ne se raccorde pas à l''ancien TOFE d''EDEN (2019 : 4 659 contre 3 326 pour D2) : rupture en 2019 (décision Q119, backlog-plan-comptes-nationaux.md).'
-    - 'Série de contrôle, non tracée par un plan : elle ne sert qu''à vérifier la cohérence interne du tableau 14 (recettes − dépenses = solde, tests/test_mfb_tofe.py). Les ratios aux recettes gardent sn.tofe_recettes (EDEN).'
+    - 'Dénominateur recettes_publiques de plan-macro.yml à partir de 2019 (décision Q120 A, 27/12) ; sn.tofe_recettes (EDEN) jusqu''en 2018. Les deux concordent à ≤ 2,2 % en 2019-2023 (2 789,1/2 789 ; 2 842,7/2 820 ; 2 979,4/3 045 ; 3 469/3 469 ; 3 859,8/3 860).'
 
 - id: sn.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)

@@ -41,7 +41,13 @@ secteurs:
 unite: Md FCFA
 serie_prix: sn-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
 denominateurs:
-  recettes_publiques: {serie: sn-tofe-recettes, libelle: recettes totales et dons}
+  # Q120 A (utilisateur, 27/12) : recettes en segments comme les dépenses (même millésime, 2024 gagné) ; EDEN et
+  # tableau 14 concordent à ≤ 2,2 % en 2019-2023 (backlog-plan-comptes-nationaux.md).
+  recettes_publiques:
+    libelle: recettes totales et dons
+    segments:
+      - {serie: sn-tofe-recettes, fin: "2018"}
+      - {serie: sn-mfb-tofe-recettes, debut: "2019", rupture: "TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO"}
   # Q119 c (auteur, 26/12) : la ligne D1 d'EDEN mêle des millésimes après 2018 ; relais par le TOFE révisé du MFB
   # (tableau 14 d'avril 2026), sans raccord (backlog-plan-comptes-nationaux.md).
   depenses_etat:
