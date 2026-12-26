@@ -45,7 +45,7 @@ PDF lourd (cas tunisien : 4,5 Go). À confirmer par l'humain.
 ## Acquis (vérifiés dans les notes, à ne pas refaire)
 
 - Licence Cogneau : CC BY-SA 4.0 (mail du 08/12/2026), en citant JEH 2021 et openICPSR 133361.
-  ⚠ `backlog-fiscalite.md` (l. 56-60) dit encore « en attendant la licence » : à corriger.
+  Mention « en attendant la licence » de `backlog-fiscalite.md` : corrigée (absente au 26/12).
 - `FrEmpirePubFin.xlsx` : **AOF fédérale seulement** (« West Africa »), 27 années (1905, 1907, tous les 3 ans
   1910-1940, 1946-1958 tous les 3 ans, annuel 1958-1967) ; par tête, F 1937 PPA (PPA West Africa 0,92).
   Aucune série par colonie : rien ne se chiffre pour le Sénégal à partir de l'agrégat.
