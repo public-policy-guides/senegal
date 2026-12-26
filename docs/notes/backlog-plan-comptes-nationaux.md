@@ -99,7 +99,21 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     Confirmé par core-uemoa (comptes-nationaux-longs.md § 6, verifie) : tableau 2 d'EDEN incohérent après 2018
     (D1 > D2 de 572 à 1 173 Md, prêts nets nuls, mélange de millésimes probable) ; le FMI (CR 22/8, tableau 4,
     GFSM 2001) reprend le solde TOFE mais donne ses propres dépenses (copies web.archive.org, non capturées).
-  - [ ] **DÉCISION (auteur)** : dénominateur `depenses_etat` après 2018.
+  - [ ] **Q119 c (auteur, 26/12)** : vue « en % des dépenses de l'État » arrêtée à 2018 ; chercher la cause du
+    saut 2019 et une autre source, rouvrir la vue si une source tient. En cours : option `fin` d'un dénominateur
+    demandée à core (26/12), puis « segments » (EDEN ≤ 2018, MFB ≥ 2019, rupture affichée) : à brancher dans
+    plan-macro.yml dès fusion.
+    Résultat de la recherche (chercheur-sources, 26/12, relu) : CAUSE PROBABLE = mélange de millésimes dans le
+    tableau 2 d'EDEN : D1 (KKKFP1023A0AP, notre série) ≠ D2 (KKKFP1024A0AP) dès 2019 avec prêts nets nuls ;
+    D2 = TOFE d'avant audit (recettes − D2 = solde caisse EDEN = Cour des comptes tableau 39 = FMI : −537, −903,
+    −959) ; D1 colle par endroits aux déficits recalculés après audit (2022-2023) ; l'export EDEN direct du
+    27/11 donne encore d'autres valeurs. Ni champ, ni rebasage, ni doublon de sous-lignes ; preuve directe
+    (BCEAO, historique des millésimes DBnomics) non lue. SOURCE RETENUE : MFB/MEPC, tableau 14, p. 56 (vérifié
+    sur la page) → `sn-mfb-tofe-depenses` / `-recettes` 2019-2024 (scripts/mfb_tofe.py, tests/test_mfb_tofe.py) ;
+    pas de 2018 révisé : 2018 reste EDEN (D1 = D2), rupture en 2019. Reports : rapport de surveillance
+    multilatérale BCEAO, revues FMI 2023-2025, T4 2022-2024 non rapprochés du tableau 14 ; `sn-tofe-recettes`
+    garde EDEN (≈ tableau 14 à ±30 Md : 2020 2 842,7 contre 2 820).
+  - [x] DÉCISION (auteur) tranchée (Q119 c) : dénominateur `depenses_etat` après 2018.
     A. statu quo avec avertissement dans la légende (zéro travail ; chiffre probablement faux publié).
     B. remplacer 2019-2024 par les dépenses totales des rapports d'exécution T4 (corpus déjà capturé, source
        nationale) : périmètre budgétaire (budget général + comptes spéciaux), pas « dépenses totales et prêts nets »
