@@ -42,7 +42,13 @@ unite: Md FCFA
 serie_prix: sn-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
 denominateurs:
   recettes_publiques: {serie: sn-tofe-recettes, libelle: recettes totales et dons}
-  depenses_etat: {serie: sn-tofe-depenses, libelle: dépenses totales et prêts nets}
+  # Q119 c (auteur, 26/12) : la ligne D1 d'EDEN mêle des millésimes après 2018 ; relais par le TOFE révisé du MFB
+  # (tableau 14 d'avril 2026), sans raccord (backlog-plan-comptes-nationaux.md).
+  depenses_etat:
+    libelle: dépenses totales et prêts nets
+    segments:
+      - {serie: sn-tofe-depenses, fin: "2018"}
+      - {serie: sn-mfb-tofe-depenses, debut: "2019", rupture: "TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO"}
 
 rattachements:
   - ref: impot-revenu
