@@ -487,3 +487,14 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   (consommation × taux effectifs), pas le modèle pays (exemple : openfisca-cote-d-ivoire 2.4.0, #123,
   `tests/test_years.py` avec `OUTSIDE_MODEL`). À appliquer à openfisca-senegal quand on touche à `test_years`
   ou aux revenus ; une variable de revenu sans formule pour certaines années se déclare en entrée. Pas d'urgence.
+
+## Mesures fiscales 2025 non documentées (bilan 2024-2026, 26/12)
+
+- [ ] Loi 2025-17 du 27-09-2025 (J.O. 7853, pp. 1273-1274, effet 04-10-2025) : taxe sur les transferts d'argent
+  (0,5 %, plafond 2 000 F, art. 395-399 ter), jeux de hasard (art. 212 quater, quinquies), timbre des quittances
+  (art. 516), assiette de la taxe sur les véhicules (art. 439), tabac 100 % et alcool 65 %/40 % (déjà
+  au chapitre accises, clé `loi2025-17`) ; les trois taxes nouvelles ne sont décrites nulle part (choix éditorial :
+  encadré « mesures de 2025 » dans impôts indirects, à faire avec le rédacteur sur la base du J.O.).
+- [ ] À la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
+  enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 et 7922-7938 à capturer (accord ~/data).
+
