@@ -65,6 +65,10 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   texte (faux positifs : prix plafond des hydrocarbures 6171, 6086, 6087, 6096, 6099). Couverture : 6081-6198 sauf
   6130, 6149, 6151 (sans PDF). Restent : J.O. 2005 (2 250 F), 2002 et 1994-2001 (7 %), texte intégral des décrets
   2004. Rendement nul sur deux lots : en sommeil.
+  Lot 3 du 28/12 (J.O. 2005, n° 6199-6257 sauf 6231 absent du listing, sommaires p. 1-3) : AUCUN texte sur
+  l'allocation 2 250 F, le plafond ni le taux PF (faux positifs : prix plafond, régies, nominations d'inspecteurs).
+  Pistes non suivies : 2006-2007, actes CSS (conseil d'administration, circulaire), plein texte mars-juin 2005,
+  n° 6231 ailleurs. Trois lots nuls : en sommeil (recherche plein texte = chantier lourd, à rouvrir sur demande).
 - [ ] Archives SSPTW 1997-2001 (chemins ssa.gov en 404) : piste pour borner le 7 %.
 - [x] **Décision de l'utilisateur, 27/12 : option A (statu quo)** ; les notes des paramètres citent déjà 6 % et 60 000 F en
   1973 (loi 73-37), donc le modèle ne change pas ; à revoir quand les J.O. 2003-2004 auront été lus. Valeurs du modèle avant le relèvement. Options :
