@@ -132,7 +132,7 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   (LinkedIn N. Camara) — le « 1er janvier 2016 » du J.O. 7279 serait inexact. Modèle NON modifié ; Q160 renvoyée
   à l'auteur (cas 3). Pistes : J.O. 2017-2019, note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
 - [ ] Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
-- [ ] Rafraîchir tout l'instantané sur openfisca-senegal 0.29.21 fait tomber 5 points « texte » hors cotisations
+- [ ] (Q165 b, 27/12 : rentes AT et régime complémentaire FNR reliés, 0.29.23, senegal#133 ; couverture 146/152) Rafraîchir tout l'instantané sur openfisca-senegal 0.29.23 (était 0.29.21) fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
   feuilles, le modèle n'y cite plus d'acte au nœud ; capitaux mobiliers 1997 ; SMIG 1996 : l'étape cite aussi
   le décret 2019-103). Seules les entrées cotisations ont été ajoutées à `data/instantanes.yml`.
