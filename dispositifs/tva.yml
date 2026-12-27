@@ -92,7 +92,8 @@ etapes:
       particuliers par des fournisseurs étrangers, collectée par l'intermédiaire ou par le
       fournisseur (art. 355 bis, créé par la LF 2023, réécrit par la LF 2024). Taux inchangés :
       l'arrêté d'application de novembre 2023 (publié en mars 2024) fixe le taux applicable
-      à ces prestations à 18 %.
+      à ces prestations à 18 % ; l'arrêté du 21 mai 2024 qui l'abroge et le remplace (publié
+      en décembre 2024) maintient ce taux.
     date_effet: "2023-01-01"
     statut: verifie
     textes:
@@ -105,6 +106,10 @@ etapes:
       - titre: Arrêté ministériel n° 034269 du 08 novembre 2023 portant application de l'article 355 bis du CGI (TVA sur les services numériques des assujettis étrangers)
         article: art. 4 (« Le taux applicable au montant des prestations est de 18 % »)
         jo: J.O. n° 7717 du 23-03-2024, p. 399-402 (taux p. 401)
+        lecture: scan, OCR, vérifié visuellement
+      - titre: Arrêté ministériel n° 006775 du 21 mai 2024 abrogeant et remplaçant l'arrêté n° 034269 du 08 novembre 2023 (TVA sur les services numériques des assujettis étrangers)
+        article: art. 4 (« Le taux applicable au montant des prestations est de 18 % ») et art. 10 (abrogation ; prise d'effet imprimée « 1er juillet 2004 », coquille pour 2024 probable)
+        jo: J.O. n° 7789 du 07-12-2024, p. 3728-3732 (taux p. 3730)
         lecture: scan, OCR, vérifié visuellement
 
   - periode: 2020-2026

@@ -79,6 +79,16 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   2026 : 7874, 7899, 7922-7938.
 - **Couche texte 2026 médiocre** (41 fascicules non réocérisés) : la recherche sur 2026 peut
   manquer des textes — réocériser quand le socle le permettra.
+- [x] **Scans indexés comme natifs (27/12, MOD-24)** : 43 fascicules de mai à décembre 2024 (7737-7795) n'avaient
+  dans `textes_fts` que le filigrane « Vie-publique.sn » (statut `indexe`, moins de 3 000 caractères) : la
+  recherche en texte intégral ne les voyait pas. OCR complet le 27/12 (`ppg-corpus ocr --list --force --jobs 1`,
+  47 fascicules avec 7557, 7761, 7791, 7798 ; 618 pages ; 0 illisible). Restent courts : 7270, 7290, 7292, 7304,
+  7338, 7346, 7557, 7761, 7786, 7791, 7798, numéros d'une ou deux pages. Requêtes MOD-24 relancées : rien de
+  neuf (7782 : pièces justificatives des dépenses, sans montant). Requêtes fiscales (loi de finances, CGI, TVA,
+  accises, IR, enregistrement, SMIG) : seul fait neuf, l'arrêté n° 006775 du 21-05-2024 (J.O. 7789, p. 3728-3732)
+  qui abroge et remplace l'arrêté 034269 (TVA numérique) et maintient 18 % : ajouté à `tva.yml` et
+  `citations-jo.yml` ; prise d'effet imprimée « 1er juillet 2004 » (coquille). 7747 : décret 2024-1316 (taxe
+  parafiscale sur le ciment, hors champ).
 - **PIB base 2021 — FAIT (2026-12-03)** : `scripts/ansd_pib.py` écrit `sn-pib-nominal` (base 2014,
   1999-2023, ANSD ; identique à EDEN sur 2018-2022) et `sn-pib-nominal-base2021` (2014-2025).
   Annexe PIB à deux séries non raccordées (révision année par année), ratio recettes/PIB par base

@@ -258,6 +258,24 @@ citations:
   page_jo: 399-402 (art. 4, taux de 18 %, p. 401)
   verifie_le: '2026-12-03'
   note: Scan océrisé (indexe_ocr) ; taux vérifié à l'œil sur l'image de la page pdf 3.
+- jo_numero: 7789
+  jo_date: 2024-12-07
+  texte_cite: Arrêté ministériel n° 006775 du 21 mai 2024 abrogeant et remplaçant l'arrêté
+    n° 034269 MFB/DGID du 08 novembre 2023 portant application des dispositions de l'article
+    355 bis du CGI relatives à la TVA sur les prestations de services numériques réalisées par les
+    assujettis étrangers (art. 4 « Le taux applicable … est de 18% »)
+  cite_par:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2024/JO-7789-du-07-decembre-2024.pdf
+  sha256: 742e079e4a15355b1b99bd56af2a1be9011047304db52209d853312b1a649381
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 12-16
+  page_jo: 3728-3732 (art. 4, taux de 18 %, p. 3730 ; art. 10, abrogation, p. 3732)
+  verifie_le: '2026-12-27'
+  note: Scan indexé à tort comme natif (filigrane seul), océrisé le 27/12 (ppg-corpus ocr --list) ;
+    taux et article 10 vérifiés à l'œil sur les images des pages pdf 14 et 16. Prise d'effet imprimée
+    « 1er juillet 2004 » (coquille probable pour 2024).
 
 # Mentions hors champ (pas des citations de chapitre) :
 # - JO n° 4691 du 10 mars 1979 : exemple de scan sans couche texte dans sources/registre.yml.
