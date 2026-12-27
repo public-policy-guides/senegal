@@ -77,7 +77,14 @@ rattachements:
     categorie: recette_fiscale
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
-    serie_rendement: sn-recettes-fiscales
+    # Q121 A (utilisateur, 28/12) : EDEN jusqu'en 2018, TOFE révisé du MFB (tableau 14) dès 2019, comme les
+    # dénominateurs ; les deux concordent à ≤ 2,5 % en 2019-2022 (backlog-plan-comptes-nationaux.md).
+    serie_rendement: [sn-recettes-fiscales, sn-mfb-recettes-fiscales]
+    bornes_segments:
+      sn-recettes-fiscales: {fin: "2018"}
+      sn-mfb-recettes-fiscales: {debut: "2019"}
+    ruptures:
+      "2019": "recettes fiscales : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO"
     libelles: {rendement: Recettes fiscales}   # la série est l'agrégat, pas la seule TVA
     # Série propre de la TVA disponible : sn-execution-msfp-tva (A11411 ; 2021, 2022, 2024). Non
     # branchée : cette série alimente la figure « ce que pèse la fiscalité » (décision au backlog).

@@ -185,7 +185,7 @@
       consulte_le: 2026-12-27
   caveats:
     - 'Instantané data/seriescache/sn-mfb-recettes-fiscales.csv, écrit par scripts/mfb_tofe.py. Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement. Hors recettes du PRES et des hydrocarbures (nulles en 2019-2024).'
-    - 'Série de contrôle, non tracée par un plan (décision Q121 en attente) : concorde avec sn.recettes_fiscales (EDEN) à ≤ 2,5 % (2019 : 2 410 / 2 410,0 ; 2020 : 2 345 / 2 368,2 ; 2021 : 2 660 / 2 594,1 ; 2022 : 3 059 / 3 058,7) et prolonge 2023-2024.'
+    - 'Numérateur des figures « ce que pèse la fiscalité » à partir de 2019 (serie_rendement de tva, décision Q121 A du 28/12) ; sn.recettes_fiscales (EDEN) jusqu''en 2018. Concorde avec sn.recettes_fiscales (EDEN) à ≤ 2,5 % (2019 : 2 410 / 2 410,0 ; 2020 : 2 345 / 2 368,2 ; 2021 : 2 660 / 2 594,1 ; 2022 : 3 059 / 3 058,7) et prolonge 2023-2024.'
 
 - id: sn.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
