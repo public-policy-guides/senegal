@@ -2097,21 +2097,13 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#9bf98500b24c703502bc40a9d59354015d257027" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#37b76c7dd3e852be5d509dd64720e90293e08975" }
 dependencies = [
     { name = "httpx" },
+    { name = "jsonschema" },
     { name = "pydantic" },
     { name = "pypdf" },
     { name = "pyyaml" },
-]
-
-[[package]]
-name = "ppg-core-uemoa"
-version = "0.8.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main#0bcdf3415214be19c003c1f8069920df37147c0e" }
-dependencies = [
-    { name = "httpx" },
-    { name = "ppg-core" },
 ]
 
 [[package]]
@@ -2590,7 +2582,6 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "ppg-core" },
-    { name = "ppg-core-uemoa" },
 ]
 
 [package.optional-dependencies]
@@ -2613,7 +2604,6 @@ requires-dist = [
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
     { name = "ppg-core", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" },
-    { name = "ppg-core-uemoa", git = "ssh://git@github.com/public-policy-guides/core-uemoa.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },

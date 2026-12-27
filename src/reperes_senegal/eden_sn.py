@@ -1,4 +1,4 @@
-"""Extraction des séries macro du Sénégal depuis BCEAO EDEN, via `ppg_core_uemoa`.
+"""Extraction des séries macro du Sénégal depuis BCEAO EDEN, via `ppg_core.regions.uemoa`.
 
     uv run reperes-sn-eden --serie sn.tofe_recettes --debut 2018 --fin 2022 -o corpus/tofe.csv
     uv run reperes-sn-eden --tableau 3 --debut 2010 --fin 2023
@@ -10,7 +10,7 @@ import argparse
 import csv
 import sys
 
-from ppg_core_uemoa.connectors import eden
+from ppg_core.regions.uemoa.connectors import eden
 
 from . import pays
 
@@ -26,7 +26,7 @@ def extraire_tableau(idtab: str, debut: int, fin: int, freq: str = "A") -> list[
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description="Extraction EDEN pour le Sénégal (via ppg_core_uemoa).")
+    p = argparse.ArgumentParser(description="Extraction EDEN pour le Sénégal (via ppg_core.regions.uemoa).")
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--serie", choices=sorted(pays.TABLEAUX_EDEN), help="id de série du catalogue")
     g.add_argument("--tableau", help="idTab EDEN brut (3 PIB nominal, 2 TOFE…)")
