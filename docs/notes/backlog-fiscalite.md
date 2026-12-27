@@ -483,7 +483,7 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
 
 ## Règle commune des modèles (roadmap, 26/12/2026)
 
-- [ ] REVENUS = entrées fournies par l'injecteur d'enquête ; IMPÔTS INDIRECTS (TVA, accises) = cadre CEQ
+- [x] (MOD-23, openfisca-senegal#155, 27/12 : tests/test_years.py sur le gabarit du socle, 0.29.22 non publiée) REVENUS = entrées fournies par l'injecteur d'enquête ; IMPÔTS INDIRECTS (TVA, accises) = cadre CEQ
   (consommation × taux effectifs), pas le modèle pays (exemple : openfisca-cote-d-ivoire 2.4.0, #123,
   `tests/test_years.py` avec `OUTSIDE_MODEL`). À appliquer à openfisca-senegal quand on touche à `test_years`
   ou aux revenus ; une variable de revenu sans formule pour certaines années se déclare en entrée. Pas d'urgence.
