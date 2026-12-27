@@ -1198,3 +1198,54 @@ citations:
   page_jo: 1177 (rapport de présentation), 1179 (art. 12 et 16), 1184 (art. 50)
   verifie_le: '2026-12-27'
   note: Scan sans couche texte (20 p.), OCR tesseract 250 dpi ; chiffres du rapport vérifiés sur l'image (p. PDF 11).
+- jo_numero: 4419
+  jo_date: 1975-04-28
+  url: https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf
+  texte_cite: 'Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale : art. 10 (taux
+    de cotisation identiques fixés par le règlement intérieur ; taux maximal de la cotisation globale et
+    plafond de salaire fixés par l''autorité compétente), art. 16 (régimes obligatoires)'
+  cite_par:
+  - site/fr/cotisations-sociales/_ipm.qmd
+  - dispositifs/assurance-maladie.yml (étape ipm-1975)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4419-du-28-avril-1975.pdf
+  sha256: 9fa46efd9408a7a9e15dc40948d6b9e0bac93dd093ec80501aef51aed5ca41cd
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 6
+  page_jo: 557 (titre, art. 1 à 5), 558 (art. 10 et 16)
+  verifie_le: '2026-12-27'
+- jo_numero: 4447
+  jo_date: 1975-09-27
+  url: https://www.vie-publique.sn/docs/0b6a9e63-9f79-4ade-b0ad-1c44c2195d5a/JO-4447-du-27-septembre-1975.pdf
+  texte_cite: 'Décret n° 75-895 du 14 août 1975 portant organisation des institutions de prévoyance maladie
+    d''entreprise ou interentreprise et rendant obligatoire la création desdites institutions : art. 1 à 5
+    (IPM obligatoire à partir de cent travailleurs), 8, 9 et 11 (prestations, cotisations sur le salaire
+    brut de l''IGR, part patronale au moins égale), art. 28 (taux maximal et plafond par arrêté conjoint)'
+  cite_par:
+  - site/fr/cotisations-sociales/_ipm.qmd
+  - dispositifs/assurance-maladie.yml (étape ipm-1975)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4447-du-27-septembre-1975.pdf
+  sha256: 838af93c67cbf337011fce9feea7540de13b6a7b0dee55f51e5f447bcc21259d
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 10
+  page_jo: 1360 (art. 1 à 11), 1363 (art. 28), 1365 (signature)
+  verifie_le: '2026-12-27'
+  note: Le sommaire du numéro (p. 1352) date le décret du « 14 septembre » ; le texte porte le 14 août 1975.
+- jo_numero: 6742
+  jo_date: 2013-08-03
+  url: https://www.vie-publique.sn/docs/80e68e2f-c5d0-441d-8427-ed5ffbf5eaa0/JO-6742-du-03-aout-2013.pdf
+  texte_cite: 'Arrêté interministériel n° 2159/MFPTRI/DGTSS/DPS du 18 février 2013 fixant les modèles types
+    de statuts et de règlement intérieur des IPM : art. 4 (prise en charge de 50 à 80 %), art. 5 (taux
+    maximal de 15 %, plafond mensuel de 250 000 F, fourchette transitoire de 4 à 15 %), art. 7 (abrogation
+    des arrêtés n° 9174 et 9176 du 31 juillet 1976)'
+  cite_par:
+  - site/fr/cotisations-sociales/_ipm.qmd
+  - dispositifs/assurance-maladie.yml (étape ipm-2013)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6742-du-03-aout-2013.pdf
+  sha256: 8144cb2541666590fc6e2adfd8c4dbb739e7f36ac16520322732d5751d63d01f
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 9
+  page_jo: 679 (art. 1 à 5), 680 (art. 6 à 8)
+  verifie_le: '2026-12-27'

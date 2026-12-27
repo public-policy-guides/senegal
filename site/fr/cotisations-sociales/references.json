@@ -169,6 +169,69 @@
       "URL": "https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf",
       "note": "Rapport de présentation (p. 1177) ; abroge le décret n° 75-895 du 14 août 1975 (art. 50).",
       "title-short": "Décret n° 2012-832 du 7 août 2012"
+    },
+    {
+      "id": "loiips1975",
+      "type": "legislation",
+      "title": "Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "4419",
+      "page": "557-558",
+      "issued": {
+        "date-parts": [
+          [
+            1975,
+            4,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf",
+      "note": "Taux de cotisation fixés par le règlement intérieur, taux maximal et plafond par l'autorité compétente (art. 10).",
+      "title-short": "Loi n° 75-50 du 3 avril 1975"
+    },
+    {
+      "id": "decretipm1975",
+      "type": "legislation",
+      "title": "Décret n° 75-895 du 14 août 1975 portant organisation des institutions de prévoyance maladie d'entreprise ou interentreprise et rendant obligatoire la création desdites institutions",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "4447",
+      "page": "1360-1365",
+      "issued": {
+        "date-parts": [
+          [
+            1975,
+            9,
+            27
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/0b6a9e63-9f79-4ade-b0ad-1c44c2195d5a/JO-4447-du-27-septembre-1975.pdf",
+      "note": "IPM obligatoire à partir de cent travailleurs (art. 2) ; taux maximal et plafond fixés par arrêté conjoint (art. 28).",
+      "title-short": "Décret n° 75-895 du 14 août 1975"
+    },
+    {
+      "id": "arreteipm2013",
+      "type": "legislation",
+      "title": "Arrêté interministériel n° 2159/MFPTRI/DGTSS/DPS du 18 février 2013 fixant les modèles types de statuts et de règlement intérieur des institutions de prévoyance maladie",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "6742",
+      "page": "679-680",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            8,
+            3
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/80e68e2f-c5d0-441d-8427-ed5ffbf5eaa0/JO-6742-du-03-aout-2013.pdf",
+      "note": "Taux maximal de 15 % et plafond mensuel de 250 000 F (art. 5).",
+      "title-short": "Arrêté n° 2159 du 18 février 2013"
     }
   ]
 }

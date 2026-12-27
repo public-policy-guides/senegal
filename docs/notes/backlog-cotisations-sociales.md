@@ -136,13 +136,17 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
   Lu : décret n° 2012-832 (J.O. n° 6687 du 22-09-2012, p. 1177-1184, rapport de présentation vérifié sur l'image) ;
   Code de 2026 (art. 74-75, 262-278, 326). Restent :
-  - [ ] Loi n° 75-50 du 3 avril 1975 : au sommaire du J.O. n° 4419 du 28-04-1975 (OCR p. 1, 27/12 ;
-    https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf, 9 p.) : lire
-    l'art. 10 (cotisation également répartie, taux maximal, plafond). Décret n° 75-895 du 14 août 1975 : sommaires
-    1975 n° 4413-4450 en cours d'OCR (/tmp/jo-txt27) ; chiffres de 1975 au statut « annoncé » (rapport de 2012).
-  - [ ] Arrêté interministériel n° 2159 du 18 février 2013, art. 5 (taux 4-15 %, plafond 250 000 F) : sommaires
-    6717-6730 balayés sans résultat (OCR p. 1) ; à faire : 6711-6716, 6731-6755 ; piste jo.gouv.sn (hors ligne le 27/12).
-  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (création du régime) ;
+  - [x] (27/12, PR gui67-textes-1975-2013) Loi n° 75-50 lue (J.O. n° 4419 du 28-04-1975, p. 557-558 : art. 10, taux
+    maximal et plafond par l'autorité compétente ; art. 16). Décret n° 75-895 du 14 août 1975 lu (J.O. n° 4447 du
+    27-09-1975, p. 1360-1365 ; le sommaire le date du « 14 septembre ») : IPM obligatoire à partir de 100 travailleurs
+    (art. 2), cotisations art. 11, taux et plafond renvoyés à un arrêté conjoint (art. 28) : il NE fixe PAS 4-6 % ni
+    60 000 F. Arrêté n° 2159 lu (J.O. n° 6742 du 03-08-2013, p. 679-680) : art. 5, taux maximal 15 %, plafond
+    250 000 F, fourchette transitoire 4-15 % la première année ; art. 7, abroge les arrêtés interministériels
+    n° 9174 et 9176 du 31 juillet 1976.
+  - [ ] Arrêtés interministériels n° 9174 et 9176/MFPTE/DTESS du 31 juillet 1976 : source probable des 4-6 % et
+    60 000 F (aujourd'hui « rapport de 2012 ») ; sommaires J.O. août-octobre 1976 à balayer (vie-publique.sn).
+  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (décret 75-895) ou date des
+    arrêtés de 1976 si lus ; taux minimal et plafond 2013 : citer l'arrêté 2159 (J.O. 6742, art. 5) ;
     3 points valeur/date en écart, verrou d'accord relevé à 174/185 et 163/174 (27/12).
 - [x] (GUI-66, 27/12 : instantané complet sur openfisca-senegal 0.29.24 ; accord texte 145/145 ; SMIG : étapes `smig-1996#1` ; durée mensuelle datée au décret 96-154 au modèle, #160 ; 5 autres levés par core#314, références datées des feuilles d'un nœud) (Q165 b, 27/12 : rentes AT et régime complémentaire FNR reliés, 0.29.23, senegal#133 ; couverture 146/152) Rafraîchir tout l'instantané sur openfisca-senegal 0.29.23 (était 0.29.21) fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
