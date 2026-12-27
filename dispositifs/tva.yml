@@ -49,8 +49,9 @@ etapes:
       Le texte instituant n'est pas identifié ici : la date (1er janvier 2011) est celle
       qu'annonçait le ministre du Tourisme à l'Assemblée nationale le 9 novembre 2010 (presse) ;
       l'exposé des motifs d'une loi de 2015 ne donne que le mois.
-    # TODO : texte instituant le taux réduit de 2011 à rechercher (LFI 2011, loi n° 2010-16 du
-    # 15-12-2010 ; LFR loi n° 2011-16 du 08-07-2011) dans les J.O. 2011 à partir du n° 6569.
+    # TODO : texte instituant introuvable. LFI 2011 (loi n° 2010-16, J.O. 6600 du 09-07-2011, art. 1-8) et LFR 2010
+    # (loi n° 2010-23, J.O. 6580) lues sans mesure de TVA ; sommaires des J.O. 6561-6634 sans texte. Pistes : annexes
+    # de la LFI (p. 15-44), LFR 2011 (loi 2011-16, J.O. non identifié), texte d'origine de l'art. 369 du CGI de 2012.
     date_effet: "2011-01-01"
     statut: annonce
     textes:
@@ -59,6 +60,9 @@ etapes:
         jo: J.O. n° 6861 du 18-07-2015
         lecture: texte lu sur le site du J.O. (copie Wayback Machine)
         url: http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403
+      - titre: Rapport de la commission sur le projet de loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général des impôts
+        article: p. 5 et 8 (« le taux réduit de TVA de 10% qui n'était appliqué qu'aux activités touristiques a été élargi à toutes les prestations des hôtels »)
+        url: https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
       - titre: "Seneweb, 9 novembre 2010 : annonce du ministre du Tourisme (« Dès le 1er janvier prochain, la Tva de 18 % sur le tourisme va passer à 10 % » ; presse)"
         url: https://www.seneweb.com/fr/news/Economie/tourisme-la-tva-va-passer-de-18-a-10_n_37255.html
 

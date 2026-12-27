@@ -539,7 +539,7 @@ vérifiés (J.O. 6007, 6291 téléchargés au corpus local et océrisés ; J.O. 
 base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - [ ] CGU 2004 (loi n° 2004-12, J.O. n° 6149) : fascicule absent de vie-publique.sn (listing 2004) ; seule une
   reproduction privée (juriafrica) existe : pas de copie officielle, indécidable sans le J.O.
-- [ ] (TXT-28, 27/12 : date de la TVA corrigée, 4 étapes vérifiées ; indirects 6/7, retraites 8/9) Étapes au statut
+- [ ] (TXT-28, 27/12 : date de la TVA corrigée, 5 étapes vérifiées ; indirects 6/7, retraites 9/10) Étapes au statut
   « annonce » ou « a_reconstituer » : TVA 1980 et taux réduit 2011 ; retraites IPRAO 1958-1975, âge de 60 ans
   (février 2015), délai de stage 2017, Code des pensions de 1981 (loi 81-52). Trouvé et lu :
   - [x] TVA : loi n° 79-55 du 25-06-1979 (J.O. 4713, numéro spécial du 13-07-1979, art. 344 et 354 : 18,5 / 5 / 50 %,
@@ -550,10 +550,14 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   - [x] Loi n° 81-52 (J.O. 4852 du 22-08-1981, p. 787-800 : 55 ans, 2 %, 10 % / 20 %) et loi n° 2002-08 (J.O. 6038,
     p. 1014-1017 : 60 ans, 1,80 %, 12 % / 23 %, effet 01-01-2002) : étape scindée en 1981 et 2002, vérifiées.
   Restent (pistes du juriste, PDF et OCR dans /tmp/txt28) :
-  - [ ] Taux réduit 2011 : texte instituant introuvable (presse du 09-11-2010 ajoutée) ; J.O. 2011 à partir du n° 6569
-    (LFI loi 2010-16, LFR loi 2011-16 du 08-07-2011).
-  - [ ] Délai de stage 2017 : texte introuvable ; arrêté d'approbation des règlements intérieurs dans les J.O.
-    2016-2017 (corps des fascicules, pas les sommaires).
-  - [ ] Décret n° 76-17 du 09-01-1976 (remplace l'art. 21 du décret 75-455) ; arrêté n° 3043 du 09-03-1978 (statuts
+  - [ ] Taux réduit 2011 : texte instituant introuvable (2e passe, 27/12 : LFI 2011 = loi 2010-16, J.O. 6600 du
+    09-07-2011, art. 1-8 sans TVA ; LFR 2010-23, J.O. 6580, rien ; sommaires 6561-6634 rien). Ajoutés : presse du
+    09-11-2010, rapport de commission de la loi 2015-06 (taux préexistant). Pistes : annexes de la LFI (p. 15-44),
+    LFR 2011-16 (J.O. non identifié), texte d'origine de l'art. 369 du CGI de 2012.
+  - [ ] Délai de stage 2017 : introuvable (sommaires des J.O. 6899-7253 parcourus). Trouvé en chemin : arrêté
+    n° 9115 du 24-06-2016 (J.O. 6959, p. 1175 ; retraite sans abattement pour inaptitude ou pénibilité), ajouté comme
+    étape vérifiée (retraites 9/10). Pistes : corps des J.O. 2016-2017, 2e page des arrêtés sur dgtss.gouv.sn.
+  - [ ] Décret n° 76-17 du 09-01-1976 (remplace l'art. 21 du décret 75-455 ; sommaires J.O. 4466-4484 et corps du
+    4470 parcourus sans résultat ; corps des 4469-4490 à lire) ; arrêté n° 3043 du 09-03-1978 (statuts
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.

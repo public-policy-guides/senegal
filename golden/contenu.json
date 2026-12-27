@@ -331,11 +331,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "8fecde0688d655cac983ddc118ef8541bc33a55c",
-   "empreinte_cellules": "e4a75ced576543658915bb097d2bf8c810f64216",
+   "empreinte": "3fa639e3780671e60e0838fdfed44cd168d22886",
+   "empreinte_cellules": "b6d91540614a97f108ee591bd3fbca93d5113056",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 5514,
+   "mots_prose": 5565,
    "n_cellules": 329,
    "titres": [
     "Table des matières",
@@ -450,12 +450,12 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "7108ec0862b8e58c3631e2c787c827718d98be97",
-   "empreinte_cellules": "199ddf86937316aac7b07b6e4be63e06d78665d8",
+   "empreinte": "d7684f05172e3153daacc1136fbd3ad664640c74",
+   "empreinte_cellules": "836c7e778c631b670b52c6e5d5906cff09b8a583",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
-   "mots_prose": 762,
-   "n_cellules": 38,
+   "mots_prose": 812,
+   "n_cellules": 42,
    "titres": [
     "Table des matières",
     "1 Les retraites — les salariés du secteur privé",
@@ -482,8 +482,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "2fa66da2ec38420dde58c804165a5f7fe3a5d4c3",
-   "empreinte_cellules": "7c770bf7b9c934ecc8247d5c3f310828cf3ceee0",
+   "empreinte": "7a691df9200099dacb48a77860d1b69999a81cb8",
+   "empreinte_cellules": "f461f05f66fdb47c0325ed4b1514c0b6f1f57319",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

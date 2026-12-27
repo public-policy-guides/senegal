@@ -28,7 +28,9 @@ etapes:
       chronologie antérieure (IPRAO, 1958 ; régime des cadres, 1973) repose sur le portail
       national CSS-IPRES ; les paramètres (âge, valeur du point) relèvent des règlements
       intérieurs de l'IPRES (étape suivante).
-    # TODO : décret 76-17 (J.O. 1976) à lire ; arrêté n° 3043 du 9 mars 1978 (statuts et règlements intérieurs de l'IPRES) à localiser.
+    # TODO : décret 76-17 (J.O. 1976) à lire : sommaires des J.O. 4466-4484 et corps du n° 4470 parcourus sans
+    # résultat (titre connu par NATLEX seulement) ; corps des J.O. 4469-4490 à lire. Arrêté n° 3043 du 9 mars 1978
+    # (statuts et règlements intérieurs de l'IPRES) à localiser.
     id: ipres-1975
     date_effet: "1975-04-03"
     statut: verifie
@@ -97,6 +99,27 @@ etapes:
       - titre: "CLEISS, « Le régime sénégalais de sécurité sociale » (valeur du point 2025 ; source non nationale, statut annonce)"
         url: https://www.cleiss.fr/docs/regimes/regime_senegal.html
 
+  - periode: à partir de juin 2016 (inaptitude et emplois pénibles)
+    regime: salariés du secteur privé
+    nature: >
+      L'arrêté n° 9115 du 24 juin 2016 approuve la délibération n° 01/16 du 26 avril 2016 du
+      conseil d'administration de l'IPRES, qui modifie l'art. 24 du règlement intérieur n° 1 et
+      l'art. 23 du règlement intérieur n° 2 : « Les salariés reconnus inaptes au travail ou à un
+      emploi pour des raisons de santé, d'incapacité, ou occupant des emplois déclarés pénibles, à
+      tout âge compris entre l'âge minimum d'anticipation et l'âge normal de liquidation,
+      percevront leur retraite immédiatement, sans que leur soit appliqué le coefficient de
+      réduction pour anticipation » ; conventions collectives et accords de branche peuvent
+      prévoir des conditions particulières de départ tenant compte de la pénibilité. Effet à la
+      date de signature (art. 2).
+    date_effet: "2016-06-24"
+    statut: verifie
+    textes:
+      - titre: Arrêté ministériel n° 9115 du 24 juin 2016 portant approbation de la modification des articles 24 et 23 des Règlements intérieurs n° 1 et n° 2 de l'Institution de Prévoyance Retraite du Sénégal
+        article: art. 1 (délibération n° 01/16 du 26-04-2016) et art. 2
+        jo: J.O. n° 6959 du 27-08-2016, p. 1175
+        lecture: texte lu dans le fascicule et sur la copie signée publiée par la direction générale du Travail
+        url: https://www.vie-publique.sn/docs/ad3a6894-4412-4643-ba2b-b1f98d4cbc8f/JO-6959-du-27-aout-2016.pdf
+
   - periode: à partir de janvier 2017 (délai de stage)
     regime: salariés du secteur privé
     nature: >
@@ -106,7 +129,8 @@ etapes:
       2017 (délibération de l'IPRES et arrêté d'approbation) n'est pas retrouvé ; le seuil de
       rachat antérieur était de 400 points (règlement intérieur n° 1, art. 26, copie du site
       de l'IPRES).
-    # TODO : arrêté d'approbation de la modification des règlements intérieurs à chercher dans les J.O. 2016-2017 (hors sommaires p. 1-2 déjà lus).
+    # TODO : arrêté d'approbation introuvable : sommaires des J.O. 6899-7253 (2016-2019) parcourus (seul l'arrêté
+    # 9115, autre objet) ; corps des fascicules 2016-2017 et 2e page de la liste dgtss.gouv.sn (arrêtés) à lire.
     date_effet: "2017-01"
     statut: annonce
     textes:
