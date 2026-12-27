@@ -37,3 +37,10 @@ def test_page_relue():
     d = mfb.extraire(mfb.lire_page())
     assert d["Total dépenses et Prêts nets"] == serie("sn-mfb-tofe-depenses")
     assert d["Total recettes et dons"] == serie("sn-mfb-tofe-recettes")
+    assert d["Recettes Fiscales"] == serie("sn-mfb-recettes-fiscales")
+
+
+def test_recettes_fiscales_sous_recettes_totales():
+    f, r = serie("sn-mfb-recettes-fiscales"), serie("sn-mfb-tofe-recettes")
+    assert f["2023"] == 3462 and f["2024"] == 3692
+    assert all(f[a] < r[a] for a in f)

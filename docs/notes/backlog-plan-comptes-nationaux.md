@@ -102,6 +102,11 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     recettes_publiques en segments (EDEN ≤ 2018, MFB ≥ 2019), rupture affichée ; parts 2020-2021 : 83,3 → 84,0 et
     87,1 → 85,2 %. 2024 sans effet tant que sn-recettes-fiscales s'arrête en 2022. La figure recettes/PIB et
     l'annexe comptes nationaux gardent sn-tofe-recettes (EDEN, jusqu'en 2023), hors décision.
+    DÉCISION Q121 (utilisateur) : numérateur « recettes fiscales » (serie_rendement de `tva`, figures « ce que pèse
+    la fiscalité ») : EDEN s'arrête en 2022 ; le tableau 14 donne 2019-2024 (sn-mfb-recettes-fiscales, en cache
+    comme contrôle ; ≤ 2,5 % d'écart en 2019-2022). A. segments EDEN ≤ 2018 / MFB ≥ 2019 (2023-2024 gagnés sur les
+    trois ratios, même millésime que les dénominateurs ; demande au socle des bornes debut/fin dans
+    `serie_rendement`, ou un cache EDEN borné), recommandé ; B. statu quo (figures arrêtées en 2022).
     Constat (26/12) : 2023 ≠ 2022 dans les deux caches (défaut « 2023 = 2022 » absent) ; mais `sn-tofe-depenses`
     saute de 2 902,9 (2018) à 3 994,7 Md (2019), +38 %, ordre de grandeur de l'écart D1 > D2 signalé : probable
     double compte après 2018. Avant toute figure sur les dépenses : confronter aux rapports d'exécution T4

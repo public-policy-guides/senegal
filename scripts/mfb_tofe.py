@@ -33,6 +33,7 @@ ANNEES = [str(a) for a in range(2019, 2025)]
 LIGNES = {  # libellé imprimé -> série du cache
     "Total dépenses et Prêts nets": "sn-mfb-tofe-depenses",
     "Total recettes et dons": "sn-mfb-tofe-recettes",
+    "Recettes Fiscales": "sn-mfb-recettes-fiscales",
 }
 SOURCE = ("MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 "
           "« Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « {lib} »")
