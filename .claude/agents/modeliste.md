@@ -85,6 +85,9 @@ texte que personne n'a lu**.
    date inconnue → on n'en met pas** (jamais une date de signature, jamais une date calculée). Tout le
    reste (date de signature, délai appliqué, raisonnement, règle utilisée) va dans `documentation`.
 4. **Teste** en YAML (`tests/formulas/`) ; mesure l'effet (périodes changées, tests déplacés).
+   Le modèle porte aussi le balayage par année (`docs/conventions/tests-modeles.md`, gabarit
+   `docs/conventions/gabarits/test_years.py`) : toutes les formules calculent pour chaque année d'enquête et de cas
+   type, dans chaque mode ; s'il manque, l'ajouter (PR à part) ; une année nouvelle va dans `YEARS`.
 5. **Une PR par sujet**, dans un **worktree séparé**, version + CHANGELOG ; ne fusionne rien, attends
    la CI. Ce qui demande un arbitrage humain va en « Questions ouvertes » de la PR, pas dans un choix
    silencieux.
