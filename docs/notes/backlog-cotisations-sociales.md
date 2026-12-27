@@ -121,7 +121,7 @@ non lus) ; `duree_mensuelle_reference` (date conventionnelle). Fiscalité : `bac
 maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-coverage). Accord : valeur
 153/159, date 145/151, texte 136/136 ; les 6 points en écart sont des dates conventionnelles du modèle
 (PF 1950-01-01 ; taux IPRES 1994-04-01), sans texte côté guide. Restent :
-- [ ] Plafonds IPRES (2 feuilles) non reliés : le J.O. n° 7279 (convention du 4 janvier 2018) donne 300 000 /
+- [x] (Q161 a, 27/12 : reliés, 2008/2016/2017 au statut « annoncé », openfisca-senegal 0.29.22 et ticket #156 ; couverture 142/148) Plafonds IPRES (2 feuilles) non reliés : le J.O. n° 7279 (convention du 4 janvier 2018) donne 300 000 /
   900 000 F « depuis le 1er janvier 2016 » ; le modèle porte 300 000 au 2016-04-01 puis 360 000 / 1 080 000 au
   2017-01-01 (presse et documents IPRES non lus) ; `ppg-contribute` les classe « corriger le modèle ». Question
   Q160 (roadmap/decisions.yml, reco a : corriger le modèle d'après le J.O.).
