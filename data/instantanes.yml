@@ -125,175 +125,244 @@ _metadonnees:
         p. 1185, https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
   droits-accises.alcools:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
-    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
-      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
-      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
-    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
-      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
-      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
-    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
-      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2022-05-29':
+      - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+        art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533
+        du 27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2025-10-04':
+      - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+        exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n°
+        7853 du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+      - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+        négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
   droits-accises.alcools_additionnelle_moins_15:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
-    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
-      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
-      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
-    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
-      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
-      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2022-05-29':
+      - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+        art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533
+        du 27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2024-01-01':
+      - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art.
+        24 (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+        J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
   droits-accises.alcools_additionnelle_plus_15:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
-    - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
-      art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533 du
-      27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
-    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
-      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
-      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2022-05-29':
+      - Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022,
+        art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter), J.O. n° 7533
+        du 27-05-2022, p. 601, 603-604 - https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2024-01-01':
+      - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art.
+        24 (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+        J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
   droits-accises.alcools_locaux:
     reference:
-    - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art. 24
-      (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
-      J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
-    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
-      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
-      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
-    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
-      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2024-01-01':
+      - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour 2024, art.
+        24 (art. 432), 25 (art. 444 ter), 37 (art. 412), 38 (art. 424), 40 (art. 413),
+        J.O. n° 7687 du 26-12-2023, p. 1507-1509 - https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+      '2025-10-04':
+      - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+        exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n°
+        7853 du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+      - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+        négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
   droits-accises.autres_boissons:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
-      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
-      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
-    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
-      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2018-04-04':
+      - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+        7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+        434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+      - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+        reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.bouillons_alimentaires:
     reference:
-    - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
-      2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
-      n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2021-07-11':
+      - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
+        2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
+        n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
   droits-accises.cafe:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.corps_gras_autres:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
-      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
-      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
-    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
-      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2018-04-04':
+      - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+        7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+        434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+      - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+        reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.corps_gras_beurres:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
-      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
-      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
-    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
-      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2018-04-04':
+      - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+        7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+        434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+      - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+        reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.cosmetiques:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Ordonnance n° 07-2020 du 17 juin 2020 modifiant la loi de finances pour 2020,
-      art. 28 (art. 442), J.O. n° 7337 du 08-07-2020, p. 1410 - https://www.vie-publique.sn/docs/ab88d794-054a-4a18-8ce0-5e3bcb0610d4/JO-7337-du-08-juillet-2020.pdf
-    - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art. 38-40
-      (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p. 2174-2175
-      - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
-    - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
-      2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
-      n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
-    - Loi n° 2021-42 du 20 décembre 2021 portant loi de finances pour 2022, art. 21-22
-      (art. 444 quater, 430), J.O. n° 7484 du 24-12-2021, p. 2029 - https://www.vie-publique.sn/docs/061c0cfd-d134-4b37-b4f9-839bf2849a04/JO-7484-du-24-decembre-2021.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2020-07-11':
+      - Ordonnance n° 07-2020 du 17 juin 2020 modifiant la loi de finances pour 2020,
+        art. 28 (art. 442), J.O. n° 7337 du 08-07-2020, p. 1410 - https://www.vie-publique.sn/docs/ab88d794-054a-4a18-8ce0-5e3bcb0610d4/JO-7337-du-08-juillet-2020.pdf
+      - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art.
+        38-40 (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p.
+        2174-2175 - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+      - Loi n° 2021-29 du 5 juillet 2021 portant loi de finances rectificative pour
+        2021, art. 46-48 (chapitres renumérotés), 49-50 (art. 442 bis à quater), J.O.
+        n° 7437 du 09-07-2021, p. 855-856 - https://www.vie-publique.sn/docs/95431a9f-9d54-4950-8d99-3528589654e4/JO-7437-du-09-juillet-2021.pdf
+      - Loi n° 2021-42 du 20 décembre 2021 portant loi de finances pour 2022, art.
+        21-22 (art. 444 quater, 430), J.O. n° 7484 du 24-12-2021, p. 2029 - https://www.vie-publique.sn/docs/061c0cfd-d134-4b37-b4f9-839bf2849a04/JO-7484-du-24-decembre-2021.pdf
   droits-accises.produits_petroliers:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.tabacs:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
-      7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
-      434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
-    - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
-      reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
-    - Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025, art. 35
-      (art. 413 a), 36 (art. 434), J.O. n° 7800 du 13-01-2025, p. 37 - https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
-    - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois, art.
-      10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
-    - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
-      exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n° 7853
-      du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
-    - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
-      négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2018-04-04':
+      - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art.
+        7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art.
+        434), 59 (art. 431), J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+      - Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes),
+        reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202 - https://www.dgid.sn
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2025-01-15':
+      - Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025, art. 35
+        (art. 413 a), 36 (art. 434), J.O. n° 7800 du 13-01-2025, p. 37 - https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
+      '2025-10-04':
+      - Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI,
+        exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439), J.O. n°
+        7853 du 02-10-2025, p. 1272-1274 - https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf
+      - Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle
+        négatif), J.O. n° 7873 du 08-01-2026, p. 15-20 - https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf
+      - Loi n° 2021-21 du 2 mars 2021 fixant les règles d'applicabilité des lois,
+        art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
   droits-accises.textiles:
     reference:
-    - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art. 38-40
-      (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p. 2174-2175
-      - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
+      '2021-01-01':
+      - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour 2021, art.
+        38-40 (art. 429, 431, 444 bis à quinquies), J.O. n° 7383 du 24-12-2020, p.
+        2174-2175 - https://www.vie-publique.sn/docs/1b7cc374-db2f-47b4-a0ee-7ac8013324ef/JO-7383-du-24-decembre-2020.pdf
   droits-accises.the:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.vehicules:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
-      J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
+        J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-douane.bandes:
     reference:
-    - https://www.douanes.sn/fr/node/722
-    - https://www.douanes.sn/sites/default/files/fichiers/doc_51.pdf
-    - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
-      (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
-      1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
-    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
-      commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur le 1er
-      janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      '2000-01-01':
+      - https://www.douanes.sn/fr/node/722
+      - https://www.douanes.sn/sites/default/files/fichiers/doc_51.pdf
+      - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
+        (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
+        1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur
+        le 1er janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      - Acte additionnel n° 07/99 du 8 décembre 1999 (UEMOA), art. 1er (PCS porté
+        à 1 %) et 2 (à compter du 1er janvier 2000), https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+      '2015-01-01':
+      - https://www.douanes.sn/fr/node/722
+      - https://www.douanes.sn/sites/default/files/fichiers/doc_51.pdf
+      - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
+        (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
+        1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur
+        le 1er janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      - Acte additionnel n° 07/99 du 8 décembre 1999 (UEMOA), art. 1er (PCS porté
+        à 1 %) et 2 (à compter du 1er janvier 2000), https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+      '2017-07-01':
+      - https://www.douanes.sn/fr/node/722
+      - https://www.douanes.sn/sites/default/files/fichiers/doc_51.pdf
+      - UEMOA, Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017, préface
+        (règlements n° 02/97/CM/UEMOA et n° 06/2014/CM/UEMOA ; entrée en vigueur le
+        1er janvier 2000 et le 1er janvier 2015), p. 4-5 du PDF - https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur
+        le 1er janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      - Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017, art. 1er (PCS fixé
+        à 0,8 % pour compter du 1er juillet 2017), https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+      - Actes additionnels n° 01/2018/CCEG/UEMOA (maintien à 0,8 % en 2019) et n°
+        01/2019/CCEG/UEMOA du 12 juillet 2019 (maintien à 0,80 % à compter du 1er
+        janvier 2020, sans terme ; Bulletin officiel de l'UEMOA n° 105)
   droits-douane.prelevement_communautaire_solidarite:
     reference:
       '2000-01-01':
@@ -307,63 +376,88 @@ _metadonnees:
         janvier 2020, sans terme ; Bulletin officiel de l'UEMOA n° 105)
   droits-douane.redevance_statistique:
     reference:
-    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
-      commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur le 1er
-      janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      '2000-01-01':
+      - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA, art. 8 (taux de 1 %) et 14 (art. 7 et 8 en vigueur
+        le 1er janvier 2000), https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
   droits-enregistrement.baux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.deces_autres:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.donations_autres:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.droit_fixe_general:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   droits-enregistrement.droit_fixe_societes:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020, art. 28
-      (CGI art. 471-II) (J.O. n° 7247 du 23-12-2019, p. 3300-3301)
-    - Code général des impôts mis à jour (janvier 2025), DGID, art. 471-II (loi n°
-      2019-17 du 20 décembre 2019), pdf p. 234-237 - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2020-01-01':
+      - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020, art.
+        28 (CGI art. 471-II) (J.O. n° 7247 du 23-12-2019, p. 3300-3301)
+      - Code général des impôts mis à jour (janvier 2025), DGID, art. 471-II (loi
+        n° 2019-17 du 20 décembre 2019), pdf p. 234-237 - https://www.dgid.sn/storage/docs/CGI-2025.pdf
   droits-enregistrement.gratuit_ligne_directe:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.mutation_immeubles:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.societes_titres:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   droits-enregistrement.ventes_meubles:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
-      et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
-      des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 - https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
+      '2013-01-04':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 471
+        et 472 (J.O. n° 6706 du 31-12-2012, p. 1550-1552) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2015-03-23':
+      - Loi n° 2015-06 du 23 mars 2015 modifiant certaines dispositions du Code général
+        des impôts, art. 59 (nouvel art. 472), dossier législatif, pdf p. 28-29 -
+        https://www.vie-publique.sn/docs/c6583e77-52d4-4781-b916-27f5b3be6837/loi-n-2015-06-modifiant-certaines-dispositions-du-code-general-des-impots-7024.pdf
   impot-revenu.abattement_diplomatique:
     reference:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 168
@@ -387,18 +481,22 @@ _metadonnees:
       6706 du 31-12-2012) : fin de l''abattement — revenus 2013'
   impot-revenu.abattement_pensions:
     reference:
-    - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
-      Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
-      195
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012)
+      '1996-01-01':
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012)
   impot-revenu.abattement_pensions_minimum:
     reference:
-    - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
-      Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
-      195
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 164.1
+      '1996-01-01':
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 164.1
   impot-revenu.abattement_salaires:
     reference:
     - Loi n° 95-06 du 5 janvier 1995 modifiant les dispositions des articles 99 a,
@@ -410,17 +508,20 @@ _metadonnees:
       6706 du 31-12-2012)
   impot-revenu.abattement_salaires_plafond:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 168 b et 182, p. 1484 et 1486
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 168 b et 182, p. 1484 et 1486
   impot-revenu.bareme_ir:
     reference:
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 173,
-      718 (clause d''effet : le titre premier du Livre I, IR compris, s''applique
-      aux traitements, salaires, indemnités et émoluments dus et versés à compter
-      du 1er janvier 2013) (J.O. n° 6706 du 31-12-2012) — revenus 2013'
-    - 'Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 173
-      (J.O. n° 7533 du 27-05-2022) : tranches 40 % de 13 500 001 à 50 000 000 et 43
-      % au-delà — revenus 2022'
+      '2013-01-01':
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art.
+        173, 718 (clause d''effet : le titre premier du Livre I, IR compris, s''applique
+        aux traitements, salaires, indemnités et émoluments dus et versés à compter
+        du 1er janvier 2013) (J.O. n° 6706 du 31-12-2012) — revenus 2013'
+      '2022-01-01':
+      - 'Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art.
+        173 (J.O. n° 7533 du 27-05-2022) : tranches 40 % de 13 500 001 à 50 000 000
+        et 43 % au-delà — revenus 2022'
   impot-revenu.bareme_ir_par_part:
     reference:
     - Loi n° 98-52 du 31 décembre 1998 modifiant les articles 104, 111-I-1°, 111-I-4°
@@ -438,13 +539,15 @@ _metadonnees:
       art. 52 (CGI art. 173-2, taux inchangés) (J.O. n° 7533 du 27-05-2022, p. 599)
   impot-revenu.cgu_autres_commercants:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 141
-    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
-      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
-      141-I)
-    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
-      141
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 141
+      '2020-01-01':
+      - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O.
+        n° 7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel
+        art. 141-I)
+      - Code général des impôts, version consolidée de la DGID, janvier 2025, art.
+        135, 141
   impot-revenu.cgu_forfait_autres:
     reference:
     - 'Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général
@@ -497,80 +600,157 @@ _metadonnees:
     - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 141-II
   impot-revenu.cgu_prestataires:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 141
-    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
-      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
-      141-I)
-    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
-      141
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 141
+      '2020-01-01':
+      - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O.
+        n° 7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel
+        art. 141-I)
+      - Code général des impôts, version consolidée de la DGID, janvier 2025, art.
+        135, 141
   impot-revenu.cgu_revendeurs_ciment_denrees:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 141
-    - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O. n°
-      7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel art.
-      141-I)
-    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 135,
-      141
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 141
+      '2020-01-01':
+      - Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour 2020 (J.O.
+        n° 7247 du 23-12-2019, p. 3300), art. 22 (abroge l'art. 142) et 27 (nouvel
+        art. 141-I)
+      - Code général des impôts, version consolidée de la DGID, janvier 2025, art.
+        135, 141
   impot-revenu.charge_assurance_vie_par_enfant:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_assurance_vie_plafond:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_assurance_vie_taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_dons_taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_pensions_plafond:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_pensions_taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.charge_retraite_taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
-      (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 55
+        (J.O. n° 6706 du 31-12-2012, p. 1464) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.demi_part_enfant:
     reference:
-    - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
-      du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.2
-      (une demi-part par enfant à charge) (J.O. n° 6706 du 31-12-2012)
+      '2008-01-01':
+      - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
+        du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.2
+        (une demi-part par enfant à charge) (J.O. n° 6706 du 31-12-2012)
   impot-revenu.droit_proportionnel_capitaux_mobiliers:
     reference:
-    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
-      p. 737-738
-    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
-      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
-      2013'
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
-    - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
-      du 11-07-1992, non lu), art. 111-I-2
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
-    - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions du
-      Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192 et
-      195
-    - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
-      l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+      '1997-01-01':
+      - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+        p. 737-738
+      - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+        2013'
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+      - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+        du 11-07-1992, non lu), art. 111-I-2
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
+        l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+      '1999-01-01':
+      - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+        p. 737-738
+      - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+        2013'
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+      - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+        du 11-07-1992, non lu), art. 111-I-2
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
+        l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+      '2005-01-01':
+      - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+        p. 737-738
+      - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+        2013'
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+      - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+        du 11-07-1992, non lu), art. 111-I-2
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
+        l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
+      '2013-01-01':
+      - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+        p. 737-738
+      - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+        2013'
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111-I-2, p. PDF 111
+      - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476
+        du 11-07-1992, non lu), art. 111-I-2
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
+      - Loi n° 97-11 du 6 mai 1997 modifiant et complétant certaines dispositions
+        du Code général des impôts (J.O. n° 5742 du 10-05-1997), art. 3 et 4, p. 192
+        et 195
+      - Loi n° 97-19 du 12 décembre 1997 portant loi de finances rectificative pour
+        l'année 1997 (J.O. n° 5778 du 27-12-1997), art. 4 et 5, p. 571
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 111
   impot-revenu.droit_proportionnel_fonciers:
     reference:
     - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
@@ -581,13 +761,16 @@ _metadonnees:
       6706 du 31-12-2012) : fin du droit proportionnel — revenus 2013'
   impot-revenu.droit_proportionnel_salaires_seuil:
     reference:
-    - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
-      p. 737-738
-    - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
-      (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
-      2013'
+      '1999-01-01':
+      - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
+        p. 737-738
+      '2005-01-01':
+      - Loi n° 2004-39 du 28 décembre 2004 portant loi de finances pour l'année 2005
+        (J.O. n° 6203 du 29-01-2005), art. 22, p. 74
+      '2013-01-01':
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O.
+        n° 6706 du 31-12-2012) : fin du droit proportionnel sur les salaires — revenus
+        2013'
   impot-revenu.droit_proportionnel_salaires_taux:
     reference:
     - Loi n° 98-52 du 31 décembre 1998 (J.O. n° 5838 du 02-01-1999), art. 2 et 3,
@@ -599,12 +782,14 @@ _metadonnees:
       2013'
   impot-revenu.parts_maximum:
     reference:
-    - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
-      du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
-    - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
-      http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.4
-      (nombre de parts plafonné à 5) (J.O. n° 6706 du 31-12-2012)
+      '2008-01-01':
+      - Loi n° 2008-01 du 8 janvier 2008 portant modification de certaines dispositions
+        du Code général des impôts, art. 2 et 3 (J.O. n° 6387 du 21-01-2008, p. 57-60)
+      - Code général des impôts annoté, édition 2008 (DGID, compilation ; pas un J.O.),
+        http://www.fiduciasn.com/images/cgi_fondas.pdf, art. 105
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.4
+        (nombre de parts plafonné à 5) (J.O. n° 6706 du 31-12-2012)
   impot-revenu.parts_repartition_parents:
     reference:
       '2008-01-01':
@@ -628,128 +813,154 @@ _metadonnees:
         (demi-part par enfant, veuf avec enfant à charge) (J.O. n° 6706 du 31-12-2012)
   impot-revenu.reduction_artisans:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
-      6706 du 31-12-2012), art. 172, p. 1484-1485
-    - Code général des impôts, version consolidée de la DGID, janvier 2025, art. 172
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts (J.O. n°
+        6706 du 31-12-2012), art. 172, p. 1484-1485
+      - Code général des impôts, version consolidée de la DGID, janvier 2025, art.
+        172
   impot-revenu.reduction_famille_maximum:
     reference:
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.1
-      (réduction d''impôt pour charge de famille : taux, minimum et maximum selon
-      le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19 du 27
-      mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n° 6706 du
-      31-12-2012)'
+      '2013-01-01':
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art.
+        174.1 (réduction d''impôt pour charge de famille : taux, minimum et maximum
+        selon le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19
+        du 27 mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n°
+        6706 du 31-12-2012)'
   impot-revenu.reduction_famille_minimum:
     reference:
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.1
-      (réduction d''impôt pour charge de famille : taux, minimum et maximum selon
-      le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19 du 27
-      mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n° 6706 du
-      31-12-2012)'
+      '2013-01-01':
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art.
+        174.1 (réduction d''impôt pour charge de famille : taux, minimum et maximum
+        selon le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19
+        du 27 mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n°
+        6706 du 31-12-2012)'
   impot-revenu.reduction_famille_taux:
     reference:
-    - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 174.1
-      (réduction d''impôt pour charge de famille : taux, minimum et maximum selon
-      le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19 du 27
-      mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n° 6706 du
-      31-12-2012)'
+      '2013-01-01':
+      - 'Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art.
+        174.1 (réduction d''impôt pour charge de famille : taux, minimum et maximum
+        selon le nombre de parts ; plafond à 43 % du revenu imposable, Loi n° 2022-19
+        du 27 mai 2022 (loi de finances rectificative 2022), J.O. n° 7533) (J.O. n°
+        6706 du 31-12-2012)'
   impot-revenu.tdv_avion:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_bateau_moteur_20cv:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_bateau_moteur_cv_sup:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_cheval_demi_sang:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_cheval_local:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_cheval_pur_sang:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_employe_maison:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_piscine:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_residence_multiple:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_sejour_jour:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_voilier_3_tonneaux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
-      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux
+        de plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
   impot-revenu.tdv_voilier_plus_10:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
-      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux
+        de plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
   impot-revenu.tdv_voilier_tonneau_3_10:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
-    - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux de
-      plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      - Code général des impôts mis à jour (janvier 2025), DGID, art. 169 (bateaux
+        de plaisance à voiles) - https://www.dgid.sn/storage/docs/CGI-2025.pdf
   impot-revenu.tdv_voiture_15_20cv:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_voiture_moins_15cv:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_voiture_plus_20cv:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-revenu.tdv_voiture_usage_pro:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
-      (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2013-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 169
+        (J.O. n° 6706 du 31-12-2012, p. 1483-1484) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-societes.imf_maximum:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
-      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
-      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
-      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2012-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+        (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+        J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+        718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-societes.imf_minimum:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
-      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
-      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
-      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2012-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+        (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+        J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+        718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-societes.imf_taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
-      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
-      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
-      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2012-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+        (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+        J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+        718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   impot-societes.taux:
     reference:
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
-      (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
-      J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
-      718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
+      '2012-01-01':
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 36
+        (taux 30 %), 38-40 (IMF), 718 (application dans le temps) ; exposé des motifs,
+        J.O. n° 6706 du 31-12-2012, p. 1446 (exposé), 1461 (art. 36-40), 1602 (art.
+        718) - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
   retraites.fnr_complementaire_cout_point:
     reference:
       '2018-07-01':
@@ -770,19 +981,33 @@ _metadonnees:
         art. 2 (effet au 1er juillet 2018), J.O. n° 7372 du 07-11-2020, p. 1949, https://www.vie-publique.sn/docs/575be79a-6e08-4834-9629-b00bf052bec3/JO-7372-du-07-novembre-2020.pdf
   smig.duree_mensuelle_reference:
     reference:
-    - Loi n° 97-17 du 1er décembre 1997 portant Code du travail, art. L.135 (durée
-      légale de 40 heures par semaine)
+      '1996-01-01':
+      - Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels
+        et agricoles garantis, art. 1er (SMIG fixé pour les professions au régime
+        de 40 heures hebdomadaires) et 6 (effet au 1er janvier 1996), J.O. n° 5676
+        du 24-02-1996, p. 99-100, https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf
   smig.smig_horaire:
     reference:
-    - Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels
-      et agricoles garantis, art. 1er et 6 (effet au 1er janvier 1996), J.O. n° 5676
-      du 24-02-1996, p. 99-100, https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf
-    - Décret n° 2019-103 du 16 janvier 2019 relevant le salaire minimum interprofessionnel
-      garanti (SMIG) et le salaire minimum agricole garanti (SMAG), https://senlii.org/en/akn/sn/act/decree/2019/2019-103/fra@2019-01-16
-      ; art. 1er et 6 (effet au 1er juin 2018), J.O. n° 7183 du 01-06-2019, p. 965-966
-    - Décret n° 2023-1710 du 7 août 2023 fixant le SMIG et le SMAG, art. 1er (370,526
-      F) et 6 (effet au 1er juillet 2023), J.O. n° 7653 du 19-08-2023, p. 1026-1027,
-      https://www.vie-publique.sn/docs/415116f6-662a-470c-8d17-011222e59ac9/JO-7653-du-19-aout-2023.pdf
+      '1996-01-01':
+      - Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels
+        et agricoles garantis, art. 1er et 6 (effet au 1er janvier 1996), J.O. n°
+        5676 du 24-02-1996, p. 99-100, https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf
+      '2018-06-01':
+      - Décret n° 2019-103 du 16 janvier 2019 relevant le salaire minimum interprofessionnel
+        garanti (SMIG) et le salaire minimum agricole garanti (SMAG), https://senlii.org/en/akn/sn/act/decree/2019/2019-103/fra@2019-01-16
+        ; art. 1er et 6 (effet au 1er juin 2018), J.O. n° 7183 du 01-06-2019, p. 965-966
+      '2019-01-01':
+      - Décret n° 2019-103 du 16 janvier 2019 relevant le salaire minimum interprofessionnel
+        garanti (SMIG) et le salaire minimum agricole garanti (SMAG), https://senlii.org/en/akn/sn/act/decree/2019/2019-103/fra@2019-01-16
+        ; art. 1er et 6 (effet au 1er juin 2018), J.O. n° 7183 du 01-06-2019, p. 965-966
+      '2019-12-01':
+      - Décret n° 2019-103 du 16 janvier 2019 relevant le salaire minimum interprofessionnel
+        garanti (SMIG) et le salaire minimum agricole garanti (SMAG), https://senlii.org/en/akn/sn/act/decree/2019/2019-103/fra@2019-01-16
+        ; art. 1er et 6 (effet au 1er juin 2018), J.O. n° 7183 du 01-06-2019, p. 965-966
+      '2023-07-01':
+      - Décret n° 2023-1710 du 7 août 2023 fixant le SMIG et le SMAG, art. 1er (370,526
+        F) et 6 (effet au 1er juillet 2023), J.O. n° 7653 du 19-08-2023, p. 1026-1027,
+        https://www.vie-publique.sn/docs/415116f6-662a-470c-8d17-011222e59ac9/JO-7653-du-19-aout-2023.pdf
   taxe-fonciere.cfpb:
     reference:
     - Code général des impôts (loi n° 2012-31), copie diffusée par l'ITIE Sénégal
@@ -801,22 +1026,24 @@ _metadonnees:
       2 (règle rapportée par https://github.com/lexifina/senegal-law)
   taxe-fonciere.cfpnb:
     reference:
-    - Code général des impôts (loi n° 2012-31), copie diffusée par l'ITIE Sénégal
-      (PDF du 9 janvier 2013), art. 294 et 302 — copie non officielle, faute des p.
-      1510-1511 du JO n° 6706 - https://itie.sn/wp-content/uploads/2017/03/cgi2013-2.pdf
-    - Loi n° 2018-10 du 30 mars 2018, exposé des motifs, J.O. n° 7082 (numéro spécial)
-      du 30-03-2018, p. 340 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law)
+      '2013-01-01':
+      - Code général des impôts (loi n° 2012-31), copie diffusée par l'ITIE Sénégal
+        (PDF du 9 janvier 2013), art. 294 et 302 — copie non officielle, faute des
+        p. 1510-1511 du JO n° 6706 - https://itie.sn/wp-content/uploads/2017/03/cgi2013-2.pdf
+      - Loi n° 2018-10 du 30 mars 2018, exposé des motifs, J.O. n° 7082 (numéro spécial)
+        du 30-03-2018, p. 340 - https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   tva.taux_normal:
     reference:
-    - Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions
-      du livre II du Code général des impôts, art. 2 (art. 299 du CGI) et exposé des
-      motifs, J.O. n° 6007 du 18-09-2001 - http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695
-    - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369,
-      J.O. n° 6706 du 31-12-2012, p. 1525 - https://www.dgid.sn/loi-reglement
-    - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois, art.
-      2 (règle rapportée par https://github.com/lexifina/senegal-law) - https://www.dri.gouv.sn/sites/default/files/LOI/1970/Commission-loi-decentralisation-et-travail/LOI-N-1970-14-DU-06-FEVRIER-1970.pdf
+      '2001-09-21':
+      - Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions
+        du livre II du Code général des impôts, art. 2 (art. 299 du CGI) et exposé
+        des motifs, J.O. n° 6007 du 18-09-2001 - http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695
+      - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369,
+        J.O. n° 6706 du 31-12-2012, p. 1525 - https://www.dgid.sn/loi-reglement
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law) - https://www.dri.gouv.sn/sites/default/files/LOI/1970/Commission-loi-decentralisation-et-travail/LOI-N-1970-14-DU-06-FEVRIER-1970.pdf
   tva.taux_reduit:
     reference:
     - Loi n° 2015-13 du 3 juillet 2015 portant statut fiscal spécial des entreprises

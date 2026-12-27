@@ -106,11 +106,11 @@ parametres:
     chemin: marche_travail.smig_horaire
     valeurs: {"1996-01-01": 209.10, "2018-06-01": 302.890, "2019-01-01": 317.313, "2019-12-01": 333.808,
               "2023-07-01": 370.526}
-    etapes: {"1996-01-01": smig-1996, "2018-06-01": smig-2018, "2019-01-01": smig-2018, "2019-12-01": smig-2018,
+    etapes: {"1996-01-01": smig-1996#1, "2018-06-01": smig-2018, "2019-01-01": smig-2018, "2019-12-01": smig-2018,
              "2023-07-01": smig-2023}
   - id: duree_mensuelle_reference
     libelle: Durée mensuelle de référence du SMIG (régime de 40 heures par semaine, 40 × 52 / 12)
     unite: heures
     chemin: marche_travail.duree_mensuelle_reference
     valeurs: {"1996-01-01": 173.33}
-    etapes: {"1996-01-01": smig-1996}
+    etapes: {"1996-01-01": smig-1996#1}
