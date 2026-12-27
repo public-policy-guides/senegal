@@ -136,3 +136,5 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
   feuilles, le modèle n'y cite plus d'acte au nœud ; capitaux mobiliers 1997 ; SMIG 1996 : l'étape cite aussi
   le décret 2019-103). Seules les entrées cotisations ont été ajoutées à `data/instantanes.yml`.
+  GUI-65 (27/12) : 6e point, `marche_travail.duree_mensuelle_reference` (le modèle cite la loi 97-17 sans date ; le
+  guide date le 173,33 h du décret 96-154, régime de 40 heures) : dater la référence du modèle au 1996-01-01.

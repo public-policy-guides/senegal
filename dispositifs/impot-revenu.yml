@@ -183,6 +183,8 @@ etapes:
       chaque enfant à charge donne droit, de façon égale, à une demi-part au profit de chacun des
       parents disposant de revenus (art. 105-II). Une demi-part supplémentaire est attribuée si un
       seul conjoint a des revenus, le nombre de parts ne pouvant dépasser cinq (art. 105-III).
+      Le veuf ayant des enfants à charge compte comme le contribuable marié : 2 parts avec un enfant,
+      contre 1,5 pour le célibataire ou le divorcé (barème de l'art. 105-II).
       Applicable à compter du 1er janvier 2008 (art. 3).
     date_effet: "2008-01-01"
     statut: verifie
@@ -393,6 +395,18 @@ parametres:
     datation: revenus
     libelle: Parts par enfant à charge (art. 174.2 du CGI)
     chemin: nombre_de_parts.par_enfant
+    valeurs: {"2008-01-01": 0.5}
+    etapes: {"2008-01-01": quotient-2008}
+  - id: parts_repartition_parents
+    datation: revenus
+    libelle: Demi-part par enfant à charge au profit de chacun des parents disposant de revenus (art. 105-II du CGI de 1992, puis 174.2-174.3)
+    chemin: nombre_de_parts.repartition_marie_conjoint
+    valeurs: {"2008-01-01": 0.5}
+    etapes: {"2008-01-01": quotient-2008}
+  - id: parts_veuf_avec_enfant
+    datation: revenus
+    libelle: Part supplémentaire du veuf ayant des enfants à charge, par rapport au célibataire (art. 105-II du CGI de 1992, puis 174.2)
+    chemin: nombre_de_parts.veuf_avec_enfant
     valeurs: {"2008-01-01": 0.5}
     etapes: {"2008-01-01": quotient-2008}
 
