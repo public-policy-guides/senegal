@@ -165,6 +165,7 @@ etapes:
       agent, 3,6 % administration). Paramètres fixés à compter du 1er juillet 2018 : valeur annuelle
       du point 162,16 FCFA, coût du point 16 750 FCFA, 130 points forfaitaires gratuits par an
       (dégressifs sur 5 ans).
+    id: fnr-complementaire-2018
     date_effet: "2018-07-01"
     rupture: true
     statut: verifie
@@ -206,3 +207,26 @@ etapes:
         article: art. 47-50 (art. 28, 48, 49, 50 de la loi n° 81-52)
         jo: J.O. n° 7687 du 26-12-2023, p. 1510-1511
         url: https://www.vie-publique.sn/docs/32bcd446-3acf-40e7-9f33-fa5314726784/JO-7687-du-26-decembre-2023.pdf
+
+# Paramètres chiffrés (socle.repere), reliés au modèle par `chemin` (décision Q165 b, 27/12 :
+# paramètres posés au modèle sans formule, openfisca-senegal 0.29.23). L'étape fnr-complementaire-2018
+# cite deux textes : #2 vise l'arrêté n° 024334.
+parametres:
+  - id: fnr_complementaire_valeur_point
+    libelle: Régime complémentaire des fonctionnaires, valeur annuelle du point de retraite
+    unite: FCFA
+    chemin: prestations_sociales.fnr.regime_complementaire.valeur_point
+    valeurs: {"2018-07-01": 162.16}
+    etapes: {"2018-07-01": "fnr-complementaire-2018#2"}
+  - id: fnr_complementaire_cout_point
+    libelle: Régime complémentaire des fonctionnaires, coût du point
+    unite: FCFA
+    chemin: prestations_sociales.fnr.regime_complementaire.cout_point
+    valeurs: {"2018-07-01": 16750}
+    etapes: {"2018-07-01": "fnr-complementaire-2018#2"}
+  - id: fnr_complementaire_points_gratuits
+    libelle: Régime complémentaire des fonctionnaires, points forfaitaires gratuits par an
+    unite: points
+    chemin: prestations_sociales.fnr.regime_complementaire.points_gratuits
+    valeurs: {"2018-07-01": 130}
+    etapes: {"2018-07-01": "fnr-complementaire-2018#2"}

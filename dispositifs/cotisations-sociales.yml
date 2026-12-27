@@ -101,6 +101,20 @@ etapes:
       - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « Le plafond de cotisations », consulté le 2026-12-03"
       - titre: Délibération du conseil d'administration de l'IPRES du 25 février 2022 (annoncée, non identifiée)
 
+  - periode: depuis le 1er janvier 2023 (rentes d'accidents du travail)
+    nature: >
+      Les rentes d'accidents du travail et de maladies professionnelles payées par la Caisse de
+      sécurité sociale sont revalorisées de 10 % à compter du 1er janvier 2023 ; la Caisse dispose de
+      trois mois après la publication de l'arrêté pour procéder à la revalorisation.
+    id: rentes-at-2023
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles
+        article: art. 1er (effet au 1er janvier 2023), 2 (10 %) et 3 (délai de trois mois)
+        jo: J.O. n° 7665 du 07-10-2023, p. 1185
+        url: https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
+
   - periode: depuis septembre 2026 (Code de la sécurité sociale de 2026)
     nature: >
       Le nouveau Code abroge les lois n° 73-37 et 75-50 sans chiffrer aucun taux : cotisations sur
@@ -188,3 +202,9 @@ parametres:
     valeurs: {"2008-01-01": 768000, "2016-04-01": 900000, "2017-01-01": 1080000, "2022-06-01": 1296000}
     etapes: {"2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
              "2022-06-01": ipres-2022}
+  - id: rentes_at_revalorisation
+    libelle: Coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles
+    unite: "%"
+    chemin: prestations_sociales.css.rentes_at.coefficient_revalorisation
+    valeurs: {"2023-01-01": 0.10}
+    etapes: {"2023-01-01": rentes-at-2023}
