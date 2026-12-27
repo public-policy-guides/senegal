@@ -3,6 +3,7 @@ name: documentaliste
 description: "SPÉCIFIQUE SÉNÉGAL. Documentaliste du dépôt reperes-socio-fiscaux-senegal : méthode générique du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/documentaliste.md (générique) et de .pi/agents/herites/documentaliste.md (propre) : éditer la source, puis relancer ppg-agents -->
