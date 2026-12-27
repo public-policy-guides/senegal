@@ -35,3 +35,10 @@ manifestes = ["structure-fr.yml"]   # assembly order (command-line order since s
 # la saisie d'après la loi des dispositifs reste le contrôle (ppg-contribute --references : 0 conflit)
 # et le repli des paramètres sans chemin (bareme_ir_par_part).
 source = "modele"
+
+# Modèle OpenFisca du pays (lu par ppg-sanity, contrôle explorer, et ppg-tables) : dépôt voisin, instantanés
+# produits par `uv run --with-editable ../../openfisca-senegal ppg-snapshots` (voir pyproject.toml).
+[modele]
+systeme = "openfisca_senegal:CountryTaxBenefitSystem"
+distribution = "openfisca-senegal"
+depot = "../../openfisca-senegal"
