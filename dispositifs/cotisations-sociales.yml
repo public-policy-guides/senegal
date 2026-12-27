@@ -1,0 +1,150 @@
+# Dispositif « cotisations sociales » des salariés du secteur privé (CSS, IPRES) — étapes datées,
+# textes et paramètres chiffrés reliés au modèle openfisca-senegal (GUI-53, raccord guide ↔ modèle).
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Sources : docs/notes/sources-nationales-cotisations.md (2026-12-03) ; pages
+# site/fr/cotisations-sociales/_css.qmd et _ipres.qmd. Recherches des textes de relèvement (taux PF
+# 6 → 7 %, plafond CSS 60 000 → 63 000 F, plafonds IPRES) : docs/notes/backlog-cotisations-sociales.md.
+# Règle : `valeurs` ne porte que des montants lus dans une source nationale, à la date qu'elle donne ;
+# une valeur constatée sans date d'effet est datée de la source qui la constate (« au plus tard »).
+# L'assurance maladie (IPM, `prelevements_sociaux.maladie`) n'est pas documentée par le guide : non reliée.
+
+id: cotisations-sociales
+titre: Cotisations sociales des salariés du secteur privé (CSS et IPRES)
+etapes:
+  - periode: août 1973 - septembre 2026 (Code de la sécurité sociale de 1973)
+    nature: >
+      Cotisations à la charge exclusive de l'employeur. Prestations familiales : 6 % des
+      rémunérations (art. 142) dans la limite d'un plafond de 60 000 F par mois, l'assiette ne
+      pouvant être inférieure au SMIG (art. 137) ; le même plafond vaut pour les accidents du
+      travail et maladies professionnelles, dont les taux sont de 1, 3 ou 5 % selon le risque de
+      l'activité, d'après le barème joint à la loi (art. 143). Le relèvement du taux à 7 % et du
+      plafond à 63 000 F est postérieur ; ses textes ne sont pas identifiés ici.
+    id: css-1973
+    date_effet: "1973-08-04"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale
+        article: art. 137 (plafond, plancher SMIG), 142 (taux PF), 143 (taux AT/MP)
+        jo: J.O. n° 4308 (numéro spécial) du 04-08-1973, p. 1575-1576
+        lecture: scan lu par OCR, articles vérifiés à l'œil sur l'image
+        url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+
+  - periode: depuis le 1er janvier 2016 (plafonds IPRES constatés au J.O. de 2020)
+    nature: >
+      Plafonds mensuels de l'assiette de 300 000 F (régime général) et 900 000 F (cadres)
+      « depuis le 1er janvier 2016 », d'après les notes de la convention collective de
+      l'enseignement privé publiées au J.O. La délibération du conseil d'administration qui les
+      fixe n'est pas identifiée ici.
+    id: ipres-plafonds-2016
+    date_effet: "2016-01-01"
+    statut: verifie
+    textes:
+      - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous les art. 32-33
+        jo: J.O. n° 7279 du 07-03-2020, p. 473
+
+  - periode: taux en vigueur au 4 janvier 2018 (constatés au J.O. de 2020)
+    nature: >
+      La convention collective de l'enseignement privé du 4 janvier 2018 rappelle les taux
+      « actuellement » en vigueur : prestations familiales 7 % et plafond CSS de 63 000 F par mois ;
+      IPRES, régime général 14 % (8,4 % employeur, 5,6 % salarié), régime des cadres 6 % (3,6 % et
+      2,4 %). Ces valeurs sont datées ici de la convention (date au plus tard) : les textes qui les
+      ont fixées et leurs dates d'effet ne sont pas identifiés. Le portail officiel CSS-IPRES
+      affiche les mêmes taux en 2026.
+    id: constat-2018
+    date_effet: "2018-01-04"
+    statut: verifie
+    textes:
+      - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous les art. 32-33
+        jo: J.O. n° 7279 du 07-03-2020, p. 473-474
+      - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques « Le taux de cotisations » et « Le plafond de cotisations », consulté le 2026-12-03"
+
+  - periode: depuis le 1er juin 2022 (plafonds IPRES relevés)
+    nature: >
+      Plafonds mensuels portés à 432 000 F (régime général) et 1 296 000 F (cadres, soit trois fois
+      le plafond du régime général) ; valeurs affichées par le portail officiel CSS-IPRES. Le
+      relèvement aurait été décidé par le conseil d'administration de l'IPRES le 25 février 2022,
+      avec effet au 1er juin 2022 : date annoncée, délibération non identifiée. Taux inchangés.
+    id: ipres-2022
+    date_effet: "2022-06-01"
+    statut: annonce
+    textes:
+      - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « Le plafond de cotisations », consulté le 2026-12-03"
+      - titre: Délibération du conseil d'administration de l'IPRES du 25 février 2022 (annoncée, non identifiée)
+
+  - periode: depuis septembre 2026 (Code de la sécurité sociale de 2026)
+    nature: >
+      Le nouveau Code abroge les lois n° 73-37 et 75-50 sans chiffrer aucun taux : cotisations sur
+      les rémunérations dans la limite des plafonds réglementaires, SMIG pour les non-rémunérés
+      (art. 73) ; maxima et minima par arrêté du ministre, taux fixés par les conseils
+      d'administration, taux AT/MP par le ministre selon le risque (art. 74) ; prestations familiales
+      et AT/MP à la charge exclusive de l'employeur (art. 75) ; plafonds par arrêté (art. 91) ;
+      retraite : taux d'appel fixé chaque année, partagé à 60 % pour l'employeur et 40 % pour
+      l'assuré (art. 212 et 245). Taux et plafonds en vigueur inchangés.
+    id: code-secu-2026
+    date_effet: "2026-09-18"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale
+        article: art. 73-75, 91, 212, 245, 326 (abrogation)
+        jo: J.O. n° 7932 (numéro spécial) du 18-09-2026, p. 1688, 1691, 1706, 1710, 1719
+
+# Paramètres chiffrés (socle.repere), reliés au modèle par `chemin`.
+# - Prestations familiales : 6 % et 60 000 F au 1973 (loi 73-37) restent dans l'étape css-1973 et hors
+#   `valeurs` : le modèle porte 7 % et 63 000 F depuis 1950 par convention (décision de l'utilisateur du
+#   27/12, option A, backlog-cotisations-sociales.md § « Dates des taux CSS ») ; les saisir ferait un
+#   conflit connu et tranché.
+# - Plafonds IPRES (300 000 / 900 000 F au 1er janvier 2016 d'après le J.O. n° 7279 ; 432 000 /
+#   1 296 000 F en 2022) : non reliés tant que la chronologie du modèle (300 000 au 2016-04-01, 360 000
+#   au 2017-01-01 d'après des documents IPRES non lus) n'est pas tranchée face au J.O. (question à
+#   roadmap, GUI-53).
+parametres:
+  - id: pf_taux
+    libelle: Cotisation de prestations familiales (employeur)
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.css.prestations_familiales.taux
+    valeurs: {"2018-01-04": 0.07}
+    etapes: {"2018-01-04": constat-2018}
+  - id: pf_plafond
+    libelle: Plafond mensuel des cotisations CSS (prestations familiales et AT/MP)
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.css.prestations_familiales.plafond_mensuel
+    valeurs: {"2018-01-04": 63000}
+    etapes: {"2018-01-04": constat-2018}
+  - id: at_taux_minimum
+    libelle: Cotisation accidents du travail et maladies professionnelles, taux le plus bas
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.css.accidents_travail.taux_minimum
+    valeurs: {"1973-08-04": 0.01}
+    etapes: {"1973-08-04": css-1973}
+  - id: at_taux_maximum
+    libelle: Cotisation accidents du travail et maladies professionnelles, taux le plus haut
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.css.accidents_travail.taux_maximum
+    valeurs: {"1973-08-04": 0.05}
+    etapes: {"1973-08-04": css-1973}
+  - id: ipres_general_patronal
+    libelle: IPRES régime général, part patronale
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_general.taux_patronal
+    valeurs: {"2018-01-04": 0.084}
+    etapes: {"2018-01-04": constat-2018, "2022-06-01": ipres-2022}
+  - id: ipres_general_salarial
+    libelle: IPRES régime général, part salariale
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_general.taux_salarial
+    valeurs: {"2018-01-04": 0.056}
+    etapes: {"2018-01-04": constat-2018, "2022-06-01": ipres-2022}
+  - id: ipres_cadres_patronal
+    libelle: IPRES régime complémentaire des cadres, part patronale
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_cadres.taux_patronal
+    valeurs: {"2018-01-04": 0.036}
+    etapes: {"2018-01-04": constat-2018, "2022-06-01": ipres-2022}
+  - id: ipres_cadres_salarial
+    libelle: IPRES régime complémentaire des cadres, part salariale
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_cadres.taux_salarial
+    valeurs: {"2018-01-04": 0.024}
+    etapes: {"2018-01-04": constat-2018, "2022-06-01": ipres-2022}
