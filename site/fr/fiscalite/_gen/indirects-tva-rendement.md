@@ -10,14 +10,14 @@ Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 
 ![](_gen/fig/rendement-fiscal.png){fig-alt="Recettes fiscales du Sénégal : en % du PIB (base 2021 depuis 2014) et des recettes totales et dons du TOFE"}
 
-::: {.figure-source .chronologie-repliable titre="Sources (7 notices)"}
-Source : BCEAO EDEN (TOFE, ligne KKKFP1004A0AP), BCEAO EDEN, MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total recettes et dons », BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets », ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés), UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977) — PIB base par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978
+::: {.figure-source .chronologie-repliable titre="Sources (8 notices)"}
+Source : BCEAO EDEN (TOFE, ligne KKKFP1004A0AP), MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Recettes Fiscales », BCEAO EDEN, MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total recettes et dons », BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série KKKFP1023A0AP, indexée 2025-03-19), MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets », ANSD, comptes nationaux base 2021 (2014-2025, 2014-2020 rétropolés) et base 2014 (1999-2023, 1999-2013 rétropolés), UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977) — PIB base par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978
 :::
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
 Les parts et les ratios au PIB sont calculés à partir du montant observé en prix courants ; un ratio n'est donné que l'année où ses deux séries existent.
 
-Rupture de série en 2019 : recettes totales et dons : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO ; dépenses totales et prêts nets : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO.
+Rupture de série en 2019 : recettes fiscales : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO ; recettes totales et dons : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO ; dépenses totales et prêts nets : TOFE révisé du ministère des Finances (avril 2026), non raccordé à l'ancien TOFE de la BCEAO.
 :::
 
 ## 📊 Données
@@ -134,9 +134,11 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr></thead><tbody>
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">1990.4</td><td style="border:1px solid #ddd;padding:8px">82.1</td><td style="border:1px solid #ddd;padding:8px">68.6</td><td style="border:1px solid #ddd;padding:8px">13.5</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2410.0</td><td style="border:1px solid #ddd;padding:8px">86.4</td><td style="border:1px solid #ddd;padding:8px">51.7</td><td style="border:1px solid #ddd;padding:8px">15.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2368.2</td><td style="border:1px solid #ddd;padding:8px">84.0</td><td style="border:1px solid #ddd;padding:8px">56.7</td><td style="border:1px solid #ddd;padding:8px">14.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2594.1</td><td style="border:1px solid #ddd;padding:8px">85.2</td><td style="border:1px solid #ddd;padding:8px">50.5</td><td style="border:1px solid #ddd;padding:8px">15.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">3058.7</td><td style="border:1px solid #ddd;padding:8px">88.2</td><td style="border:1px solid #ddd;padding:8px">48.9</td><td style="border:1px solid #ddd;padding:8px">15.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2345.0</td><td style="border:1px solid #ddd;padding:8px">83.2</td><td style="border:1px solid #ddd;padding:8px">56.1</td><td style="border:1px solid #ddd;padding:8px">14.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2660.0</td><td style="border:1px solid #ddd;padding:8px">87.4</td><td style="border:1px solid #ddd;padding:8px">51.8</td><td style="border:1px solid #ddd;padding:8px">15.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">3059.0</td><td style="border:1px solid #ddd;padding:8px">88.2</td><td style="border:1px solid #ddd;padding:8px">48.9</td><td style="border:1px solid #ddd;padding:8px">15.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">3462.0</td><td style="border:1px solid #ddd;padding:8px">89.7</td><td style="border:1px solid #ddd;padding:8px">52.4</td><td style="border:1px solid #ddd;padding:8px">16.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">3692.0</td><td style="border:1px solid #ddd;padding:8px">92.2</td><td style="border:1px solid #ddd;padding:8px">55.3</td><td style="border:1px solid #ddd;padding:8px">16.2</td></tr>
 </tbody></table></div><script>document.getElementById("itables_rendement_fiscal")?.removeAttribute("hidden");document.getElementById("itables_rendement_fiscal_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
@@ -150,7 +152,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3, 4]}],
-          "data_json": "[[\"2018\", [\"1990.4\", 1990.4], [\"82.1\", 82.1], [\"68.6\", 68.6], [\"13.5\", 13.5]], [\"2019\", [\"2410.0\", 2410.0], [\"86.4\", 86.4], [\"51.7\", 51.7], [\"15.1\", 15.1]], [\"2020\", [\"2368.2\", 2368.2], [\"84.0\", 84.0], [\"56.7\", 56.7], [\"14.9\", 14.9]], [\"2021\", [\"2594.1\", 2594.1], [\"85.2\", 85.2], [\"50.5\", 50.5], [\"15.0\", 15.0]], [\"2022\", [\"3058.7\", 3058.7], [\"88.2\", 88.2], [\"48.9\", 48.9], [\"15.9\", 15.9]]]",
+          "data_json": "[[\"2018\", [\"1990.4\", 1990.4], [\"82.1\", 82.1], [\"68.6\", 68.6], [\"13.5\", 13.5]], [\"2019\", [\"2410.0\", 2410.0], [\"86.4\", 86.4], [\"51.7\", 51.7], [\"15.1\", 15.1]], [\"2020\", [\"2345.0\", 2345.0], [\"83.2\", 83.2], [\"56.1\", 56.1], [\"14.7\", 14.7]], [\"2021\", [\"2660.0\", 2660.0], [\"87.4\", 87.4], [\"51.8\", 51.8], [\"15.4\", 15.4]], [\"2022\", [\"3059.0\", 3059.0], [\"88.2\", 88.2], [\"48.9\", 48.9], [\"15.9\", 15.9]], [\"2023\", [\"3462.0\", 3462.0], [\"89.7\", 89.7], [\"52.4\", 52.4], [\"16.3\", 16.3]], [\"2024\", [\"3692.0\", 3692.0], [\"92.2\", 92.2], [\"55.3\", 55.3], [\"16.2\", 16.2]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
           "order": [],
@@ -174,6 +176,11 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 **Recettes fiscales (TOFE)**
 
 - BCEAO EDEN (TOFE, ligne KKKFP1004A0AP) · consulté le 2026-11-27 · [lien ↗](https://edenpub.bceao.int/)
+- *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
+
+**Recettes fiscales de l'État (TOFE révisé du MFB, 2019-2024)**
+
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Recettes Fiscales » · consulté le 2026-12-27 · [lien ↗](https://www.economie.gouv.sn/sites/default/files/2026-04/SENEGAL_Developpements_economiques_recents_et_Perspectives.pdf)
 - *périmètre* : Sénégal (administration centrale) · *unité* : milliards FCFA
 
 **Recettes totales et dons (TOFE)**
@@ -202,11 +209,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - UNdata, National Accounts Official Country Data, table 1.1, Sénégal (bases 1999, 1987, 1977) · consulté le 2026-12-26 · [lien ↗](https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686)
 - *périmètre* : Sénégal · *unité* : milliards FCFA · *PIB base* : par période (colonne base) : 2021 sur 2014-2025, 2014 sur 1999-2013, 1999 sur 1996-1998, 1987 sur 1979-1995, 1977 sur 1970-1978
 
-- BCEAO EDEN (années 2018-2022)
-- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total recettes et dons » (années 2019-2022)
-- BCEAO, base EDEN, via DBnomics (BCEAO/TOFE) (années 2018-2022)
-- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets » (années 2019-2022)
-- ANSD, comptes nationaux base 2021, 2014-2025 (sept. 2026) (années 2018-2022)
+- BCEAO EDEN (années 2018-2023)
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Recettes Fiscales » (années 2019-2024)
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total recettes et dons » (années 2019-2024)
+- BCEAO, base EDEN, via DBnomics (BCEAO/TOFE) (années 2018-2024)
+- MFB/MEPC, Sénégal : Développements économiques récents et Perspectives (avril 2026), tableau 14 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, ligne « Total dépenses et Prêts nets » (années 2019-2024)
+- ANSD, comptes nationaux base 2021, 2014-2025 (sept. 2026) (années 2018-2024)
 :::
 
 :::
