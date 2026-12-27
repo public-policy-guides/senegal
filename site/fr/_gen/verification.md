@@ -16,5 +16,5 @@
 | fiscalite | [Annexe — Le produit intérieur brut](fiscalite/_annexe_pib.html) | premier jet |
 | fiscalite | [Annexe — Séries longues de la fiscalité](fiscalite/_annexe_series_longues.html) | premier jet |
 | marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | contrôlé contre les textes (5/5) |
-| retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 8/9 dispositions datées prouvées par un texte conservé |
-| retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 8/9 dispositions datées prouvées par un texte conservé |
+| retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 9/10 dispositions datées prouvées par un texte conservé |
+| retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 9/10 dispositions datées prouvées par un texte conservé |
