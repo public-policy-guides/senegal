@@ -44,6 +44,9 @@ etapes:
         url: https://www.ansd.sn/sites/default/files/2022-11/Synthese_Resultats_PRCN_0.pdf
       - titre: ANSD — comptes rétropolés 1999-2013
         url: https://www.ansd.sn/sites/default/files/2022-11/Note_Analyse_Comptes_Retropoles_1999_2013_Vf.pdf
+      - titre: "Ministère de l'Économie, des Finances et du Plan — Les comptes nationaux de l'année de base 2014 : les principaux changements et leurs impacts sur le PIB (décembre 2018)"
+        article: p. 4 et 6 du PDF (PIB 2014 de 9 775 milliards FCFA, réévaluation de 29,4 %)
+        url: https://www.ansd.sn/sites/default/files/2022-12/Notes-changements-CN-12-2018-bis-1.pdf
 
   - periode: base 2021 (SCN 2008)
     nature: >
