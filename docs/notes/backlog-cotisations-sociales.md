@@ -124,7 +124,7 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
 - [ ] Plafonds IPRES (2 feuilles) non reliés : le J.O. n° 7279 (convention du 4 janvier 2018) donne 300 000 /
   900 000 F « depuis le 1er janvier 2016 » ; le modèle porte 300 000 au 2016-04-01 puis 360 000 / 1 080 000 au
   2017-01-01 (presse et documents IPRES non lus) ; `ppg-contribute` les classe « corriger le modèle ». Question
-  posée à l'auteur (roadmap/decisions.yml). Aussi : dates 2008-01-01 « suspectes » (date de référence).
+  Q160 (roadmap/decisions.yml, reco a : corriger le modèle d'après le J.O.). Aussi : dates 2008-01-01 « suspectes » (date de référence).
 - [ ] Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
 - [ ] Rafraîchir tout l'instantané sur openfisca-senegal 0.29.21 fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
