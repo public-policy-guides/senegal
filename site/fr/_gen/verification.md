@@ -4,6 +4,7 @@
 |---|---|---|
 | cotisations-sociales | [L'IPRES — la retraite](cotisations-sociales/_ipres.html) | premier jet |
 | cotisations-sociales | [La CSS — prestations familiales et accidents du travail](cotisations-sociales/_css.html) | premier jet |
+| cotisations-sociales | [Les IPM — l'assurance maladie des salariés](cotisations-sociales/_ipm.html) | premier jet |
 | cotisations-sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | contrôlé contre les textes (2/2) — concordance non mesurée |
 | fiscalite | [L'impôt sur le revenu](fiscalite/_impot_revenu.html) | premier jet — 13/14 dispositions datées prouvées par un texte conservé |
 | fiscalite | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet — 5/7 dispositions datées prouvées par un texte conservé |

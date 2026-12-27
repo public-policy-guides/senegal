@@ -82,13 +82,14 @@ parties:
   - slug: cotisations-sociales
     titre: Les cotisations sociales
     resume: 'Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et
-      régime complémentaire des cadres) et la Caisse de sécurité sociale (prestations familiales,
-      accidents du travail et maladies professionnelles), taux vérifiés sur le portail officiel IPRES-CSS
+      régime complémentaire des cadres), la Caisse de sécurité sociale (prestations familiales,
+      accidents du travail et maladies professionnelles) et l''assurance maladie des IPM, taux vérifiés sur le portail officiel IPRES-CSS
       et au Journal officiel.'
     chapitres:
     - index.qmd
     - _ipres.qmd
     - _css.qmd
+    - _ipm.qmd
     - _prestations_familiales.qmd
     annexes:
     - _glossaire.qmd

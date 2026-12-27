@@ -177,6 +177,22 @@ entries:
         cadres.
       synonymes: []
 
+  - id: ipm
+    acronyme: IPM
+    statut: valide
+    references: []
+    voir_aussi: [css, ipres]
+    fr:
+      terme: Institution de prévoyance maladie
+      definition: >
+        Organisme d'entreprise ou interentreprises qui prend en charge une partie des frais médicaux,
+        pharmaceutiques et d'hospitalisation des salariés du secteur privé et de leur famille, financé
+        par une cotisation partagée entre l'employeur et le salarié. Rendue obligatoire par la loi
+        n° 75-50 du 3 avril 1975, réorganisée par le décret n° 2012-832 du 7 août 2012 ; depuis le
+        Code de la sécurité sociale de 2026, gestionnaire du régime d'assurance maladie obligatoire
+        des salariés.
+      synonymes: []
+
   - id: regime-cadres
     acronyme: null
     statut: valide

@@ -44,6 +44,12 @@ Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale français
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire).
 
+## Institution de prévoyance maladie (IPM) {#g-ipm}
+
+Organisme d'entreprise ou interentreprises qui prend en charge une partie des frais médicaux, pharmaceutiques et d'hospitalisation des salariés du secteur privé et de leur famille, financé par une cotisation partagée entre l'employeur et le salarié. Rendue obligatoire par la loi n° 75-50 du 3 avril 1975, réorganisée par le décret n° 2012-832 du 7 août 2012 ; depuis le Code de la sécurité sociale de 2026, gestionnaire du régime d'assurance maladie obligatoire des salariés.
+
+*Voir aussi :* [Caisse de sécurité sociale](#g-css), [Institution de prévoyance retraite du Sénégal](#g-ipres).
+
 ## Institution de prévoyance retraite du Sénégal (IPRES) {#g-ipres}
 
 Organisme gérant la retraite des salariés du secteur privé au Sénégal, dans le cadre du Code de la sécurité sociale (loi n° 2026-19 du 3 septembre 2026, qui a remplacé la loi n° 73-37 de 1973 ; IPRES réorganisée par la loi n° 91-33 de 1991). Elle sert un régime général (vieillesse, décès) et un régime complémentaire des cadres.

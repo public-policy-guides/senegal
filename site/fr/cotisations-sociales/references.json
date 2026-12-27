@@ -148,6 +148,27 @@
           ]
         ]
       }
+    },
+    {
+      "id": "decretipm2012",
+      "type": "legislation",
+      "title": "Décret n° 2012-832 du 7 août 2012 portant organisation et fonctionnement des institutions de prévoyance maladie (IPM) d'entreprises ou interentreprises",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "6687",
+      "page": "1177-1184",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            9,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf",
+      "note": "Rapport de présentation (p. 1177) ; abroge le décret n° 75-895 du 14 août 1975 (art. 50).",
+      "title-short": "Décret n° 2012-832 du 7 août 2012"
     }
   ]
 }

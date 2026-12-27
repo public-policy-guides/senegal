@@ -1,0 +1,107 @@
+# Dispositif « assurance maladie obligatoire des salariés » (institutions de prévoyance maladie, IPM) —
+# étapes datées, textes et paramètres reliés au modèle openfisca-senegal (GUI-67).
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Page : site/fr/cotisations-sociales/_ipm.qmd. Textes de 1975 (loi n° 75-50, décret n° 75-895) et arrêté
+# n° 2159 de 2013 non lus au J.O. : leurs chiffres viennent du rapport de présentation du décret n° 2012-832,
+# publié au J.O. n° 6687 (statut « annoncé »). Recherches : docs/notes/backlog-cotisations-sociales.md.
+
+id: assurance-maladie
+titre: Assurance maladie obligatoire des salariés du secteur privé (institutions de prévoyance maladie)
+etapes:
+  - periode: août 1975 - septembre 2012 (loi n° 75-50 et décret n° 75-895)
+    nature: >
+      La loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale rend
+      obligatoire la création d'institutions de prévoyance maladie (IPM) d'entreprise ou
+      interentreprises, qui prennent en charge une partie des frais médicaux, pharmaceutiques et
+      d'hospitalisation des salariés et de leur famille ; le décret n° 75-895 du 14 août 1975 crée le
+      régime. La cotisation globale, également répartie entre le travailleur et l'employeur, est
+      comprise entre 4 et 6 % du salaire, dans la limite d'un plafond de 60 000 F par mois ; taux et
+      plafond « n'ont pas évolué depuis 1975 », d'après le rapport de présentation du décret de 2012.
+    id: ipm-1975
+    date_effet: "1975-08-14"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale (J.O. non identifié)
+      - titre: Décret n° 75-895 du 14 août 1975 (J.O. non identifié)
+      - titre: Rapport de présentation du décret n° 2012-832 du 7 août 2012 (constat des paramètres de 1975)
+        jo: J.O. n° 6687 du 22-09-2012, p. 1177
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf
+
+  - periode: septembre 2012 - septembre 2026 (décret n° 2012-832)
+    nature: >
+      Le décret n° 2012-832 du 7 août 2012 réorganise les IPM et abroge le décret de 1975 (art. 50).
+      Les cotisations sont mensuelles, calculées sur le salaire brut retenu pour l'impôt sur le
+      revenu, dans la limite d'un plafond mensuel ; celles de l'employeur sont au moins égales à
+      celles des salariés (art. 16). Un arrêté conjoint fixe le taux maximal de la cotisation
+      globale, également répartie entre le travailleur et l'employeur, et le plafond (art. 12) ;
+      chaque IPM fixe ses taux dans son règlement intérieur. L'effectif requis pour créer une IPM
+      d'entreprise passe de 100 à 300 salariés.
+    id: ipm-2012
+    date_effet: "2012-09-22"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 2012-832 du 7 août 2012 portant organisation et fonctionnement des institutions de prévoyance maladie (IPM) d'entreprises ou interentreprises
+        article: rapport de présentation (p. 1177), art. 12 et 16 (p. 1179), art. 50 (abrogation du décret n° 75-895, p. 1184)
+        jo: J.O. n° 6687 du 22-09-2012, p. 1177-1184
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf
+
+  - periode: depuis février 2013 (arrêté n° 2159)
+    nature: >
+      La fourchette de la cotisation globale passe de 4-6 % à 4-15 % et le plafond de l'assiette de
+      60 000 à 250 000 F par mois, d'après le rapport de présentation du décret n° 2012-832 ;
+      l'arrêté interministériel n° 2159 du 18 février 2013, qui fixe les statuts et règlements
+      intérieurs types des IPM, porterait ces valeurs (texte non lu au J.O.).
+    id: ipm-2013
+    date_effet: "2013-02-18"
+    statut: annonce
+    textes:
+      - titre: Arrêté interministériel n° 2159 du 18 février 2013 (J.O. non identifié)
+      - titre: Rapport de présentation du décret n° 2012-832 du 7 août 2012 (fourchette 4-15 %, plafond 250 000 F)
+        jo: J.O. n° 6687 du 22-09-2012, p. 1177
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf
+
+  - periode: depuis septembre 2026 (Code de la sécurité sociale)
+    nature: >
+      Le Code de la sécurité sociale de 2026 intègre l'assurance maladie des salariés à une
+      assurance maladie universelle à trois régimes (art. 262). La gestion du régime des salariés
+      reste confiée aux institutions de prévoyance sociale d'entreprise ou interentreprises
+      (art. 267) ; l'affiliation est obligatoire pour tout employeur quel que soit son effectif
+      (art. 268). Les cotisations « soins médicaux » sont partagées entre l'employeur et le
+      travailleur selon une répartition fixée par arrêté, la part du travailleur ne pouvant excéder
+      la moitié (art. 75) ; les taux maximaux sont fixés par arrêté (art. 74). La loi n° 75-50 est
+      abrogée (art. 326). Aucun nouveau taux ni plafond.
+    id: ipm-2026
+    date_effet: "2026-09-18"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale
+        article: art. 74 et 75 (p. 1688-1689), 262 et 267-268 (p. 1712), 326 (p. 1719)
+        jo: J.O. n° 7932 (numéro spécial) du 18-09-2026
+        url: https://www.vie-publique.sn/docs/77af7ad4-6657-4d50-a5c0-b93db479c9af/JO-7932-du-18-septembre-2026.pdf
+
+# Paramètres reliés au modèle : plancher de la cotisation globale (4 %) également réparti, plafond mensuel.
+parametres:
+  - id: ipm_taux_minimal_employeur
+    libelle: Cotisation IPM, part de l'employeur, taux minimal (moitié du plancher de 4 % de la cotisation globale)
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.maladie.taux_minimal_employeur
+    valeurs: {"1975-08-14": 0.02}
+    etapes: {"1975-08-14": ipm-1975#3}
+  - id: ipm_taux_minimal_salarie
+    libelle: Cotisation IPM, part du salarié, taux minimal (moitié du plancher de 4 % de la cotisation globale)
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.maladie.taux_minimal_salarie
+    valeurs: {"1975-08-14": 0.02}
+    etapes: {"1975-08-14": ipm-1975#3}
+  - id: ipm_plafond
+    libelle: Plafond mensuel de l'assiette des cotisations IPM
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.maladie.plafond_mensuel
+    valeurs: {"1975-08-14": 60000, "2013-02-18": 250000}
+    etapes: {"1975-08-14": ipm-1975#3, "2013-02-18": ipm-2013#2}
