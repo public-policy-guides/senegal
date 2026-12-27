@@ -151,11 +151,15 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
     60 000 F. Arrêté n° 2159 lu (J.O. n° 6742 du 03-08-2013, p. 679-680) : art. 5, taux maximal 15 %, plafond
     250 000 F, fourchette transitoire 4-15 % la première année ; art. 7, abroge les arrêtés interministériels
     n° 9174 et 9176 du 31 juillet 1976.
-  - [ ] Arrêtés interministériels n° 9174 et 9176/MFPTE/DTESS du 31 juillet 1976 : source probable des 4-6 % et
-    60 000 F (aujourd'hui « rapport de 2012 ») ; 27/12 : sommaires p. 1-2 des J.O. 1976 n° 4507-4529
-    (31-07 au 30-10-1976) balayés par OCR, absents ; suite : J.O. novembre 1976-1977 (publication tardive possible).
-  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (décret 75-895) ou date des
-    arrêtés de 1976 si lus ; taux minimal et plafond 2013 : citer l'arrêté 2159 (J.O. 6742, art. 5) ;
+  - [x] (27/12 : recherche close, non trouvés) Arrêtés interministériels n° 9174 et 9176/MFPTE/DTESS du 31 juillet 1976 :
+    source probable des 4-6 % et 60 000 F (aujourd'hui « rapport de 2012 ») ; sommaires (OCR p. 1, p. 2 si le
+    sommaire déborde) des J.O. n° 4507 à 4605 (31-07-1976 au 31-12-1977) : absents ; n° 4536 absent du site du J.O.
+    Probablement jamais publiés au J.O. ; à reprendre seulement si une autre source (archives du ministère, recueil)
+    apparaît.
+  - [x] (27/12, openfisca-senegal#162, 0.29.25) Modèle : notes et références des 3 feuilles maladie à jour (décret
+    75-895 et arrêté 2159 lus, J.O. 4447 et 6742 ; arrêtés de 1976 non trouvés). Aucune date ni valeur changée.
+  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → décision **Q235** (reco a : 1975-08-14,
+    décret 75-895 ; b : 1976-07-31 ; c : statu quo) ;
     3 points valeur/date en écart, verrou d'accord relevé à 174/185 et 163/174 (27/12).
 - [x] (GUI-66, 27/12 : instantané complet sur openfisca-senegal 0.29.24 ; accord texte 145/145 ; SMIG : étapes `smig-1996#1` ; durée mensuelle datée au décret 96-154 au modèle, #160 ; 5 autres levés par core#314, références datées des feuilles d'un nœud) (Q165 b, 27/12 : rentes AT et régime complémentaire FNR reliés, 0.29.23, senegal#133 ; couverture 146/152) Rafraîchir tout l'instantané sur openfisca-senegal 0.29.23 (était 0.29.21) fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
