@@ -85,12 +85,16 @@ de la sécurité sociale de 2026 pose le principe : les cotisations portent sur 
 ::: {.callout-note appearance="simple" title="Évolution des plafonds de l'IPRES, 2016-2022"}
 La Convention collective nationale de l'enseignement privé, publiée au Journal officiel n° 7279
 du 7 mars 2020 (p. 473), indique des plafonds mensuels de **300 000 FCFA** (régime général) et
-**900 000 FCFA** (cadres) « depuis le 1^er^ janvier 2016 » (statut *vérifié*). Le passage à
-432 000 FCFA résulterait d'un **relèvement décidé par le conseil d'administration de l'IPRES le
-25 février 2022**, avec effet au **1^er^ juin 2022** : cette date est **annoncée** ; la **décision
-elle-même n'est pas identifiée ici**, pas plus que les éventuels relèvements intervenus entre 2016
-et 2022.
-<!-- TODO (juriste) : délibération du CA de l'IPRES du 25 février 2022 et relèvements 2016-2022. -->
+**900 000 FCFA** (cadres) « depuis le 1^er^ janvier 2016 » (statut *vérifié*) ; la délibération du
+conseil d'administration de l'IPRES du 7 janvier 2016 les appliquerait à compter du 1^er^ avril
+2016 (statut *annoncé*). L'IPRES a ensuite annoncé un relèvement à **360 000 FCFA** et
+**1 080 000 FCFA** au **1^er^ janvier 2017** (guide de l'employeur de l'IPRES ; déclarations de sa
+direction rapportées par la presse en décembre 2016) : statut *annoncé*, délibération non identifiée, et le
+Journal officiel de 2020 cité plus haut donne encore 300 000 FCFA. Le passage à 432 000 FCFA
+résulterait d'un **relèvement décidé par le conseil d'administration de l'IPRES le 25 février
+2022**, avec effet au **1^er^ juin 2022**, à partir de 360 000 FCFA : cette date est **annoncée** ;
+les **délibérations elles-mêmes ne sont pas identifiées ici**.
+<!-- TODO (juriste) : délibérations du CA de l'IPRES de 2016, 2017 et du 25 février 2022 -->
 :::
 
 ## Combien de cotisants ?

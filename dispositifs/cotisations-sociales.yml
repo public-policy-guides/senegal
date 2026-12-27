@@ -30,18 +30,47 @@ etapes:
         lecture: scan lu par OCR, articles vérifiés à l'œil sur l'image
         url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
 
-  - periode: depuis le 1er janvier 2016 (plafonds IPRES constatés au J.O. de 2020)
+  - periode: janvier 2008 - mars 2016 (plafonds IPRES)
     nature: >
-      Plafonds mensuels de l'assiette de 300 000 F (régime général) et 900 000 F (cadres)
-      « depuis le 1er janvier 2016 », d'après les notes de la convention collective de
-      l'enseignement privé publiées au J.O. La délibération du conseil d'administration qui les
-      fixe n'est pas identifiée ici.
-    id: ipres-plafonds-2016
-    date_effet: "2016-01-01"
-    statut: verifie
+      Plafonds mensuels de l'assiette de 256 000 F (régime général) et 768 000 F (cadres) au 1er janvier
+      2008, contre 246 000 et 738 000 F auparavant, d'après un guide de l'employeur de l'IPRES (« mémo
+      employeur ») ; document non identifié ici.
+    id: ipres-plafonds-2008
+    date_effet: "2008-01-01"
+    statut: annonce
     textes:
+      - titre: "IPRES, guide « mémo employeur » (document non identifié)"
+
+  - periode: avril - décembre 2016 (plafonds IPRES)
+    nature: >
+      Plafonds portés à 300 000 F (régime général) et 900 000 F (cadres). La délibération du conseil
+      d'administration de l'IPRES du 7 janvier 2016 les applique à compter du 1er avril 2016 (note de
+      service n° 006 du 15 janvier 2016, relayée par des professionnels de la paie) ; les notes de la
+      convention collective de l'enseignement privé publiées au J.O. donnent les mêmes valeurs, mais
+      « depuis le 1er janvier 2016 ». Valeurs vérifiées au J.O., date annoncée.
+    id: ipres-plafonds-2016
+    date_effet: "2016-04-01"
+    statut: annonce
+    textes:
+      - titre: Délibération du conseil d'administration de l'IPRES du 7 janvier 2016 ; note de service n° 006 du 15 janvier 2016 (textes non identifiés)
       - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous les art. 32-33
         jo: J.O. n° 7279 du 07-03-2020, p. 473
+
+  - periode: janvier 2017 - mai 2022 (plafonds IPRES)
+    nature: >
+      Plafonds portés à 360 000 F (régime général) et 1 080 000 F (cadres) au 1er janvier 2017, d'après
+      l'IPRES (guide de l'employeur ; déclarations du directeur général et du président du conseil
+      d'administration rapportées par la presse fin 2016) ; la revalorisation de 2022 part de ces
+      montants. La délibération n'est pas identifiée ici ; le J.O. n° 7279 (notes d'une convention de janvier 2018) donne encore
+      300 000 et 900 000 F. Valeur retenue à titre provisoire, dans l'attente d'une délibération ou
+      d'une note de service de l'IPRES.
+    id: ipres-plafonds-2017
+    date_effet: "2017-01-01"
+    statut: annonce
+    textes:
+      - titre: "Guide de l'employeur IPRES-CSS (secusociale.ipres.sn/guide-de-lemployeur ; page hors ligne le 27/12/2026)"
+      - titre: "Dakarposte, « Tout ce que vous devez savoir sur l'Ipres », 4 décembre 2016 (reprise de L'Observateur)"
+        url: https://www.dakarposte.com/Tout-ce-que-vous-devez-savoir-sur-l-Ipres_a12182.html
 
   - periode: taux en vigueur au 4 janvier 2018 (constatés au J.O. de 2020)
     nature: >
@@ -95,10 +124,7 @@ etapes:
 #   `valeurs` : le modèle porte 7 % et 63 000 F depuis 1950 par convention (décision de l'utilisateur du
 #   27/12, option A, backlog-cotisations-sociales.md § « Dates des taux CSS ») ; les saisir ferait un
 #   conflit connu et tranché.
-# - Plafonds IPRES (300 000 / 900 000 F au 1er janvier 2016 d'après le J.O. n° 7279 ; 432 000 /
-#   1 296 000 F en 2022) : non reliés tant que la chronologie du modèle (300 000 au 2016-04-01, 360 000
-#   au 2017-01-01 d'après des documents IPRES non lus) n'est pas tranchée face au J.O. (question à
-#   roadmap, GUI-53).
+# - Plafonds IPRES : 2017 au statut « annoncé » (décision de l'auteur du 27/12, Q161 a ; openfisca-senegal#156).
 parametres:
   - id: pf_taux
     libelle: Cotisation de prestations familiales (employeur)
@@ -148,3 +174,17 @@ parametres:
     chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_cadres.taux_salarial
     valeurs: {"2018-01-04": 0.024}
     etapes: {"2018-01-04": constat-2018, "2022-06-01": ipres-2022}
+  - id: ipres_general_plafond
+    libelle: IPRES régime général, plafond mensuel de l'assiette
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_general.plafond_mensuel
+    valeurs: {"2008-01-01": 256000, "2016-04-01": 300000, "2017-01-01": 360000, "2022-06-01": 432000}
+    etapes: {"2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
+             "2022-06-01": ipres-2022}
+  - id: ipres_cadres_plafond
+    libelle: IPRES régime complémentaire des cadres, plafond mensuel de l'assiette
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_cadres.plafond_mensuel
+    valeurs: {"2008-01-01": 768000, "2016-04-01": 900000, "2017-01-01": 1080000, "2022-06-01": 1296000}
+    etapes: {"2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
+             "2022-06-01": ipres-2022}
