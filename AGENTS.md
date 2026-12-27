@@ -24,3 +24,5 @@ autonomie, commits, mémoire, décisions à l'auteur dans `roadmap/decisions.yml
   mémoire), `ppg-golden capture --site site/_site --output golden/contenu.json`, puis
   `git checkout -- site/fr/fiscalite/_fig/`. Ne pas committer `figures-denominateurs.csv*` ni `corpus_cache.db`.
 - Fusion d'une PR : lire le résultat de `gh pr checks N --watch` (ligne `build … pass`) avant `gh pr merge --admin`.
+- Publication d'une version d'openfisca-senegal : prévenir **deploy** par intercom (avec réveil), en plus de roadmap
+  (consigne roadmap du 27/12 : deploy monte la version sans attendre le relock du lundi).
