@@ -130,13 +130,16 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   page hors ligne) ; Dakarposte 04-12-2016 (DG IPRES cité) ; Dakarmidi 25-10-2016 (PCA, « 1er janvier 2017 ») ;
   communiqués 2022 relayés (4A Partners) partant de 360 000 ; délibération CA 07-01-2016 effet 1er avril 2016
   (LinkedIn N. Camara) — le « 1er janvier 2016 » du J.O. 7279 serait inexact. Modèle NON modifié ; Q160 renvoyée
-  à l'auteur (cas 3). Pistes : J.O. 2017-2019, note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
+  à l'auteur (cas 3). Pistes : J.O. 2017-2019 (TXT-27 : 261 numéros téléchargés dans /tmp/jo-txt27, tous des scans ; OCR des
+  sommaires p. 1 à faire sous ppg-long.slice, script /tmp/jo-txt27/ocr1.sh), note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
 - [x] (GUI-67, 27/12 : page `_ipm.qmd`, dispositif `assurance-maladie.yml`, 3 feuilles reliées, couverture 152/152)
   Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
   Lu : décret n° 2012-832 (J.O. n° 6687 du 22-09-2012, p. 1177-1184, rapport de présentation vérifié sur l'image) ;
   Code de 2026 (art. 74-75, 262-278, 326). Restent :
-  - [ ] Loi n° 75-50 du 3 avril 1975 et décret n° 75-895 du 14 août 1975 au J.O. (balayés : J.O. 4415-4416 ;
-    à faire : avril-septembre 1975, n° 4413-4450) ; chiffres de 1975 au statut « annoncé » (rapport de 2012).
+  - [ ] Loi n° 75-50 du 3 avril 1975 : au sommaire du J.O. n° 4419 du 28-04-1975 (OCR p. 1, 27/12 ;
+    https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf, 9 p.) : lire
+    l'art. 10 (cotisation également répartie, taux maximal, plafond). Décret n° 75-895 du 14 août 1975 : sommaires
+    1975 n° 4413-4450 en cours d'OCR (/tmp/jo-txt27) ; chiffres de 1975 au statut « annoncé » (rapport de 2012).
   - [ ] Arrêté interministériel n° 2159 du 18 février 2013, art. 5 (taux 4-15 %, plafond 250 000 F) : sommaires
     6717-6730 balayés sans résultat (OCR p. 1) ; à faire : 6711-6716, 6731-6755 ; piste jo.gouv.sn (hors ligne le 27/12).
   - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (création du régime) ;
