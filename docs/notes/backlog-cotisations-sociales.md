@@ -114,3 +114,19 @@ relèvement introuvable) ; IPRES, 6 taux (1994-04-01 selon l'IPRES, non vérifi�
 (annoncés, non lus ; 2 dates de valeur non couvertes) ; délibération IPRES 2022-06-01 « annoncée, non consultée »
 laissée sous sa date ; maladie, plafond et taux minimaux (1950 conventionnel ; arrêté 2159/2013 et décret 75-895
 non lus) ; `duree_mensuelle_reference` (date conventionnelle). Fiscalité : `backlog-fiscalite.md`.
+
+## Raccord guide ↔ modèle des cotisations (GUI-53, 27/12)
+
+`dispositifs/cotisations-sociales.yml` relie 8 feuilles du modèle (CSS : taux et plafond PF, taux AT/MP mini et
+maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-coverage). Accord : valeur
+153/159, date 145/151, texte 136/136 ; les 6 points en écart sont des dates conventionnelles du modèle
+(PF 1950-01-01 ; taux IPRES 1994-04-01), sans texte côté guide. Restent :
+- [ ] Plafonds IPRES (2 feuilles) non reliés : le J.O. n° 7279 (convention du 4 janvier 2018) donne 300 000 /
+  900 000 F « depuis le 1er janvier 2016 » ; le modèle porte 300 000 au 2016-04-01 puis 360 000 / 1 080 000 au
+  2017-01-01 (presse et documents IPRES non lus) ; `ppg-contribute` les classe « corriger le modèle ». Question
+  Q160 (roadmap/decisions.yml, reco a : corriger le modèle d'après le J.O.). Aussi : dates 2008-01-01 « suspectes » (date de référence).
+- [ ] Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
+- [ ] Rafraîchir tout l'instantané sur openfisca-senegal 0.29.21 fait tomber 5 points « texte » hors cotisations
+  (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
+  feuilles, le modèle n'y cite plus d'acte au nœud ; capitaux mobiliers 1997 ; SMIG 1996 : l'étape cite aussi
+  le décret 2019-103). Seules les entrées cotisations ont été ajoutées à `data/instantanes.yml`.
