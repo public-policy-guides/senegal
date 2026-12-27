@@ -124,7 +124,13 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
 - [ ] Plafonds IPRES (2 feuilles) non reliés : le J.O. n° 7279 (convention du 4 janvier 2018) donne 300 000 /
   900 000 F « depuis le 1er janvier 2016 » ; le modèle porte 300 000 au 2016-04-01 puis 360 000 / 1 080 000 au
   2017-01-01 (presse et documents IPRES non lus) ; `ppg-contribute` les classe « corriger le modèle ». Question
-  Q160 (roadmap/decisions.yml, reco a : corriger le modèle d'après le J.O.). Aussi : dates 2008-01-01 « suspectes » (date de référence).
+  Q160 (roadmap/decisions.yml, reco a : corriger le modèle d'après le J.O.).
+  Recoupement (27/12, documentaliste, demandé par la note de l'auteur) : 360 000 / 1 080 000 F en 2017 PROBABLE,
+  niveau « annoncé » : guide de l'employeur IPRES-CSS (secusociale.ipres.sn/guide-de-lemployeur, extrait de moteur,
+  page hors ligne) ; Dakarposte 04-12-2016 (DG IPRES cité) ; Dakarmidi 25-10-2016 (PCA, « 1er janvier 2017 ») ;
+  communiqués 2022 relayés (4A Partners) partant de 360 000 ; délibération CA 07-01-2016 effet 1er avril 2016
+  (LinkedIn N. Camara) — le « 1er janvier 2016 » du J.O. 7279 serait inexact. Modèle NON modifié ; Q160 renvoyée
+  à l'auteur (cas 3). Pistes : J.O. 2017-2019, note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
 - [ ] Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
 - [ ] Rafraîchir tout l'instantané sur openfisca-senegal 0.29.21 fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
