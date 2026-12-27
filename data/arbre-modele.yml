@@ -146,3 +146,7 @@ prelevements_obligatoires.prelevements_sociaux.ipres.regime_general.taux_salaria
 prelevements_obligatoires.prelevements_sociaux.maladie.plafond_mensuel: valeur
 prelevements_obligatoires.prelevements_sociaux.maladie.taux_minimal_employeur: valeur
 prelevements_obligatoires.prelevements_sociaux.maladie.taux_minimal_salarie: valeur
+prestations_sociales.css.rentes_at.coefficient_revalorisation: valeur
+prestations_sociales.fnr.regime_complementaire.cout_point: valeur
+prestations_sociales.fnr.regime_complementaire.points_gratuits: valeur
+prestations_sociales.fnr.regime_complementaire.valeur_point: valeur

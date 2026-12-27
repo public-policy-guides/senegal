@@ -74,6 +74,11 @@ chargé de la Sécurité sociale « en fonction du niveau de risque du secteur d
 74 du Code de 2026, p. 1688) ; l'arrêté correspondant n'est pas identifié ici.
 <!-- TODO (juriste) : arrêté ministériel fixant les taux AT/MP (art. 74 du Code de 2026). -->
 
+Côté prestations, les rentes d'accidents du travail et de maladies professionnelles payées par la
+CSS ont été revalorisées de **10 %** à compter du 1^er^ janvier 2023 (arrêté interministériel
+n° 024319 du 6 juillet 2023, articles 1^er^ et 2, Journal officiel n° 7665 du 7 octobre 2023,
+p. 1185, statut *vérifié*) ; la Caisse disposait de trois mois après la publication pour l'appliquer.
+
 ## L'assiette minimale
 
 L'assiette des cotisations CSS ne peut être inférieure au **salaire minimum interprofessionnel
