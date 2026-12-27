@@ -1179,3 +1179,22 @@ citations:
   page_jo: null
   verifie_le: '2026-12-27'
   note: PIB 2014 de 9 775 milliards FCFA, réévaluation de 29,4 % par rapport à la base 1999 (p. 4 et 6 du PDF, couche texte).
+- jo_numero: 6687
+  jo_date: 2012-09-22
+  url: https://www.vie-publique.sn/docs/a7483964-0737-442b-8c68-4eb0b2aeb8b2/JO-6687-du-22-septembre-2012.pdf
+  texte_cite: 'Décret n° 2012-832 du 7 août 2012 portant organisation et fonctionnement des IPM :
+    rapport de présentation (cotisation de 4-6 % sur 60 000 F depuis 1975, portée à 4-15 % sur
+    250 000 F ; prise en charge de 40 à 80 %), art. 12 (taux maximal et plafond par arrêté conjoint,
+    cotisation également répartie), art. 16 (salaire brut de l''IGR, part patronale au moins égale),
+    art. 50 (abrogation du décret n° 75-895)'
+  cite_par:
+  - site/fr/cotisations-sociales/_ipm.qmd
+  - dispositifs/assurance-maladie.yml (étapes ipm-1975, ipm-2012, ipm-2013)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6687-du-22-septembre-2012.pdf
+  sha256: 176c9d24df15779742b64860f9eeb7cecd868d549d1f1ac44f4195333facec81
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 11
+  page_jo: 1177 (rapport de présentation), 1179 (art. 12 et 16), 1184 (art. 50)
+  verifie_le: '2026-12-27'
+  note: Scan sans couche texte (20 p.), OCR tesseract 250 dpi ; chiffres du rapport vérifiés sur l'image (p. PDF 11).

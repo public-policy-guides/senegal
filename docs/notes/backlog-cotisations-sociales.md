@@ -131,7 +131,16 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   communiqués 2022 relayés (4A Partners) partant de 360 000 ; délibération CA 07-01-2016 effet 1er avril 2016
   (LinkedIn N. Camara) — le « 1er janvier 2016 » du J.O. 7279 serait inexact. Modèle NON modifié ; Q160 renvoyée
   à l'auteur (cas 3). Pistes : J.O. 2017-2019, note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
-- [ ] Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
+- [x] (GUI-67, 27/12 : page `_ipm.qmd`, dispositif `assurance-maladie.yml`, 3 feuilles reliées, couverture 152/152)
+  Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
+  Lu : décret n° 2012-832 (J.O. n° 6687 du 22-09-2012, p. 1177-1184, rapport de présentation vérifié sur l'image) ;
+  Code de 2026 (art. 74-75, 262-278, 326). Restent :
+  - [ ] Loi n° 75-50 du 3 avril 1975 et décret n° 75-895 du 14 août 1975 au J.O. (balayés : J.O. 4415-4416 ;
+    à faire : avril-septembre 1975, n° 4413-4450) ; chiffres de 1975 au statut « annoncé » (rapport de 2012).
+  - [ ] Arrêté interministériel n° 2159 du 18 février 2013, art. 5 (taux 4-15 %, plafond 250 000 F) : sommaires
+    6717-6730 balayés sans résultat (OCR p. 1) ; à faire : 6711-6716, 6731-6755 ; piste jo.gouv.sn (hors ligne le 27/12).
+  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (création du régime) ;
+    3 points valeur/date en écart, verrou d'accord relevé à 174/185 et 163/174 (27/12).
 - [x] (GUI-66, 27/12 : instantané complet sur openfisca-senegal 0.29.24 ; accord texte 145/145 ; SMIG : étapes `smig-1996#1` ; durée mensuelle datée au décret 96-154 au modèle, #160 ; 5 autres levés par core#314, références datées des feuilles d'un nœud) (Q165 b, 27/12 : rentes AT et régime complémentaire FNR reliés, 0.29.23, senegal#133 ; couverture 146/152) Rafraîchir tout l'instantané sur openfisca-senegal 0.29.23 (était 0.29.21) fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
   feuilles, le modèle n'y cite plus d'acte au nœud ; capitaux mobiliers 1997 ; SMIG 1996 : l'étape cite aussi

@@ -1,0 +1,90 @@
+# Les IPM — l'assurance maladie des salariés {#sec-ipm}
+
+Les salariés du secteur privé sont couverts contre la maladie par des **institutions de prévoyance
+maladie** ([IPM](#g-ipm)) d'entreprise ou interentreprises. Une IPM ne paie pas de revenu de
+remplacement : elle prend en charge **une partie des frais médicaux, pharmaceutiques et
+d'hospitalisation** engagés au Sénégal par le salarié, son conjoint et ses enfants à charge. Elle
+est financée par une cotisation assise sur le salaire, **partagée entre l'employeur et le
+salarié**, à la différence des cotisations dues à la [CSS](#g-css), qui sont à la seule charge de
+l'employeur (@sec-css). Chaque IPM fixe ses taux de cotisation et de remboursement dans son
+règlement intérieur, à l'intérieur d'une fourchette et sous un plafond réglementaires : il n'existe
+donc pas un taux unique, mais un **taux minimal** et un **plafond d'assiette** communs à toutes.
+
+## Un régime créé en 1975
+
+La **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance sociale rend
+obligatoire la création des IPM et organise leur fonctionnement ; le **décret n° 75-895 du 14 août
+1975** crée le régime obligatoire d'assurance maladie des salariés du secteur privé. Le rapport de
+présentation du décret de 2012 résume ses paramètres : une **cotisation mensuelle patronale et
+salariale** comprise entre **4 et 6 %** du salaire (le rapport cite 6 %), dans la limite d'une
+assiette de **60 000 FCFA par mois**, et une prise en charge des frais comprise entre 40 et 80 %. Le même
+rapport constate que le taux de cotisation et l'assiette « n'ont pas évolué depuis 1975 »
+(Journal officiel n° 6687 du 22 septembre 2012, p. 1177 [@decretipm2012]). Les publications au
+Journal officiel des textes de 1975 ne sont pas identifiées ici : ces chiffres sont ceux que rapporte le texte
+de 2012.
+
+## La réforme de 2012
+
+Le **décret n° 2012-832 du 7 août 2012** réorganise les IPM et abroge le décret de 1975 (article 50,
+p. 1184). Il porte de 100 à 300 salariés l'effectif requis pour créer une IPM d'entreprise et crée
+une IPM interentreprises pour les travailleurs non permanents. Les cotisations sont **mensuelles**
+et calculées sur le **salaire brut retenu pour l'impôt sur le revenu**, dans la limite d'un plafond
+mensuel ; celles de l'employeur sont **au moins égales** à celles des salariés (article 16,
+p. 1179). Un arrêté conjoint des ministres chargés de la Sécurité sociale, de la Santé et des
+Finances fixe le **taux maximal de la cotisation globale**, « également répartie entre le
+travailleur et l'employeur », ainsi que le **plafond** au-delà duquel les cotisations ne sont pas
+dues (article 12, p. 1179) [@decretipm2012].
+
+D'après le rapport de présentation du décret, la réforme fait passer la fourchette de la
+cotisation globale de **4-6 % à 4-15 %** et le plafond de l'assiette de **60 000 à 250 000 FCFA par
+mois** (p. 1177). Ces valeurs sont portées par l'**arrêté interministériel n° 2159 du 18 février
+2013**, qui fixe les statuts et règlements intérieurs types des IPM ; sa publication au Journal
+officiel n'est pas identifiée ici.
+<!-- TODO (juriste) : arrêté n° 2159 du 18 février 2013 au J.O. (art. 5 : taux et plafond). -->
+
+| Paramètre | 1975-2012 | Depuis 2013 |
+|---|---|---|
+| Cotisation globale (employeur et salarié) | 4 à 6 % | 4 à 15 % |
+| Taux minimal par partie | 2 % | 2 % |
+| Plafond mensuel de l'assiette | 60 000 FCFA | 250 000 FCFA |
+
+: Paramètres de la cotisation aux IPM, d'après le rapport de présentation du décret n° 2012-832 {#tbl-ipm-parametres}
+
+Le taux minimal par partie est la moitié du plancher de 4 % de la cotisation globale : le décret de
+2012 rattache le partage égal entre le travailleur et l'employeur à l'article 10 de la loi de 1975
+(article 12). Un salarié payé 300 000 FCFA par mois cotise donc,
+au minimum, 2 % de 250 000 FCFA, soit 5 000 FCFA, et son employeur au moins autant.
+
+## Le Code de la sécurité sociale de 2026
+
+Le **Code de la sécurité sociale de 2026** intègre ce régime à une **assurance maladie
+universelle** composée de trois régimes : celui des salariés, celui des travailleurs indépendants
+et un régime d'assistance médicale (article 262, Journal officiel n° 7932, p. 1712
+[@codesecu2026]). La gestion du régime des salariés reste confiée à des **institutions de
+prévoyance sociale d'entreprise ou interentreprises** (article 267), et l'affiliation devient
+obligatoire pour **tout employeur, quel que soit son effectif** (article 268) ; l'employeur qui n'a
+pas affilié ses salariés supporte la totalité de leurs frais médicaux. Les cotisations « soins
+médicaux » sont à la charge de l'employeur et du travailleur selon une répartition fixée par
+arrêté, la part du travailleur ne pouvant excéder la moitié (article 75, p. 1689) ; les taux
+maximaux sont fixés par arrêté ministériel (article 74, p. 1688). Le Code abroge la loi
+n° 75-50 (article 326, p. 1719). Il ne fixe ni taux ni plafond : ceux de 2013 restent les derniers
+connus.
+
+::: {.callout-important title="Taux et plafond : état des sources"}
+Le décret de 2012 et le Code de 2026 sont **lus au Journal officiel**. Les **chiffres** (fourchettes
+de 4-6 % et 4-15 %, plafonds de 60 000 et 250 000 FCFA) viennent du **rapport de présentation du
+décret de 2012**, publié au Journal officiel ; les textes qui les fixent (décret de 1975, arrêté
+n° 2159 de 2013) ne sont pas identifiés ici au Journal officiel.
+:::
+
+## Base législative {.unnumbered}
+
+- **Loi n° 2026-19 du 3 septembre 2026** portant Code de la sécurité sociale, Journal officiel
+  n° 7932 (numéro spécial) du 18 septembre 2026 : financement (articles 74 et 75), assurance maladie
+  universelle (articles 262 à 278), abrogation de la loi n° 75-50 (article 326).
+- **Décret n° 2012-832 du 7 août 2012** portant organisation et fonctionnement des institutions de
+  prévoyance maladie d'entreprises ou interentreprises, Journal officiel n° 6687 du 22 septembre
+  2012, p. 1177-1184 [@decretipm2012].
+- Antérieurement : **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance
+  sociale et **décret n° 75-895 du 14 août 1975** (abrogé en 2012) ; **arrêté interministériel
+  n° 2159 du 18 février 2013**. Leur publication au Journal officiel n'est pas identifiée ici.
