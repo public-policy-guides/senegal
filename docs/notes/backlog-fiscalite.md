@@ -507,3 +507,17 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   corrigé (#232 : `adopt --ocr` océrisait toute la destination). J.O. 2019-7247 adopté (couche texte). Ancien report : à la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
   enregistrement art. 537 art. 31) : la lire, puis dater. J.O. 7857-7871 absents de vie-publique.sn ; 7922-7935 lus le 26/12 (rien), capturés le 26/12 ; 7936-7938 absents du site.
 
+
+## Références du modèle non datées, palier C (27/12, après openfisca-senegal 0.29.21, PR #154)
+
+`ppg-explorer audit` (actif dans ppg-sanity depuis la PR #124 : `[modele]` dans socle.toml) : palier C 57 → 27 ;
+32 paramètres datés d'après les textes déjà établis par le guide, titres 43/43. Restent, faute de texte lu
+(en sommeil, sans source) :
+- IR : `abattement_salaire`, `frais_professionnels`, `forfaitaire` (dates conventionnelles 1993/1995) ;
+  `bareme_impot_progressif_par_part` (1999, clause d'effet muette sur l'art. 112) ; `revenus_fonciers` (1993,
+  CGI 1992 non lu) ; `salaires_imposables` (loi 2004-39 reconduit 11 %, aucune date de valeur correspondante).
+- CGU, 3 montants : date 2007 conventionnelle (loi 2006-17 sans clause d'effet). À relire : taux CGU 2020 datés
+  par la règle du 1er janvier (loi 2019-17, art. 22 et 27, sans clause d'effet propre).
+- Contribution foncière (`cfpb`) : décret 2020-765 sans date de valeur correspondante ; CGI 2012 p. 1510-1511 non lues.
+- TVA `taux_reduit` : texte instituant le taux non retrouvé.
+Volet cotisations : `backlog-cotisations-sociales.md`, même date.

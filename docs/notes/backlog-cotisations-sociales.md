@@ -105,3 +105,12 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   Recommandation : A en attendant la lecture des J.O. 2003-2004 (B fausserait les années où le modèle sert,
   enquêtes EHCVM 2018-2022) ; ajouter seulement une note au paramètre sur les valeurs de 1973. Changerait si
   l'on simulait des années antérieures à 2003 (alors C, à titre provisoire, ou B).
+
+## Références du modèle non datées, palier C (27/12, openfisca-senegal 0.29.21)
+
+Restent non datées faute de texte lu (en sommeil) : CSS `accidents_travail` (1973-08-04 = date de publication au
+J.O. de la loi 73-37, pas forcément date d'effet) ; `prestations_familiales` plafond et taux (1950 conventionnel,
+relèvement introuvable) ; IPRES, 6 taux (1994-04-01 selon l'IPRES, non vérifié sur texte) et plafonds 2017
+(annoncés, non lus ; 2 dates de valeur non couvertes) ; délibération IPRES 2022-06-01 « annoncée, non consultée »
+laissée sous sa date ; maladie, plafond et taux minimaux (1950 conventionnel ; arrêté 2159/2013 et décret 75-895
+non lus) ; `duree_mensuelle_reference` (date conventionnelle). Fiscalité : `backlog-fiscalite.md`.
