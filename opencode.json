@@ -173,7 +173,7 @@
       "prompt": "{file:../core/.pi/agents/depouilleur-tiers.md}"
     },
     "developpeur-socle": {
-      "description": "Développe le socle ppg-core (commandes ppg-*, modules), quand un geste répété des guides doit devenir une commande. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
+      "description": "Développe core (ppg-core : commandes ppg-*, modules), quand un geste répété des guides doit devenir une commande. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction de core, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
