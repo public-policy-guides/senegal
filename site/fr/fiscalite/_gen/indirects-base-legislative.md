@@ -11,6 +11,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n° 2022-22 du 19 décembre 2022 portant loi de finances pour l'année 2023, art. 24 et 31 (CGI art. 363-4 et 355 bis) (J.O. n° 7585 du 31-12-2022, p. 1479-1480)
 - Loi n° 2023-18 du 15 décembre 2023 portant loi de finances pour l'année 2024, art. 34-35 (CGI art. 355 et 355 bis) (J.O. n° 7687 du 26-12-2023, p. 1508)
 - Arrêté ministériel n° 034269 du 08 novembre 2023 portant application de l'article 355 bis du CGI (TVA sur les services numériques des assujettis étrangers), art. 4 (« Le taux applicable au montant des prestations est de 18 % ») (J.O. n° 7717 du 23-03-2024, p. 399-402 (taux p. 401))
+- Arrêté ministériel n° 006775 du 21 mai 2024 abrogeant et remplaçant l'arrêté n° 034269 du 08 novembre 2023 (TVA sur les services numériques des assujettis étrangers), art. 4 (« Le taux applicable au montant des prestations est de 18 % ») et art. 10 (abrogation ; prise d'effet imprimée « 1er juillet 2004 », coquille pour 2024 probable) (J.O. n° 7789 du 07-12-2024, p. 3728-3732 (taux p. 3730))
 - Décret n° 2022-86 du 17 janvier 2022 (biocarburants, structure des prix), art. 42-43 (« TVA de 18 % ») (J.O. n° 7497 du 12-02-2022, p. 115)
 - Décret n° 2022-720 du 24 mars 2022 fixant les modalités de détermination du prix du gaz naturel importé, art. 22 (« taux de TVA de 18 % ») (J.O. n° 7626 du 12-05-2023, p. 601)
 - Loi n° 2025-18 du 27 septembre 2025 modifiant la loi n° 2008-46 (RUTEL), article unique (art. 7 : téléphones recherchés en paiement de la TVA) (J.O. n° 7853 du 02-10-2025, p. 1274)
