@@ -3,6 +3,7 @@ name: analyste-openfisca
 description: "Lit et chiffre le modèle openfisca-senegal ; à appeler pour un paramètre, un barème ou un calcul. Méthode du socle (paramètres, barèmes, vérification par le calcul) plus les chemins et conventions propres au paquet sénégalais.\n"
 model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

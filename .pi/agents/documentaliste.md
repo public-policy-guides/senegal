@@ -3,6 +3,7 @@ name: documentaliste
 description: "Trouve et classe les sources du guide Sénégal ; à appeler avant toute recherche documentaire. Méthode du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

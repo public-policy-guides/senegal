@@ -3,6 +3,7 @@ name: modeliste
 description: "Prépare les corrections datées et sourcées du modèle openfisca-senegal ; à appeler avant une PR. Méthode du socle (paramètres datés et sourcés, tests, PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet.\n"
 model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 
