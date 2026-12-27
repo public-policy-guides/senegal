@@ -91,10 +91,15 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     (2014-2022) = classeur ANSD 0S1003 (D.61 identique au million : 178 244 … 310 738) ; séries 30 (1990-1998)
     et 100 (1996-2006) sans D.61, D.1, D.2 ni D.5 (seulement B.1g, B.2g, D.29, D.4, D.7, B.5g, B.6g, B.8g).
     Rien à brancher : pas de cotisations S13 avant 2014.
-  - [ ] Prudence TOFE EDEN (core-uemoa, 26/12, comptes-nationaux-longs.md § 6) : millésime 2025-03-19
+  - [x] Prudence TOFE EDEN (core-uemoa, 26/12, comptes-nationaux-longs.md § 6) : millésime 2025-03-19
     incohérent après 2018 (D1 > D2 de 572 à 1 173 Md, lignes 2023 = 2022), soldes d'avant l'audit de la Cour
     des comptes ; B.9 du S13 sans rapport stable avec le solde TOFE (ne pas l'utiliser comme déficit). À
     vérifier : `sn-tofe-recettes` / `sn-tofe-depenses` (plan-macro.yml) touchés ou non par ces défauts.
+    CLOS (GUI-54, 27/12) : usages relus. Dépenses : D1 d'EDEN seulement jusqu'en 2018 (Q119 c), MFB ensuite.
+    Recettes : EDEN direct ≈ tableau 14 (ci-dessous), 2023 du rapport annuel BCEAO, pas du miroir. Séries
+    longues `sn-tofe-long-*` (1962-1997) : même miroir, défauts signalés seulement après 2018, aucun recoupement
+    possible (pas de chevauchement). Seule trace du défaut : `site/fr/fiscalite/figdata/rendement-fiscal.csv`, ancien
+    instantané du 09/12 (« en % des dépenses » 2019-2022 sur D1), non publié (le rendu lit `_gen/figdata`) : retiré.
     Recettes VÉRIFIÉES (27/12) : sn-tofe-recettes (EDEN) contre sn-mfb-tofe-recettes (tableau 14) : 2019 2 789,1 /
     2 789 ; 2020 2 842,7 / 2 820 ; 2021 2 979,4 / 3 045 ; 2022 3 469 / 3 469 ; 2023 3 859,8 / 3 860 ; écart
     ≤ 2,2 %, pas de rupture : le défaut ne touche que les dépenses (réglé par Q119 c). EDEN s'arrête en 2023,
