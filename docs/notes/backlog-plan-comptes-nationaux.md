@@ -87,6 +87,23 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     2,5 %). Le budget général seul exclut les comptes spéciaux, mais ceux-ci (≈ 110 Md en 2019) n'expliquent pas
     les écarts de 2021-2023. Lecture probable, NON SOURCÉE : dépenses hors budget révélées par l'audit (Cour des
     comptes, 2025) ; ne rien écrire au guide sans le rapport de la Cour (tableaux des dépenses non retracées).
+    GUI-55 (27/12, comptable-national, tableau 39 vérifié) : PARTIELLEMENT expliqué. Même base des deux côtés
+    (tableau 14 « base ordre de paiement » ; RTEB 2021 « prises en charge comptables »). Écart par ligne (tableau 14
+    − RTEB) : investissement sur financement extérieur +630 / +554 / +1 143 / +6 ; transferts et subventions +539 /
+    +957 / +551 / +269 ; autres +20 / −87 / +90 / −107. Corrections de dépenses de la Cour (rapport définitif
+    d'audit, gestions 2019 au 31 mars 2024, tableau 39, p. 43) : emprunts projets non communiqués 298,0 / 439,0 /
+    696,7 ; avance de trésorerie non régularisée 204,58 (2021) ; Sukuk SOGEPA 114,40 (2022) ; surfinancement
+    255,36 (2023) ; dette bancaire hors cadrage 282,29 / 507,14 / 373,05 ; somme 784,9 / 1 060,5 / 1 325,1 ;
+    RESTE 404 / 364 / 459 Md sans source. Avant l'audit, emprunts projets TOFE (Cour, tableau 13, p. 21) + dons en
+    capital = capital sur ressources externes du RTEB (629,82 / 629,84 en 2021). Le tableau 14 révise les prêts
+    projets plus que la Cour (1 146 ; 960 ; 1 578) ; déficits révisés (2 067 ; 2 788 ; 2 749) > déficits recalculés
+    par la Cour (1 750 ; 2 192 ; 2 291) ; aucune table de passage publiée. Comptes spéciaux 119,84 / 132,48 / 143,03
+    (Cour, tableau 17, p. 23), inclusion au tableau 14 non établie. 2024 (168) NON expliqué : les arriérés
+    (146,30 + 105,20 + 249,50) sont déjà dans le total RTEB ; reste porté par les transferts (+269).
+    Rien d'écrit au guide (reste trop large pour une phrase chiffrée sûre ; décision : option prudente, à rouvrir
+    avec la table de passage). Lacunes : TOFE d'avant audit poste par poste 2021-2024 ; note méthodologique de
+    la révision MFB ; revues FMI 2024-2025 (déclarations inexactes, hors corpus) ; détail par nature de la dette
+    hors cadrage ; RTEB 2022 : 4 891,58 (texte) contre 4 832,17 (tableau), 59 Md inexpliqués.
   - [x] Table 4.5 (S13) capturée par core-uemoa (26/12). Lue (`ppg-undata-sna tidy -g 405 -c 686`) : série 1000
     (2014-2022) = classeur ANSD 0S1003 (D.61 identique au million : 178 244 … 310 738) ; séries 30 (1990-1998)
     et 100 (1996-2006) sans D.61, D.1, D.2 ni D.5 (seulement B.1g, B.2g, D.29, D.4, D.7, B.5g, B.6g, B.8g).
