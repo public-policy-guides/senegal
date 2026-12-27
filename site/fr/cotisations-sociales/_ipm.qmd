@@ -12,16 +12,32 @@ donc pas un taux unique, mais un **taux minimal** et un **plafond d'assiette** c
 
 ## Un régime créé en 1975
 
-La **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance sociale rend
-obligatoire la création des IPM et organise leur fonctionnement ; le **décret n° 75-895 du 14 août
-1975** crée le régime obligatoire d'assurance maladie des salariés du secteur privé. Le rapport de
-présentation du décret de 2012 résume ses paramètres : une **cotisation mensuelle patronale et
+La **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance sociale soumet ces
+institutions à autorisation et pose le principe des paramètres : le règlement intérieur de chaque
+institution fixe des taux de cotisation identiques pour toutes les entreprises adhérentes et pour
+tous les travailleurs, et l'autorité compétente fixe, pour chaque catégorie d'institutions, le
+**taux maximal de la cotisation globale** et le **plafond de salaire** au-delà duquel les cotisations
+ne sont pas dues (article 10, Journal officiel n° 4419 du 28 avril 1975, p. 558 [@loiips1975]).
+
+Le **décret n° 75-895 du 14 août 1975** rend obligatoire la création d'une IPM dans toute
+entreprise d'au moins **cent travailleurs** ; les entreprises plus petites se regroupent au sein d'une
+IPM interentreprises ou adhèrent à une IPM existante (articles 1 à 5). Les IPM prennent en charge
+une partie des frais médicaux, pharmaceutiques et d'hospitalisation des travailleurs permanents et
+de leur famille (articles 8 et 9). Les cotisations des salariés sont mensuelles, calculées sur le
+salaire brut retenu pour l'impôt général sur le revenu dans la limite d'un plafond, et celles de
+l'employeur leur sont au moins égales (article 11) ; le taux maximal de la cotisation globale,
+également répartie entre le travailleur et l'employeur, et le plafond sont renvoyés à un arrêté
+conjoint (article 28 ; Journal officiel n° 4447 du 27 septembre 1975, p. 1360-1365
+[@decretipm1975]).
+
+Le rapport de présentation du décret de 2012 résume les paramètres alors en vigueur : une **cotisation mensuelle patronale et
 salariale** comprise entre **4 et 6 %** du salaire (le rapport cite 6 %), dans la limite d'une
 assiette de **60 000 FCFA par mois**, et une prise en charge des frais comprise entre 40 et 80 %. Le même
 rapport constate que le taux de cotisation et l'assiette « n'ont pas évolué depuis 1975 »
-(Journal officiel n° 6687 du 22 septembre 2012, p. 1177 [@decretipm2012]). Les publications au
-Journal officiel des textes de 1975 ne sont pas identifiées ici : ces chiffres sont ceux que rapporte le texte
-de 2012.
+(Journal officiel n° 6687 du 22 septembre 2012, p. 1177 [@decretipm2012]). L'arrêté conjoint qui
+les fixait n'est pas reproduit ici : ces chiffres sont ceux que rapporte le texte de 2012. Les
+arrêtés interministériels n° 9174 et 9176 du 31 juillet 1976, abrogés en 2013, en sont
+vraisemblablement la source.
 
 ## La réforme de 2012
 
@@ -37,10 +53,14 @@ dues (article 12, p. 1179) [@decretipm2012].
 
 D'après le rapport de présentation du décret, la réforme fait passer la fourchette de la
 cotisation globale de **4-6 % à 4-15 %** et le plafond de l'assiette de **60 000 à 250 000 FCFA par
-mois** (p. 1177). Ces valeurs sont portées par l'**arrêté interministériel n° 2159 du 18 février
-2013**, qui fixe les statuts et règlements intérieurs types des IPM ; sa publication au Journal
-officiel n'est pas identifiée ici.
-<!-- TODO (juriste) : arrêté n° 2159 du 18 février 2013 au J.O. (art. 5 : taux et plafond). -->
+mois** (p. 1177). L'**arrêté interministériel n° 2159 du 18 février 2013**, qui fixe les modèles
+types de statuts et de règlement intérieur des IPM, porte ces valeurs : le taux maximal de la
+cotisation globale, à répartir également entre le travailleur et l'employeur, est de **15 %** et
+le plafond de salaire mensuel de **250 000 FCFA** ; pendant la première année, la cotisation globale
+peut varier de 4 à 15 % des salaires plafonnés, soit de 2 à 7,5 % pour chacune des deux parties
+(article 5). La prise en charge des prestations est comprise entre 50 et 80 % (article 4). L'arrêté
+abroge deux arrêtés interministériels du 31 juillet 1976 (article 7 ; Journal officiel n° 6742
+du 3 août 2013, p. 679-680 [@arreteipm2013]).
 
 | Paramètre | 1975-2012 | Depuis 2013 |
 |---|---|---|
@@ -48,11 +68,11 @@ officiel n'est pas identifiée ici.
 | Taux minimal par partie | 2 % | 2 % |
 | Plafond mensuel de l'assiette | 60 000 FCFA | 250 000 FCFA |
 
-: Paramètres de la cotisation aux IPM, d'après le rapport de présentation du décret n° 2012-832 {#tbl-ipm-parametres}
+: Paramètres de la cotisation aux IPM, d'après le rapport de présentation du décret n° 2012-832 (1975-2012) et l'arrêté n° 2159 (depuis 2013) {#tbl-ipm-parametres}
 
 Le taux minimal par partie est la moitié du plancher de 4 % de la cotisation globale : le décret de
 2012 rattache le partage égal entre le travailleur et l'employeur à l'article 10 de la loi de 1975
-(article 12). Un salarié payé 300 000 FCFA par mois cotise donc,
+(article 12), qui renvoie le taux maximal et le plafond à l'autorité compétente. Un salarié payé 300 000 FCFA par mois cotise donc,
 au minimum, 2 % de 250 000 FCFA, soit 5 000 FCFA, et son employeur au moins autant.
 
 ## Le Code de la sécurité sociale de 2026
@@ -71,10 +91,11 @@ n° 75-50 (article 326, p. 1719). Il ne fixe ni taux ni plafond : ceux de 2013 r
 connus.
 
 ::: {.callout-important title="Taux et plafond : état des sources"}
-Le décret de 2012 et le Code de 2026 sont **lus au Journal officiel**. Les **chiffres** (fourchettes
-de 4-6 % et 4-15 %, plafonds de 60 000 et 250 000 FCFA) viennent du **rapport de présentation du
-décret de 2012**, publié au Journal officiel ; les textes qui les fixent (décret de 1975, arrêté
-n° 2159 de 2013) ne sont pas identifiés ici au Journal officiel.
+Les textes de 1975, le décret de 2012, l'arrêté de 2013 et le Code de 2026 sont publiés au
+Journal officiel et cités ici d'après leur texte. Les valeurs de **2013** (taux maximal de 15 %,
+fourchette transitoire de 4 à 15 %, plafond de 250 000 FCFA) sont celles de l'arrêté n° 2159. Celles
+de **1975 à 2012** (fourchette de 4 à 6 %, plafond de 60 000 FCFA) viennent du **rapport de
+présentation du décret de 2012** : l'arrêté conjoint qui les fixait n'est pas reproduit ici.
 :::
 
 ## Base législative {.unnumbered}
@@ -85,6 +106,11 @@ n° 2159 de 2013) ne sont pas identifiés ici au Journal officiel.
 - **Décret n° 2012-832 du 7 août 2012** portant organisation et fonctionnement des institutions de
   prévoyance maladie d'entreprises ou interentreprises, Journal officiel n° 6687 du 22 septembre
   2012, p. 1177-1184 [@decretipm2012].
-- Antérieurement : **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance
-  sociale et **décret n° 75-895 du 14 août 1975** (abrogé en 2012) ; **arrêté interministériel
-  n° 2159 du 18 février 2013**. Leur publication au Journal officiel n'est pas identifiée ici.
+- **Arrêté interministériel n° 2159 du 18 février 2013** fixant les modèles types de statuts et de
+  règlement intérieur des IPM, Journal officiel n° 6742 du 3 août 2013, p. 679-680
+  [@arreteipm2013].
+- **Décret n° 75-895 du 14 août 1975** portant organisation des IPM et rendant obligatoire leur
+  création (abrogé en 2012), Journal officiel n° 4447 du 27 septembre 1975, p. 1360-1365
+  [@decretipm1975].
+- **Loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance sociale (abrogée en
+  2026), Journal officiel n° 4419 du 28 avril 1975, p. 557-558 [@loiips1975].

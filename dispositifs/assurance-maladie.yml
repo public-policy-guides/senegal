@@ -1,29 +1,47 @@
 # Dispositif « assurance maladie obligatoire des salariés » (institutions de prévoyance maladie, IPM) —
 # étapes datées, textes et paramètres reliés au modèle openfisca-senegal (GUI-67).
 # Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
-# Page : site/fr/cotisations-sociales/_ipm.qmd. Textes de 1975 (loi n° 75-50, décret n° 75-895) et arrêté
-# n° 2159 de 2013 non lus au J.O. : leurs chiffres viennent du rapport de présentation du décret n° 2012-832,
-# publié au J.O. n° 6687 (statut « annoncé »). Recherches : docs/notes/backlog-cotisations-sociales.md.
+# Page : site/fr/cotisations-sociales/_ipm.qmd. Loi n° 75-50 (J.O. 4419), décret n° 75-895 (J.O. 4447) et
+# arrêté n° 2159 (J.O. 6742) lus au J.O. Les valeurs de 1975 (4-6 %, 60 000 F) viennent du rapport de
+# présentation du décret n° 2012-832 (J.O. 6687) : l'arrêté conjoint qui les fixait (probablement les
+# arrêtés n° 9174 et 9176 du 31 juillet 1976, abrogés en 2013) n'est pas lu. Recherches :
+# docs/notes/backlog-cotisations-sociales.md.
 
 id: assurance-maladie
 titre: Assurance maladie obligatoire des salariés du secteur privé (institutions de prévoyance maladie)
 etapes:
   - periode: août 1975 - septembre 2012 (loi n° 75-50 et décret n° 75-895)
     nature: >
-      La loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale rend
-      obligatoire la création d'institutions de prévoyance maladie (IPM) d'entreprise ou
-      interentreprises, qui prennent en charge une partie des frais médicaux, pharmaceutiques et
-      d'hospitalisation des salariés et de leur famille ; le décret n° 75-895 du 14 août 1975 crée le
-      régime. La cotisation globale, également répartie entre le travailleur et l'employeur, est
-      comprise entre 4 et 6 % du salaire, dans la limite d'un plafond de 60 000 F par mois ; taux et
-      plafond « n'ont pas évolué depuis 1975 », d'après le rapport de présentation du décret de 2012.
+      La loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale soumet ces
+      institutions à autorisation ; leur règlement intérieur fixe des taux de cotisation identiques
+      pour toutes les entreprises adhérentes et pour tous les travailleurs, et l'autorité compétente
+      fixe le taux maximal de la cotisation globale et le plafond de salaire au-delà duquel les
+      cotisations ne sont pas dues (art. 10) ; elle peut créer des régimes obligatoires (art. 16).
+      Le décret n° 75-895 du 14 août 1975 rend obligatoire la création d'une institution de
+      prévoyance maladie (IPM) dans toute entreprise d'au moins cent travailleurs, les plus petites
+      se regroupant ou adhérant à une IPM existante (art. 1 à 5). Les IPM prennent en charge une
+      partie des frais médicaux, pharmaceutiques et d'hospitalisation des salariés et de leur
+      famille (art. 8 et 9). Les cotisations des salariés sont mensuelles, assises sur le salaire brut
+      de l'impôt général sur le revenu dans la limite d'un plafond ; celles de l'employeur leur sont
+      au moins égales (art. 11). Un arrêté conjoint fixe le taux maximal de la cotisation globale,
+      également répartie, et le plafond (art. 28). La cotisation globale est comprise entre 4 et 6 %
+      du salaire, dans la limite d'un plafond de 60 000 F par mois ; taux et plafond « n'ont pas
+      évolué depuis 1975 », d'après le rapport de présentation du décret de 2012.
     id: ipm-1975
     date_effet: "1975-08-14"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale (J.O. non identifié)
-      - titre: Décret n° 75-895 du 14 août 1975 (J.O. non identifié)
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale
+        article: art. 10 et 16 (p. 558)
+        jo: J.O. n° 4419 du 28-04-1975, p. 557-558
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf
+      - titre: Décret n° 75-895 du 14 août 1975 portant organisation des institutions de prévoyance maladie d'entreprise ou interentreprise et rendant obligatoire la création desdites institutions
+        article: art. 1 à 5, 8, 9 et 11 (p. 1360), art. 28 (p. 1363)
+        jo: J.O. n° 4447 du 27-09-1975, p. 1360-1365
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/0b6a9e63-9f79-4ade-b0ad-1c44c2195d5a/JO-4447-du-27-septembre-1975.pdf
       - titre: Rapport de présentation du décret n° 2012-832 du 7 août 2012 (constat des paramètres de 1975)
         jo: J.O. n° 6687 du 22-09-2012, p. 1177
         lecture: scan, lu par OCR et vérifié sur l'image
@@ -51,15 +69,22 @@ etapes:
 
   - periode: depuis février 2013 (arrêté n° 2159)
     nature: >
-      La fourchette de la cotisation globale passe de 4-6 % à 4-15 % et le plafond de l'assiette de
-      60 000 à 250 000 F par mois, d'après le rapport de présentation du décret n° 2012-832 ;
-      l'arrêté interministériel n° 2159 du 18 février 2013, qui fixe les statuts et règlements
-      intérieurs types des IPM, porterait ces valeurs (publication au J.O. non identifiée).
+      L'arrêté interministériel n° 2159 du 18 février 2013, qui fixe les modèles types de statuts et
+      de règlement intérieur des IPM, porte le taux maximal de la cotisation globale, également
+      répartie entre le travailleur et l'employeur, à 15 % et le plafond de salaire mensuel à
+      250 000 F (art. 5) ; pendant la première année, la cotisation globale peut varier de 4 à 15 %
+      des salaires plafonnés, soit 2 à 7,5 % pour chacune des deux parties. La prise en charge
+      partielle des prestations est comprise entre 50 et 80 % (art. 4). L'arrêté abroge les arrêtés
+      interministériels n° 9174 et 9176 du 31 juillet 1976 (art. 7).
     id: ipm-2013
     date_effet: "2013-02-18"
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Arrêté interministériel n° 2159 du 18 février 2013 (J.O. non identifié)
+      - titre: Arrêté interministériel n° 2159/MFPTRI/DGTSS/DPS du 18 février 2013 fixant les modèles types de statuts et de règlement intérieur des institutions de prévoyance maladie
+        article: art. 4 et 5 (p. 679), art. 7 (abrogation des arrêtés de 1976, p. 680)
+        jo: J.O. n° 6742 du 03-08-2013, p. 679-680
+        lecture: scan, lu par OCR et vérifié sur l'image
+        url: https://www.vie-publique.sn/docs/80e68e2f-c5d0-441d-8427-ed5ffbf5eaa0/JO-6742-du-03-aout-2013.pdf
       - titre: Rapport de présentation du décret n° 2012-832 du 7 août 2012 (fourchette 4-15 %, plafond 250 000 F)
         jo: J.O. n° 6687 du 22-09-2012, p. 1177
         lecture: scan, lu par OCR et vérifié sur l'image
@@ -104,4 +129,4 @@ parametres:
     unite: FCFA
     chemin: prelevements_obligatoires.prelevements_sociaux.maladie.plafond_mensuel
     valeurs: {"1975-08-14": 60000, "2013-02-18": 250000}
-    etapes: {"1975-08-14": ipm-1975#3, "2013-02-18": ipm-2013#2}
+    etapes: {"1975-08-14": ipm-1975#3, "2013-02-18": ipm-2013#1}

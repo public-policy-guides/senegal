@@ -17,11 +17,11 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "8d19c83357b930160f3fec6c6c47b278b7c63de8",
+   "empreinte": "7c38d5dce6d12abd2cec0ae36a4318e610754b5a",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "a8c722c319b23cd214b16bfa952d81ec022db0df",
+   "empreinte_titres": "51f7d11f09677da6f3fc1915428439fb726e4151",
    "figures": 0,
-   "mots_prose": 1411,
+   "mots_prose": 1290,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -36,7 +36,6 @@
     "Droits d'accises (taxes spécifiques du Code général des impôts)",
     "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
     "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
-    "Assurance maladie obligatoire des salariés du secteur privé (institutions de prévoyance maladie)",
     "Cotisations sociales des salariés du secteur privé (CSS et IPRES)",
     "Produit intérieur brut et ses bases"
    ]
@@ -95,7 +94,7 @@
    "empreinte_cellules": "073d43c50ed4fe19f38dce445ce605c373ed0ee2",
    "empreinte_titres": "8c9694877270caee82ae2cc008ee4c8d8068d00f",
    "figures": 0,
-   "mots_prose": 985,
+   "mots_prose": 1415,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
