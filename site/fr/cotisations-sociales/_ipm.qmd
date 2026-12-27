@@ -19,8 +19,9 @@ présentation du décret de 2012 résume ses paramètres : une **cotisation mens
 salariale** comprise entre **4 et 6 %** du salaire (le rapport cite 6 %), dans la limite d'une
 assiette de **60 000 FCFA par mois**, et une prise en charge des frais comprise entre 40 et 80 %. Le même
 rapport constate que le taux de cotisation et l'assiette « n'ont pas évolué depuis 1975 »
-(Journal officiel n° 6687 du 22 septembre 2012, p. 1177 [@decretipm2012]). Les textes de 1975
-eux-mêmes ne sont pas lus ici : ces chiffres sont ceux que rapporte le texte de 2012.
+(Journal officiel n° 6687 du 22 septembre 2012, p. 1177 [@decretipm2012]). Les publications au
+Journal officiel des textes de 1975 ne sont pas identifiées ici : ces chiffres sont ceux que rapporte le texte
+de 2012.
 
 ## La réforme de 2012
 
@@ -73,7 +74,7 @@ connus.
 Le décret de 2012 et le Code de 2026 sont **lus au Journal officiel**. Les **chiffres** (fourchettes
 de 4-6 % et 4-15 %, plafonds de 60 000 et 250 000 FCFA) viennent du **rapport de présentation du
 décret de 2012**, publié au Journal officiel ; les textes qui les fixent (décret de 1975, arrêté
-n° 2159 de 2013) ne sont pas lus ici.
+n° 2159 de 2013) ne sont pas identifiés ici au Journal officiel.
 :::
 
 ## Base législative {.unnumbered}
@@ -85,5 +86,5 @@ n° 2159 de 2013) ne sont pas lus ici.
   prévoyance maladie d'entreprises ou interentreprises, Journal officiel n° 6687 du 22 septembre
   2012, p. 1177-1184 [@decretipm2012].
 - Antérieurement : **loi n° 75-50 du 3 avril 1975** relative aux institutions de prévoyance
-  sociale et **décret n° 75-895 du 14 août 1975** (abrogé en 2012), non lus ici ; **arrêté
-  interministériel n° 2159 du 18 février 2013**, non lu ici.
+  sociale et **décret n° 75-895 du 14 août 1975** (abrogé en 2012) ; **arrêté interministériel
+  n° 2159 du 18 février 2013**. Leur publication au Journal officiel n'est pas identifiée ici.
