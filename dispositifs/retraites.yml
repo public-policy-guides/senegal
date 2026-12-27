@@ -23,7 +23,8 @@ etapes:
       au moins un an » (art. 1), le confie à une institution de prévoyance sociale (art. 2),
       plafonne le taux de la cotisation de base à 9 % (art. 8), reprend les prestations des
       « règlements de retraites conventionnels en vigueur » (art. 12) et entre en vigueur le
-      1er janvier 1975 (art. 21, remplacé par le décret n° 76-17 du 9 janvier 1976, non lu). La
+      1er janvier 1975 (art. 21, remplacé par le décret n° 76-17 du 9 janvier 1976, dont le texte
+      n'est pas établi ici). La
       chronologie antérieure (IPRAO, 1958 ; régime des cadres, 1973) repose sur le portail
       national CSS-IPRES ; les paramètres (âge, valeur du point) relèvent des règlements
       intérieurs de l'IPRES (étape suivante).
@@ -85,7 +86,7 @@ etapes:
       - titre: Arrêté ministériel n° 01418 du 2 février 2015 portant approbation de la modification de l'article 6 des Statuts de l'Institution de Prévoyance Retraite du Sénégal
         article: art. 1 (délibération n° 02/14 du 23-12-2014, art. 6 des statuts) et art. 2
         jo: J.O. n° 6847 du 02-05-2015, p. 454-455
-        lecture: art. 1 lu sur l'image (p. 454), art. 2 à l'OCR (p. 455) ; TXT-28, 27/12
+        lecture: art. 1 et 2 lus dans le fascicule (p. 454-455)
         url: https://www.vie-publique.sn/docs/27b8d201-f756-4bcc-9ee1-0112b68aae0b/JO-6847-du-02-mai-2015.pdf
       - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
         article: exposé des motifs (relèvement de 55 à 60 ans en 2015)
@@ -189,7 +190,7 @@ etapes:
       - titre: Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
         article: art. 4, 12, 28, 30, 80, 81
         jo: J.O. n° 4852 du 22-08-1981, p. 787-800
-        lecture: art. 30, 80, 81 lus sur l'image (p. 793, 798) ; art. 4, 12, 28 à l'OCR (TXT-28, 27/12)
+        lecture: art. 30, 80 et 81 vérifiés sur l'image des p. 793 et 798 ; art. 4, 12 et 28 lus dans le fascicule
         url: https://www.vie-publique.sn/docs/b0183e7e-6e0a-4fc2-b48c-f6ead28ddc56/JO-4852-du-22-aout-1981.pdf
 
   - periode: depuis 2002 (âge de 60 ans, cotisations de 12 % et 23 %)
@@ -202,7 +203,7 @@ etapes:
       12 % (art. 80), contribution de l'employeur de 23 % (art. 81 et 90). La loi n° 2002-09 du
       même jour porte de 55 à 60 ans l'âge de la retraite dans le statut général des
       fonctionnaires.
-    # TODO : relire sur l'image les art. 4, 12, 28, 30, 80, 81, 90 (lus à l'OCR et sur la copie Wayback du site du J.O.).
+    # TODO : relire sur l'image les art. 4, 12, 28, 30, 80, 81, 90 (lus sur la copie Wayback et le texte océrisé).
     date_effet: "2002-01-01"
     rupture: true
     statut: verifie
@@ -210,10 +211,10 @@ etapes:
       - titre: Loi n° 2002-08 du 22 février 2002 abrogeant et remplaçant certaines dispositions de la loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
         article: art. 4, 12, 28, 30, 80, 81, 90 du Code ; art. 4 de la loi (effet au 1er janvier 2002)
         jo: J.O. n° 6038 du 23-03-2002, p. 1014-1017
-        lecture: texte de la copie Wayback du site du J.O., contrôlé à l'OCR du fascicule (TXT-28, 27/12)
+        lecture: texte de la copie Wayback du site du J.O., recoupé avec le fascicule
         url: https://www.vie-publique.sn/docs/2937769f-d4e9-41c9-9ea7-db0acefb500c/JO-6038-du-23-mars-2002.pdf
       - titre: Loi n° 2002-09 du 22 février 2002 abrogeant et remplaçant le 5° du premier alinéa et le 2e alinéa de l'article 20 de la loi n° 61-33 du 15 juin 1961 relative au statut général des fonctionnaires
-        article: art. 20 du statut (âge de la retraite de 55 à 60 ans, lu à l'OCR)
+        article: art. 20 du statut (âge de la retraite de 55 à 60 ans)
         jo: J.O. n° 6038 du 23-03-2002, p. 1017
         url: https://www.vie-publique.sn/docs/2937769f-d4e9-41c9-9ea7-db0acefb500c/JO-6038-du-23-mars-2002.pdf
 

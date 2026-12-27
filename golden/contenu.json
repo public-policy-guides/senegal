@@ -21,7 +21,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "51f7d11f09677da6f3fc1915428439fb726e4151",
    "figures": 0,
-   "mots_prose": 1290,
+   "mots_prose": 1104,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -373,8 +373,8 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "cd7f2b03df0fd50d7801a7fd45deae054d1ce794",
-   "empreinte_cellules": "88e0a3aba5c6b85626eaf9f165eea873242febdd",
+   "empreinte": "d2136aba2afce0d79297c5faa4a93db727238e67",
+   "empreinte_cellules": "5b138cc8e9c203ec0f6c783f1ccd377a8bb32770",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
    "mots_prose": 1795,
@@ -435,11 +435,11 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "2b6ba9d3b899f028dfd367b5d5a66f34b5db6215",
-   "empreinte_cellules": "424b25bb9c114934b0a47903b79551180b22d773",
+   "empreinte": "1472558930eef3c4e2bd1b03e26812a4cbba03e8",
+   "empreinte_cellules": "b4b70e1fde9c47430c322298268e744774cc1664",
    "empreinte_titres": "87c4cbe24e8ace771d2cc094a313107681714aef",
    "figures": 0,
-   "mots_prose": 1030,
+   "mots_prose": 1027,
    "n_cellules": 131,
    "titres": [
     "Table des matières",
@@ -450,8 +450,8 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "f6d60a41de9d0eea1be8fa6c548dd2e4eff5dfe9",
-   "empreinte_cellules": "1cea621d44c6c56ac22c31fd02128087ec50102f",
+   "empreinte": "7108ec0862b8e58c3631e2c787c827718d98be97",
+   "empreinte_cellules": "199ddf86937316aac7b07b6e4be63e06d78665d8",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
    "mots_prose": 762,
@@ -466,8 +466,8 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "08b5852f4775ba5cc03b7d33aeed74681b401056",
-   "empreinte_cellules": "7b33670aa1d59afe8ebb750ee5baab977b33c89d",
+   "empreinte": "b5bb3678d8cebb1d5ab4cdfe3680e30a36baa8da",
+   "empreinte_cellules": "dc7452fe57cce408579ecb7b8adb3ba5428eb63a",
    "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
    "figures": 0,
    "mots_prose": 379,
