@@ -131,7 +131,15 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
   communiqués 2022 relayés (4A Partners) partant de 360 000 ; délibération CA 07-01-2016 effet 1er avril 2016
   (LinkedIn N. Camara) — le « 1er janvier 2016 » du J.O. 7279 serait inexact. Modèle NON modifié ; Q160 renvoyée
   à l'auteur (cas 3). Pistes : J.O. 2017-2019 (TXT-27 : 261 numéros téléchargés dans /tmp/jo-txt27, tous des scans ; OCR des
-  sommaires p. 1 à faire sous ppg-long.slice, script /tmp/jo-txt27/ocr1.sh), note de service 2017, communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
+  sommaires p. 1 à faire sous ppg-long.slice, script /tmp/jo-txt27/ocr1.sh), note de service 2017,
+  [27/12, TXT-27 lot 1] sommaires p. 1 des 261 J.O. 2017-2019 indexés sur vie-publique.sn (2017 : n° 6984-7064,
+  81 ; 2018 : 87 ; 2019 : n° 7151-7253, 93) OCRés : AUCUNE mention d'IPRES, de plafond de cotisation, de 360 000
+  ni de 1 080 000 F (seuls : pensions civiles 2017-25, régime complémentaire des fonctionnaires 2018-12, IPM
+  7086/7144). Lot 2 : pages 2 des 261 sommaires OCRées aussi : rien. Conclusion TXT-27 : INTROUVABLE sur le
+  corpus J.O. 2017-2019 de vie-publique.sn (sommaires p. 1-2 ; numéros absents de l'index non couverts ; un texte
+  publié sans entrée de sommaire non exclu). Le plafond IPRES relève sans doute d'une délibération du conseil
+  d'administration non publiée au J.O. : 2017 reste « annoncé », Q160/Q161 restent à l'auteur.
+  Pistes restantes : communiqué IPRES juin 2022, Wayback ipres.sn. Aussi : dates 2008-01-01 « suspectes » (date de référence).
 - [x] (GUI-67, 27/12 : page `_ipm.qmd`, dispositif `assurance-maladie.yml`, 3 feuilles reliées, couverture 152/152)
   Assurance maladie (IPM, 3 feuilles `prelevements_sociaux.maladie`) : le guide ne la documente pas.
   Lu : décret n° 2012-832 (J.O. n° 6687 du 22-09-2012, p. 1177-1184, rapport de présentation vérifié sur l'image) ;
@@ -144,7 +152,8 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
     250 000 F, fourchette transitoire 4-15 % la première année ; art. 7, abroge les arrêtés interministériels
     n° 9174 et 9176 du 31 juillet 1976.
   - [ ] Arrêtés interministériels n° 9174 et 9176/MFPTE/DTESS du 31 juillet 1976 : source probable des 4-6 % et
-    60 000 F (aujourd'hui « rapport de 2012 ») ; sommaires J.O. août-octobre 1976 à balayer (vie-publique.sn).
+    60 000 F (aujourd'hui « rapport de 2012 ») ; 27/12 : sommaires p. 1-2 des J.O. 1976 n° 4507-4529
+    (31-07 au 30-10-1976) balayés par OCR, absents ; suite : J.O. novembre 1976-1977 (publication tardive possible).
   - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (décret 75-895) ou date des
     arrêtés de 1976 si lus ; taux minimal et plafond 2013 : citer l'arrêté 2159 (J.O. 6742, art. 5) ;
     3 points valeur/date en écart, verrou d'accord relevé à 174/185 et 163/174 (27/12).
