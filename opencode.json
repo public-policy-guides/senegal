@@ -2,7 +2,7 @@
   "$schema": "https://opencode.ai/config.json",
   "agent": {
     "adaptateur-pays": {
-      "description": "Générique (socle : tous pays). Branche un pays sur l'app générique de politiques publiques (openfisca-policy-app) : implémente le contrat Country (variantes, agrégats, scénario, cache, empreinte, onglets) dans le paquet du pays, sans changer un chiffre. Surchargeable par pays.",
+      "description": "Branche un pays sur l'app openfisca-policy-app (contrat Country), quand on ouvre l'app à un nouveau pays. Branche un pays sur l'app générique de politiques publiques (openfisca-policy-app) : implémente le contrat Country (variantes, agrégats, scénario, cache, empreinte, onglets) dans le paquet du pays, sans changer un chiffre. Surchargeable par pays.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -16,7 +16,7 @@
       "prompt": "{file:../core/.pi/agents/adaptateur-pays.md}"
     },
     "analyste-openfisca": {
-      "description": "SPÉCIFIQUE SÉNÉGAL. Analyste du modèle openfisca-senegal pour reperes-socio-fiscaux-senegal : méthode générique du socle (paramètres, barèmes, vérification par le calcul) plus les chemins et conventions propres au paquet sénégalais.",
+      "description": "Lit et chiffre le modèle openfisca-senegal ; à appeler pour un paramètre, un barème ou un calcul. Méthode du socle (paramètres, barèmes, vérification par le calcul) plus les chemins et conventions propres au paquet sénégalais.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -31,7 +31,7 @@
       "prompt": "{file:.pi/agents/analyste-openfisca.md}"
     },
     "analyste-sources": {
-      "description": "Analyste générique des sources d'un dépôt-pays « repères ». Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
+      "description": "Audite le registre des sources d'un dépôt « repères » (statuts, piliers, incohérences), avant un nettoyage. Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -46,7 +46,7 @@
       "prompt": "{file:../core/.pi/agents/analyste-sources.md}"
     },
     "architecte": {
-      "description": "Générique (socle : tous pays). Donne le PLAN d'un chapitre d'un dépôt « repères » avant sa rédaction : classe les textes en ruptures, étapes et ajustements, fixe la frontière entre le cœur du dispositif et ses dispositifs secondaires, décide de ce qui est au premier plan et de ce qui est replié, liste les figures attendues. Intervient après la note documentaire, avant le rédacteur ; peut aussi réorganiser un chapitre existant. N'écrit aucun .qmd et n'ajoute aucun fait. Surchargeable par le pays.",
+      "description": "Donne le plan d'un chapitre « repères » (ruptures, étapes, figures), après la note documentaire, avant rédaction. Donne le PLAN d'un chapitre d'un dépôt « repères » avant sa rédaction : classe les textes en ruptures, étapes et ajustements, fixe la frontière entre le cœur du dispositif et ses dispositifs secondaires, décide de ce qui est au premier plan et de ce qui est replié, liste les figures attendues. Intervient après la note documentaire, avant le rédacteur ; peut aussi réorganiser un chapitre existant. N'écrit aucun .qmd et n'ajoute aucun fait. Surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-opus-5-5",
       "tools": {
@@ -61,7 +61,7 @@
       "prompt": "{file:../core/.pi/agents/architecte.md}"
     },
     "archiviste-backlog": {
-      "description": "Générique (socle : tous pays). Tient à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits : retire ou marque « fait » les points traités après les avoir vérifiés dans les chapitres, les registres et les references.json, applique les reports consignés par les chantiers (relais, comptes rendus), renvoie à sa destination un report qui n'est pas à lui, signale les contradictions. Seul rôle qui écrit dans le backlog quand plusieurs chantiers tournent en parallèle. N'invente aucune date, ne supprime aucun point non vérifié. Surchargeable par le pays.",
+      "description": "Met à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits, point par point vérifié. Tient à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits : retire ou marque « fait » les points traités après les avoir vérifiés dans les chapitres, les registres et les references.json, applique les reports consignés par les chantiers (relais, comptes rendus), renvoie à sa destination un report qui n'est pas à lui, signale les contradictions. Seul rôle qui écrit dans le backlog quand plusieurs chantiers tournent en parallèle. N'invente aucune date, ne supprime aucun point non vérifié. Surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -75,7 +75,7 @@
       "prompt": "{file:../core/.pi/agents/archiviste-backlog.md}"
     },
     "cartographe-libelles": {
-      "description": "Générique (socle : tous pays, toutes sources). Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "description": "Complète la table libellé → variable d'une chaîne d'extraction de tableaux, quand des libellés restent non mappés. Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -87,7 +87,7 @@
       "prompt": "{file:../core/.pi/agents/cartographe-libelles.md}"
     },
     "chercheur-sources": {
-      "description": "Générique (socle : tous pays, tous projets). Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "description": "Recherche documentaire sourcée (statistiques, budget, droit) : trouver, lire, chiffrer, faute d'agent propre au pays. Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -103,7 +103,7 @@
       "prompt": "{file:../core/.pi/agents/chercheur-sources.md}"
     },
     "comptable-national": {
-      "description": "Générique (socle : tous pays). Tient le lien entre les comptes nationaux d'un pays et les volumes d'un dépôt « repères » : rattache chaque opération (secteur, côté) au volume qui documente le dispositif (plan-macro.yml, socle.plan), relit les recoupements entre comptes des administrations et séries budgétaires (TOFE), juge les écarts des contrôles à l'arrondi de la publication avant qu'on les dise expliqués. Sources nationales d'abord ; aucune explication sans source ; aucun code d'opération dans une page publiée. Surchargeable par le pays (institut, éditions, outils).",
+      "description": "Rattache les comptes nationaux d'un pays aux volumes « repères » et juge les recoupements avec le TOFE. Tient le lien entre les comptes nationaux d'un pays et les volumes d'un dépôt « repères » : rattache chaque opération (secteur, côté) au volume qui documente le dispositif (plan-macro.yml, socle.plan), relit les recoupements entre comptes des administrations et séries budgétaires (TOFE), juge les écarts des contrôles à l'arrondi de la publication avant qu'on les dise expliqués. Sources nationales d'abord ; aucune explication sans source ; aucun code d'opération dans une page publiée. Surchargeable par le pays (institut, éditions, outils).",
       "mode": "subagent",
       "model": "anthropic/claude-opus-5-5",
       "tools": {
@@ -117,7 +117,7 @@
       "prompt": "{file:../core/.pi/agents/comptable-national.md}"
     },
     "constructeur-enquete": {
-      "description": "Générique (socle : tous pays). Construit les données d'entrée d'un modèle de microsimulation à partir de l'enquête ménages PUBLIÉE seulement (EHCVM, ENBCV…) : étapes séparées, test démographique d'abord, inversion net → brut, écriture complète ou rien. Suit la fiche de chaîne du dépôt. Surchargeable.",
+      "description": "Construit les données d'entrée d'une microsimulation à partir d'une enquête ménages publiée (EHCVM, ENBCV…). Construit les données d'entrée d'un modèle de microsimulation à partir de l'enquête ménages PUBLIÉE seulement (EHCVM, ENBCV…) : étapes séparées, test démographique d'abord, inversion net → brut, écriture complète ou rien. Suit la fiche de chaîne du dépôt. Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -131,7 +131,7 @@
       "prompt": "{file:../core/.pi/agents/constructeur-enquete.md}"
     },
     "controleur-tableaux": {
-      "description": "Générique (socle : tous pays, toutes sources). Trie les anomalies de séries extraites de PDF (contrôles comptables en écart, conflits, sauts, raccords) en relisant les seules pages en cause ; classe chaque cas (extraction, libellé, document, révision) dans un CSV de diagnostic. Suit la fiche de chaîne du dépôt (docs/chaines/<source>.md). Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "description": "Trie les anomalies de séries extraites de PDF en relisant les pages en cause, après une extraction de tableaux. Trie les anomalies de séries extraites de PDF (contrôles comptables en écart, conflits, sauts, raccords) en relisant les seules pages en cause ; classe chaque cas (extraction, libellé, document, révision) dans un CSV de diagnostic. Suit la fiche de chaîne du dépôt (docs/chaines/<source>.md). Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -143,7 +143,7 @@
       "prompt": "{file:../core/.pi/agents/controleur-tableaux.md}"
     },
     "correcteur-openfisca": {
-      "description": "Corrige dans un worktree un constat de santé d'un modèle OpenFisca pays (fiche de tbs-explorer : localisation, extrait, correction suggérée, test YAML de reproduction). Critère d'arrêt : le test passe avec une valeur attendue justifiée par la législation. Ne commite pas, ne publie rien. Générique, surchargeable par le dépôt-pays (`.pi/agents/correcteur-openfisca.md`).",
+      "description": "Corrige dans un worktree un constat de santé d'un modèle OpenFisca pays, test YAML de reproduction à l'appui. Corrige dans un worktree un constat de santé d'un modèle OpenFisca pays (fiche de tbs-explorer : localisation, extrait, correction suggérée, test YAML de reproduction). Critère d'arrêt : le test passe avec une valeur attendue justifiée par la législation. Ne commite pas, ne publie rien. Générique, surchargeable par le dépôt-pays (`.pi/agents/correcteur-openfisca.md`).",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -157,7 +157,7 @@
       "prompt": "{file:../core/.pi/agents/correcteur-openfisca.md}"
     },
     "depouilleur-tiers": {
-      "description": "Générique (socle : tous pays). Dépouille un document de tiers (rapport pays d'un modèle de microsimulation, guide de comparaison, panorama d'un système fiscal) pour en tirer des PISTES : dispositifs, textes officiels présumés, enquêtes. Ne cite jamais le document ; chaque piste part au juriste, qui la vérifie sur le texte officiel. Outils : ppg-tiers add/leads, ppg-check-hidden-sources. Surchargeable par le pays.",
+      "description": "Tire d'un document de tiers (rapport de modèle, panorama fiscal) des pistes que le juriste vérifiera. Dépouille un document de tiers (rapport pays d'un modèle de microsimulation, guide de comparaison, panorama d'un système fiscal) pour en tirer des PISTES : dispositifs, textes officiels présumés, enquêtes. Ne cite jamais le document ; chaque piste part au juriste, qui la vérifie sur le texte officiel. Outils : ppg-tiers add/leads, ppg-check-hidden-sources. Surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -173,7 +173,7 @@
       "prompt": "{file:../core/.pi/agents/depouilleur-tiers.md}"
     },
     "developpeur-socle": {
-      "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
+      "description": "Développe le socle ppg-core (commandes ppg-*, modules), quand un geste répété des guides doit devenir une commande. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -187,7 +187,7 @@
       "prompt": "{file:../core/.pi/agents/developpeur-socle.md}"
     },
     "documentaliste": {
-      "description": "SPÉCIFIQUE SÉNÉGAL. Documentaliste du dépôt reperes-socio-fiscaux-senegal : méthode générique du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.",
+      "description": "Trouve et classe les sources du guide Sénégal ; à appeler avant toute recherche documentaire. Méthode du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -202,7 +202,7 @@
       "prompt": "{file:.pi/agents/documentaliste.md}"
     },
     "extracteur-tableaux": {
-      "description": "Générique (socle : tous pays, toutes sources). Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
+      "description": "Fait d'un tableau imprimé dans un PDF une série sûre et contrôlée, quand une source n'existe qu'en PDF. Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -216,7 +216,7 @@
       "prompt": "{file:../core/.pi/agents/extracteur-tableaux.md}"
     },
     "gardien-non-regression": {
-      "description": "Générique (socle : tous pays). Fige le comportement d'un moteur de simulation AVANT une migration (clés de cache, format des exports, instantanés chiffrés) puis vérifie qu'il est inchangé APRÈS, à la tolérance de la fiche. Suit la fiche de chantier du dépôt (docs/chaines/<chantier>.md). Surchargeable.",
+      "description": "Fige puis vérifie le comportement d'un moteur de simulation avant et après une migration (caches, exports). Fige le comportement d'un moteur de simulation AVANT une migration (clés de cache, format des exports, instantanés chiffrés) puis vérifie qu'il est inchangé APRÈS, à la tolérance de la fiche. Suit la fiche de chantier du dépôt (docs/chaines/<chantier>.md). Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -230,7 +230,7 @@
       "prompt": "{file:../core/.pi/agents/gardien-non-regression.md}"
     },
     "integrateur-pr": {
-      "description": "Générique (socle : tous dépôts). Livre un lot DÉJÀ prêt : branche, commit des seuls fichiers désignés, vérification locale de la fiche, PR, attente de la CI, fusion si verte et si la consigne l'autorise (ppg-pr). Ne modifie aucun code. Économe (haiku). Surchargeable.",
+      "description": "Livre un lot déjà prêt : branche, commit des fichiers désignés, PR, CI, fusion si verte et autorisée. Livre un lot DÉJÀ prêt : branche, commit des seuls fichiers désignés, vérification locale de la fiche, PR, attente de la CI, fusion si verte et si la consigne l'autorise (ppg-pr). Ne modifie aucun code. Économe (haiku). Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -242,7 +242,7 @@
       "prompt": "{file:../core/.pi/agents/integrateur-pr.md}"
     },
     "juriste": {
-      "description": "SPÉCIFIQUE SÉNÉGAL. Juriste fiscal et social du dépôt reperes-socio-fiscaux-senegal : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus les chemins sénégalais (corpus JO vie-publique.sn, citations-jo.yml, CGI, antécédent colonial AOF). Lecture seule + web.",
+      "description": "Établit la base légale datée d'un dispositif sénégalais ; à appeler pour lire un texte au J.O. Méthode du socle (base légale, lignée datée, mode arbitrage) plus les chemins sénégalais (corpus JO vie-publique.sn, citations-jo.yml, CGI, antécédent colonial AOF). Lecture seule + web.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -257,7 +257,7 @@
       "prompt": "{file:.pi/agents/juriste.md}"
     },
     "modeliste": {
-      "description": "SPÉCIFIQUE SÉNÉGAL. Prépare les corrections du modèle openfisca-senegal pour reperes-socio-fiscaux-senegal : méthode générique du socle (paramètres datés et sourcés, tests, PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet.",
+      "description": "Prépare les corrections datées et sourcées du modèle openfisca-senegal ; à appeler avant une PR. Méthode du socle (paramètres datés et sourcés, tests, PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -271,7 +271,7 @@
       "prompt": "{file:.pi/agents/modeliste.md}"
     },
     "monteur-versions": {
-      "description": "Générique (socle : tous pays). Monte une dépendance Python (modèle OpenFisca, openfisca-ceq, survey-manager…) d'une version à une autre : écart publié (ppg-diff-packages), imports cassés, dépendances retirées, adaptations minimales, preuve par les garde-fous inchangés. Surchargeable.",
+      "description": "Monte une dépendance Python (modèle OpenFisca, openfisca-ceq…) d'une version à une autre, garde-fous inchangés. Monte une dépendance Python (modèle OpenFisca, openfisca-ceq, survey-manager…) d'une version à une autre : écart publié (ppg-diff-packages), imports cassés, dépendances retirées, adaptations minimales, preuve par les garde-fous inchangés. Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -285,7 +285,7 @@
       "prompt": "{file:../core/.pi/agents/monteur-versions.md}"
     },
     "redacteur": {
-      "description": "Générique (socle : tous pays). Rédige le contenu français (.qmd) d'une section d'un dépôt « repères », à partir d'une note documentaire sourcée. Écrit une prose DÉVELOPPÉE (histoire, contexte, notions, économie), pas un squelette de tables. Documente la loi, jamais le modèle OpenFisca. N'invente ni clé de référence ni ancre de glossaire. Surchargeable par le pays.",
+      "description": "Rédige en prose développée le .qmd d'une section « repères », à partir d'une note documentaire et d'un plan. Rédige le contenu français (.qmd) d'une section d'un dépôt « repères », à partir d'une note documentaire sourcée. Écrit une prose DÉVELOPPÉE (histoire, contexte, notions, économie), pas un squelette de tables. Documente la loi, jamais le modèle OpenFisca. N'invente ni clé de référence ni ancre de glossaire. Surchargeable par le pays.",
       "mode": "subagent",
       "model": "anthropic/claude-opus-5-5",
       "tools": {
@@ -299,7 +299,7 @@
       "prompt": "{file:../core/.pi/agents/redacteur.md}"
     },
     "terminologue": {
-      "description": "Générique (socle : tous pays). Tient le glossaire d'un dépôt « repères » (glossaire.yml, rendu par socle.glossaire) : toute notion fondamentale employée dans le texte y a une entrée sourcée, dans chaque langue du site. Deux passes : « termes » avant le rédacteur (les ancres #g-<id> existent), « définitions » après lui (les notions sont ancrées). N'invente ni terme d'une autre langue ni clé de référence. Surchargeable par le pays (langues, source des termes officiels).",
+      "description": "Tient le glossaire sourcé d'un dépôt « repères » dans chaque langue, en une passe avant et une après le rédacteur. Tient le glossaire d'un dépôt « repères » (glossaire.yml, rendu par socle.glossaire) : toute notion fondamentale employée dans le texte y a une entrée sourcée, dans chaque langue du site. Deux passes : « termes » avant le rédacteur (les ancres #g-<id> existent), « définitions » après lui (les notions sont ancrées). N'invente ni terme d'une autre langue ni clé de référence. Surchargeable par le pays (langues, source des termes officiels).",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -313,7 +313,7 @@
       "prompt": "{file:../core/.pi/agents/terminologue.md}"
     },
     "traducteur-libelles": {
-      "description": "Générique (socle : tous pays). Tient les catalogues de libellés affichés d'une app multilingue (clé → texte par langue) : repère les textes en dur, crée les clés, complète les langues demandées sans inventer de terme technique non sourcé, liste les manques. Économe (haiku). Surchargeable.",
+      "description": "Tient les catalogues de libellés d'une app multilingue : textes en dur repérés, clés créées, langues complétées. Tient les catalogues de libellés affichés d'une app multilingue (clé → texte par langue) : repère les textes en dur, crée les clés, complète les langues demandées sans inventer de terme technique non sourcé, liste les manques. Économe (haiku). Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-haiku-4-5",
       "tools": {
@@ -327,7 +327,7 @@
       "prompt": "{file:../core/.pi/agents/traducteur-libelles.md}"
     },
     "verificateur-oracle": {
-      "description": "Générique (socle : tous pays). Compare une simulation à un oracle (sorties d'une autre équipe ou d'une autre chaîne) : test démographique préalable, descente agrégat → variable → individu, classement des écarts L/V/I, cause confirmée par changement unique. Lecture et calcul, pas de correctif. Surchargeable.",
+      "description": "Compare une simulation à un oracle (autre équipe, autre chaîne) et classe les écarts, sans rien corriger. Compare une simulation à un oracle (sorties d'une autre équipe ou d'une autre chaîne) : test démographique préalable, descente agrégat → variable → individu, classement des écarts L/V/I, cause confirmée par changement unique. Lecture et calcul, pas de correctif. Surchargeable.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {

@@ -1,6 +1,6 @@
 ---
 name: analyste-openfisca
-description: "SPÉCIFIQUE SÉNÉGAL. Analyste du modèle openfisca-senegal pour reperes-socio-fiscaux-senegal : méthode générique du socle (paramètres, barèmes, vérification par le calcul) plus les chemins et conventions propres au paquet sénégalais."
+description: "Lit et chiffre le modèle openfisca-senegal ; à appeler pour un paramètre, un barème ou un calcul. Méthode du socle (paramètres, barèmes, vérification par le calcul) plus les chemins et conventions propres au paquet sénégalais."
 tools: Read, Grep, Glob, LS, Bash
 model: haiku
 ---

@@ -2,8 +2,8 @@
 name: modeliste
 herite: modeliste
 description: >
-  SPÉCIFIQUE SÉNÉGAL. Prépare les corrections du modèle openfisca-senegal pour
-  reperes-socio-fiscaux-senegal : méthode générique du socle (paramètres datés et sourcés, tests,
+  Prépare les corrections datées et sourcées du modèle openfisca-senegal ; à appeler avant une PR.
+  Méthode du socle (paramètres datés et sourcés, tests,
   PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet.
 ---
 
