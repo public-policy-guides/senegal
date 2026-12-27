@@ -539,7 +539,21 @@ vérifiés (J.O. 6007, 6291 téléchargés au corpus local et océrisés ; J.O. 
 base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - [ ] CGU 2004 (loi n° 2004-12, J.O. n° 6149) : fascicule absent de vie-publique.sn (listing 2004) ; seule une
   reproduction privée (juriafrica) existe : pas de copie officielle, indécidable sans le J.O.
-- [ ] Étapes au statut « annonce » ou « a_reconstituer » (texte à lire, recherche documentaire) : TVA 1980 et taux
-  réduit 2011 ; retraites IPRAO 1958-1975, âge de 60 ans (février 2015, loi 2020-15 citée par son exposé des motifs
-  seulement), délai de stage 2017, Code des pensions de 1981 (loi 81-52 à localiser au J.O.). Chacune compte deux
-  fois (deux chapitres de retraites).
+- [ ] (TXT-28, 27/12 : date de la TVA corrigée, 4 étapes vérifiées ; indirects 6/7, retraites 8/9) Étapes au statut
+  « annonce » ou « a_reconstituer » : TVA 1980 et taux réduit 2011 ; retraites IPRAO 1958-1975, âge de 60 ans
+  (février 2015), délai de stage 2017, Code des pensions de 1981 (loi 81-52). Trouvé et lu :
+  - [x] TVA : loi n° 79-55 du 25-06-1979 (J.O. 4713, numéro spécial du 13-07-1979, art. 344 et 354 : 18,5 / 5 / 50 %,
+    TPS 15 %) ; la date « 1980 » était fausse ; effet 16-07-1979 par la règle de la loi 70-14 (comme en 2001).
+  - [x] Décret n° 75-455 du 24-04-1975 (J.O. 4422, p. 627-628, hors sommaire) : étape ipres-1975 vérifiée.
+  - [x] Arrêté n° 01418 du 02-02-2015 (J.O. 6847, p. 454-455, délibération 02/14 du Collège des représentants) :
+    âge de 60 ans, étape au 2015-02-02 vérifiée.
+  - [x] Loi n° 81-52 (J.O. 4852 du 22-08-1981, p. 787-800 : 55 ans, 2 %, 10 % / 20 %) et loi n° 2002-08 (J.O. 6038,
+    p. 1014-1017 : 60 ans, 1,80 %, 12 % / 23 %, effet 01-01-2002) : étape scindée en 1981 et 2002, vérifiées.
+  Restent (pistes du juriste, PDF et OCR dans /tmp/txt28) :
+  - [ ] Taux réduit 2011 : texte instituant introuvable (presse du 09-11-2010 ajoutée) ; J.O. 2011 à partir du n° 6569
+    (LFI loi 2010-16, LFR loi 2011-16 du 08-07-2011).
+  - [ ] Délai de stage 2017 : texte introuvable ; arrêté d'approbation des règlements intérieurs dans les J.O.
+    2016-2017 (corps des fascicules, pas les sommaires).
+  - [ ] Décret n° 76-17 du 09-01-1976 (remplace l'art. 21 du décret 75-455) ; arrêté n° 3043 du 09-03-1978 (statuts
+    et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
+    taux de TVA entre 1979 et 2001.

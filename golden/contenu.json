@@ -21,7 +21,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "51f7d11f09677da6f3fc1915428439fb726e4151",
    "figures": 0,
-   "mots_prose": 1290,
+   "mots_prose": 1104,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -331,11 +331,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "ee0f62d315776fff2e357cd0a315eb077524bc8e",
-   "empreinte_cellules": "9fb408c272a51c9944d354a223dbe8b81c1dfcf4",
+   "empreinte": "8fecde0688d655cac983ddc118ef8541bc33a55c",
+   "empreinte_cellules": "e4a75ced576543658915bb097d2bf8c810f64216",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 5435,
+   "mots_prose": 5514,
    "n_cellules": 329,
    "titres": [
     "Table des matières",
@@ -373,8 +373,8 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "cd7f2b03df0fd50d7801a7fd45deae054d1ce794",
-   "empreinte_cellules": "88e0a3aba5c6b85626eaf9f165eea873242febdd",
+   "empreinte": "d2136aba2afce0d79297c5faa4a93db727238e67",
+   "empreinte_cellules": "5b138cc8e9c203ec0f6c783f1ccd377a8bb32770",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
    "mots_prose": 1795,
@@ -435,12 +435,12 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "2ca94b6a973c10e0732413469396eba7e965fb47",
-   "empreinte_cellules": "fd1be3a0ded397d20ec6a113c4516a9c99d2d339",
+   "empreinte": "1472558930eef3c4e2bd1b03e26812a4cbba03e8",
+   "empreinte_cellules": "b4b70e1fde9c47430c322298268e744774cc1664",
    "empreinte_titres": "87c4cbe24e8ace771d2cc094a313107681714aef",
    "figures": 0,
-   "mots_prose": 922,
-   "n_cellules": 127,
+   "mots_prose": 1027,
+   "n_cellules": 131,
    "titres": [
     "Table des matières",
     "2 Les retraites — les agents publics",
@@ -450,11 +450,11 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "9759a40d1e3c5a27360c38a960ec2e7e7e6f49bd",
-   "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
+   "empreinte": "7108ec0862b8e58c3631e2c787c827718d98be97",
+   "empreinte_cellules": "199ddf86937316aac7b07b6e4be63e06d78665d8",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
-   "mots_prose": 653,
+   "mots_prose": 762,
    "n_cellules": 38,
    "titres": [
     "Table des matières",
@@ -466,8 +466,8 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "08b5852f4775ba5cc03b7d33aeed74681b401056",
-   "empreinte_cellules": "7b33670aa1d59afe8ebb750ee5baab977b33c89d",
+   "empreinte": "b5bb3678d8cebb1d5ab4cdfe3680e30a36baa8da",
+   "empreinte_cellules": "dc7452fe57cce408579ecb7b8adb3ba5428eb63a",
    "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
    "figures": 0,
    "mots_prose": 379,
@@ -482,8 +482,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "3760d44cb4b25e9bfde0150d25caa88bf29f49ba",
-   "empreinte_cellules": "1264c1b0e6c70e1da04ab45a243bd14cbaae96dc",
+   "empreinte": "2fa66da2ec38420dde58c804165a5f7fe3a5d4c3",
+   "empreinte_cellules": "7c770bf7b9c934ecc8247d5c3f310828cf3ceee0",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

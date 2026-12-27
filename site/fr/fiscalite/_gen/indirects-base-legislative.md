@@ -2,9 +2,10 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Instauration de la TVA (1980) — texte non identifié
+- [Loi n° 79-55 du 25 juin 1979 instituant une taxe sur la valeur ajoutée, une taxe sur les prestations de services et modifiant certaines dispositions du livre II du Code général des impôts, art. 344 et 354 du CGI (rédaction de la loi) ; exposé des motifs](https://www.vie-publique.sn/docs/f92e8f7c-9136-40e9-aa96-48c9875117cf/JO-4713-du-13-juillet-1979.pdf) (J.O. n° 4713 (numéro spécial) du 13-07-1979, p. 733-743)
 - [Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du Code général des impôts, art. 2 (art. 299 du CGI) ; exposé des motifs](http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695) (J.O. n° 6007 du 18-09-2001)
 - [Loi n° 2015-13 du 3 juillet 2015 portant statut fiscal spécial des entreprises touristiques installées dans le pôle touristique de la Casamance, exposé des motifs](http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403) (J.O. n° 6861 du 18-07-2015)
+- [Seneweb, 9 novembre 2010 : annonce du ministre du Tourisme (« Dès le 1er janvier prochain, la Tva de 18 % sur le tourisme va passer à 10 % » ; presse)](https://www.seneweb.com/fr/news/Economie/tourisme-la-tva-va-passer-de-18-a-10_n_37255.html)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1525)
 - Loi n° 2020-33 du 22 décembre 2020 portant loi de finances pour l'année 2021, art. 24-25 (J.O. n° 7383 du 24-12-2020, p. 2171)
 - Loi n° 2021-29 du 05 juillet 2021 portant loi de finances rectificative pour 2021, art. 25 modifié (abrogation de l'art. 25 de la loi n° 2020-33) (J.O. n° 7437 du 09-07-2021, p. 855)

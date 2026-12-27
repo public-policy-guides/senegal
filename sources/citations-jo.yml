@@ -1225,6 +1225,7 @@ citations:
   cite_par:
   - site/fr/cotisations-sociales/_ipm.qmd
   - dispositifs/assurance-maladie.yml (étape ipm-1975)
+  - dispositifs/retraites.yml (étape ipres-1975)
   fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4419-du-28-avril-1975.pdf
   sha256: 9fa46efd9408a7a9e15dc40948d6b9e0bac93dd093ec80501aef51aed5ca41cd
   statut_corpus: scan_sans_texte
@@ -1267,3 +1268,82 @@ citations:
   page_constatee: 9
   page_jo: 679 (art. 1 à 5), 680 (art. 6 à 8)
   verifie_le: '2026-12-27'
+- jo_numero: 4422
+  jo_date: 1975-05-17
+  url: https://www.vie-publique.sn/docs/dd0de156-0e5c-4bfb-b38b-cccc6cf215e2/JO-4422-du-17-mai-1975.pdf
+  texte_cite: 'Décret n° 75-455 du 24 avril 1975 rendant obligatoire pour tous les employeurs et pour tous
+    les travailleurs l''affiliation à un régime de retraite : art. 1 (allocation aux anciens salariés ayant
+    cotisé au moins un an), 2, 8 (cotisation de base au plus 9 %), 12, 13, 21 (entrée en vigueur le
+    1er janvier 1975)'
+  cite_par:
+  - dispositifs/retraites.yml (étape ipres-1975)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4422-du-17-mai-1975.pdf
+  sha256: 3c7c840a893a237e0f1c6cea489f3d89fabeddfb49d1fea2bcb60015b856cba4
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 13-14
+  page_jo: 627-628
+  verifie_le: '2026-12-27'
+  note: Absent du sommaire de la p. 1 ; texte lu sur l'image (TXT-28).
+- jo_numero: 4713
+  jo_date: 1979-07-13
+  url: https://www.vie-publique.sn/docs/f92e8f7c-9136-40e9-aa96-48c9875117cf/JO-4713-du-13-juillet-1979.pdf
+  texte_cite: 'Loi n° 79-55 du 25 juin 1979 instituant une taxe sur la valeur ajoutée, une taxe sur les
+    prestations de services et modifiant certaines dispositions du livre II du Code général des impôts :
+    art. 344 (institution de la TVA et de la TPS), art. 354 (TVA 18,50 %, 5 %, 50 % ; TPS 15 %)'
+  cite_par:
+  - dispositifs/tva.yml
+  - site/fr/fiscalite/index.qmd
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4713-du-13-juillet-1979.pdf
+  sha256: c9dd8520d6d55cdeba8ed0204b22abf400ce4397f9558b8d0ac06fbd5d0546b0
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_jo: 733-737 (exposé des motifs), 737-738 (art. 344), 740 (art. 354)
+  verifie_le: '2026-12-27'
+  note: Numéro spécial. Aucune date d'effet dans la loi (TXT-28).
+- jo_numero: 4852
+  jo_date: 1981-08-22
+  url: https://www.vie-publique.sn/docs/b0183e7e-6e0a-4fc2-b48c-f6ead28ddc56/JO-4852-du-22-aout-1981.pdf
+  texte_cite: 'Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite :
+    art. 4 (55 ans et 30 ans de services), 12, 28, 30 (2 % par annuité), 80 (retenue de 10 %), 81
+    (contribution de 20 %)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4852-du-22-aout-1981.pdf
+  sha256: caacd60b777d1f6418321bcb1285a493fcba6c51087a3a1300f636cede09441e
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_jo: 787-800 (art. 4 p. 789, art. 30 p. 793, art. 80-81 p. 798)
+  verifie_le: '2026-12-27'
+  note: Art. 30, 80 et 81 lus sur l'image ; art. 4, 12 et 28 à l'OCR (TXT-28).
+- jo_numero: 6038
+  jo_date: 2002-03-23
+  url: https://www.vie-publique.sn/docs/2937769f-d4e9-41c9-9ea7-db0acefb500c/JO-6038-du-23-mars-2002.pdf
+  texte_cite: 'Loi n° 2002-08 du 22 février 2002 modifiant le Code des pensions civiles et militaires de
+    retraite : art. 4, 12 (60 ans), 28, 30 (1,80 %), 80 (12 %), 81 et 90 (23 %), effet au 1er janvier 2002 ;
+    loi n° 2002-09 du même jour (âge de la retraite des fonctionnaires porté à 60 ans)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6038-du-23-mars-2002.pdf
+  sha256: 83fe87a8d40ac314c3abe58c39984bc7fd472b9470f52612d2287e42ba6ed31c
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_jo: 1014-1017
+  verifie_le: '2026-12-27'
+  note: Texte de la copie Wayback du site du J.O. (article2017), contrôlé à l'OCR du fascicule (TXT-28).
+- jo_numero: 6847
+  jo_date: 2015-05-02
+  url: https://www.vie-publique.sn/docs/27b8d201-f756-4bcc-9ee1-0112b68aae0b/JO-6847-du-02-mai-2015.pdf
+  texte_cite: 'Arrêté ministériel n° 01418 du 2 février 2015 portant approbation de la modification de
+    l''article 6 des Statuts de l''IPRES (délibération n° 02/14 du 23-12-2014 : âge d''admission à la retraite
+    fixé à 60 ans, anticipation dès 55 ans) ; art. 2 (effet à la date de signature)'
+  cite_par:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6847-du-02-mai-2015.pdf
+  sha256: 9a50c62743ee1357490d9bb0a25e5953240d69cbe1ee635c4465406c16c119db
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 18-19
+  page_jo: 454-455
+  verifie_le: '2026-12-27'
+  note: Art. 1 lu sur l'image, art. 2 à l'OCR (TXT-28).
