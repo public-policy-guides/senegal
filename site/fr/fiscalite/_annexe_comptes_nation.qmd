@@ -51,8 +51,8 @@ ci-dessous servent de comparaison.
 ```{python}
 #| echo: false
 #| output: asis
-# Figure commune aux dépôts UEMOA (ppg_core_uemoa.figures, factorisée le 2026-12-05).
-from ppg_core_uemoa.figures import nominal_gdp_long
+# Figure commune aux dépôts UEMOA (ppg_core.regions.uemoa.figures, factorisée le 2026-12-05).
+from ppg_core.regions.uemoa.figures import nominal_gdp_long
 
 Markdown(nominal_gdp_long("sn", "du Sénégal"))
 ```

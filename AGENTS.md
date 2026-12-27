@@ -10,7 +10,7 @@ autonomie, commits, mémoire, décisions à l'auteur dans `roadmap/decisions.yml
   période coloniale, migration).
 - **Présentation, installation, usage** : `README.md`.
 - Sources et corpus de la sous-région : `${POLICY_GUIDES_SOURCES}/west-africa` (registre, notes) ; droit
-  communautaire : `../core-uemoa` (paquet `ppg_core_uemoa`) ; modèle : `../../openfisca-senegal`.
+  communautaire : `../core/regions/uemoa` (module `ppg_core.regions.uemoa`, ex-core-uemoa) ; modèle : `../../openfisca-senegal`.
 - **Agents** : génériques du socle + propres au dépôt (`.pi/agents/herites/`), câblés par `socle.toml`
   (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors `herites/`,
   `.claude/agents/`, `opencode.json`). Convention : `../core/docs/conventions/socle-et-surcharges.md`.

@@ -22,7 +22,7 @@ anciennes séries **brutes**, en valeur (table 1.1) et en volume (table 1.2), (c
 Les pages UNdata sont lues dans le corpus régional (lecture seule) :
 `${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/undata/undata-sna-g101-c686-pNN.html`.
 
-Lecture, contrôles et normalisation : module partagé `ppg_core_uemoa.undata_pib` (core-uemoa 0.8.0, même sortie
+Lecture, contrôles et normalisation : module partagé `ppg_core.undata_pib` (ppg-core, repris du dépôt régional UEMOA 0.8.0, même sortie
 octet par octet que l'ancienne version locale) ; seul le diagnostic de raccord (`ppg_core.splice`) reste ici.
 
     uv run python scripts/undata_pib.py [--dossier CHEMIN]
@@ -36,7 +36,7 @@ import os
 from pathlib import Path
 
 from ppg_core.splice import Segment, splice
-from ppg_core_uemoa.undata_pib import GDP, TOLERANCE, Egalite, Pays, read_cache, run, write_csv
+from ppg_core.undata_pib import GDP, TOLERANCE, Egalite, Pays, read_cache, run, write_csv
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
