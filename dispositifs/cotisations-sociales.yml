@@ -33,13 +33,13 @@ etapes:
   - periode: janvier 2008 - mars 2016 (plafonds IPRES)
     nature: >
       Plafonds mensuels de l'assiette de 256 000 F (régime général) et 768 000 F (cadres) au 1er janvier
-      2008, contre 246 000 et 738 000 F auparavant, d'après un guide de l'employeur de l'IPRES cité par le
-      modèle openfisca-senegal ; document non lu ici.
+      2008, contre 246 000 et 738 000 F auparavant, d'après un guide de l'employeur de l'IPRES (« mémo
+      employeur ») ; document non identifié ici.
     id: ipres-plafonds-2008
     date_effet: "2008-01-01"
     statut: annonce
     textes:
-      - titre: "IPRES, guide « mémo employeur » (cité par openfisca-senegal, non lu)"
+      - titre: "IPRES, guide « mémo employeur » (document non identifié)"
 
   - periode: avril - décembre 2016 (plafonds IPRES)
     nature: >
@@ -52,7 +52,7 @@ etapes:
     date_effet: "2016-04-01"
     statut: annonce
     textes:
-      - titre: Délibération du conseil d'administration de l'IPRES du 7 janvier 2016 ; note de service n° 006 du 15 janvier 2016 (non lues)
+      - titre: Délibération du conseil d'administration de l'IPRES du 7 janvier 2016 ; note de service n° 006 du 15 janvier 2016 (textes non identifiés)
       - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous les art. 32-33
         jo: J.O. n° 7279 du 07-03-2020, p. 473
 
@@ -61,9 +61,9 @@ etapes:
       Plafonds portés à 360 000 F (régime général) et 1 080 000 F (cadres) au 1er janvier 2017, d'après
       l'IPRES (guide de l'employeur ; déclarations du directeur général et du président du conseil
       d'administration rapportées par la presse fin 2016) ; la revalorisation de 2022 part de ces
-      montants. Aucun texte lu ; le J.O. n° 7279 (notes d'une convention de janvier 2018) donne encore
-      300 000 et 900 000 F. Valeur retenue par décision de l'auteur (27/12/2026), source officielle
-      demandée (openfisca-senegal, ticket n° 156).
+      montants. La délibération n'est pas identifiée ici ; le J.O. n° 7279 (notes d'une convention de janvier 2018) donne encore
+      300 000 et 900 000 F. Valeur retenue à titre provisoire, dans l'attente d'une délibération ou
+      d'une note de service de l'IPRES.
     id: ipres-plafonds-2017
     date_effet: "2017-01-01"
     statut: annonce
