@@ -331,11 +331,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "ee0f62d315776fff2e357cd0a315eb077524bc8e",
-   "empreinte_cellules": "9fb408c272a51c9944d354a223dbe8b81c1dfcf4",
+   "empreinte": "8fecde0688d655cac983ddc118ef8541bc33a55c",
+   "empreinte_cellules": "e4a75ced576543658915bb097d2bf8c810f64216",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 5435,
+   "mots_prose": 5514,
    "n_cellules": 329,
    "titres": [
     "Table des matières",
@@ -435,12 +435,12 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "2ca94b6a973c10e0732413469396eba7e965fb47",
-   "empreinte_cellules": "fd1be3a0ded397d20ec6a113c4516a9c99d2d339",
+   "empreinte": "2b6ba9d3b899f028dfd367b5d5a66f34b5db6215",
+   "empreinte_cellules": "424b25bb9c114934b0a47903b79551180b22d773",
    "empreinte_titres": "87c4cbe24e8ace771d2cc094a313107681714aef",
    "figures": 0,
-   "mots_prose": 922,
-   "n_cellules": 127,
+   "mots_prose": 1030,
+   "n_cellules": 131,
    "titres": [
     "Table des matières",
     "2 Les retraites — les agents publics",
@@ -450,11 +450,11 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "9759a40d1e3c5a27360c38a960ec2e7e7e6f49bd",
-   "empreinte_cellules": "7f4476044e0cfcd8ea8716111d4ce196af4763d5",
+   "empreinte": "f6d60a41de9d0eea1be8fa6c548dd2e4eff5dfe9",
+   "empreinte_cellules": "1cea621d44c6c56ac22c31fd02128087ec50102f",
    "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
    "figures": 0,
-   "mots_prose": 653,
+   "mots_prose": 762,
    "n_cellules": 38,
    "titres": [
     "Table des matières",
@@ -482,8 +482,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "3760d44cb4b25e9bfde0150d25caa88bf29f49ba",
-   "empreinte_cellules": "1264c1b0e6c70e1da04ab45a243bd14cbaae96dc",
+   "empreinte": "2fa66da2ec38420dde58c804165a5f7fe3a5d4c3",
+   "empreinte_cellules": "7c770bf7b9c934ecc8247d5c3f310828cf3ceee0",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

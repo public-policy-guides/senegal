@@ -2,15 +2,26 @@
 id: tva
 titre: Taxe sur la valeur ajoutée
 etapes:
-  - periode: à partir de 1980
+  - periode: à partir de juillet 1979
     nature: >
-      Instauration de la TVA au Sénégal (l'un des premiers pays de l'UEMOA à l'adopter). Le texte
-      instituant et les taux d'origine ne sont pas identifiés ici.
-    # TODO : texte instituant la TVA (1980) et taux d'origine à établir sur source primaire.
-    date_effet: "1980"
-    statut: a_reconstituer
+      Instauration de la TVA et d'une taxe sur les prestations de services (TPS), qui remplacent
+      le régime des taxes sur le chiffre d'affaires « hérité de la période coloniale » (exposé des
+      motifs). Taux d'origine de la TVA (nouvel art. 354 du CGI) : 18,5 % (taux normal), 5 %
+      (taux réduit), 50 % (taux majoré, annexe III) ; TPS : 15 %. La loi ne fixe pas de date
+      d'effet : elle entre en vigueur à Dakar le troisième jour suivant le dépôt du J.O. qui la
+      publie (loi n° 70-14, art. 2, règle reprise de l'étape de 2001), soit le 16 juillet 1979
+      pour le numéro spécial du vendredi 13 juillet. Les taux de 20 % et 10 % en vigueur en 2001
+      résultent de modifications ultérieures, non établies ici.
+    # TODO : textes modifiant les taux entre 1979 et 2001 (20 % et 10 % en 2001) à localiser.
+    date_effet: "1979-07-16"
+    rupture: true
+    statut: verifie
     textes:
-      - titre: Instauration de la TVA (1980) — texte non identifié
+      - titre: Loi n° 79-55 du 25 juin 1979 instituant une taxe sur la valeur ajoutée, une taxe sur les prestations de services et modifiant certaines dispositions du livre II du Code général des impôts
+        article: art. 344 et 354 du CGI (rédaction de la loi) ; exposé des motifs
+        jo: J.O. n° 4713 (numéro spécial) du 13-07-1979, p. 733-743
+        lecture: art. 344 (p. 737-738) et 354 (p. 740) lus sur l'image du fascicule (TXT-28, 27/12) ; aucune date d'effet dans la loi
+        url: https://www.vie-publique.sn/docs/f92e8f7c-9136-40e9-aa96-48c9875117cf/JO-4713-du-13-juillet-1979.pdf
 
   - periode: à partir de septembre 2001
     nature: >
@@ -35,9 +46,11 @@ etapes:
       Rétablissement d'un taux réduit de 10 % pour les prestations d'hébergement et de
       restauration des établissements d'hébergement touristique agréés, décidé par le
       gouvernement « en janvier 2011 » en transposition de la directive n° 02/2009/CM/UEMOA.
-      Le texte instituant n'est pas identifié ici : la date (1er janvier 2011) est une convention,
-      le mois seul étant connu par l'exposé des motifs d'une loi de 2015.
-    # TODO : texte instituant le taux réduit de 2011 à rechercher.
+      Le texte instituant n'est pas identifié ici : la date (1er janvier 2011) est celle
+      qu'annonçait le ministre du Tourisme à l'Assemblée nationale le 9 novembre 2010 (presse) ;
+      l'exposé des motifs d'une loi de 2015 ne donne que le mois.
+    # TODO : texte instituant le taux réduit de 2011 à rechercher (LFI 2011, loi n° 2010-16 du
+    # 15-12-2010 ; LFR loi n° 2011-16 du 08-07-2011) dans les J.O. 2011 à partir du n° 6569.
     date_effet: "2011-01-01"
     statut: annonce
     textes:
@@ -46,6 +59,8 @@ etapes:
         jo: J.O. n° 6861 du 18-07-2015
         lecture: texte lu sur le site du J.O. (copie Wayback Machine)
         url: http://web.archive.org/web/20220730084606/http://www.jo.gouv.sn/spip.php?article10403
+      - titre: "Seneweb, 9 novembre 2010 : annonce du ministre du Tourisme (« Dès le 1er janvier prochain, la Tva de 18 % sur le tourisme va passer à 10 % » ; presse)"
+        url: https://www.seneweb.com/fr/news/Economie/tourisme-la-tva-va-passer-de-18-a-10_n_37255.html
 
   - periode: depuis 2013
     nature: >

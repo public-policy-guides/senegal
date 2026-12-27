@@ -18,15 +18,28 @@ etapes:
       Régime conventionnel de retraite de l'IPRAO (27 mars 1958, AOF) ; mise en place du régime
       de retraite complémentaire des cadres en 1973 ; loi n° 75-50 du 3 avril 1975 relative aux
       institutions de prévoyance sociale et décret n° 75-455 du 24 avril 1975 rendant obligatoire
-      l'affiliation à l'IPRES. Cette chronologie repose sur le portail national CSS-IPRES ; les
-      textes et les paramètres de la période (âge de 55 ans, valeur du point, délai de stage) ne
-      sont pas établis ici sur le Journal officiel.
-    # TODO : loi 75-50 et décret 75-455 à localiser au JO ; paramètres (âge 55 ans, valeur du point, délai de stage) à établir.
+      l'affiliation à l'IPRES. Le décret institue un régime de retraite pour l'ensemble des
+      travailleurs et des employeurs, qui sert une allocation aux anciens salariés « ayant cotisé
+      au moins un an » (art. 1), le confie à une institution de prévoyance sociale (art. 2),
+      plafonne le taux de la cotisation de base à 9 % (art. 8), reprend les prestations des
+      « règlements de retraites conventionnels en vigueur » (art. 12) et entre en vigueur le
+      1er janvier 1975 (art. 21, remplacé par le décret n° 76-17 du 9 janvier 1976, non lu). La
+      chronologie antérieure (IPRAO, 1958 ; régime des cadres, 1973) repose sur le portail
+      national CSS-IPRES ; les paramètres (âge, valeur du point) relèvent des règlements
+      intérieurs de l'IPRES (étape suivante).
+    # TODO : décret 76-17 (J.O. 1976) à lire ; arrêté n° 3043 du 9 mars 1978 (statuts et règlements intérieurs de l'IPRES) à localiser.
     id: ipres-1975
     date_effet: "1975-04-03"
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale ; décret n° 75-455 du 24 avril 1975
+      - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale
+        jo: J.O. n° 4419 du 28-04-1975, p. 557-558
+        url: https://www.vie-publique.sn/docs/e34df60d-0d63-4c72-abea-cd4786aff588/JO-4419-du-28-avril-1975.pdf
+      - titre: Décret n° 75-455 du 24 avril 1975 rendant obligatoire pour tous les employeurs et pour tous les travailleurs l'affiliation à un régime de retraite
+        article: art. 1, 2, 8, 12, 13, 21
+        jo: J.O. n° 4422 du 17-05-1975, p. 627-628
+        lecture: texte lu sur l'image du fascicule (absent du sommaire de la p. 1 ; TXT-28, 27/12)
+        url: https://www.vie-publique.sn/docs/dd0de156-0e5c-4bfb-b38b-cccc6cf215e2/JO-4422-du-17-mai-1975.pdf
       - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « L'IPRES et la CSS en quelques dates » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
         url: https://online.secusociale.sn
 
@@ -35,30 +48,45 @@ etapes:
     nature: >
       Âge d'admission à la retraite de 55 ans (attesté a contrario par l'exposé des motifs de la
       loi n° 2020-15 : « relèvement de l'âge d'admission à la retraite de cinquante-cinq (55) à
-      soixante (60) ans intervenu en 2015 »). Système par points ; valeur du point, délai de stage
-      (un an selon le portail national) et pension minimale de la période ne sont pas établis ici.
-    # TODO : valeur du point, délai de stage et pension minimale 1975-2015 à établir.
+      soixante (60) ans intervenu en 2015 »). Le règlement intérieur n° 1 (régime général), dans
+      la version publiée par l'IPRES (copie de son site, 2017), fixe l'âge de liquidation à 55 ans
+      avec anticipation dès 53 ans et abattement de 5 % par an (art. 13) et un rachat des droits
+      en versement unique en dessous de 400 points (art. 26). Système par points ; valeur du
+      point, délai de stage (un an selon le décret n° 75-455, art. 1, et le portail national) et
+      pension minimale de la période ne sont pas établis ici.
+    # TODO : règlements intérieurs approuvés (arrêté n° 3043 du 9 mars 1978) à lire au J.O. ; valeur du point et pension minimale 1975-2015.
     statut: a_reconstituer
     textes:
       - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
         article: exposé des motifs
         jo: J.O. n° 7328 du 10-06-2020, p. 1219
+      - titre: "Règlement intérieur n° 1 de l'IPRES (régime général), art. 12, 13, 26, copie du site ipres.sn (Wayback, 2016-2017 ; source de l'institution, non publiée au J.O.)"
+        url: http://web.archive.org/web/2016/http://www.ipres.sn/institut/index.php?Itemid=112&catid=1%3Alatest-news&id=147%3Aaugmentation10&option=com_content&view=article
 
   - periode: à partir de février 2015 (âge de 60 ans)
     regime: salariés du secteur privé
     nature: >
-      Relèvement de l'âge de la retraite de 55 à 60 ans (« intervenu en 2015 », JO 7328 ;
-      « février 2015 », portail national). Texte du relèvement (décret ou délibération) non
-      localisé. Conditions décrites par le portail national (régime général et régime
+      Relèvement de l'âge de la retraite de 55 à 60 ans : l'arrêté n° 01418 du 2 février 2015
+      approuve la délibération n° 02/14 du 23 décembre 2014 de l'Assemblée générale
+      extraordinaire du Collège des représentants de l'IPRES, qui modifie l'art. 6 de ses statuts :
+      « l'âge d'admission à la retraite est fixé à soixante (60) ans. Toutefois, les travailleurs
+      peuvent bénéficier par anticipation d'une retraite, à partir de cinquante-cinq (55) ans,
+      dans les conditions qui seront fixées par les règlements intérieurs » ; l'arrêté prend
+      effet à sa date de signature (art. 2). Conditions décrites par le portail national (régime général et régime
       complémentaire des cadres) : 60 ans, anticipation possible dès 55 ans avec abattement de 5 %,
       cessation d'activité ; pension = nombre de points servis × valeur mensuelle du point ;
       réversion de 50 %. La valeur du point n'est publiée par aucune source nationale ouverte :
       24,75 FCFA (régime général) et 16,5 FCFA (cadres) par mois « paramètres IPRES 2025 » selon le
       CLEISS (source non nationale, dernier recours).
-    date_effet: "2015-02"
+    date_effet: "2015-02-02"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: Arrêté ministériel n° 01418 du 2 février 2015 portant approbation de la modification de l'article 6 des Statuts de l'Institution de Prévoyance Retraite du Sénégal
+        article: art. 1 (délibération n° 02/14 du 23-12-2014, art. 6 des statuts) et art. 2
+        jo: J.O. n° 6847 du 02-05-2015, p. 454-455
+        lecture: art. 1 lu sur l'image (p. 454), art. 2 à l'OCR (p. 455) ; TXT-28, 27/12
+        url: https://www.vie-publique.sn/docs/27b8d201-f756-4bcc-9ee1-0112b68aae0b/JO-6847-du-02-mai-2015.pdf
       - titre: Loi n° 2020-15 du 26 mai 2020 modifiant l'article L.69 du Code du travail
         article: exposé des motifs (relèvement de 55 à 60 ans en 2015)
         jo: J.O. n° 7328 du 10-06-2020, p. 1219
@@ -73,7 +101,11 @@ etapes:
     nature: >
       Délai de stage porté d'un an à 120 mois ou 1 000 points au régime général et à 60 mois ou
       500 points pour les employés de maison ; mensualisation des pensions (portail national).
-      Ces seuils sont repris par le Code de la sécurité sociale de 2026 (art. 215).
+      Ces seuils sont repris par le Code de la sécurité sociale de 2026 (art. 215). Le texte de
+      2017 (délibération de l'IPRES et arrêté d'approbation) n'est pas retrouvé ; le seuil de
+      rachat antérieur était de 400 points (règlement intérieur n° 1, art. 26, copie du site
+      de l'IPRES).
+    # TODO : arrêté d'approbation de la modification des règlements intérieurs à chercher dans les J.O. 2016-2017 (hors sommaires p. 1-2 déjà lus).
     date_effet: "2017-01"
     statut: annonce
     textes:
@@ -138,21 +170,52 @@ etapes:
       - titre: Délibérations du conseil d'administration de l'IPRES (valeur du point, taux d'appel ; références non identifiées)
 
   # ------------------------------------------------------------------ FNR (fonctionnaires)
-  - periode: depuis 1981 (régime de base du Code des pensions civiles et militaires)
+  - periode: 1981 - 2001 (régime de base du Code des pensions civiles et militaires)
     regime: agents publics
     nature: >
       Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
-      (régime de base à prestations définies, en répartition, géré par le FNR). Limites d'âge,
-      taux d'annuité et taux de retenue ne sont pas établis ici sur le texte de la loi. Une page
-      ministérielle annonce, pour la loi n° 2002-08, des cotisations de 12 % (agent) et 23 %
-      (employeur), sans texte identifié ici.
-    # TODO : localiser au JO et lire la loi 81-52 (limites d'âge, annuité, retenue) ; page drh.finances.gouv.sn non ouverte (503) : vérifier 12 %/23 % sur la loi 2002-08.
+      (régime de base à prestations définies, en répartition, géré par le FNR). Pension
+      d'ancienneté à 55 ans et 30 ans de services effectifs (55 ans et 25 ans pour les emplois à
+      risques ou à fatigue exceptionnelle, art. 4) ; maintien en service au-delà de 55 ans exclu,
+      sous réserve des statuts particuliers (art. 12) ; pension de 2 % des émoluments de base par
+      annuité liquidable (art. 30), calculée sur le dernier traitement soumis à retenue (art. 28) ;
+      retenue de 10 % sur le traitement indiciaire (art. 80) et contribution de l'administration
+      employeur de 20 % (art. 81). Les lois n° 96-01 et 2000-03, citées par l'exposé des motifs
+      de la loi n° 2002-08, modifient les cotisations avant 2002 ; elles ne sont pas lues ici.
+    # TODO : lois 96-01 (4 janvier 1996), 98-10 et 2000-03 (10 janvier 2000) à localiser au J.O. ; art. 4 et 12 de la loi 81-52 à relire sur l'image.
     date_effet: "1981-07-10"
-    statut: a_reconstituer
+    statut: verifie
     textes:
       - titre: Loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
-      - titre: "Loi n° 2002-08 du 22 février 2002 modifiant la loi n° 81-52 (art. 80, 81, 90 : 12 % / 23 %, taux annoncés)"
-        url: http://www.drh.finances.gouv.sn/textes/gpersonnels/loi200208.pdf
+        article: art. 4, 12, 28, 30, 80, 81
+        jo: J.O. n° 4852 du 22-08-1981, p. 787-800
+        lecture: art. 30, 80, 81 lus sur l'image (p. 793, 798) ; art. 4, 12, 28 à l'OCR (TXT-28, 27/12)
+        url: https://www.vie-publique.sn/docs/b0183e7e-6e0a-4fc2-b48c-f6ead28ddc56/JO-4852-du-22-aout-1981.pdf
+
+  - periode: depuis 2002 (âge de 60 ans, cotisations de 12 % et 23 %)
+    regime: agents publics
+    nature: >
+      La loi n° 2002-08 réécrit le Code des pensions à compter du 1er janvier 2002 (art. 4 de la
+      loi) : pension d'ancienneté à 60 ans et 30 ans de services (art. 4 du Code), maintien en
+      service jusqu'à 60 ans (art. 12), pension de 1,80 % par annuité liquidable (art. 30) sur la
+      moyenne des émoluments soumis à retenue des trois dernières années (art. 28), retenue de
+      12 % (art. 80), contribution de l'employeur de 23 % (art. 81 et 90). La loi n° 2002-09 du
+      même jour porte de 55 à 60 ans l'âge de la retraite dans le statut général des
+      fonctionnaires.
+    # TODO : relire sur l'image les art. 4, 12, 28, 30, 80, 81, 90 (lus à l'OCR et sur la copie Wayback du site du J.O.).
+    date_effet: "2002-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2002-08 du 22 février 2002 abrogeant et remplaçant certaines dispositions de la loi n° 81-52 du 10 juillet 1981 portant Code des pensions civiles et militaires de retraite
+        article: art. 4, 12, 28, 30, 80, 81, 90 du Code ; art. 4 de la loi (effet au 1er janvier 2002)
+        jo: J.O. n° 6038 du 23-03-2002, p. 1014-1017
+        lecture: texte de la copie Wayback du site du J.O., contrôlé à l'OCR du fascicule (TXT-28, 27/12)
+        url: https://www.vie-publique.sn/docs/2937769f-d4e9-41c9-9ea7-db0acefb500c/JO-6038-du-23-mars-2002.pdf
+      - titre: Loi n° 2002-09 du 22 février 2002 abrogeant et remplaçant le 5° du premier alinéa et le 2e alinéa de l'article 20 de la loi n° 61-33 du 15 juin 1961 relative au statut général des fonctionnaires
+        article: art. 20 du statut (âge de la retraite de 55 à 60 ans, lu à l'OCR)
+        jo: J.O. n° 6038 du 23-03-2002, p. 1017
+        url: https://www.vie-publique.sn/docs/2937769f-d4e9-41c9-9ea7-db0acefb500c/JO-6038-du-23-mars-2002.pdf
 
   - periode: depuis le 1er juillet 2018 (régime complémentaire des fonctionnaires)
     regime: agents publics
