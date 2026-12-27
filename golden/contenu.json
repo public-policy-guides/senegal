@@ -137,11 +137,11 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "393d52541bfc26ed2f7aa54c1dcda4bed13c2123",
-   "empreinte_cellules": "d37bef8fb836ba39bbc16a52b2c2375ddb2fbdea",
+   "empreinte": "83cc27fd871d08418cb85f1fa49aeab92e9225fc",
+   "empreinte_cellules": "99bb74a50b002f9eee2053acc427073e17ef7ae1",
    "empreinte_titres": "905461a24256bf03727f2a9271346f99a0f48df0",
    "figures": 2,
-   "mots_prose": 1509,
+   "mots_prose": 1542,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -210,7 +210,7 @@
    "empreinte_cellules": "b9d740577c233c7ef5ae50cfd361dc4ba0046091",
    "empreinte_titres": "b4e20b56dc2681244a08526f656a07df747a2ac6",
    "figures": 0,
-   "mots_prose": 1709,
+   "mots_prose": 1698,
    "n_cellules": 206,
    "titres": [
     "Table des matières",
@@ -298,7 +298,7 @@
    "empreinte_cellules": "86a63db119a42ee744fee2f4fdde826f3854c315",
    "empreinte_titres": "3a03ac57c624706ad073d414ef053b007a90f8d1",
    "figures": 0,
-   "mots_prose": 1808,
+   "mots_prose": 1797,
    "n_cellules": 107,
    "titres": [
     "Table des matières",
@@ -464,8 +464,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "e3f6b67bb9e38bb37ebd1fda4c42cfc71228e6e3",
-   "empreinte_cellules": "d7c27e47977ed64185e31fa243124051512cc890",
+   "empreinte": "5984a192a38afc3eef3b9dfc49983ef163417b9e",
+   "empreinte_cellules": "bd5b6f4a52404d7f288fae14eeae0795e541386a",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

@@ -37,6 +37,7 @@ citations:
   - site/fr/fiscalite/_impot_revenu.qmd:111,140,147
   - site/fr/fiscalite/references.json:17
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2012/JO-6706-du-31-decembre-2012.pdf
+  sha256: 8b4ea566730c59ef2abd3baacc8d33c954253c8b32c2ba56d25cd43de51eacb6
   statut_corpus: verifie
   statut: verifie
   page_constatee: 41
@@ -62,6 +63,7 @@ citations:
   - dispositifs/impot-revenu.yml:82
   - site/fr/fiscalite/_impot_revenu.qmd:112,142,148
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7533-du-27-mai-2022.pdf
+  sha256: ae874df6f0b1e7216fd9aa730b8d8f290db8478da26bf8cc09fc42608bac36a8
   statut_corpus: verifie
   statut: verifie
   page_constatee: 1
@@ -81,6 +83,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:65
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7305-du-25-avril-2020.pdf
+  sha256: 85af6626621b1b5d0c47f4fcc6df40fae839df6fd27db46349572b083b6bf8f7
   statut_corpus: verifie
   statut: verifie
   page_constatee: 19
@@ -94,6 +97,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml:46
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2020/JO-7383-du-24-decembre-2020.pdf
+  sha256: 4d3aa8342196afbc1a64dd1e62d19d87e34febb069663587b7bbe64f17baa00f
   statut_corpus: verifie
   statut: verifie
   page_constatee: 7
@@ -107,6 +111,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml:49
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2021/JO-7437-du-09-juillet-2021.pdf
+  sha256: 3d364966334494407aca2818378a36810030224226cadc9fde3a0b1fd9ad0a1b
   statut_corpus: verifie
   statut: verifie
   page_constatee: 5
@@ -119,6 +124,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml:81
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7497-du-12-fevrier-2022.pdf
+  sha256: 137066e8f1ae55f5308b89ffb7dfb68c48e8ddf65f5625ba6a3710db4013a4c0
   statut_corpus: verifie
   statut: verifie
   page_constatee: 13
@@ -133,6 +139,7 @@ citations:
   - dispositifs/impot-revenu.yml:98
   - dispositifs/tva.yml:61
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2022/JO-7585-du-31-decembre-2022.pdf
+  sha256: 178f5cb8b913e23f78cf8575eaa3ff70aba1010e1b6fdbf4478b7d1a90a277f8
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -146,6 +153,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml:84
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7626-du-12-mai-2023.pdf
+  sha256: 7aa24465f7b9fa2378e20eb370f83b95456ee5976bdb075d051eff0759df53a8
   statut_corpus: verifie
   statut: verifie
   page_constatee: 19
@@ -162,6 +170,7 @@ citations:
   - dispositifs/impot-revenu.yml:101
   - dispositifs/tva.yml:64
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2023/JO-7687-du-26-decembre-2023.pdf
+  sha256: 44810df87baccdf99f3d4e7fc9905d165b66c613e5e29a0655eeb44743ba9609
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -175,6 +184,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:68,104
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  sha256: f1344f5d20cc4b8a2e00e0346b08e13f623b42e9105141cedff9240bba340a1c
   statut_corpus: verifie
   statut: verifie
   page_constatee: 5
@@ -190,6 +200,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml:107
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7835-du-10-juillet-2025.pdf
+  sha256: c07a809b5a66db0724c829e2decc34ad791b4a7986976263d6b0ff83ea7a9338
   statut_corpus: verifie
   statut: verifie
   page_constatee: 6
@@ -205,6 +216,7 @@ citations:
   - dispositifs/impot-revenu.yml:110
   - dispositifs/tva.yml:87
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7853-du-02-octobre-2025.pdf
+  sha256: f46a7db5aa83f41955a6664cd395072e154c83e5fec997207be32328efd23f68
   statut_corpus: verifie
   statut: verifie
   page_constatee: 14
@@ -221,6 +233,7 @@ citations:
   - dispositifs/impot-revenu.yml:113
   - dispositifs/tva.yml:90
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2026/JO-7873-du-08-janvier-2026-numero-special.pdf
+  sha256: da84585837a1681072462bdeac515ad9d42d3c5279c86c39919c1a26e248d224
   statut_corpus: verifie
   statut: verifie
   page_constatee: 1
@@ -238,6 +251,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2024/JO-7717-du-23-mars-2024.pdf
+  sha256: b0d9dbd3291db3100c1230ae422db034e0bb1f64ad43de299ec1ff4f8b67b0bb
   statut_corpus: verifie
   statut: verifie
   page_constatee: 3
@@ -627,6 +641,7 @@ citations:
   cite_par:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2025/JO-7800-du-13-janvier-2025.pdf
+  sha256: f1344f5d20cc4b8a2e00e0346b08e13f623b42e9105141cedff9240bba340a1c
   statut_corpus: scan_sans_texte
   statut: verifie
   page_constatee: 7
@@ -1068,3 +1083,99 @@ citations:
   verifie_le: '2026-12-26'
   note: Scan sans couche texte (28 p.), OCR tesseract 250 dpi ; taux et clause d'effet vérifiés sur
     l'image. Les numéros 5776 et 5777 ne portent pas la loi.
+# --- 2026-12-27 : GUI-64 (dispositions à prouver, Q164 a). Textes cités par des étapes « verifie » sans copie
+#     conservée au registre ; fascicules 6007 et 6291 téléchargés de vie-publique.sn (scans, OCR tesseract 250 dpi).
+- jo_numero: 6007
+  jo_date: 2001-09-18
+  url: https://www.vie-publique.sn/docs/7ea111f8-5b0a-4f21-b5e2-d9e50ada785e/JO-6007-du-18-septembre-2001.pdf
+  texte_cite: 'Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II
+    du Code général des impôts : art. 2 (art. 299 du CGI : « Le taux de la taxe sur la valeur ajoutée est
+    fixé à 18 % ») ; exposé des motifs (taux unique entre 15 et 20 %, directive UEMOA)'
+  cite_par:
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6007-du-18-septembre-2001.pdf
+  sha256: b04a75de0fcd42589206b16324149dbc1ac831ee94b3bc219952c7e387678b61
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 2
+  page_jo: null
+  verifie_le: '2026-12-27'
+  note: Scan sans couche texte (6 p.), OCR tesseract 250 dpi ; art. 299 (18 %) lu p. 2 du PDF.
+- jo_numero: 6291
+  jo_date: 2006-08-05
+  url: https://www.vie-publique.sn/docs/7aef8392-ba8a-4b12-aa9f-6a97b7d9a9cd/JO-6291-du-05-aout-2006.pdf
+  texte_cite: 'Loi n° 2006-17 du 30 juin 2006 modifiant certaines dispositions du Code général des impôts :
+    art. 77 ter (tarif de la contribution globale unique : prestataires de services ; commerçants, tarifs A
+    et B) et 77 quater (revendeurs mixtes au tarif B)'
+  cite_par:
+  - dispositifs/impot-revenu.yml (étape cgu-2007)
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6291-du-05-aout-2006.pdf
+  sha256: 08a6f0f9a2e5be8a0886d3ec385a6e5c9df81d088c64cac90a16d741a59d5b5b
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 15
+  page_jo: 795-796
+  verifie_le: '2026-12-27'
+  note: "Scan sans couche texte (24 p.), OCR tesseract 250 dpi des p. 15-16 du PDF (sommaire p. 1, loi p. 795)."
+- jo_numero: 7247
+  jo_date: 2019-12-23
+  url: https://www.vie-publique.sn/docs/361de4ff-07ae-4111-accc-304af7b4c06b/JO-7247-du-23-decembre-2019.pdf
+  texte_cite: 'Loi n° 2019-17 du 20 décembre 2019 portant loi de finances pour l''année 2020 : art. 27 (CGI
+    art. 141-I : contribution globale unique, 5 % prestataires de services, 2 % commerçants et producteurs)
+    et art. 28 (CGI art. 471-II : droit fixe de dix mille francs)'
+  cite_par:
+  - dispositifs/impot-revenu.yml
+  - dispositifs/droits-enregistrement.yml (étape lf-2020)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/senegal/2019/JO-7247-du-23-decembre-2019.pdf
+  sha256: cea3bc669f48a066fdf64d9fcb4bd96874adffc38651d9ca583e716177369bfe
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 6
+  page_jo: 3300-3301
+  verifie_le: '2026-12-27'
+- jo_numero: null
+  jo_date: null
+  url: https://www.archives.sn/api/fichiers/f1333d2a-06f6-434f-8fbe-ab40b26f01aa?download=1
+  texte_cite: 'Décret n° 2026-2416 du 19 novembre 2026 mettant en vigueur le projet de loi de finances
+    rectificative pour l''année 2026 (Constitution, art. 68, al. 5) ; rapport de présentation'
+  cite_par:
+  - dispositifs/impot-societes.yml (étape lfr-2026)
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/sn-decret-2026-2416-lfr-2026.pdf
+  sha256: b08bfb25a9d0202cd0fd1cd5f58fe8e99c5a6d7f0c23b310d2ad00609fb82d22
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 3
+  page_jo: null
+  verifie_le: '2026-12-27'
+  note: Scan (4 p.), OCR tesseract 250 dpi, numéro et objet du décret lus p. 3, rapport de présentation p. 1-2.
+    Publication au J.O. non identifiée (numéro postérieur au 7939).
+- jo_numero: null
+  jo_date: null
+  url: https://www.ansd.sn/sites/default/files/2026-09/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf
+  texte_cite: ANSD, Comptes nationaux rétropolés de 2014 à 2020 selon l'année de base 2021, note d'analyse
+    (septembre 2026)
+  cite_par:
+  - dispositifs/pib.yml (étape base 2021)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf
+  sha256: ee6452df0a7258049e8b7bc40045f1d6aa55f3ec4f0521d70f256efc6978b8bb
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 1
+  page_jo: null
+  verifie_le: '2026-12-27'
+- jo_numero: null
+  jo_date: null
+  url: https://www.ansd.sn/sites/default/files/2022-12/Notes-changements-CN-12-2018-bis-1.pdf
+  texte_cite: "Ministère de l'Économie, des Finances et du Plan, Les comptes nationaux de l'année de base 2014 :
+    les principaux changements et leurs impacts sur le PIB (décembre 2018)"
+  cite_par:
+  - dispositifs/pib.yml (étape base 2014)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/Notes-changements-CN-12-2018-bis-1.pdf
+  sha256: 75c72c96abadcc48e14c4abf33447ca7c5adedbc098f24450f08629ad89c80a8
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 4
+  page_jo: null
+  verifie_le: '2026-12-27'
+  note: PIB 2014 de 9 775 milliards FCFA, réévaluation de 29,4 % par rapport à la base 1999 (p. 4 et 6 du PDF, couche texte).

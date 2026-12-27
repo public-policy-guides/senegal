@@ -521,3 +521,15 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
 - Contribution foncière (`cfpb`) : décret 2020-765 sans date de valeur correspondante ; CGI 2012 p. 1510-1511 non lues.
 - TVA `taux_reduit` : texte instituant le taux non retrouvé.
 Volet cotisations : `backlog-cotisations-sociales.md`, même date.
+
+## GUI-64 — dispositions à prouver (27/12, Q164 a)
+
+Niveau 2 calculé par les citations (`ppg-verification --provisions-csv`). Fait : 18 → 11 non prouvées, 4 → 7 chapitres
+vérifiés (J.O. 6007, 6291 téléchargés au corpus local et océrisés ; J.O. 7247, décret 2026-2416, notes ANSD/MEFP
+base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
+- [ ] CGU 2004 (loi n° 2004-12, J.O. n° 6149) : fascicule absent de vie-publique.sn (listing 2004) ; seule une
+  reproduction privée (juriafrica) existe : pas de copie officielle, indécidable sans le J.O.
+- [ ] Étapes au statut « annonce » ou « a_reconstituer » (texte à lire, recherche documentaire) : TVA 1980 et taux
+  réduit 2011 ; retraites IPRAO 1958-1975, âge de 60 ans (février 2015, loi 2020-15 citée par son exposé des motifs
+  seulement), délai de stage 2017, Code des pensions de 1981 (loi 81-52 à localiser au J.O.). Chacune compte deux
+  fois (deux chapitres de retraites).
