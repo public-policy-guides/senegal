@@ -1,6 +1,6 @@
 ---
 name: juriste
-description: "SPÉCIFIQUE SÉNÉGAL. Juriste fiscal et social du dépôt reperes-socio-fiscaux-senegal : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus les chemins sénégalais (corpus JO vie-publique.sn, citations-jo.yml, CGI, antécédent colonial AOF). Lecture seule + web."
+description: "Établit la base légale datée d'un dispositif sénégalais ; à appeler pour lire un texte au J.O. Méthode du socle (base légale, lignée datée, mode arbitrage) plus les chemins sénégalais (corpus JO vie-publique.sn, citations-jo.yml, CGI, antécédent colonial AOF). Lecture seule + web."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Bash
 model: sonnet
 ---

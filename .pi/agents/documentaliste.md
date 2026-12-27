@@ -1,6 +1,6 @@
 ---
 name: documentaliste
-description: "SPÉCIFIQUE SÉNÉGAL. Documentaliste du dépôt reperes-socio-fiscaux-senegal : méthode générique du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.\n"
+description: "Trouve et classe les sources du guide Sénégal ; à appeler avant toute recherche documentaire. Méthode du socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à lire avant toute recherche.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
 exclude_extensions: datcrazy-handoff

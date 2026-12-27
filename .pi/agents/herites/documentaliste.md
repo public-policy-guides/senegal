@@ -2,7 +2,8 @@
 name: documentaliste
 herite: documentaliste
 description: >
-  SPÉCIFIQUE SÉNÉGAL. Documentaliste du dépôt reperes-socio-fiscaux-senegal : méthode générique du
+  Trouve et classe les sources du guide Sénégal ; à appeler avant toute recherche documentaire.
+  Méthode du
   socle (sourcer, classer, antécédents coloniaux) plus les registres, corpus et notes sénégalais à
   lire avant toute recherche.
 ---
