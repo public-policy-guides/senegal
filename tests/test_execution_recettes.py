@@ -12,7 +12,7 @@ RACINE = Path(__file__).resolve().parent.parent
 LONG = RACINE / "data" / "seriescache" / "sn-execution-recettes-detail.csv"
 CTRL = RACINE / "data" / "controles" / "sn-execution-recettes-controles.csv"
 SRC = Path(os.path.expanduser(os.path.expandvars(os.environ.get("POLICY_GUIDES_SOURCES", "~/data/policy-guides-sources"))))
-PDF = SRC / "west-africa" / "corpus" / "senegal"
+PDF = SRC / "senegal" / "corpus" / "national-sources"
 sources = pytest.mark.skipif(not (PDF / "sn-rapport-execution-budget-2024-t4.pdf").exists(), reason="PDF absents")
 
 

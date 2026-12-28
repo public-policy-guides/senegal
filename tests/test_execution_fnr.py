@@ -11,7 +11,7 @@ import pytest
 RACINE = Path(__file__).resolve().parent.parent
 FNR = RACINE / "data" / "seriescache" / "sn-execution-fnr-detail.csv"
 SRC = Path(os.path.expanduser(os.path.expandvars(os.environ.get("POLICY_GUIDES_SOURCES", "~/data/policy-guides-sources"))))
-PDF = SRC / "west-africa" / "corpus" / "senegal"
+PDF = SRC / "senegal" / "corpus" / "national-sources"
 
 
 def lignes():
