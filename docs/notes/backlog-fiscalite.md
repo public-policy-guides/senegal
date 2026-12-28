@@ -566,3 +566,17 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
     4470 parcourus sans résultat ; corps des 4469-4490 à lire) ; arrêté n° 3043 du 09-03-1978 (statuts
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.
+
+## TXT-06 — corpus JO rangé dans le dépôt de sources du pays (28/12, Q188 a) : fait
+
+- `benjello/policy-guides-sources-senegal` (privé) ouvert par `ppg-init --sources` ; #1 : `ppg-move` de
+  `official-gazettes/senegal` vers `senegal/corpus/official-gazettes` (liens physiques, 970 fichiers, 3,54 Go,
+  `corpus_cache.db` et `ocr/` compris ; `ppg-catalog check` : 670 binaires, 0 non catalogué) ; agents configurés.
+- Manifeste ~/data : machine-config#3 (3 entrées ; ancien chemin gelé).
+- senegal#151 : `ppg-repath`, 78 citations dans 20 fichiers (`corpus.yml`, `citations-jo.yml`, notes, agents,
+  `collecter_recent.sh`, `inventaire_fts.py`) ; 288 résidus = noms de fichiers nus, inchangés à raison ;
+  ppg-core monté (core#361), agents reconfigurés ; `ppg-verify-all --tout` OK.
+- Reports : ancien chemin `official-gazettes/senegal` et lien `~/projets/jo-senegal` gardés jusqu'à la passe A
+  restic et l'accord de l'auteur (suppression : roadmap). `west-africa/corpus/senegal` (184 Mo : ANSD, Cour des
+  comptes, budget, décret 2026-2416) reste dans west-africa : à ranger ou non dans le dépôt pays, décision de
+  roadmap. Défaut core : `ppg-init --sources --guide <chemin absolu>` double le chemin dans `[session] voisins`.
