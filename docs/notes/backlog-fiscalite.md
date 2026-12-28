@@ -567,6 +567,18 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.
 
+## TXT-10 — copie locale du guide versée au dépôt de sources, catalogue JO refait (28/12) : PR ouverte
+
+- Feu vert roadmap (copie, sans déplacement ni suppression) : `corpus/senegal/jo` (19 JO) et `textes/JO-7183` vers
+  `official-gazettes/<année>/`, 9 textes vers `national-sources/textes/` ; policy-guides-sources-senegal#4 (catalogues),
+  **à ne pas fusionner sans roadmap**. Adoptés (`ppg-corpus adopt --index`), OCR du seul JO 4422 (24 p., 4 min).
+- `gazette.sqlite` refait avec core fe3abcd (4 079 textes, 1 542 fascicules dont 690 locaux) ; ancien gardé en
+  `gazette.sqlite.prec-20261228T1305`. Décret 75-455 : trouvé par `75455` (sommaire OCR sans tiret) et par motif
+  (« employeurs », decret, 1975 : rang 1) ; `gazette_fulltext` « 75-455 » : JO 4422, pdf 13 (= guide).
+- Reports : 18 JO copiés restent `scan_sans_texte` (OCR à lancer, un à la fois) ; JO-5741 sans URL ; URL des 9 textes
+  inconnues ; `gazette_search` « 75-455 » ne trouve pas « 75455 » (normaliser le numéro : core) ; suppression de la
+  copie du guide : question à part (roadmap).
+
 ## Q262 — documents nationaux hors JO rangés dans le dépôt de sources du pays (28/12, Q262 a) : fait
 
 - `ppg-move` de `west-africa/corpus/senegal` vers `senegal/corpus/national-sources` (liens physiques, 465 fichiers,
