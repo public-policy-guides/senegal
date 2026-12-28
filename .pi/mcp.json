@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "socle-senegal": {
+      "description": "Dépôt senegal via ppg-mcp (core) : corpus, dispositifs, citations, guide, et Journal officiel du Sénégal (gazette_search, gazette_issue, gazette_fulltext, gazette_status ; catalogue gazette.sqlite, TXT-10).",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/home/benjello/projets/public-policy-guides/core",
+        "--extra",
+        "mcp",
+        "ppg-mcp",
+        "/home/benjello/projets/public-policy-guides/senegal"
+      ],
+      "enabled": true
+    }
+  }
+}
