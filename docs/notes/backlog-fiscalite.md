@@ -511,7 +511,7 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   si une variable de service d'immatriculation existe, sinon note au paramètre ; (b) publication du décret au
   J.O. (n° postérieur à 7939) pour la référence officielle ; (c) capture : FAITE le 26/12 (option A de l'utilisateur),
   décret → corpus/senegal/sn-decret-2026-2416-lfr-2026.pdf, J.O. 7922-7930 et 7933-7935 →
-  official-gazettes/senegal/2026 (ppg-collect, provenance.csv) ; registre west-africa PR #13. OCR et
+  senegal/corpus/official-gazettes/2026 (ppg-collect, provenance.csv) ; registre west-africa PR #13. OCR et
   indexation FTS FAITS le 26/12 (`ppg-corpus adopt`, core #224, puis `ppg-corpus ocr --list`) : 12 fascicules
   `indexe_ocr`, 0 illisible, pages relues (noms, dates lisibles ; « 1® » pour « 1er »). Défaut core signalé et
   corrigé (#232 : `adopt --ocr` océrisait toute la destination). J.O. 2019-7247 adopté (couche texte). Ancien report : à la publication de la LFR 2026 (projet : IMF art. 28, transferts d'argent art. 27 et 29, timbre art. 30,
