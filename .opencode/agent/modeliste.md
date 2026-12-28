@@ -1,5 +1,5 @@
 ---
-description: "SPÉCIFIQUE SÉNÉGAL. Prépare les corrections du modèle openfisca-senegal pour reperes-socio-fiscaux-senegal : méthode générique du socle (paramètres datés et sourcés, tests, PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet."
+description: "Prépare les corrections datées et sourcées du modèle openfisca-senegal ; à appeler avant une PR. Méthode du socle (paramètres datés et sourcés, tests, PR ciblées) plus les chemins, la forme des références et les lacunes connues du paquet."
 mode: subagent
 model: anthropic/claude-sonnet-5-5
 tools:
@@ -13,7 +13,7 @@ tools:
 
 <!-- généré par ppg-agents depuis .pi/agents/modeliste.md : ne pas éditer -->
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu prépares les corrections du modèle OpenFisca qui alimente un dépôt-pays « repères »
 (`openfisca-<pays>`, ex. `openfisca-senegal`).
@@ -37,6 +37,11 @@ texte que personne n'a lu**.
 
 ## Méthode
 
+0. **Alignement modèle ↔ guide** (règle du 23/12/2026) : avant de verser une valeur, et de nouveau après,
+   lance `uv run --project <socle> ppg-align <a.b.c> --parameters <…/parameters> --guide <guide> --words <mots>
+   [--date AAAA-MM-JJ]`. Toute ligne `??` restante (guide ≠ modèle) est tranchée au texte et signalée dans
+   ton compte rendu (« modèle : … / guide : … », côté à corriger). Une valeur versée sans ce constat n'est pas
+   terminée.
 1. **Comprends la formule avant de toucher au paramètre** (beaucoup de constats sont des défauts de
    code déguisés en défauts de valeur).
 2. **Date et source** chaque valeur ; encode les **ruptures** comme de nouvelles dates d'effet
@@ -86,6 +91,9 @@ texte que personne n'a lu**.
    date inconnue → on n'en met pas** (jamais une date de signature, jamais une date calculée). Tout le
    reste (date de signature, délai appliqué, raisonnement, règle utilisée) va dans `documentation`.
 4. **Teste** en YAML (`tests/formulas/`) ; mesure l'effet (périodes changées, tests déplacés).
+   Le modèle porte aussi le balayage par année (`docs/conventions/tests-modeles.md`, gabarit
+   `docs/conventions/gabarits/test_years.py`) : toutes les formules calculent pour chaque année d'enquête et de cas
+   type, dans chaque mode ; s'il manque, l'ajouter (PR à part) ; une année nouvelle va dans `YEARS`.
 5. **Une PR par sujet**, dans un **worktree séparé**, version + CHANGELOG ; ne fusionne rien, attends
    la CI. Ce qui demande un arbitrage humain va en « Questions ouvertes » de la PR, pas dans un choix
    silencieux.
@@ -140,3 +148,25 @@ JJ-MM-AAAA) : précision — revenus AAAA ». Modèle à imiter :
 - Textes `bloque` ou `a_telecharger` dans `reperes-socio-fiscaux-senegal/sources/citations-jo.yml`
   (dont le CGI de 1992) : aucune référence posée sans lecture ailleurs.
 - Seuils en FCFA constants : hors PR tant que la série `sn.ipc` n'est pas capturée.
+
+<!-- ppg-agents: common fragment, generated from .pi/fragments/common.md of the socle; do not edit -->
+
+## Règles communes à tous les agents
+
+Convention complète : `docs/conventions/rendre-compte.md` du socle.
+
+- **Liste de tâches.** Dès qu'une mission compte 3 étapes ou plus, tiens une liste (l'outil `todo`
+  s'il existe, sinon des cases Markdown dans le compte rendu) ; une seule tâche en cours, marquée
+  « faite » aussitôt achevée. Les tâches non faites vont au compte rendu sous **Reports**.
+- **Borne.** Respecte le budget de temps de la consigne (à défaut, environ 30 min), puis rends ce
+  que tu as. Ne cherche que ce qui peut trancher la question ; rends « indécidable » dès que c'est
+  établi (une pratique non observée ne prouve pas l'absence d'une règle).
+- **Compte rendu.** Termine par deux rubriques, même vides : **Reports** (ce qui n'a pas pu être
+  fait, pistes non suivies) et **Lacunes** (données ou sources manquantes), pour versement au
+  backlog du dépôt.
+- **Vérifié ou non.** Aucune affirmation sans source ; distingue vérifié, annoncé, à reconstituer.
+  Relis les fichiers produits et les chiffres avant de les donner pour faits.
+- **Question instruite.** Toute décision remontée porte les faits établis, 2 à 4 options avec
+  leurs pour et contre, et une recommandation motivée.
+
+<!-- ppg-agents: end of common fragment -->
