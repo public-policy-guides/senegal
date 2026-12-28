@@ -168,7 +168,7 @@ Reports issus de la mise en place de la 2ᵉ perspective (`socle.plan`, page
     prochaine montée de ppg-core (citer les sources ou `[recette] uncited_volumes_allowed`).
   - Règle roadmap (Q83 a) : SHA256SUMS d'un corpus supprimé par la session qui tient le dossier, après
     provenance.csv + `ppg-catalog check` propre + core #195 ; accord de l'auteur à chaque suppression. Le guide ne
-    tient aucun dossier de ~/data : sans objet ici sauf délégation. (Suspension du 26/12 levée le même jour.) Corpus `corpus/senegal` : tenu par la session sources ; le guide y a seulement copié des rapports (27/12).
+    tient aucun dossier de ~/data : sans objet ici sauf délégation. (Suspension du 26/12 levée le même jour.) Corpus `corpus/national-sources` : tenu par la session sources ; le guide y a seulement copié des rapports (27/12).
 
 - [x] (26/12, nettoyage, `ppg-sanity`) ids du catalogue alignés sur les caches : `sn.pib_constant` →
   `sn.pib_volume`, `sn.pib_constant_base2021` → `sn.pib_volume_base2021`, `sn.tofe` → `sn.tofe_recettes`,

@@ -18,7 +18,7 @@ familiales », « prestations familiales », « contribution foncière » / « p
 |---|---|---|
 | JO 6706 (CGI 2012), OCR `ocr/senegal-2012-6706.txt` | 1448, 1507-1509, 1512, 1550-1552, 1562-1563, 1603 | enregistrement art. 468, 471, 472 ; publicité foncière art. 537 ; foncier art. 283-291, 305-307 ; abrogation du CGI 1992 (art. 720) |
 | JO 7932 (Code de la sécurité sociale 2026), natif | 1703-1705, 1719 | PF art. 193-206 |
-| Loi 73-37, dossier vie-publique (copie locale `corpus/senegal/textes/`), OCR 200 dpi | JO 4308 p. 1566-1567 ; rapport pdf 4 | PF 1973 ; état antérieur (5,2 %, 45 000 F, allocation de 7 800 F) |
+| Loi 73-37, dossier vie-publique (copie locale `corpus/national-sources/textes/`), OCR 200 dpi | JO 4308 p. 1566-1567 ; rapport pdf 4 | PF 1973 ; état antérieur (5,2 %, 45 000 F, allocation de 7 800 F) |
 | JO 7279 (convention enseignement privé), natif | 473-474 | limite de six enfants, âges |
 | Portail Ndamli (copie locale du bundle JS, sha256 b0045a36…) | — | montants : AF 2 600 F/enfant/mois (6 enfants) ; mensualité prénatale et maternité 2 250 F ; IJ = salaire |
 | JO 7280 (décret 2020-765), natif | 495-496 | valeur locative, méthode cadastrale simplifiée |
@@ -46,7 +46,7 @@ la loi 73-37 et chiffres du rapport de 1973.
 
 ## 2. Web national (requêtes espacées d'au moins 3 s), le 2026-12-03
 
-Copies téléchargées dans `corpus/senegal/textes/` (hors Git) :
+Copies téléchargées dans `corpus/national-sources/textes/` (hors Git) :
 
 | Source | Fichier, sha256 | Usage | Statut retenu |
 |---|---|---|---|

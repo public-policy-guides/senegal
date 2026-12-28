@@ -2,7 +2,7 @@
 
 Source : « Sénégal : Développements économiques récents et Perspectives » (avril 2026), tableau 14
 « Opérations Financières de l'Etat 2019 – 2031 », p. 56 du PDF, milliards FCFA. Le document est dans le corpus
-régional (lecture seule) : `${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/
+régional (lecture seule) : `${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/
 sn-developpements-economiques-recents-2026-04.pdf`.
 
 Pourquoi (décision de l'auteur Q119, 26/12) : la ligne D1 du tableau 2 d'EDEN (`sn-tofe-depenses`) mêle des

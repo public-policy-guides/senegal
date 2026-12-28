@@ -30,7 +30,7 @@ Requêtes : FTS `"salaire minimum" OR SMIG OR SMAG OR "salaires minima"` (10 fas
 7827 via son OCR de sommaire) ; lecture de 7653, 7931, 7932, 7300, 7276, 7414 (mentions sans
 montant hors 7653). Le décret 2019-103 n'était pas dans le corpus (2019 non moissonné) : **une
 recherche web** sur vie-publique.sn l'a localisé au JO 7183 du 01-06-2019, téléchargé (un PDF)
-dans `corpus/senegal/textes/` (non versionné).
+dans `corpus/national-sources/textes/` (non versionné).
 
 ## B. Impôt sur les sociétés
 

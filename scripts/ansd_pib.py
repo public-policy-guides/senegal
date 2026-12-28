@@ -18,7 +18,7 @@
   aux prix de l'année précédente chaînés », ligne B.1 (référence 2021, millions convertis en milliards).
 
 Les classeurs sont lus dans un dossier local (par défaut
-`${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
+`${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/ansd/`, où ils ont été téléchargés le 2026-12-03 avec leurs
 empreintes SHA-256) ; source : https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
 
     uv run scripts/ansd_pib.py [--dossier CHEMIN]

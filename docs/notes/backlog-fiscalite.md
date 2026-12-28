@@ -107,7 +107,7 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   (mêmes taux de croissance). À trancher à la prochaine publication ANSD.
 - **Comptes des APU** disponibles en base 2014 (2014-2022) : impôts, cotisations et prestations
   des administrations publiques au sens SCN (famille « comptabilité nationale », distincte du TOFE)
-  — `sources-afrique-ouest/corpus/senegal/ansd/cn-secteurs-institutionnels-sn.csv`.
+  — `sources-afrique-ouest/corpus/national-sources/ansd/cn-secteurs-institutionnels-sn.csv`.
 - **PIB en volume — FAIT (2026-12-04, non commité)** : `scripts/ansd_pib.py` écrit aussi
   `sn-pib-volume` (base 2014, 1999-2023, prix de 2014) et `sn-pib-volume-base2021` (2014-2025,
   chaîné, réf. 2021) ; catalogue : `sn.pib_constant` (ANSD au lieu d'EDEN tableau 17, sans snapshot
@@ -422,7 +422,7 @@ Reports :
   du 02-01-1999, p. 737-738 : barème de l'art. 112 vérifié sur l'image ; l'art. 3 (revenus perçus à compter du
   1er janvier 1999) nomme les art. 104 et 111, pas l'art. 112 — date 1999 du barème conventionnelle (alignée sur
   le plafond de l'art. 104). openfisca-senegal PR #139 → 0.29.6 (PyPI). J.O. 5742, 5838, 6203 et 6387 inscrits
-  dans `sources/citations-jo.yml` (PDF dans `corpus/senegal/jo/`). Accord valeur 124/124, date 122/122, texte
+  dans `sources/citations-jo.yml` (PDF dans `corpus/national-sources/jo/`). Accord valeur 124/124, date 122/122, texte
   116/116.
 - Fait (26/12) : droit proportionnel sur les salaires de l'ancien CGI (art. 111-I-1°) saisi dans le guide
   (`droit_proportionnel_salaires_seuil`, `droit_proportionnel_salaires_taux`) et daté dans le modèle : 0 % jusqu'à
@@ -510,7 +510,7 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
   26/12 (PR lfr-2026-decret). Restent : (a) openfisca-senegal, IMF par service (1 M/10 M, 500 k/5 M, 250 k/5 M)
   si une variable de service d'immatriculation existe, sinon note au paramètre ; (b) publication du décret au
   J.O. (n° postérieur à 7939) pour la référence officielle ; (c) capture : FAITE le 26/12 (option A de l'utilisateur),
-  décret → corpus/senegal/sn-decret-2026-2416-lfr-2026.pdf, J.O. 7922-7930 et 7933-7935 →
+  décret → corpus/national-sources/sn-decret-2026-2416-lfr-2026.pdf, J.O. 7922-7930 et 7933-7935 →
   senegal/corpus/official-gazettes/2026 (ppg-collect, provenance.csv) ; registre west-africa PR #13. OCR et
   indexation FTS FAITS le 26/12 (`ppg-corpus adopt`, core #224, puis `ppg-corpus ocr --list`) : 12 fascicules
   `indexe_ocr`, 0 illisible, pages relues (noms, dates lisibles ; « 1® » pour « 1er »). Défaut core signalé et
@@ -567,6 +567,21 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.
 
+## Q262 — documents nationaux hors JO rangés dans le dépôt de sources du pays (28/12, Q262 a) : fait
+
+- `ppg-move` de `west-africa/corpus/senegal` vers `senegal/corpus/national-sources` (liens physiques, 465 fichiers,
+  0,19 Go, mêmes inodes) ; `benjello/policy-guides-sources-senegal#2` : 3 catalogues `provenance.csv`, README ;
+  `ppg-catalog check` : senegal/corpus 732 binaires, 0 non catalogué, 0 absent.
+- Guide : `ppg-repath` (`--repo west-africa=senegal`, `--repo sources-afrique-ouest=senegal`), 60 citations dans
+  17 fichiers ; 16 résidus = URL de l'ANSD, inchangés à raison ; agents reconfigurés ; `ppg-verify-all --no-render` OK.
+  MANIFEST : sans objet (l'entrée `policy-guides-sources/senegal/corpus` couvre le nouveau dossier).
+- Reports : ancien chemin `west-africa/corpus/senegal` gardé jusqu'à la passe A et l'accord de l'auteur
+  (suppression : roadmap). `src/reperes_senegal/jo_sn.py` écrit encore par défaut dans
+  `config.dossier_corpus("senegal", "jo")` (corpus west-africa) : à pointer vers `senegal/corpus/official-gazettes`.
+  `dgid-CGI-2025.pdf`, cité en `corpus/senegal/textes/` (droits-accises.yml, impot-revenu.yml), introuvable dans
+  ~/data : citation laissée telle quelle, à retrouver ou retirer. `west-africa/corpus` : 14 fichiers catalogués
+  absents (cogneau/tunisie, faolex Côte d'Ivoire et Mali), sans lien avec ce lot.
+
 ## TXT-06 — corpus JO rangé dans le dépôt de sources du pays (28/12, Q188 a) : fait
 
 - `benjello/policy-guides-sources-senegal` (privé) ouvert par `ppg-init --sources` ; #1 : `ppg-move` de
@@ -578,5 +593,4 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   ppg-core monté (core#361), agents reconfigurés ; `ppg-verify-all --tout` OK.
 - Reports : ancien chemin `official-gazettes/senegal` et lien `~/projets/jo-senegal` gardés jusqu'à la passe A
   restic et l'accord de l'auteur (suppression : roadmap). `west-africa/corpus/senegal` (184 Mo : ANSD, Cour des
-  comptes, budget, décret 2026-2416) reste dans west-africa : à ranger ou non dans le dépôt pays, décision de
-  roadmap. Défaut core : `ppg-init --sources --guide <chemin absolu>` double le chemin dans `[session] voisins`.
+  comptes, budget, décret 2026-2416) restait dans west-africa : rangé par Q262 (section suivante). Défaut core : `ppg-init --sources --guide <chemin absolu>` double le chemin dans `[session] voisins`.

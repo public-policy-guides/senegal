@@ -84,7 +84,7 @@ senegal:
     format: >
       application web monopage ; le contenu (plafonds, taux, allocations) est dans le bundle
       JavaScript main.c3a539d9523fb075.js (sha256 b0045a36…ad4c1, copie dans
-      corpus/senegal/textes/)
+      corpus/national-sources/textes/)
     acces: libre
     statut: verifie
     verifie_le: 2026-12-03
