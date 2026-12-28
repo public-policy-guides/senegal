@@ -3,7 +3,7 @@
 Travail du 2026-12-03, selon `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md` et
 `sources-citations-datation.md`. Ordre suivi : corpus local d'abord (FTS
 `${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/corpus_cache.db`, OCR `${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/ocr/`, copies déjà présentes dans
-`corpus/national-sources/textes/`), puis web national seulement. Livrables : `dispositifs/retraites.yml`,
+`corpus/senegal/textes/`), puis web national seulement. Livrables : `dispositifs/retraites.yml`,
 `dispositifs/droits-accises.yml` (validés par `socle.dispositif.charger`), 20 entrées ajoutées à
 `sources/citations-jo.yml` (YAML relu ; `ppg-corpus verify` non lancé). Aucun PDF du corpus
 n'a été modifié.
@@ -34,7 +34,7 @@ retraite avant 2020, hors CGI 2012).
 
 ### Web national
 - **vie-publique.sn**, loi n° 2018-12 (doc. 6377, 4 p. scannées) : téléchargée dans
-  `corpus/national-sources/textes/vp-loi-2018-12-6377.pdf` (sha256 37640093…1b77c1), OCR tesseract 200 dpi,
+  `corpus/senegal/textes/vp-loi-2018-12-6377.pdf` (sha256 37640093…1b77c1), OCR tesseract 200 dpi,
   **chiffres vérifiés à l'œil** (37 annuités 6 mois, 60 ans, 50 %, 10 %, 6 % = 2,4 + 3,6, entrée
   en vigueur 1er juillet 2018). Le résumé HTML de la page (généré) n'a pas été utilisé.
 - **Portail CSS-IPRES « Ndamli »** (copie locale du 2026-12-03, déjà au dépôt) : chronologie
