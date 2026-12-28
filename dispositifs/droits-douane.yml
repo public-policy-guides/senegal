@@ -28,16 +28,54 @@ etapes:
 
   - periode: depuis 2015
     nature: >
-      Tarif extérieur commun de la CEDEAO : cinq bandes de droit de douane
-      (0 %, 5 %, 10 %, 20 %, 35 %), plus les prélèvements communautaires.
+      Tarif extérieur commun de la CEDEAO : cinq bandes de droit de douane (0 %, 5 %, 10 %, 20 %
+      et 35 % pour les « biens spécifiques pour le développement économique »), plus les
+      prélèvements communautaires. La cinquième bande est créée par l'acte additionnel
+      A/SA.1/06/09 (nouveaux art. 5 et 6 de la décision A/DEC.17/01/06) ; le classement des
+      produits par catégorie relève du règlement C/REG.1/06/13 ; les chefs d'État s'engagent, par
+      la déclaration d'Abuja du 15 décembre 2014, à mettre le TEC en œuvre à partir du
+      1er janvier 2015. Dans l'UEMOA, le règlement n° 06/2014/CM/UEMOA du 25 septembre 2014
+      transpose ce tarif en modifiant le règlement n° 02/97 (référence attestée par la Commission
+      de l'UEMOA, texte non publié en ligne).
+    # Sources établies par core (docs/notes/regions/uemoa/tec-uemoa-cedeao.md, core#352, 28/12/2026) ;
+    # le PDF du TEC UEMOA du 17 janvier 2017 ne prouve que l'édition 2017 (étape suivante).
     date_effet: "2015-01-01"
     rupture: true
     statut: verifie
     textes:
-      - titre: Tarif extérieur commun de la CEDEAO
-        url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
+      - titre: Déclaration des chefs d'État et de gouvernement de la CEDEAO sur la mise en œuvre du TEC, Abuja, 15 décembre 2014
+        article: « Nous nous engageons à mettre en œuvre le TEC CEDEAO à partir du 1er janvier 2015 »
+        url: https://www.ecowas.int/wp-content/uploads/2022/08/2_TEC.pdf
+      - titre: Acte additionnel A/SA.1/06/09 du 22 juin 2009 portant amendement de la décision A/DEC.17/01/06 (TEC de la CEDEAO)
+        article: "art. 1 (nouvel art. 5 : cinq catégories ; nouvel art. 6 : 0, 5, 10, 20 et 35 %)"
+        url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20Additionnel%20A-SA.1.06-09%20du%2022%20juin%202009,%20portant%20amendement%20de%20la%20D%C3%A9cision%20A-DEC-17-01-06.pdf
+      - titre: Règlement C/REG.1/06/13 du 21 juin 2013 portant liste des catégories de la nomenclature tarifaire et statistique du TEC de la CEDEAO
+        article: art. 1, 3 et 5 (listes annexées non reproduites dans le recueil)
+        lecture: recueil de l'ANAC (Burkina Faso), « Textes CEDEAO et UEMOA sur le commerce intra-régional », p. 124-125
+        url: https://anac.bf/wp-content/uploads/2026/02/Recueil_Textes-CEDEAO-et-UEMOA-sur-commerce-intra-regional.pdf
       - titre: Prélèvements communautaires (RS, PCS, PCC, PUA)
         url: https://www.douanes.ci/node/42571
+
+  - periode: depuis 2017 (nomenclature du système harmonisé 2017)
+    nature: >
+      Le tarif est refondu sur la version 2017 du système harmonisé, avec effet rétroactif au
+      1er janvier 2017 : annexe du règlement n° 02/97 modifiée (règlement n° 01/2019) et liste des
+      marchandises par catégorie (règlement n° 02/2019), sans changement des cinq taux. Édition du
+      17 janvier 2017 : 5 899 lignes tarifaires (85 à 0 %, 2 146 à 5 %, 1 373 à 10 %, 2 165 à 20 %,
+      130 à 35 %).
+    date_effet: "2017-01-01"
+    statut: verifie
+    textes:
+      - titre: Règlement n° 01/2019/CM/UEMOA du 21 juin 2019 modifiant l'annexe du règlement n° 02/97/CM/UEMOA portant adoption du TEC, sur la base du système harmonisé 2017
+        article: art. 1 et 2 (applicable à partir du 1er janvier 2017)
+        jo: Bulletin officiel de l'UEMOA n° 105, 2019, p. 5
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
+      - titre: Règlement n° 02/2019/CM/UEMOA du 21 juin 2019 portant définition de la liste des marchandises composant les catégories de la nomenclature tarifaire et statistique (SH 2017)
+        article: art. 1 à 3 (applicable à partir du 1er janvier 2017)
+        jo: Bulletin officiel de l'UEMOA n° 105, 2019, p. 6
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
+      - titre: Tarif extérieur commun de l'UEMOA, édition du 17 janvier 2017 (préface, p. 2-3)
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/tarif-exterieur-commun-de-luemoa-du-17-janvier-2017.pdf
 
   - periode: depuis le 1er juillet 2017
     id: pcs-2017
