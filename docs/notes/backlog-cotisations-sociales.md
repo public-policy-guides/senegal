@@ -158,9 +158,10 @@ maxi ; IPRES : quatre parts patronales et salariales) ; couverture 140/148 (ppg-
     apparaît.
   - [x] (27/12, openfisca-senegal#162, 0.29.25) Modèle : notes et références des 3 feuilles maladie à jour (décret
     75-895 et arrêté 2159 lus, J.O. 4447 et 6742 ; arrêtés de 1976 non trouvés). Aucune date ni valeur changée.
-  - [ ] Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → décision **Q235** (reco a : 1975-08-14,
-    décret 75-895 ; b : 1976-07-31 ; c : statu quo) ;
-    3 points valeur/date en écart, verrou d'accord relevé à 174/185 et 163/174 (27/12).
+  - [x] (Q235 a, 28/12 : openfisca-senegal#163, 0.29.26 ; instantané rafraîchi ; accord date 166/174, texte 149/149,
+    verrou relevé) Modèle : dates conventionnelles 1950-01-01 des 3 feuilles maladie → 1975-08-14 (décret 75-895,
+    valeurs fixées par arrêté conjoint non lu). En passant : 2 écarts de texte levés (arrêté 2159 lu sans suffixe de
+    service ; taux réduit de TVA 2011 relié au seul texte n° 1 de l'étape).
 - [x] (GUI-66, 27/12 : instantané complet sur openfisca-senegal 0.29.24 ; accord texte 145/145 ; SMIG : étapes `smig-1996#1` ; durée mensuelle datée au décret 96-154 au modèle, #160 ; 5 autres levés par core#314, références datées des feuilles d'un nœud) (Q165 b, 27/12 : rentes AT et régime complémentaire FNR reliés, 0.29.23, senegal#133 ; couverture 146/152) Rafraîchir tout l'instantané sur openfisca-senegal 0.29.23 (était 0.29.21) fait tomber 5 points « texte » hors cotisations
   (accises produits_petroliers 2013-01-04 ; réduction famille taux/min/max 2013-01-01 : référence portée par les
   feuilles, le modèle n'y cite plus d'acte au nœud ; capitaux mobiliers 1997 ; SMIG 1996 : l'étape cite aussi

@@ -177,3 +177,4 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
     valeurs: {"2011-01-01": 0.10, "2013-01-01": 0.10}
+    etapes: {"2011-01-01": taux-reduit-2011#1}

@@ -1,14 +1,22 @@
 _metadonnees:
   assurance-maladie.ipm_plafond:
     reference:
-    - Rapport de présentation du décret n° 2012-832 du 7 août 2012
-    - Arrêté interministériel n° 2159 du 18 février 2013, art. 5
+    - Rapport de présentation du décret n° 2012-832 du 7 août 2012, J.O. n° 6687 du
+      22-09-2012, p. 1177
+    - Arrêté interministériel n° 2159 du 18 février 2013, art. 5, J.O. n° 6742 du
+      03-08-2013, p. 679-680
   assurance-maladie.ipm_taux_minimal_employeur:
     reference:
-    - Décret n° 2012-832 du 07-08-2012 (IPM), art. 12 et 16
+    - Décret n° 2012-832 du 07-08-2012 (IPM), art. 12 et 16, J.O. n° 6687 du 22-09-2012,
+      p. 1179
+    - Arrêté interministériel n° 2159 du 18 février 2013, art. 5, J.O. n° 6742 du
+      03-08-2013, p. 679-680
   assurance-maladie.ipm_taux_minimal_salarie:
     reference:
-    - Décret n° 2012-832 du 07-08-2012 (IPM), art. 12 et 16
+    - Décret n° 2012-832 du 07-08-2012 (IPM), art. 12 et 16, J.O. n° 6687 du 22-09-2012,
+      p. 1179
+    - Arrêté interministériel n° 2159 du 18 février 2013, art. 5, J.O. n° 6742 du
+      03-08-2013, p. 679-680
   cotisations-sociales.at_taux_maximum:
     reference:
     - Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale, J.O. n°
@@ -1062,12 +1070,12 @@ _metadonnees:
     - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 369,
       J.O. n° 6706 du 31-12-2012, p. 1525 - https://www.dgid.sn/loi-reglement
 assurance-maladie.ipm_plafond:
-  '1950-01-01': 60000.0
+  '1975-08-14': 60000.0
   '2013-02-18': 250000.0
 assurance-maladie.ipm_taux_minimal_employeur:
-  '1950-01-01': 0.02
+  '1975-08-14': 0.02
 assurance-maladie.ipm_taux_minimal_salarie:
-  '1950-01-01': 0.02
+  '1975-08-14': 0.02
 cotisations-sociales.at_taux_maximum:
   '1973-08-04': 0.05
 cotisations-sociales.at_taux_minimum:
