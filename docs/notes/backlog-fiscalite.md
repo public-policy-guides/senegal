@@ -532,6 +532,11 @@ chiffrés par le crochet `scripts/encadres_montants.py` (`plan-macro.yml`, `guid
 - TVA `taux_reduit` : texte instituant le taux non retrouvé.
 Volet cotisations : `backlog-cotisations-sociales.md`, même date.
 
+- [x] (28/12, report core-uemoa, core#352) Douane, étape 2015 : elle citait le PDF du TEC UEMOA de 2017, qui ne
+  prouve que l'édition 2017. Elle cite désormais la déclaration d'Abuja du 15-12-2014 (date), l'acte additionnel
+  A/SA.1/06/09 (35 %) et le règlement C/REG.1/06/13 (catégories). Le règlement 06/2014 est seulement mentionné
+  (attesté). Nouvelle étape 2017 (SH 2017, règlements 01/2019 et 02/2019, BO UEMOA n° 105) avec le PDF de 2017.
+
 ## GUI-64 — dispositions à prouver (27/12, Q164 a)
 
 Niveau 2 calculé par les citations (`ppg-verification --provisions-csv`). Fait : 18 → 11 non prouvées, 4 → 7 chapitres

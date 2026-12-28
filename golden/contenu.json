@@ -331,12 +331,12 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "79f8ac1e0b2816693bf46f35c1c863dad4fc02b4",
-   "empreinte_cellules": "af6631935bdd2b56652eabaf16c756edaae3a192",
+   "empreinte": "b1e0773235ee93d0c3f192401c78bfe66ce9a2b8",
+   "empreinte_cellules": "c0ddfb7c5b7dc8b23e99e18c5e7f2001ee627b55",
    "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
    "figures": 1,
-   "mots_prose": 5565,
-   "n_cellules": 329,
+   "mots_prose": 5875,
+   "n_cellules": 332,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
