@@ -422,7 +422,7 @@ Reports :
   du 02-01-1999, p. 737-738 : barème de l'art. 112 vérifié sur l'image ; l'art. 3 (revenus perçus à compter du
   1er janvier 1999) nomme les art. 104 et 111, pas l'art. 112 — date 1999 du barème conventionnelle (alignée sur
   le plafond de l'art. 104). openfisca-senegal PR #139 → 0.29.6 (PyPI). J.O. 5742, 5838, 6203 et 6387 inscrits
-  dans `sources/citations-jo.yml` (PDF dans `corpus/national-sources/jo/`). Accord valeur 124/124, date 122/122, texte
+  dans `sources/citations-jo.yml` (PDF dans `corpus/senegal/jo/`). Accord valeur 124/124, date 122/122, texte
   116/116.
 - Fait (26/12) : droit proportionnel sur les salaires de l'ancien CGI (art. 111-I-1°) saisi dans le guide
   (`droit_proportionnel_salaires_seuil`, `droit_proportionnel_salaires_taux`) et daté dans le modèle : 0 % jusqu'à
@@ -574,12 +574,16 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   `ppg-catalog check` : senegal/corpus 732 binaires, 0 non catalogué, 0 absent.
 - Guide : `ppg-repath` (`--repo west-africa=senegal`, `--repo sources-afrique-ouest=senegal`), 60 citations dans
   17 fichiers ; 16 résidus = URL de l'ANSD, inchangés à raison ; agents reconfigurés ; `ppg-verify-all --no-render` OK.
+  Correctif (senegal, branche q262-repath-correctif) : `--repo` avait aussi réécrit 36 chemins de la copie locale du
+  guide (`corpus/senegal/jo/` et `corpus/senegal/textes/`, hors Git, 31 fichiers) vers un
+  `corpus/national-sources/{jo,textes}/` inexistant ; rétablis (25 `fichier_local` de citations-jo.yml tous présents).
   MANIFEST : sans objet (l'entrée `policy-guides-sources/senegal/corpus` couvre le nouveau dossier).
 - Reports : ancien chemin `west-africa/corpus/senegal` gardé jusqu'à la passe A et l'accord de l'auteur
   (suppression : roadmap). `src/reperes_senegal/jo_sn.py` : fait le 28/12 (Q278 a), défaut
   `$POLICY_GUIDES_SOURCES/senegal/corpus/official-gazettes/<année>/` (`dossier_jo`, tests/test_jo_sn.py).
-  `dgid-CGI-2025.pdf`, cité en `corpus/senegal/textes/` (droits-accises.yml, impot-revenu.yml), introuvable dans
-  ~/data : citation laissée telle quelle, à retrouver ou retirer. `west-africa/corpus` : 14 fichiers catalogués
+  `dgid-CGI-2025.pdf` est bien dans la copie locale du guide (`corpus/senegal/textes/`) : citation juste.
+  Copie locale `corpus/senegal/{jo,textes}` du guide (31 fichiers hors Git, hors ~/data) : à verser au dépôt de
+  sources pays (JO vers `official-gazettes`, textes vers `national-sources`), décision de roadmap. `west-africa/corpus` : 14 fichiers catalogués
   absents (cogneau/tunisie, faolex Côte d'Ivoire et Mali), sans lien avec ce lot.
 
 ## TXT-06 — corpus JO rangé dans le dépôt de sources du pays (28/12, Q188 a) : fait
