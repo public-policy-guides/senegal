@@ -576,8 +576,8 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   17 fichiers ; 16 résidus = URL de l'ANSD, inchangés à raison ; agents reconfigurés ; `ppg-verify-all --no-render` OK.
   MANIFEST : sans objet (l'entrée `policy-guides-sources/senegal/corpus` couvre le nouveau dossier).
 - Reports : ancien chemin `west-africa/corpus/senegal` gardé jusqu'à la passe A et l'accord de l'auteur
-  (suppression : roadmap). `src/reperes_senegal/jo_sn.py` écrit encore par défaut dans
-  `config.dossier_corpus("senegal", "jo")` (corpus west-africa) : à pointer vers `senegal/corpus/official-gazettes`.
+  (suppression : roadmap). `src/reperes_senegal/jo_sn.py` : fait le 28/12 (Q278 a), défaut
+  `$POLICY_GUIDES_SOURCES/senegal/corpus/official-gazettes/<année>/` (`dossier_jo`, tests/test_jo_sn.py).
   `dgid-CGI-2025.pdf`, cité en `corpus/senegal/textes/` (droits-accises.yml, impot-revenu.yml), introuvable dans
   ~/data : citation laissée telle quelle, à retrouver ou retirer. `west-africa/corpus` : 14 fichiers catalogués
   absents (cogneau/tunisie, faolex Côte d'Ivoire et Mali), sans lien avec ce lot.
