@@ -41,3 +41,7 @@ site/fr/**/.figcache/
 
 # cache d'exécution Quarto : non versionné, la CI rend à froid (règle du socle, 23/12/2026)
 **/_freeze/
+
+# sorties locales de ppg-verify-all et du corpus (jamais versionnées)
+figures-denominateurs.csv*
+corpus_cache.db
