@@ -35,7 +35,7 @@ import openpyxl
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-DEFAUT = SOURCES / "west-africa" / "corpus" / "senegal" / "ansd"
+DEFAUT = SOURCES / "senegal" / "corpus" / "national-sources" / "ansd"
 
 
 def _annees(ligne) -> dict[int, int]:

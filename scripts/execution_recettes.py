@@ -44,7 +44,7 @@ DETAIL = "sn-execution-recettes-detail"
 
 def dossier_pdf() -> Path:
     base = os.environ.get("POLICY_GUIDES_SOURCES") or str(Path.home() / "data" / "policy-guides-sources")
-    return Path(os.path.expanduser(os.path.expandvars(base))) / "west-africa" / "corpus" / "senegal"
+    return Path(os.path.expanduser(os.path.expandvars(base))) / "senegal" / "corpus" / "national-sources"
 
 
 DOCS = {

@@ -27,7 +27,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()
-PDF = SOURCES / "west-africa" / "corpus" / "senegal" / "sn-developpements-economiques-recents-2026-04.pdf"
+PDF = SOURCES / "senegal" / "corpus" / "national-sources" / "sn-developpements-economiques-recents-2026-04.pdf"
 PAGE = 56
 ANNEES = [str(a) for a in range(2019, 2025)]
 LIGNES = {  # libellé imprimé -> série du cache

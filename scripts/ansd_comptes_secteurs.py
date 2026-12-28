@@ -25,7 +25,7 @@ RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 CTRL = RACINE / "data" / "controles"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()
-DEFAUT = SOURCES / "west-africa" / "corpus" / "senegal" / "ansd"
+DEFAUT = SOURCES / "senegal" / "corpus" / "national-sources" / "ansd"
 EN_TETE = ["periode", "valeur", "base", "source", "code", "operation", "compte", "cote", "statut", "unite",
            "feuille", "ligne", "code_imprime"]
 SECTEURS = {"S1": "s1", "S11": "s11", "S12": "s12", "S13": "s13", "S14": "s14", "S15": "s15", "S2": "s2"}

@@ -42,7 +42,7 @@ RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 CONTROLES = RACINE / "data" / "controles"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()
-DEFAUT = SOURCES / "west-africa" / "corpus" / "senegal" / "undata"
+DEFAUT = SOURCES / "senegal" / "corpus" / "national-sources" / "undata"
 URL = "https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a686"
 
 # Années de base : colonne « Base Year » de la table 1.2 (20 : 1977, 30 : 1987, 100 : 1999, 1000 : 2014).
