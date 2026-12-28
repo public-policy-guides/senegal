@@ -575,7 +575,12 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - `gazette.sqlite` refait avec core fe3abcd (4 079 textes, 1 542 fascicules dont 690 locaux) ; ancien gardé en
   `gazette.sqlite.prec-20261228T1305`. Décret 75-455 : trouvé par `75455` (sommaire OCR sans tiret) et par motif
   (« employeurs », decret, 1975 : rang 1) ; `gazette_fulltext` « 75-455 » : JO 4422, pdf 13 (= guide).
-- Reports : 18 JO copiés restent `scan_sans_texte` (OCR à lancer, un à la fois) ; JO-5741 sans URL ; URL des 9 textes
+- 28/12 après-midi (TXT-10 B, core#387, senegal#159) : OCR des 18 scans fait (322 p., 18 indexés, 0 illisible) ;
+  catalogue refait (4 152 textes, 13 061 pages ; ancien en `gazette.sqlite.prec-20261228T1436`) ; « 75-455 » trouve
+  « 75455 » ; plein texte 75-455 : pdf 2 (sommaire) puis 13 (corps). Restent : arrêté 034269 sans page (sommaire
+  « à relire ») et introuvable par « portant application » (césure « applica- : tion » non recollée) ; JO 4713 daté
+  1979-07-18 au catalogue contre 13/07 au nom du fichier.
+- Reports (avant OCR) : 18 JO copiés restaient `scan_sans_texte` ; JO-5741 sans URL ; URL des 9 textes
   inconnues ; `gazette_search` « 75-455 » ne trouve pas « 75455 » (normaliser le numéro : core) ; suppression de la
   copie du guide : question à part (roadmap).
 
