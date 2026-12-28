@@ -20,7 +20,7 @@ anciennes séries **brutes**, en valeur (table 1.1) et en volume (table 1.2), (c
   tranché (backlog-plan-comptes-nationaux.md).
 
 Les pages UNdata sont lues dans le corpus régional (lecture seule) :
-`${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/undata/undata-sna-g101-c686-pNN.html`.
+`${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/undata/undata-sna-g101-c686-pNN.html`.
 
 Lecture, contrôles et normalisation : module partagé `ppg_core.undata_pib` (ppg-core, repris du dépôt régional UEMOA 0.8.0, même sortie
 octet par octet que l'ancienne version locale) ; seul le diagnostic de raccord (`ppg_core.splice`) reste ici.

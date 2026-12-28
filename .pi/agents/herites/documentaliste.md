@@ -16,7 +16,7 @@ Dépôt : `reperes-socio-fiscaux-senegal`. Ne modifie aucun fichier du site ; re
    `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section `senegal` : sites, statuts,
    accès, blocages ; `grep -n -A12 '<mot-clé>'`). Un statut `annonce` n'est pas une lecture.
 2. **Corpus** : JO `${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes` (`docs/notes/corpus-jo.md`, `sources/citations-jo.yml`) ;
-   autres PDF dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/` (lois de finances, dette,
+   autres PDF dans `${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/` (lois de finances, dette,
    Cour des comptes, ANSD) : à consulter avant de retélécharger.
 3. **Notes** : `docs/notes/` du dépôt (dépouillements, plans, antécédent colonial de l'IR, comptes
    nationaux, cotisations) et `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/ansd-*.md`. Lis la note

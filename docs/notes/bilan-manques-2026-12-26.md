@@ -28,7 +28,7 @@ Du présent vers le passé. Pour chaque période : ce qui manque au **guide** (r
 
 Lus : LF 2024 (loi 2023-18, J.O. 7687), LF 2025 (loi 2025-02), loi 2025-17 du 27-09-2025 (J.O. 7853 du
 02-10-2025, pp. 1273-1274, effet 04-10-2025), LF 2026 (loi 2025-19, J.O. 7873) ; projet de LFR 2026, PLF 2027,
-DPBEP 2027-2029, rapport annexé à la LFI 2026 (corpus `west-africa/corpus/senegal`). Statut : « vérifié » = lu
+DPBEP 2027-2029, rapport annexé à la LFI 2026 (corpus `senegal/corpus/national-sources`). Statut : « vérifié » = lu
 dans la loi publiée ; « projet » = PLFR/PLF non voté (rien à créer).
 
 | Impôt | 2024-2026 | Statut | Modèle (openfisca-senegal 0.29.18) |

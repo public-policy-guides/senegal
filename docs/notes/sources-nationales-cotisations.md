@@ -53,12 +53,12 @@ présentaient encore la loi 73-37 comme base en vigueur : corrigé (`index.qmd`,
 2. **Web national** (requêtes espacées d'au moins 3 s) :
    - **vie-publique.sn**, dossier de la loi 73-37 (un seul PDF de 5,6 Mo, 25 p. : exposé des motifs,
      rapport de l'intercommission, puis **JO n° 4308 numéro spécial du 4 août 1973**, p. 1565-1578).
-     Copie locale non versionnée : `corpus/senegal/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf`
+     Copie locale non versionnée : `corpus/national-sources/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf`
      (sha256 491501ba…25b5145c). OCR bruité : n° du JO, art. 137, 142, 143 **vérifiés à l'œil sur
      l'image** (150 dpi).
    - **online.secusociale.sn** (portail « Ndamli » commun CSS-IPRES) : application monopage ; le
      contenu est dans `main.c3a539d9523fb075.js` (sha256 b0045a36…ad4c1, copie dans
-     `corpus/senegal/textes/`). Rubriques « Le plafond de cotisations », « Le taux de
+     `corpus/national-sources/textes/`). Rubriques « Le plafond de cotisations », « Le taux de
      cotisations », « Les allocations familiales ». Une **coquille** dans l'un des deux blocs :
      « 5,4 % » pour la part salariale du régime général (5,6 % dans l'autre bloc et dans l'exemple
      chiffré 360 000 × 5,6 % = 20 160) ; 5,6 % retenu, recoupé par le JO 7279.

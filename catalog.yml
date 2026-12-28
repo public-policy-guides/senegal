@@ -157,7 +157,7 @@
       url: https://www.economie.gouv.sn/sites/default/files/2026-04/SENEGAL_Developpements_economiques_recents_et_Perspectives.pdf
       consulte_le: 2026-12-26
   caveats:
-    - 'Instantané data/seriescache/sn-mfb-tofe-depenses.csv, écrit par scripts/mfb_tofe.py (corpus west-africa/corpus/senegal/sn-developpements-economiques-recents-2026-04.pdf). Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement (2025e, LFI et projections laissées).'
+    - 'Instantané data/seriescache/sn-mfb-tofe-depenses.csv, écrit par scripts/mfb_tofe.py (corpus senegal/corpus/national-sources/sn-developpements-economiques-recents-2026-04.pdf). Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement (2025e, LFI et projections laissées).'
     - 'Série d''un seul millésime, cohérente en interne (recettes − dépenses = solde imprimé à ±1 près, sauf 2021 : −2 088 calculé contre −2 067 imprimé, écart du document ; tests/test_mfb_tofe.py). Ne se raccorde pas à l''ancien TOFE d''EDEN (2019 : 4 659 contre 3 326 pour D2) : rupture en 2019 (décision Q119, backlog-plan-comptes-nationaux.md).'
 
 - id: sn.mfb_tofe_recettes
@@ -170,7 +170,7 @@
       url: https://www.economie.gouv.sn/sites/default/files/2026-04/SENEGAL_Developpements_economiques_recents_et_Perspectives.pdf
       consulte_le: 2026-12-26
   caveats:
-    - 'Instantané data/seriescache/sn-mfb-tofe-recettes.csv, écrit par scripts/mfb_tofe.py (corpus west-africa/corpus/senegal/sn-developpements-economiques-recents-2026-04.pdf). Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement (2025e, LFI et projections laissées).'
+    - 'Instantané data/seriescache/sn-mfb-tofe-recettes.csv, écrit par scripts/mfb_tofe.py (corpus senegal/corpus/national-sources/sn-developpements-economiques-recents-2026-04.pdf). Valeurs lues, à l''unité ; années réalisées 2019-2024 seulement (2025e, LFI et projections laissées).'
     - 'Série d''un seul millésime, cohérente en interne (recettes − dépenses = solde imprimé à ±1 près, sauf 2021 : −2 088 calculé contre −2 067 imprimé, écart du document ; tests/test_mfb_tofe.py). Ne se raccorde pas à l''ancien TOFE d''EDEN (2019 : 4 659 contre 3 326 pour D2) : rupture en 2019 (décision Q119, backlog-plan-comptes-nationaux.md).'
     - 'Dénominateur recettes_publiques de plan-macro.yml à partir de 2019 (décision Q120 A, 27/12) ; sn.tofe_recettes (EDEN) jusqu''en 2018. Les deux concordent à ≤ 2,2 % en 2019-2023 (2 789,1/2 789 ; 2 842,7/2 820 ; 2 979,4/3 045 ; 3 469/3 469 ; 3 859,8/3 860).'
 
@@ -365,7 +365,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s1-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s1-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -382,7 +382,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s11-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s11-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -399,7 +399,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s12-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s12-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -416,7 +416,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s13-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s13-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -433,7 +433,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s14-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s14-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -450,7 +450,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s15-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s15-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'
@@ -467,7 +467,7 @@
       url: https://www.ansd.sn/Indicateur/comptes-nationaux-du-senegal-base-2021
       consulte_le: 2026-12-22
   caveats:
-    - 'Instantané data/seriescache/sn-ansd-s2-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/senegal/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
+    - 'Instantané data/seriescache/sn-ansd-s2-base2014.csv (format long : une ligne par opération et par année, colonnes code SCN 2008, operation, compte, cote, feuille, ligne), écrit par scripts/ansd_comptes_secteurs.py depuis cn-secteurs-institutionnels-sn.csv (sources-afrique-ouest/corpus/national-sources/ansd/). Un seul millésime (24/12/2024) ; les millésimes de mai 2022 et sept. 2023 ne diffèrent pas sur les valeurs monétaires.'
     - 'Base 2014 : jamais raccordée à la base 2021 (sn.ansd_agregats_base2021), qui ne publie pas de comptes par secteur. Pas de comptes financiers ni de bilans.'
     - 'Codes imprimés « D41 », « D42 » normalisés en D.41, D.42 (colonne code_imprime). Postes S1 : B*.1 = PIB, D21-D31 = taxes nettes sur les produits.'
     - 'Contrôles (data/controles/ansd-comptes-secteurs-controles.csv) : équilibres ressources-emplois par compte, sous-totaux, S1 = S11+…+S15, B.6 = B.5 + reçus − versés, B.9 S1 + B.9 S2 = 0 : tous exacts, sauf S15 exploitation 2020 (B.2 imprimé +174 millions, incohérence de la publication : data/controles/ansd-comptes-secteurs-exceptions.csv).'

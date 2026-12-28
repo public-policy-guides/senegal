@@ -8,7 +8,7 @@
 #              | bloque (introuvable en ligne)
 # Recherche locale effectuée le 2026-11-28 (~/projets, ~, motifs *jo*.pdf, JO-*, corpus/,
 # PDFs-*, vie-publique*) : seul fascicule sénégalais présent = JO n° 7932 du 18-09-2026
-# (corpus/senegal/jo/), non cité. Les Jo05476/Ja06706/Ja07533 de PDFs-legislation-tunisie
+# (corpus/national-sources/jo/), non cité. Les Jo05476/Ja06706/Ja07533 de PDFs-legislation-tunisie
 # sont des JORT tunisiens homonymes, écartés.
 # 2026-12-02 : vérification outillée via `ppg-corpus verify` (champ `statut`, aligné ici sur
 # `statut_corpus`). JO 5476 INTROUVABLE sur vie-publique.sn (absent du listing 1992 — 54 numéros,
@@ -353,7 +353,7 @@ citations:
     (PF 6 %), art. 143 (AT/MP 1, 3 et 5 % selon le barème annexé)'
   cite_par:
   - site/fr/cotisations-sociales/_css.qmd:45,66,79,99
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
   sha256: 491501ba45a87aceb62232be010df9ab297b333ab8f4cccc88cffa6f25b5145c
   statut_corpus: verifie
   statut: verifie
@@ -395,7 +395,7 @@ citations:
   cite_par:
   - dispositifs/smig.yml
   - data/smig.csv
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/JO-7183-du-01-juin-2019.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/JO-7183-du-01-juin-2019.pdf
   sha256: 977eefea94eb61a75c44cacfeab0ad523b7c361c918c45ccd8211bf537455a4e
   statut_corpus: verifie
   statut: verifie
@@ -515,7 +515,7 @@ citations:
     45 000 -> 60 000 F, taux 5,2 % -> 6 %, suppression de l''allocation de 7 800 F)'
   cite_par:
   - dispositifs/prestations-familiales.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/loi-73-37-du-31-juillet-1973-code-securite-sociale.pdf
   sha256: 491501ba45a87aceb62232be010df9ab297b333ab8f4cccc88cffa6f25b5145c
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -595,7 +595,7 @@ citations:
   cite_par:
   - dispositifs/taxe-fonciere.yml
   - dispositifs/impot-revenu.yml (art. 20, art. 54-III du CGI, p. 341)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/vp-loi-2018-10-11018.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/vp-loi-2018-10-11018.pdf
   sha256: 31f3aaa4499741272e34eba48b2a04f53cddea46df42d2b5761bedb2be27e2e0
   statut_corpus: a_telecharger
   statut: verifie
@@ -603,7 +603,7 @@ citations:
   page_jo: 340 (pdf 2), 350-351 (pdf 12-13), 359 (pdf 21)
   verifie_le: '2026-12-03'
   note: 'Fascicule hors corpus moissonné (2018), téléchargé le 2026-12-03 depuis vie-publique.sn
-    (doc. 11018, 21 p., texte natif) dans corpus/senegal/textes/. Le doc. 6142 (dossier
+    (doc. 11018, 21 p., texte natif) dans corpus/national-sources/textes/. Le doc. 6142 (dossier
     parlementaire scanné, 114 p., sha256 b1d3483a…46df) n''a pas été lu.'
 - jo_numero: 7280
   jo_date: 2020-03-10
@@ -674,7 +674,7 @@ citations:
     exposé des motifs ; rapport de commission (« passés de 15 % à 10 % » en 2012)'
   cite_par:
   - dispositifs/droits-enregistrement.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/vp-loi-2015-06.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/vp-loi-2015-06.pdf
   sha256: 7eda721a8c75eacd4e2420088e4ae63abf87579a2f1b322294e28e6d502ba2b6
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -713,7 +713,7 @@ citations:
     5 %), 51 (art. 434, 50 %), 59 (art. 431, 15 %/10 %)'
   cite_par:
   - dispositifs/droits-accises.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/vp-loi-2018-10-11018.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/vp-loi-2018-10-11018.pdf
   sha256: 31f3aaa4499741272e34eba48b2a04f53cddea46df42d2b5761bedb2be27e2e0
   statut_corpus: a_telecharger
   statut: verifie
@@ -992,7 +992,7 @@ citations:
     50 %/10 %, cotisation 6 % = 2,4 + 3,6, entrée en vigueur 1er juillet 2018)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/textes/vp-loi-2018-12-6377.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/textes/vp-loi-2018-12-6377.pdf
   sha256: 37640093643257b39c922c2c36826f038445ec52f3cc728fe8ba03dccd1b77c1
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1011,7 +1011,7 @@ citations:
   cite_par:
   - dispositifs/impot-revenu.yml (étape pensions-1996)
   - dispositifs/impot-revenu.yml (étape capitaux-1997, art. 3 et 4 al. 2)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5742-du-10-mai-1997.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-5742-du-10-mai-1997.pdf
   sha256: 2659fc45866ab4f1ac6a41ec9897a79bec1f5670501cdb3ecd5b085dd278cbe6
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1027,7 +1027,7 @@ citations:
     art. 3 (art. 104 et 111 applicables aux revenus perçus à compter du 1er janvier 1999)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape cgi-1992, texte 2)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5838-du-02-janvier-1999.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-5838-du-02-janvier-1999.pdf
   sha256: afb833f77685edd0e16ffa08f6e8a7e9f01d34c124bc273437fbaac4b60d73f2
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1043,7 +1043,7 @@ citations:
     1er janvier 2005)'
   cite_par:
   - dispositifs/impot-revenu.yml (étapes cgi-1992 et salaires-2005)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6203-du-29-janvier-2005.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6203-du-29-janvier-2005.pdf
   sha256: f659387d9caeb72a35af8d69a665877dc24962203bd9138353e12925c8c0b38a
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1059,7 +1059,7 @@ citations:
     1er janvier 2008)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape quotient-2008)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6387-du-21-janvier-2008.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6387-du-21-janvier-2008.pdf
   sha256: efe1ce44ae85e5a976ee6b96aad62792af74a9a8c047d67f912e249b8d3f0d4c
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1075,7 +1075,7 @@ citations:
     à partir du 1er janvier 1994)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape retenue-1995)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5619-du-04-fevrier-1995.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-5619-du-04-fevrier-1995.pdf
   sha256: 1c815f975d689be5cceef859b296478d3e7a8435f74c70f3c4289b538346788f
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1092,7 +1092,7 @@ citations:
     art. 5 (applicable à compter du 1er janvier 1997)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape capitaux-1997)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-5778-du-27-decembre-1997.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-5778-du-27-decembre-1997.pdf
   sha256: f8dfad920299b45dae214e91c312b01cbb8a4fb94ef0e5b0f5bfe02d89e7b328
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1111,7 +1111,7 @@ citations:
     fixé à 18 % ») ; exposé des motifs (taux unique entre 15 et 20 %, directive UEMOA)'
   cite_par:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6007-du-18-septembre-2001.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6007-du-18-septembre-2001.pdf
   sha256: b04a75de0fcd42589206b16324149dbc1ac831ee94b3bc219952c7e387678b61
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1127,7 +1127,7 @@ citations:
     et B) et 77 quater (revendeurs mixtes au tarif B)'
   cite_par:
   - dispositifs/impot-revenu.yml (étape cgu-2007)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6291-du-05-aout-2006.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6291-du-05-aout-2006.pdf
   sha256: 08a6f0f9a2e5be8a0886d3ec385a6e5c9df81d088c64cac90a16d741a59d5b5b
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1159,7 +1159,7 @@ citations:
   cite_par:
   - dispositifs/impot-societes.yml (étape lfr-2026)
   - dispositifs/droits-enregistrement.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/sn-decret-2026-2416-lfr-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-decret-2026-2416-lfr-2026.pdf
   sha256: b08bfb25a9d0202cd0fd1cd5f58fe8e99c5a6d7f0c23b310d2ad00609fb82d22
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1175,7 +1175,7 @@ citations:
     (septembre 2026)
   cite_par:
   - dispositifs/pib.yml (étape base 2021)
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/ansd/Note_Analyse_Retropolation_MAJ-1_26-09-2026.pdf
   sha256: ee6452df0a7258049e8b7bc40045f1d6aa55f3ec4f0521d70f256efc6978b8bb
   statut_corpus: verifie
   statut: verifie
@@ -1189,7 +1189,7 @@ citations:
     les principaux changements et leurs impacts sur le PIB (décembre 2018)"
   cite_par:
   - dispositifs/pib.yml (étape base 2014)
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/senegal/ansd/Notes-changements-CN-12-2018-bis-1.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/ansd/Notes-changements-CN-12-2018-bis-1.pdf
   sha256: 75c72c96abadcc48e14c4abf33447ca7c5adedbc098f24450f08629ad89c80a8
   statut_corpus: verifie
   statut: verifie
@@ -1208,7 +1208,7 @@ citations:
   cite_par:
   - site/fr/cotisations-sociales/_ipm.qmd
   - dispositifs/assurance-maladie.yml (étapes ipm-1975, ipm-2012, ipm-2013)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6687-du-22-septembre-2012.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6687-du-22-septembre-2012.pdf
   sha256: 176c9d24df15779742b64860f9eeb7cecd868d549d1f1ac44f4195333facec81
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1226,7 +1226,7 @@ citations:
   - site/fr/cotisations-sociales/_ipm.qmd
   - dispositifs/assurance-maladie.yml (étape ipm-1975)
   - dispositifs/retraites.yml (étape ipres-1975)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4419-du-28-avril-1975.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-4419-du-28-avril-1975.pdf
   sha256: 9fa46efd9408a7a9e15dc40948d6b9e0bac93dd093ec80501aef51aed5ca41cd
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1243,7 +1243,7 @@ citations:
   cite_par:
   - site/fr/cotisations-sociales/_ipm.qmd
   - dispositifs/assurance-maladie.yml (étape ipm-1975)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4447-du-27-septembre-1975.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-4447-du-27-septembre-1975.pdf
   sha256: 838af93c67cbf337011fce9feea7540de13b6a7b0dee55f51e5f447bcc21259d
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1261,7 +1261,7 @@ citations:
   cite_par:
   - site/fr/cotisations-sociales/_ipm.qmd
   - dispositifs/assurance-maladie.yml (étape ipm-2013)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6742-du-03-aout-2013.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6742-du-03-aout-2013.pdf
   sha256: 8144cb2541666590fc6e2adfd8c4dbb739e7f36ac16520322732d5751d63d01f
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1277,7 +1277,7 @@ citations:
     1er janvier 1975)'
   cite_par:
   - dispositifs/retraites.yml (étape ipres-1975)
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4422-du-17-mai-1975.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-4422-du-17-mai-1975.pdf
   sha256: 3c7c840a893a237e0f1c6cea489f3d89fabeddfb49d1fea2bcb60015b856cba4
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1294,7 +1294,7 @@ citations:
   cite_par:
   - dispositifs/tva.yml
   - site/fr/fiscalite/index.qmd
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4713-du-13-juillet-1979.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-4713-du-13-juillet-1979.pdf
   sha256: c9dd8520d6d55cdeba8ed0204b22abf400ce4397f9558b8d0ac06fbd5d0546b0
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1309,7 +1309,7 @@ citations:
     (contribution de 20 %)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-4852-du-22-aout-1981.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-4852-du-22-aout-1981.pdf
   sha256: caacd60b777d1f6418321bcb1285a493fcba6c51087a3a1300f636cede09441e
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1324,7 +1324,7 @@ citations:
     loi n° 2002-09 du même jour (âge de la retraite des fonctionnaires porté à 60 ans)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6038-du-23-mars-2002.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6038-du-23-mars-2002.pdf
   sha256: 83fe87a8d40ac314c3abe58c39984bc7fd472b9470f52612d2287e42ba6ed31c
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1339,7 +1339,7 @@ citations:
     fixé à 60 ans, anticipation dès 55 ans) ; art. 2 (effet à la date de signature)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6847-du-02-mai-2015.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6847-du-02-mai-2015.pdf
   sha256: 9a50c62743ee1357490d9bb0a25e5953240d69cbe1ee635c4465406c16c119db
   statut_corpus: scan_sans_texte
   statut: verifie
@@ -1355,7 +1355,7 @@ citations:
     sans coefficient de réduction pour inaptitude ou emploi pénible) ; art. 2 (effet à la date de signature)'
   cite_par:
   - dispositifs/retraites.yml
-  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/senegal/jo/JO-6959-du-27-aout-2016.pdf
+  fichier_local: /home/benjello/projets/public-policy-guides/senegal/corpus/national-sources/jo/JO-6959-du-27-aout-2016.pdf
   sha256: 6daa92a132d948ab45b255564381dcef09abab1482199b8ceca1142b7521723f
   statut_corpus: scan_sans_texte
   statut: verifie
