@@ -68,6 +68,8 @@ Pistes d'un tiers (SSA, Social Security Programs Throughout the World, non citab
   texte (faux positifs : prix plafond des hydrocarbures 6171, 6086, 6087, 6096, 6099). Couverture : 6081-6198 sauf
   6130, 6149, 6151 (sans PDF). Restent : J.O. 2005 (2 250 F), 2002 et 1994-2001 (7 %), texte intégral des décrets
   2004. Rendement nul sur deux lots : en sommeil.
+  29/12 : repasse indépendante du lot 2 (75 PDF, doublons du site compris, OCR p. 1-2) : même résultat, aucun
+  texte CSS/PF (faux positif SIPRES, J.O. 6189). Ne pas relancer : piste close pour les sommaires 2003-2004.
   Lot 3 du 28/12 (J.O. 2005, n° 6199-6257 sauf 6231 absent du listing, sommaires p. 1-3) : AUCUN texte sur
   l'allocation 2 250 F, le plafond ni le taux PF (faux positifs : prix plafond, régies, nominations d'inspecteurs).
   Pistes non suivies : 2006-2007, actes CSS (conseil d'administration, circulaire), plein texte mars-juin 2005,
