@@ -46,7 +46,7 @@ retours attendus sont détaillés dans [Contribuer](contribute.qmd) et
 
 Ce guide est rédigé et programmé avec l'aide d'agents d'intelligence artificielle, sous la direction de son auteur.
 Les chiffres et les références juridiques renvoient à des sources conservées. Les textes qui n'ont pas encore été
-relus par un humain sont signalés comme premiers jets. Voir la [politique d'usage de l'IA](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+relus par un humain sont signalés comme premiers jets. Voir la [politique d'usage de l'IA](https://public-policy-guides.github.io/ai-policy.fr.html).
 
 ## Licence et citation
 
