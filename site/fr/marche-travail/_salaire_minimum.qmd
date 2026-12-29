@@ -13,12 +13,13 @@ Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal 
 ## Le montant dans le temps
 
 ::: {.callout-tip title="Quelle date retenir pour lire les montants ?"}
-Pour connaître le taux applicable à un mois donné, cherchez la **date d'effet**. La date de
-signature indique quand le texte a été signé ; la date de publication, quand il a paru au
-*Journal officiel*. Ces trois dates peuvent différer. Exemple : le décret n° 96-154 a été signé le
-19 février 1996 et publié le 24 février au *Journal officiel* n° 5676, pages 99 et 100, mais son
-article 6 fixe la date d'effet au 1er janvier 1996 [@decret96-154]. Pour janvier 1996, on lit donc
-la période qui commence en janvier 1996.
+Un décret peut paraître après la date à laquelle il s'applique. Le décret n° 96-154 a été signé le
+19 février 1996 et publié le 24 février au *Journal officiel* n° 5676 (pages 99 et 100), mais son
+article 6 le rend applicable dès le **1er janvier 1996** [@decret96-154]. Le salaire de janvier 1996 se
+lit donc au nouveau taux, 209,10 F de l'heure.
+
+Pour un mois donné, retenez la **date d'effet** : c'est elle qui ouvre chaque période du graphique ci-dessous
+et de son onglet Données, non la date de signature ni celle de publication.
 :::
 
 ```{python}
