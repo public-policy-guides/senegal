@@ -566,6 +566,22 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
     4470 parcourus sans résultat ; corps des 4469-4490 à lire) ; arrêté n° 3043 du 09-03-1978 (statuts
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.
+  - Passe catalogue (29/12, `gazette.sqlite` du 28/12, 4 152 textes ; `gazette_search` / `gazette_fulltext`) : les
+    trois restes sont **indécidables par le catalogue**, qui n'a aucun fascicule (ni local ni distant) pour 1976-1978,
+    2011, 2014, 2017 et 2018 (2010 : 57 dont 1 local ; 2016 : le seul 6959).
+    - Décret 76-17 : search « 76-17 » (tous ans : 7 bruits 2022-2023), « IPRES » (decret, 1976), « retraite »
+      (1976) : 0 ; fulltext « 76-17 » (1976-1977) : 0, « décret n° 76-17 » (tous ans : bruits 2026, loi 76-67 et
+      loi 64-46), « Institution de Prévoyance Retraite » (1976) : 0, « article 21 du décret n° 75-455 » (1975-1977) :
+      seul le sommaire du J.O. 4422 ; search « 3043 » (1977-1979, arrêté de 1978) : 0.
+    - Délai de stage 2017 : search « IPRES » (2013-2026), « stage » (arrete) : 0 ; fulltext « délai de stage »
+      (2015-2019) : 0, (tous ans) et « stage préalable » : seulement la loi 2026-19 (J.O. 7932, art. 215,
+      p. 1707 : 120 mois ou 1 000 points), déjà citée par l'étape 2026.
+    - Taux réduit 2011 : search « taux réduit » (2010-2012), « 2011-16 », « loi de finances 2011 » (loi) : 0 ;
+      « 2010-16 » : 3 bruits ; fulltext « taux réduit », « taux réduit de 10 », « hébergement et de restauration »
+      (2009-2013) : seulement le CGI 2012 (J.O. 6706, art. 369, pdf 82), déjà cité ; « directive n° 02/2009 » :
+      seulement des J.O. 2022-2025.
+    - Suite possible : collecter les J.O. de 1976-1978, 2011 et 2016-2018 (`ppg-corpus` probe puis download), les
+      océriser et refaire le catalogue ; décision de roadmap.
 
 ## TXT-10 — copie locale du guide versée au dépôt de sources, catalogue JO refait (28/12) : PR ouverte
 
