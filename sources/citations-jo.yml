@@ -1285,6 +1285,23 @@ citations:
   page_jo: 627-628
   verifie_le: '2026-12-27'
   note: Absent du sommaire de la p. 1 ; texte lu sur l'image (TXT-28).
+- jo_numero: 4480
+  jo_date: 1976-03-20
+  url: https://www.vie-publique.sn/docs/52f6b49a-6389-4361-b0e3-5c1832acbb1d/JO-4480-du-20-mars-1976.pdf
+  texte_cite: 'Décret n° 76-017 du 9 janvier 1976 abrogeant et remplaçant les articles 11 et 21 du décret
+    n° 75-455 du 24 avril 1975 : art. 21 nouveau (entrée en vigueur le 1er janvier 1976), art. 11 nouveau
+    (participation au fonds collectif : majoration de 150 % sur un an, payable en quatre ans)'
+  cite_par:
+  - dispositifs/retraites.yml (étape ipres-1975)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/1976/JO-4480-du-20-mars-1976.pdf
+  sha256: 4af284bbdc5c423b2c287a2701e634baddac9bad26f27224a62e6c805e4f227a
+  statut_corpus: indexe_ocr
+  statut: verifie
+  page_constatee: 18-19
+  page_jo: 422-423
+  verifie_le: '2026-12-29'
+  note: Titre au sommaire de la p. 1 (« Décret n° 76-017 … 422 ») ; texte lu sur l'OCR, art. 21 vérifié sur l'image
+    de la p. 423 (TXT-28).
 - jo_numero: 4713
   jo_date: 1979-07-13
   url: https://www.vie-publique.sn/docs/f92e8f7c-9136-40e9-aa96-48c9875117cf/JO-4713-du-13-juillet-1979.pdf
