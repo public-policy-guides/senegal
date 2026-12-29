@@ -50,5 +50,6 @@ Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménage
 
 - [Contribuer](contribute.html)
 - [Comment ce guide est vérifié](verification.html)
+- [À propos de ce guide](a-propos.html)
 
 :::
