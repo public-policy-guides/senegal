@@ -12,7 +12,7 @@ id: retraites
 titre: Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)
 etapes:
   # ------------------------------------------------------------------ IPRES (salariés)
-  - periode: 1958 - 1975 (IPRAO, puis IPRES et régime des cadres)
+  - periode: 1958 - 1976 (IPRAO, puis IPRES et régime des cadres)
     regime: salariés du secteur privé
     nature: >
       Régime conventionnel de retraite de l'IPRAO (27 mars 1958, AOF) ; mise en place du régime
@@ -23,16 +23,20 @@ etapes:
       au moins un an » (art. 1), le confie à une institution de prévoyance sociale (art. 2),
       plafonne le taux de la cotisation de base à 9 % (art. 8), reprend les prestations des
       « règlements de retraites conventionnels en vigueur » (art. 12) et entre en vigueur le
-      1er janvier 1975 (art. 21, remplacé par le décret n° 76-17 du 9 janvier 1976, dont le texte
-      n'est pas établi ici). La
+      1er janvier 1975 (art. 21). Le décret n° 76-017 du 9 janvier 1976 (rapport de présentation :
+      « malencontreuse erreur de frappe », la loi n'étant applicable que depuis sa publication du
+      28 avril 1975) remplace l'art. 21 : entrée en vigueur au 1er janvier 1976 ; il remplace aussi
+      l'art. 11 (participation des employeurs nouvellement affiliés au fonds collectif : majoration
+      de 150 % de la cotisation totale sur un an, payable en quatre ans). La
       chronologie antérieure (IPRAO, 1958 ; régime des cadres, 1973) repose sur le portail
       national CSS-IPRES ; les paramètres (âge, valeur du point) relèvent des règlements
       intérieurs de l'IPRES (étape suivante).
-    # TODO : décret 76-17 (J.O. 1976) à lire : sommaires des J.O. 4466-4484 et corps du n° 4470 parcourus sans
-    # résultat (titre connu par NATLEX seulement) ; corps des J.O. 4469-4490 à lire. Arrêté n° 3043 du 9 mars 1978
-    # (statuts et règlements intérieurs de l'IPRES) à localiser.
+    # Décret 76-017 trouvé le 29/12 (TXT-28) par l'OCR des corps des J.O. 4469-4490 : J.O. 4480, p. 422-423.
+    # TODO : arrêté n° 3043 du 9 mars 1978 (statuts et règlements intérieurs de l'IPRES) à localiser.
     id: ipres-1975
-    date_effet: "1975-04-03"
+    # Date : entrée en vigueur du décret 75-455 au 1er janvier 1976 (art. 21 remplacé par le décret 76-017 ;
+    # « 1975 » était une erreur de frappe, corrigée). Décision roadmap du 29/12 (suivre le texte).
+    date_effet: "1976-01-01"
     statut: verifie
     textes:
       - titre: Loi n° 75-50 du 3 avril 1975 relative aux institutions de prévoyance sociale
@@ -43,10 +47,15 @@ etapes:
         jo: J.O. n° 4422 du 17-05-1975, p. 627-628
         lecture: texte lu sur l'image du fascicule (absent du sommaire de la p. 1 ; TXT-28, 27/12)
         url: https://www.vie-publique.sn/docs/dd0de156-0e5c-4bfb-b38b-cccc6cf215e2/JO-4422-du-17-mai-1975.pdf
+      - titre: Décret n° 76-017 du 9 janvier 1976 abrogeant et remplaçant les articles 11 et 21 du décret n° 75-455 du 24 avril 1975
+        article: art. 1er (art. 11 et 21 nouveaux)
+        jo: J.O. n° 4480 du 20-03-1976, p. 422-423
+        lecture: texte lu sur l'OCR et vérifié sur l'image de la p. 423 (absent des sommaires lus le 27/12 ; TXT-28, 29/12)
+        url: https://www.vie-publique.sn/docs/52f6b49a-6389-4361-b0e3-5c1832acbb1d/JO-4480-du-20-mars-1976.pdf
       - titre: "Portail national CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « L'IPRES et la CSS en quelques dates » (copie du 2026-12-03, main.c3a539d9523fb075.js, sha256 b0045a36…ad4c1)"
         url: https://online.secusociale.sn
 
-  - periode: 1975 - janvier 2015 (âge de 55 ans)
+  - periode: 1976 - janvier 2015 (âge de 55 ans)
     regime: salariés du secteur privé
     nature: >
       Âge d'admission à la retraite de 55 ans (attesté a contrario par l'exposé des motifs de la

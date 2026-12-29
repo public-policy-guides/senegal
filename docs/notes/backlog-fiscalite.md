@@ -562,8 +562,10 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   - [ ] Délai de stage 2017 : introuvable (sommaires des J.O. 6899-7253 parcourus). Trouvé en chemin : arrêté
     n° 9115 du 24-06-2016 (J.O. 6959, p. 1175 ; retraite sans abattement pour inaptitude ou pénibilité), ajouté comme
     étape vérifiée (retraites 9/10). Pistes : corps des J.O. 2016-2017, 2e page des arrêtés sur dgtss.gouv.sn.
-  - [ ] Décret n° 76-17 du 09-01-1976 (remplace l'art. 21 du décret 75-455 ; sommaires J.O. 4466-4484 et corps du
-    4470 parcourus sans résultat ; corps des 4469-4490 à lire) ; arrêté n° 3043 du 09-03-1978 (statuts
+  - [x] Décret n° 76-017 du 09-01-1976 (29/12) : J.O. 4480 du 20-03-1976, p. 422-423 (OCR des corps 4469-4490 ;
+    art. 21 vérifié sur l'image) ; entrée en vigueur du décret 75-455 reportée au 1er janvier 1976, art. 11 (fonds
+    collectif) remplacé ; étape ipres-1975 et citations-jo.yml mis à jour.
+  - [ ] Arrêté n° 3043 du 09-03-1978 (statuts
     et règlements intérieurs de l'IPRES) ; lois 96-01, 98-10, 2000-03 (taux du Code des pensions entre 1981 et 2002) ;
     taux de TVA entre 1979 et 2001.
   - Passe catalogue (29/12, `gazette.sqlite` du 28/12, 4 152 textes ; `gazette_search` / `gazette_fulltext`) : les
