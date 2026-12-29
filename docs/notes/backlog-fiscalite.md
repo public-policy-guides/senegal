@@ -651,3 +651,9 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - Reports : ancien chemin `official-gazettes/senegal` et lien `~/projets/jo-senegal` gardés jusqu'à la passe A
   restic et l'accord de l'auteur (suppression : roadmap). `west-africa/corpus/senegal` (184 Mo : ANSD, Cour des
   comptes, budget, décret 2026-2416) restait dans west-africa : rangé par Q262 (section suivante). Défaut core : `ppg-init --sources --guide <chemin absolu>` double le chemin dans `[session] voisins`.
+
+## EHCVM 2021 provisoire sur lab-senegal (deploy, 29/12, Q340 b)
+
+- [ ] Agrégats 2021 (openfisca-senegal 0.29.27) : TVA 957,8 Md, IR 192,9 Md ; revenu disponible 7 411,6 Md
+  < consommation 9 401,7 Md (ratio 0,79). Attendu d'une enquête de consommation (revenus sous-déclarés) ; à
+  documenter : base de revenu retenue pour la recette CEQ 2021 et confrontation aux comptes nationaux.
