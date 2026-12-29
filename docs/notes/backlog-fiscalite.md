@@ -595,6 +595,13 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
       déjà cité, les lois 2017-25 et 2018-12 sur le Code des pensions, et un règlement d'IPM, J.O. 7182, p. 18 :
       stage de deux mois pour la maladie). Restent : OCR complet du J.O. 6600 (annexes de la LFI 2011) et des corps
       2016-2017 (plusieurs jours de calcul), ou une source IPRES (délibération du conseil d'administration).
+    - J.O. 6600 (LFI 2011, loi 2010-16) océrisé en entier (29/12, 44 p.) : **aucune disposition de TVA**. Le texte
+      (art. 1er à 18, pdf 8-12) n'arrête que les ressources, charges et crédits ; les annexes (pdf 13-44 : recettes par
+      article budgétaire, crédits, taxes parafiscales en annexe VI, pdf 34) ne citent ni la TVA ni un taux réduit
+      (recherche « TVA », « valeur ajoutée », « taux réduit », « hébergement », « restauration », « directive »). Le taux
+      réduit de 2011 n'est pas dans la LFI 2011 ; texte instituant toujours non identifié (pistes restantes : LFR 2011,
+      J.O. non identifié ; arrêté ou décret de 2011 hors sommaire). Délibération du CA de l'IPRES sur le délai de
+      stage : demande possible notée par roadmap (registre relations).
 
 ## TXT-10 — copie locale du guide versée au dépôt de sources, catalogue JO refait (28/12) : PR ouverte
 
