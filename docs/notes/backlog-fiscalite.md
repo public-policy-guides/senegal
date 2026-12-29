@@ -582,8 +582,19 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
       « 2010-16 » : 3 bruits ; fulltext « taux réduit », « taux réduit de 10 », « hébergement et de restauration »
       (2009-2013) : seulement le CGI 2012 (J.O. 6706, art. 369, pdf 82), déjà cité ; « directive n° 02/2009 » :
       seulement des J.O. 2022-2025.
-    - Suite possible : collecter les J.O. de 1976-1978, 2011 et 2016-2018 (`ppg-corpus` probe puis download), les
-      océriser et refaire le catalogue ; décision de roadmap.
+    - Fait (29/12, accord roadmap) : J.O. de 1976-1978, 2011 et 2016-2018 collectés (540 fascicules,
+      sources-senegal#5) ; OCR (a) des corps 1976 n° 4469-4490 : décret 76-017 trouvé (senegal#162,
+      openfisca-senegal#166) ; OCR (b) des sommaires (3 p.) de 2011, 2017, 2016, 2018 (322 fascicules) ; catalogue
+      refait (5 902 textes, 2 082 fascicules dont 1 230 locaux ; ancien en `gazette.sqlite.prec-20261229T0930`).
+      (c) 1977-1978 non lancé (1976 a suffi).
+    - Bloc (b), résultat : **indécidable par les sommaires**. Taux réduit 2011 : sommaires 2011 sans texte TVA
+      (grep « TVA », « valeur ajoutée », « taux réduit », « loi de finances » : seulement la LFI 2011, loi 2010-16,
+      J.O. 6600 p. 719, et la LFR 2010-23, J.O. 6580, déjà lues) ; fulltext « taux réduit », « hébergement et de
+      restauration » (2010-2012) : seulement le CGI 2012. Délai de stage 2017 : sommaires 2016-2018 sans texte IPRES
+      (« IPRES », « stage », « retraite », « Prévoyance Retraite » : seulement l'arrêté 9115 de 2016, J.O. 6959,
+      déjà cité, les lois 2017-25 et 2018-12 sur le Code des pensions, et un règlement d'IPM, J.O. 7182, p. 18 :
+      stage de deux mois pour la maladie). Restent : OCR complet du J.O. 6600 (annexes de la LFI 2011) et des corps
+      2016-2017 (plusieurs jours de calcul), ou une source IPRES (délibération du conseil d'administration).
 
 ## TXT-10 — copie locale du guide versée au dépôt de sources, catalogue JO refait (28/12) : PR ouverte
 
