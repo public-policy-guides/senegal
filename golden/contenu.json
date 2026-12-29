@@ -1,7 +1,22 @@
 {
  "format": 2,
- "n_pages": 27,
+ "n_pages": 28,
  "pages": {
+  "fr/a-propos.html": {
+   "empreinte": "e3f764e49ed561260fc940e79ef3edec378c67eb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cf4152fd6242b05e1680155b2c9a598b1eddcdf6",
+   "figures": 0,
+   "mots_prose": 414,
+   "n_cellules": 0,
+   "titres": [
+    "À propos de ce guide",
+    "Ce qu'est ce guide",
+    "Comment contribuer",
+    "Rédaction et intelligence artificielle",
+    "Licence et citation"
+   ]
+  },
   "fr/comment-constitue.html": {
    "empreinte": "e950a2da1caeaf73ba0bd9ccba4279f1f595f14d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -393,7 +408,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
    "figures": 0,
-   "mots_prose": 300,
+   "mots_prose": 305,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Sénégal",

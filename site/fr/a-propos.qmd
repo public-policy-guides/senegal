@@ -1,0 +1,62 @@
+---
+title: "À propos de ce guide"
+subtitle: "Ce qu'il est, comment le citer, comment y contribuer"
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+```{=comment}
+Gabarit « à propos » du socle (ppg-structure --page a-propos, core#411). Texte hors marqueurs commun aux pays.
+```
+
+## Ce qu'est ce guide
+
+Le *Guide des politiques publiques — Sénégal* retrace, dispositif par dispositif, la fiscalité,
+les cotisations sociales, les retraites et les grandes grandeurs économiques du Sénégal, de l'époque
+coloniale à nos jours. Chaque règle est rattachée à son texte au *Journal officiel de la République
+du Sénégal*, chaque chiffre à sa source. Le guide est publié en ligne, en français.
+
+C'est un travail en cours : certains volumes sont complets, d'autres encore des ébauches. Aucune
+valeur ni aucune date n'y est retenue sans source vérifiée, et une case laissée vide signale ce qui
+reste à établir.
+
+## Comment contribuer
+
+Ce guide s'améliore par ceux qui connaissent le terrain. **Aucune compétence technique n'est
+nécessaire.** Les remarques se déposent sous forme de tickets sur la
+[page de suivi](https://github.com/public-policy-guides/senegal/issues) du dépôt : il faut un compte
+gratuit sur GitHub, le site qui héberge le projet.
+
+- **Signaler une erreur** : une valeur, une date, un texte mal cité ou mal daté, une règle
+  inexacte. Indiquer la page concernée et, si possible, le texte qui fait foi.
+- **Proposer un document** : tout document publié qui contient des données ou éclaire l'histoire
+  d'un dispositif, et qui ne se trouve pas au journal officiel — annuaires et bulletins
+  statistiques, rapports d'activité et états financiers, circulaires et instructions, études,
+  rapports, thèses et mémoires. Il suffit de dire qu'il existe et où il se trouve.
+
+Toutes les remarques déjà déposées se consultent sur la même
+[page de suivi](https://github.com/public-policy-guides/senegal/issues).
+
+Les remarques peuvent être écrites en français ou en anglais. Les principes du guide et les
+retours attendus sont détaillés dans [Contribuer](contribute.qmd) et
+[Comment ce guide est constitué](comment-constitue.qmd).
+
+## Rédaction et intelligence artificielle
+
+Ce guide est rédigé et programmé avec l'aide d'agents d'intelligence artificielle, sous la direction de son auteur.
+Les chiffres et les références juridiques renvoient à des sources conservées. Les textes qui n'ont pas encore été
+relus par un humain sont signalés comme premiers jets. Voir la [politique d'usage de l'IA](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+
+## Licence et citation
+
+Le texte, les tableaux et les figures de ce guide sont mis à disposition selon les termes de la
+licence [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+(CC BY-SA 4.0) : vous pouvez les reproduire, les diffuser et les adapter, à condition d'en citer
+l'auteur et de diffuser vos adaptations sous la même licence. Les textes officiels cités restent
+soumis à leur propre régime.
+
+Pour citer ce guide :
+
+> Mahdi Ben Jelloul, *Guide des politiques publiques — Sénégal*,
+> <https://public-policy-guides.github.io/senegal/>, consulté le [date].
