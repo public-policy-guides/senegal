@@ -1,6 +1,6 @@
 {
  "_annexe_comptes_nation.qmd": {
-  "banner": "**Statut de vérification** : contrôlé contre les textes (2/2). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, contrôlé contre les textes (2/2). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "_annexe_pib.qmd": {
@@ -12,11 +12,11 @@
   "level": 1
  },
  "_droits_accises.qmd": {
-  "banner": "**Statut de vérification** : contrôlé contre les textes (7/7). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, contrôlé contre les textes (7/7). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "_droits_enregistrement.qmd": {
-  "banner": "**Statut de vérification** : contrôlé contre les textes (4/4). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, contrôlé contre les textes (4/4). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "_impot_revenu.qmd": {
@@ -24,7 +24,7 @@
   "level": 1
  },
  "_impot_societes.qmd": {
-  "banner": "**Statut de vérification** : contrôlé contre les textes (4/4). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, contrôlé contre les textes (4/4). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "_impots_indirects.qmd": {
@@ -32,7 +32,7 @@
   "level": 1
  },
  "_taxe_fonciere.qmd": {
-  "banner": "**Statut de vérification** : contrôlé contre les textes (3/3). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, contrôlé contre les textes (3/3). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  }
 }
