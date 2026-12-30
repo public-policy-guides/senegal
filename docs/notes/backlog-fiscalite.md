@@ -692,3 +692,9 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - [ ] (Q376 b : test sur juillet 2018) Après le test : forme retenue (encadré, note de ligne ou les deux) ; tableau « période par
   période » sur la page publiée ; renvoi faux de l'encadré à l'onglet Données à corriger ; puis retirer les pages
   essai-smig-* et le pas « Pages d'essai » de pages.yml.
+
+## openfisca-ceq 3.2.1 sur lab-senegal (deploy, 30/12, deploy#186)
+- [ ] TVA du lab, après la correction de #127 : 2011 345,1 → 309,4 Md (−10,4 %) ; 2021 EHCVM 957,8 → 848,1 Md (−11,5 %) ;
+  la consommation agrégée change aussi (+4,4 % en 2011, appariement données/variables corrigé), à confirmer côté
+  openfisca-ceq-afrique-ouest. Le niveau de TVA 2021 du lab dépasse celui de la chaîne afrique-ouest de 51 Md, avant
+  comme après la correction : écart de périmètre (pondération ou options du lab ?) à instruire. Relock-auto des publics le 31/12.
