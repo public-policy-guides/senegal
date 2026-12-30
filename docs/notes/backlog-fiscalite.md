@@ -82,7 +82,7 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   CGI 2012 = convention (1er janvier 2013).
 - **Art. 718** (relu sur l'image le 30/12, p. 1602) : le texte ne tranche pas (al. 1 : titre Ier aux revenus
   « acquis, perçus ou réalisés au 31 décembre 2012 » ; al. 2 : retenue sur salaires dus et versés à compter du
-  1er janvier 2013) ; choix de méthode posé à roadmap (question du 30/12).
+  1er janvier 2013). Q407 a (30/12) : revenus 2013 (2013-01-01), réserve conservée dans l'encadré ; clos.
 - **Numéros absents de vie-publique.sn** (LFR 2024 ou loi fiscale fin 2025 possibles) :
   2024 : 7692, 7699, 7702, 7720, 7734, 7735, 7759, 7769 ; 2025 : 7817, 7857-7871 ;
   2026 : 7874, 7899, 7922-7938.
