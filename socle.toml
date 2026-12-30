@@ -22,7 +22,7 @@ working_notes_blocking = true
 # Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du corpus
 # construit par `ppg-index` dans sources-afrique-ouest (scripts/session.sh index).
 [besoins]
-index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
+index = ["${POLICY_GUIDES_SOURCES}/senegal/corpus/index.db", "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"]  # Q359 : index pays puis multi-pays
 pays = ["senegal", "uemoa", "bceao"]
 
 [publication]
