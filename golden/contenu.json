@@ -421,12 +421,12 @@
    "titres": []
   },
   "fr/marche-travail/index.html": {
-   "empreinte": "fa79c228deaa9b6bd24597d6b5753925c22008cc",
-   "empreinte_cellules": "00c8923e13e8f76c9786d54344fa12263f3aed29",
+   "empreinte": "496a2a639b17eb090179a006a779d25aca9563e4",
+   "empreinte_cellules": "f741a3fdc71dd9638755b1e6c2174417986a0c8e",
    "empreinte_titres": "5e1d3f46856bcf6b9edb6f4301c23384234257b8",
    "figures": 1,
-   "mots_prose": 573,
-   "n_cellules": 196,
+   "mots_prose": 583,
+   "n_cellules": 215,
    "titres": [
     "Table des matières",
     "Le marché du travail",
