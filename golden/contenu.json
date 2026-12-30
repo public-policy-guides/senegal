@@ -341,11 +341,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "d7de1ea1c420bd4ca44a44e071845ffff3499ba5",
-   "empreinte_cellules": "c0ddfb7c5b7dc8b23e99e18c5e7f2001ee627b55",
+   "empreinte": "65c6e65a71f2561f9f58f3c3e8e720dd0cc42ace",
+   "empreinte_cellules": "f37ce651127516d18690ff634f302a97bb4346cc",
    "empreinte_titres": "5b1aa4479f556462f9f6e2ce980ec3248734bce0",
    "figures": 1,
-   "mots_prose": 5875,
+   "mots_prose": 5879,
    "n_cellules": 332,
    "titres": [
     "Table des matières",
