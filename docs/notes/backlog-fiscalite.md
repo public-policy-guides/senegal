@@ -674,6 +674,15 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   accises de la loi n° 2009-19 au 2009-07-22. Dispositif droits-accises : étape `loi-2009-19` (alcools 40 %,
   boissons gazeuses 2,75 %, tabacs 45 %), J.O. n° 6480 du 18-07-2009, p. 782-783, fascicule collecté
   (`senegal/corpus/official-gazettes/2009/`), taux lus sur l'image ; citation inscrite (sources/citations-jo.yml).
-  Accord valeur 177/185, date 169/177, texte 152/152, verrou relevé ; accises 8/8 contrôlées ; golden recapturé.
+  Accord valeur 177/185, date 171/177, texte 152/152, verrou relevé ; accises 8/8 contrôlées ; golden recapturé.
+  Plafonds IPRES : le départ 1976-01-01 du modèle était signalé « date suspecte » (date du décret 76-017, pas
+  d'un barème) ; étape `ipres-plafonds-avant-2008` (statut a_reconstituer) ajoutée aux cotisations sociales,
+  qui dit la convention (246 000 / 738 000 F avant 2008, départ conventionnel au début du régime obligatoire).
 - [ ] Lois de finances 2010 à 2012 non contrôlées pour les accises (même réserve que le modèle) ; 20 % des
   cigarettes économiques et taxe additionnelle 2009 (seuil de 18°) non saisis comme paramètres.
+
+## SMIG, encadré « Quelle date retenir » : test de lecture avec M. Mendy (relations, 30/12)
+- [ ] Avant le jeudi 14/01 (10 h Dakar, rendez-vous à confirmer par lui ; lien de visio fourni par Mahdi) : préparer
+  deux présentations sur mobile du SMIG de 1996 (A : encadré au-dessus du graphique, en ligne ; B : note sur la
+  ligne du tableau) et la question posée sans indice : « Quel taux horaire s'appliquait en janvier 1996, et quelle
+  date vous permet de le dire ? ». Page : site/fr/marche-travail/_salaire_minimum.qmd (encadré de #167).
