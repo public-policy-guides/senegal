@@ -27,7 +27,8 @@ etapes:
       sur les boissons gazeuses en une taxe sur les boissons (alcools 30 %, parfums 10 %, boissons
       gazeuses 2,75 %), porte la taxe sur les tabacs à 30 % pour les importations comme pour la
       production locale (suppression du taux réduit de 15 %) et ramène la taxe sur le café de
-      30 % à 3,8 % (taux du thé).
+      30 % à 3,8 % (taux du thé). Boissons et tabacs de juillet 2009 à 2012 : étape suivante (loi
+      n° 2009-19).
     statut: a_reconstituer
     textes:
       - titre: Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
@@ -38,6 +39,26 @@ etapes:
       - titre: Loi n° 2012-31 du 31 décembre 2012 portant CGI
         article: exposé des motifs
         jo: J.O. n° 6706 du 31-12-2012, p. 1448
+
+  - id: loi-2009-19
+    periode: juillet 2009 - 2012 (boissons et tabacs, ancien CGI)
+    nature: >
+      La loi n° 2009-19 réécrit les art. 333 et 368 de l'ancien CGI pour rendre la taxation des
+      tabacs et des boissons alcoolisées « plus dissuasive » : alcools et liquides alcoolisés 40 %
+      (parfums 12,5 %), plus une taxe additionnelle de 800 F/litre (vins ; bières de plus de 6° à
+      18°) et de 3 000 F/litre ou par bouteille (alcools de plus de 18 %) ; boissons gazeuses
+      2,75 % (art. 333) ; cigarettes économiques 20 % (au moins 3 F par cigarette), premiums et
+      autres tabacs 45 % (au moins 8 F par cigarette) (art. 368). Le guide et le modèle retiennent
+      45 % pour les tabacs. En vigueur le 22 juillet 2009 (J.O. du 18 juillet + délai de la loi
+      n° 70-14). Lois de finances 2010 à 2012 non contrôlées.
+    date_effet: "2009-07-22"
+    statut: verifie
+    textes:
+      - titre: Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts
+        article: article unique (art. 333 et 368) ; exposé des motifs
+        jo: J.O. n° 6480 du 18-07-2009, p. 782-783
+        lecture: scan lu par OCR ; taux vérifiés visuellement (p. 783) ; recoupé avec la copie web.archive.org de jo.gouv.sn (article7567)
+        url: https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf
 
   - id: cgi-2012
     periode: à partir de 2013 (CGI 2012)
@@ -227,15 +248,15 @@ parametres:
     champ: cigarettes et autres produits du tabac (en 2013, 40 % pour les cigarettes économiques)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs
-    valeurs: {"2013-01-04": 0.45, "2018-04-04": 0.50, "2025-01-15": 0.70, "2025-10-04": 1.00}
-    etapes: {"2013-01-04": cgi-2012}
+    valeurs: {"2009-07-22": 0.45, "2013-01-04": 0.45, "2018-04-04": 0.50, "2025-01-15": 0.70, "2025-10-04": 1.00}
+    etapes: {"2009-07-22": loi-2009-19, "2013-01-04": cgi-2012}
   - id: alcools
     libelle: Boissons alcoolisées
     champ: boissons et liquides alcoolisés
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_accises.alcools
-    valeurs: {"2013-01-04": 0.40, "2022-05-29": 0.50, "2025-10-04": 0.65}
-    etapes: {"2013-01-04": cgi-2012}
+    valeurs: {"2009-07-22": 0.40, "2013-01-04": 0.40, "2022-05-29": 0.50, "2025-10-04": 0.65}
+    etapes: {"2009-07-22": loi-2009-19, "2013-01-04": cgi-2012}
   - id: alcools_locaux
     libelle: Boissons alcoolisées produites localement
     unite: "%"
@@ -260,8 +281,8 @@ parametres:
     champ: boissons non alcoolisées, hors eau (jus de fruits et de légumes depuis 2018)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_accises.autres_boissons
-    valeurs: {"2013-01-04": 0.03, "2018-04-04": 0.05}
-    etapes: {"2013-01-04": cgi-2012}
+    valeurs: {"2009-07-22": 0.0275, "2013-01-04": 0.03, "2018-04-04": 0.05}
+    etapes: {"2009-07-22": loi-2009-19, "2013-01-04": cgi-2012}
   - id: cafe
     libelle: Café
     unite: "%"

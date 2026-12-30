@@ -11,7 +11,7 @@
 | fiscalite | [L'impôt sur les sociétés](fiscalite/_impot_societes.html) | premier jet, contrôlé contre les textes (4/4) |
 | fiscalite | [Les droits d'enregistrement](fiscalite/_droits_enregistrement.html) | premier jet, contrôlé contre les textes (4/4) |
 | fiscalite | [La taxe foncière](fiscalite/_taxe_fonciere.html) | premier jet, contrôlé contre les textes (3/3) |
-| fiscalite | [Les droits d'accises](fiscalite/_droits_accises.html) | premier jet, contrôlé contre les textes (7/7) |
+| fiscalite | [Les droits d'accises](fiscalite/_droits_accises.html) | premier jet, contrôlé contre les textes (8/8) |
 | fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet, contrôlé contre les textes (2/2) — concordance non mesurée |
 | fiscalite | [Annexe — Le produit intérieur brut](fiscalite/_annexe_pib.html) | premier jet |
 | fiscalite | [Annexe — Séries longues de la fiscalité](fiscalite/_annexe_series_longues.html) | premier jet |

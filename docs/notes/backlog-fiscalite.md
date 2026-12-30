@@ -668,3 +668,12 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - Restent au cliquet `lisibilite.lock.yml` : C1 ×10 (sections « taux en vigueur » et « Base législative » faites
   d'includes engendrés, faux positif connu ; « Continuités et ruptures » des indirects, 51 mots), B3 ×1 (tableau des
   dispositifs secondaires de l'IR, détail voulu), A3 (présentation des retraites lourde face à deux chapitres courts).
+
+## Instantané sur openfisca-senegal 0.29.30 (30/12, après le relock de deploy)
+- [x] `data/instantanes.yml` régénéré (0.29.26 → 0.29.30) : plafonds IPRES au 1976-01-01 (au lieu de 1950),
+  accises de la loi n° 2009-19 au 2009-07-22. Dispositif droits-accises : étape `loi-2009-19` (alcools 40 %,
+  boissons gazeuses 2,75 %, tabacs 45 %), J.O. n° 6480 du 18-07-2009, p. 782-783, fascicule collecté
+  (`senegal/corpus/official-gazettes/2009/`), taux lus sur l'image ; citation inscrite (sources/citations-jo.yml).
+  Accord valeur 177/185, date 169/177, texte 152/152, verrou relevé ; accises 8/8 contrôlées ; golden recapturé.
+- [ ] Lois de finances 2010 à 2012 non contrôlées pour les accises (même réserve que le modèle) ; 20 % des
+  cigarettes économiques et taxe additionnelle 2009 (seuil de 18°) non saisis comme paramètres.
