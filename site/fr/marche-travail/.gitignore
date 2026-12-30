@@ -1,1 +1,5 @@
 /.quarto/
+
+# Pages d’essai hors sommaire : rendu local (CI : pas dédié de pages.yml)
+essai-smig-*.html
+essai-smig-*_files/

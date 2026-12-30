@@ -1,0 +1,62 @@
+---
+title: "Le salaire minimum — essai B"
+search: false
+lang: fr
+bibliography: references.json
+csl: _socle_guide.csl
+fig-cap-location: top
+filters:
+- _socle_insecables.lua
+format:
+  html:
+    theme: [cosmo, _socle_theme.scss]
+    toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex, nofollow">'
+---
+
+::: {.callout-note appearance="minimal"}
+Page d'essai (présentation B) préparée pour un test de lecture ; elle ne figure pas au sommaire
+du guide. La page publiée est [Le salaire minimum](index.html).
+:::
+
+```{python}
+#| echo: false
+import os, sys
+from ppg_core.quarto import racine
+sys.path.insert(0, os.getcwd())
+sys.path.insert(0, str(racine() / "site" / "fr" / "marche-travail"))
+import _essai_smig_commun as essai
+from IPython.display import HTML
+from ppg_core import cache, figtools_riche as fr
+fr.charger_catalogue(racine() / "catalog.yml")
+ipc = {int(l["periode"]): float(l["valeur"])
+       for l in cache.lire("sn-ipc", racine() / "data" / "seriescache")}
+```
+
+Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers : 209,10 F de l'heure à partir de janvier 1996 [@decret96-154], puis, après plus de vingt-deux ans sans revalorisation, 302,890 F en juin 2018, 317,313 F en janvier 2019 et 333,808 F en décembre 2019 [@decret2019-103], enfin 370,526 F depuis juillet 2023 [@decret2023-1710].
+
+## Le montant dans le temps
+
+```{python}
+#| echo: false
+#| output: asis
+fr.figure_escalier_csv(
+    racine() / "data" / "smig.csv", "smig", "SMIG mensuel", slug="smig", fin=2026,
+    caption="Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes",
+    colonnes_valeur=("montant_mensuel", "smig_mensuel_fcfa"), colonnes_lien=("jo", "source"),
+    titre="Salaire minimum interprofessionnel garanti (SMIG) mensuel",
+    source_ligne="décrets fixant le SMIG (texte et publication de chacun dans l'onglet Données)",
+    unite="FCFA par mois", ylabel="FCFA par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ipc=ipc, series_ipc=("sn-ipc",),
+    ylabel_constants="FCFA de {base} par mois",
+    generated="{{< meta date >}}")
+```
+
+```{python}
+#| echo: false
+#| output: asis
+print(essai.STYLE)
+print(essai.tableau(racine() / "data" / "smig.csv", {"1996-01-01": "<strong>Date à retenir : le 1er janvier 1996.</strong> Le décret a été signé le 19 février et publié le 24 février 1996 (<em>J.O.</em> n° 5676, p. 99-100), mais son article 6 le rend applicable dès le 1er janvier : le salaire de janvier 1996 se lit au nouveau taux, 209,10 F de l'heure."}))
+```
