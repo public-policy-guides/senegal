@@ -14,15 +14,11 @@ Ce guide documente, dispositif par dispositif, la fiscalité et les grandes gran
 
 ::: {.sommaire-parties}
 
-### III. Les revenus du travail et de l'activité {#partie-1}
+### III. [Le marché du travail](./marche-travail/) {#partie-1}
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
-Le salaire minimum interprofessionnel garanti : montants successifs et textes qui les fixent.
-
-- [Le marché du travail](./marche-travail/)
-
-  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
 ### IV. Impôts, cotisations et prestations {#partie-2}
 
@@ -32,11 +28,11 @@ Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménage
 
 - [Fiscalité](./fiscalite/)
 
-  L'impôt sur le revenu — barème progressif, réduction pour charges de famille et sa lignée de 1860 à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec le rendement de chaque dispositif et, en annexe, les comptes nationaux et le produit intérieur brut du Sénégal avec leurs bases successives, ainsi que les séries longues de la fiscalité (budget local colonial 1925-1954, TOFE 1962-1997).
+  Ce que l'État prélève sur le revenu, la consommation, les sociétés, les actes et la propriété : pour chaque prélèvement, la règle en vigueur, la date de chaque changement et le texte qui le fonde.
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
-  Les cotisations sociales sur salaires au Sénégal : la retraite (IPRES, régime général et régime complémentaire des cadres), la Caisse de sécurité sociale (prestations familiales, accidents du travail et maladies professionnelles) et l'assurance maladie des IPM, taux vérifiés sur le portail officiel IPRES-CSS et au Journal officiel.
+  Qui paie quoi sur un salaire : la part patronale seule pour la CSS, une part de chacun pour l'IPRES et les IPM ; taux et plafonds en vigueur, et leur poids dans le PIB.
 
 - [Les retraites](./retraites/)
 

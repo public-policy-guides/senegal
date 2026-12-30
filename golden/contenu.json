@@ -109,7 +109,7 @@
    "empreinte_cellules": "073d43c50ed4fe19f38dce445ce605c373ed0ee2",
    "empreinte_titres": "8c9694877270caee82ae2cc008ee4c8d8068d00f",
    "figures": 0,
-   "mots_prose": 1415,
+   "mots_prose": 1407,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -137,9 +137,9 @@
    ]
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
-   "empreinte": "a35298925f0886baa7cb783a02bf7e3600acf059",
+   "empreinte": "3a0ea3b5cd1f43b31559840a3e515744626f4242",
    "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
-   "empreinte_titres": "6b5a4a6e3d84b573348bff5a3bf9304d830fce97",
+   "empreinte_titres": "9445f3a2551ed00c6f39865c1eca2d93e8359bf1",
    "figures": 0,
    "mots_prose": 490,
    "n_cellules": 30,
@@ -148,7 +148,6 @@
     "4 Les prestations familiales",
     "4.1 L'état du droit",
     "4.2 Dans les comptes",
-    "4.3 Des prestations familiales au chiffre des comptes",
     "Base législative"
    ]
   },
@@ -219,9 +218,9 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "d5fd51a6ee34100b6879e1b258e03484cd97361b",
+   "empreinte": "3e355b3a5f6bb0a2570c1cfc180ba9b8a3cc88ee",
    "empreinte_cellules": "510c5f2576c9fd939fa335c5db8c1d2e4fce96ce",
-   "empreinte_titres": "4d712c36230a54181e4fb7708e84462ef217acdf",
+   "empreinte_titres": "4690cee8a262efe50f01b844425fc0d25eba238f",
    "figures": 0,
    "mots_prose": 1697,
    "n_cellules": 284,
@@ -232,15 +231,14 @@
     "6.2 Le rendement",
     "6.2.1 Les accises, nomenclature de l'annexe 1, 2019-2024",
     "6.2.2 Les taxes spécifiques du tableau 3, nomenclature administrative, 2024-2025",
-    "6.3 Dans les comptes",
-    "6.4 Des droits d'accises au chiffre des comptes",
+    "6.2.3 Dans les comptes",
     "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "a4ee8d4443ff579567676cf00594b60f212a8dfa",
+   "empreinte": "178fcedc4f0fb0179914231055c88a24b4468daa",
    "empreinte_cellules": "b9d740577c233c7ef5ae50cfd361dc4ba0046091",
-   "empreinte_titres": "b4e20b56dc2681244a08526f656a07df747a2ac6",
+   "empreinte_titres": "b0b49c5d9342f14478caaf4b7ffc405d4f366229",
    "figures": 0,
    "mots_prose": 1700,
    "n_cellules": 206,
@@ -253,7 +251,6 @@
     "4.2.2 La rubrique 716 des projets de loi de règlement, 2017-2021",
     "4.2.3 Les droits d'enregistrement et de timbre, nomenclature administrative du tableau 3, 2024-2025",
     "4.3 Dans les comptes",
-    "4.4 Des droits d'enregistrement au chiffre des comptes",
     "Base législative"
    ]
   },
@@ -291,9 +288,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "3154bc9bd499c1aa218b604dcfff7e3659755ad4",
+   "empreinte": "be6d2034ef3483a8db7631539452014235cce66d",
    "empreinte_cellules": "f23dd18c9087b36f86d1aa214148ad343ca4fc93",
-   "empreinte_titres": "30e8cf8ba49aba22573497232950fd0fdd40a745",
+   "empreinte_titres": "d0a4b9c804c360ce1e8525e8d7ff5f9685213f8e",
    "figures": 4,
    "mots_prose": 8614,
    "n_cellules": 965,
@@ -321,15 +318,14 @@
     "1.8.1 Les impôts à la charge des personnes physiques, nomenclature de l'annexe 1, 2019-2024",
     "1.8.2 L'impôt sur le revenu, nomenclature administrative du tableau 3, 2024-2025",
     "1.9 Dans les comptes",
-    "1.10 De l'impôt sur le revenu au chiffre des comptes",
     "Base législative",
     "Notations"
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "6833bce976928166384fc0722181055d1c80a618",
+   "empreinte": "2b9219dcd761b59726f2e49c6777588d2cd22f3b",
    "empreinte_cellules": "86a63db119a42ee744fee2f4fdde826f3854c315",
-   "empreinte_titres": "3a03ac57c624706ad073d414ef053b007a90f8d1",
+   "empreinte_titres": "01aed0dad887fb3af34192497e284ca1673a0110",
    "figures": 0,
    "mots_prose": 1799,
    "n_cellules": 107,
@@ -340,15 +336,14 @@
     "3.2 Le rendement",
     "3.2.1 Les impôts sur les sociétés et autres entreprises, nomenclature de l'annexe 1, 2019-2024",
     "3.2.2 L'impôt sur les sociétés, nomenclature administrative du tableau 3, 2024-2025",
-    "3.3 Dans les comptes",
-    "3.4 De l'impôt sur les sociétés au chiffre des comptes",
+    "3.2.3 Dans les comptes",
     "Base législative"
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "b1e0773235ee93d0c3f192401c78bfe66ce9a2b8",
+   "empreinte": "d7de1ea1c420bd4ca44a44e071845ffff3499ba5",
    "empreinte_cellules": "c0ddfb7c5b7dc8b23e99e18c5e7f2001ee627b55",
-   "empreinte_titres": "f50cd7517e32b854af545e4f163a02b6b52dd46a",
+   "empreinte_titres": "5b1aa4479f556462f9f6e2ce980ec3248734bce0",
    "figures": 1,
    "mots_prose": 5875,
    "n_cellules": 332,
@@ -367,14 +362,13 @@
     "2.2.2 Continuités et ruptures",
     "2.3 Les prélèvements institués en 2025",
     "2.4 Dans les comptes",
-    "2.5 Des recettes fiscales au chiffre des comptes",
     "Base législative"
    ]
   },
   "fr/fiscalite/_taxe_fonciere.html": {
-   "empreinte": "51128c92f7b017c6db019e666e683116d1aa3a0a",
+   "empreinte": "0e25440623c8ca7baf6d07195c6ac41ef90888fe",
    "empreinte_cellules": "941c6c64abdc81b10d00349d35aa994c61ee43ab",
-   "empreinte_titres": "e00659f7a7cc3c323179d5556bec17ee1e39ec82",
+   "empreinte_titres": "ec2e39e13f577b5494dc090fd0ec3585ef675966",
    "figures": 0,
    "mots_prose": 637,
    "n_cellules": 48,
@@ -383,7 +377,6 @@
     "5 La taxe foncière",
     "5.1 Les taux en vigueur",
     "5.2 Dans les comptes",
-    "5.3 Des contributions foncières au chiffre des comptes",
     "Base législative"
    ]
   },
@@ -404,49 +397,44 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "633fe972477fd2e579a39b661cd96e8f14505de0",
+   "empreinte": "6b84f0e5b06a5dfec028404ffb30326656bfc964",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "da3ee08f4cda755cbc4e95990f70d5271229429b",
+   "empreinte_titres": "ae3059c0d7c94880780cc90f84d8a2120d428f33",
    "figures": 0,
-   "mots_prose": 305,
+   "mots_prose": 231,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Sénégal",
     "Les parties",
-    "III. Les revenus du travail et de l'activité",
+    "III. Le marché du travail",
     "IV. Impôts, cotisations et prestations",
     "Autres pages"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "0178bb938211c0ce935cdbb110803203e00b6f7f",
-   "empreinte_cellules": "44fe7e5481885e3c28a7afd118bf2e6a6b7b08cb",
-   "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
-   "figures": 1,
-   "mots_prose": 586,
-   "n_cellules": 190,
-   "titres": [
-    "Table des matières",
-    "1 Le salaire minimum",
-    "1.1 Le montant dans le temps",
-    "1.2 L'état du droit",
-    "Base législative"
-   ]
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 9,
+   "n_cellules": 0,
+   "titres": []
   },
   "fr/marche-travail/index.html": {
-   "empreinte": "9090442669c74695b71a3f5ef4fe45d1d2ede5f2",
-   "empreinte_cellules": "1f5b9eedd0474ab64070b918a9c64d916fdbf556",
-   "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
-   "figures": 0,
-   "mots_prose": 242,
-   "n_cellules": 14,
+   "empreinte": "fa79c228deaa9b6bd24597d6b5753925c22008cc",
+   "empreinte_cellules": "00c8923e13e8f76c9786d54344fa12263f3aed29",
+   "empreinte_titres": "5e1d3f46856bcf6b9edb6f4301c23384234257b8",
+   "figures": 1,
+   "mots_prose": 573,
+   "n_cellules": 196,
    "titres": [
     "Table des matières",
     "Le marché du travail",
-    "Présentation",
-    "Les dispositifs et leurs textes",
-    "Le plan du volume",
-    "Les sujets limitrophes"
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 L'état du droit",
+    "Base législative",
+    "1.3 Les sujets limitrophes"
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
@@ -465,9 +453,9 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "7ac531ae95189675f7671ce315aeb4af44ea8269",
+   "empreinte": "e007e8783e9898aa2e1dc5955babaeffa4434792",
    "empreinte_cellules": "21cf60d085852335c7883f4c6278ce9e04b125d2",
-   "empreinte_titres": "c8aaa2efe05a23461d3e833e162651d00ea5ebbd",
+   "empreinte_titres": "e11f0753fa121fe1d8f864855153f8b1737f54a4",
    "figures": 0,
    "mots_prose": 849,
    "n_cellules": 42,
@@ -476,7 +464,6 @@
     "1 Les retraites — les salariés du secteur privé",
     "1.1 L'état du droit",
     "1.2 Dans les comptes",
-    "1.3 Des pensions au chiffre des comptes",
     "Base législative"
    ]
   },

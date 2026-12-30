@@ -97,11 +97,10 @@ pp. 14-15].
 
 <!-- TODO (documentaliste) : contenu de la ligne A1142 (taxes du CGI art. 408-444, taxe spécifique sur les produits pétroliers ?) et de la « taxe sur la consommation hors pétrole » du tableau 3 ; série avant 2021 (lois de règlement). -->
 
-## Dans les comptes {#sec-accises-comptes}
+### Dans les comptes {#sec-accises-comptes}
 
 {{< include ../encadres-comptes/droits-accises.md >}}
 
-## Des droits d'accises au chiffre des comptes {#sec-accises-passage-comptes}
 
 En 2022, les accises rapportent 307,62 milliards de francs CFA au budget général de l'État (ligne A1142, @sec-accises-rendement) [@mfbexec2022t4, p. 26]. Les comptes ne les isolent pas : l'ANSD publie le seul total des impôts sur les produits, sans détail par impôt, soit 1 945 176 millions de francs CFA reçus par les administrations publiques en 2022 [@ansd2024secteurs, feuille 0S1003, ligne 27]. Aucune source identifiée ne situe la ligne budgétaire dans ce total.
 

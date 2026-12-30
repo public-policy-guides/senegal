@@ -1015,7 +1015,6 @@ dont 53,0 milliards de retenues à la source sur les salaires de la fonction pub
 
 {{< include ../encadres-comptes/impot-revenu.md >}}
 
-## De l'impôt sur le revenu au chiffre des comptes {#sec-ir-passage-comptes}
 
 **Le produit budgétaire de l'impôt sur le revenu et l'impôt que les comptes nationaux font
 payer aux ménages sont de même ordre de grandeur en 2022, sans se superposer.** En 2022, les

@@ -1,18 +1,13 @@
-# Présentation {.unnumbered}
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _salaire_minimum.qmd. -->
 
-Ce volume présente les institutions du **marché du travail**, à commencer par le **salaire minimum
-interprofessionnel garanti** (SMIG) et son pendant agricole, le salaire minimum agricole garanti
-(SMAG) : leurs montants successifs depuis le décret de 1996, les décrets qui les fixent et leur
-valeur en francs CFA courants et constants.
+---
+title: "Le marché du travail"
+---
 
-{{< include _gen/overview-policies.md >}}
-
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
-
-## Le plan du volume {#sec-marche-travail-plan}
-
-- @sec-smig — Le salaire minimum interprofessionnel garanti (SMIG) et son pendant agricole (SMAG), fixés par décret : après plus de vingt-deux ans sans revalorisation depuis le décret de 1996, le SMIG horaire passe en trois paliers de 302,890 FCFA (juin 2018) à 333,808 FCFA (décembre 2019), puis à 370,526 FCFA au 1^er^ juillet 2023, soit 64 223 FCFA par mois pour 40 heures par semaine. Une figure suit le montant mensuel en FCFA courants et constants ; le Code du travail de 2026 maintient la fixation par décret.
-
-{{< include _gen/overview-families.md >}}
+{{< include _salaire_minimum.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```

@@ -15,7 +15,6 @@ book:
       4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) · [Tous les pays](https://tax-benefit.org/)'
   chapters:
   - index.qmd
-  - _salaire_minimum.qmd
 bibliography:
 - references.json
 csl: _socle_guide.csl

@@ -1,0 +1,10 @@
+# Admitted layout findings (ratchet of `ppg-check-layout`, ppg_core.readability): {file: {code: n}}.
+# A count may only go down: rewrite with `ppg-check-layout --lock` after fixing sections. _codes: codes under the ratchet.
+_codes: [A1, A2, A3, B1, B2, B3, C1, C2, C3, C4, C5, C6, D1, D2]
+site/fr/fiscalite/_droits_accises.qmd: {C1: 2}
+site/fr/fiscalite/_droits_enregistrement.qmd: {C1: 2}
+site/fr/fiscalite/_impot_revenu.qmd: {B3: 1}
+site/fr/fiscalite/_impot_societes.qmd: {C1: 2}
+site/fr/fiscalite/_impots_indirects.qmd: {C1: 2}
+site/fr/fiscalite/_taxe_fonciere.qmd: {C1: 2}
+site/fr/retraites/index.qmd: {A3: 1}
