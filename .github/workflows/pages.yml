@@ -65,6 +65,15 @@ jobs:
           retention-days: 3
           if-no-files-found: ignore
 
+      # Pages d'essai hors sommaire (test de lecture du SMIG, présentations A et B ; tâche roadmap du
+      # 30/12, test prévu le 14/01) : rendues seules, après l'assemblage (dont elles lisent le thème),
+      # hors golden et hors recette. Retirer ce pas et les fichiers essai-* après le test.
+      - name: Pages d'essai hors sommaire (marche-travail/essai-smig-*)
+        run: |
+          cd site/fr/marche-travail
+          for f in essai-smig-*.qmd; do uv run quarto render "$f"; done
+          cp -a essai-smig-*.html essai-smig-*_files ../../_site/fr/marche-travail/
+
       - name: Assembler le site public
         run: |
           rm -rf _public && mkdir -p _public

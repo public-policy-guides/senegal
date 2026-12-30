@@ -682,7 +682,10 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   cigarettes économiques et taxe additionnelle 2009 (seuil de 18°) non saisis comme paramètres.
 
 ## SMIG, encadré « Quelle date retenir » : test de lecture avec M. Mendy (relations, 30/12)
-- [ ] Avant le jeudi 14/01 (10 h Dakar, rendez-vous à confirmer par lui ; lien de visio fourni par Mahdi) : préparer
+- [x] (30/12 : pages essai-smig-a/b hors sommaire, note docs/notes/smig-lecture-mobile.md) Avant le jeudi 14/01 (10 h Dakar, rendez-vous à confirmer par lui ; lien de visio fourni par Mahdi) : préparer
   deux présentations sur mobile du SMIG de 1996 (A : encadré au-dessus du graphique, en ligne ; B : note sur la
   ligne du tableau) et la question posée sans indice : « Quel taux horaire s'appliquait en janvier 1996, et quelle
   date vous permet de le dire ? ». Page : site/fr/marche-travail/_salaire_minimum.qmd (encadré de #167).
+- [ ] Décision de Mahdi après le test : forme retenue (encadré, note de ligne ou les deux) ; tableau « période par
+  période » sur la page publiée ; renvoi faux de l'encadré à l'onglet Données à corriger ; puis retirer les pages
+  essai-smig-* et le pas « Pages d'essai » de pages.yml.
