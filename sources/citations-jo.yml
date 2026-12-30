@@ -1397,3 +1397,21 @@ citations:
   verifie_le: '2026-12-30'
   note: Fascicule collecté le 30/12 (ppg-collect) ; taux lus sur l'image (p. 783) et à l'OCR ; même texte que la copie
     web.archive.org de jo.gouv.sn (article7567) citée par openfisca-senegal 0.29.28.
+- jo_numero: 5676
+  jo_date: 1996-02-24
+  url: https://www.vie-publique.sn/docs/ca138c47-3bc5-49b8-b457-4c1fb66cb0f6/JO-5676.pdf
+  texte_cite: 'Décret n° 96-154 du 19 février 1996 fixant les salaires minima interprofessionnels et agricoles
+    garantis, art. 1er (SMIG 209,10 F de l''heure), 2 (SMAG), 5 (abrogation du décret n° 89-850), 6 (effet au
+    1er janvier 1996)'
+  cite_par:
+  - dispositifs/smig.yml
+  - site/fr/marche-travail/_salaire_minimum.qmd
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/1996/JO-5676-du-24-fevrier-1996.pdf
+  sha256: db8df2dff706f0411a3fc584c889d1ba633617753a0e015b87c7280677e57555
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 5-6
+  page_jo: 99-100
+  verifie_le: '2026-12-30'
+  note: "Fascicule collecté le 30/12 (ppg-collect) ; art. 1er (209,10 F), 5 et 6 (effet au 1er janvier 1996) lus à
+    l'OCR de la p. 5 du PDF (core#466 : le décret n'était plus prouvé par le décret 2019-103 qui l'abroge)."
