@@ -657,3 +657,14 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
 - [ ] Agrégats 2021 (openfisca-senegal 0.29.27) : TVA 957,8 Md, IR 192,9 Md ; revenu disponible 7 411,6 Md
   < consommation 9 401,7 Md (ratio 0,79). Attendu d'une enquête de consommation (revenus sous-déclarés) ; à
   documenter : base de revenu retenue pour la recette CEQ 2021 et confrontation aux comptes nationaux.
+
+## GUI-30 — lisibilité (30/12) : 27 → 12 constats, cliquet posé
+
+- Manifeste : `volume_mono_chapitre: entree` (Marché du travail : le chapitre SMIG devient la page d'entrée ;
+  index.qmd engendré, A2 et B1 levés) et `parties_mono_volume: aplatir` (A1). Résumés des volumes Fiscalité et
+  Cotisations sociales réécrits pour ne plus redire la présentation (B1 ×2). Ouverture des IPM : redite levée (B1).
+- « Dans les comptes » fusionné avec « Des … au chiffre des comptes » (8 chapitres : C1 ×6, C2) ; dans IS et
+  accises, passé en sous-section du rendement (sinon C6 à 4 sœurs).
+- Restent au cliquet `lisibilite.lock.yml` : C1 ×10 (sections « taux en vigueur » et « Base législative » faites
+  d'includes engendrés, faux positif connu ; « Continuités et ruptures » des indirects, 51 mots), B3 ×1 (tableau des
+  dispositifs secondaires de l'IR, détail voulu), A3 (présentation des retraites lourde face à deux chapitres courts).

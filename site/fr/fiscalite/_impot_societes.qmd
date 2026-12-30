@@ -100,11 +100,10 @@ rapports n'explique cet écart de périmètre ; les deux séries se lisent chacu
 
 <!-- TODO (documentaliste) : série budgétaire de l'IS avant 2021 (lois de règlement, DGID), avec l'IMF isolé si publié ; ratio au PIB par segment de base (base 2014, base 2021, non raccordées), renvoi à l'annexe PIB. -->
 
-## Dans les comptes {#sec-is-comptes}
+### Dans les comptes {#sec-is-comptes}
 
 {{< include ../encadres-comptes/impot-societes.md >}}
 
-## De l'impôt sur les sociétés au chiffre des comptes {#sec-is-passage-comptes}
 
 **Le produit budgétaire des impôts sur les sociétés et la part des sociétés dans l'opération des
 comptes nationaux qui les contient ne se superposent pas.** En 2022, les impôts sur les sociétés
