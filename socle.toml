@@ -42,3 +42,5 @@ source = "modele"
 systeme = "openfisca_senegal:CountryTaxBenefitSystem"
 distribution = "openfisca-senegal"
 depot = "../../openfisca-senegal"
+# Explorateur des paramètres (en ligne depuis le 30/12/2026 ; lu par ppg-country criteria, lot B core#455).
+explorateur = "https://parameters.sn.tax-benefit.org/"
