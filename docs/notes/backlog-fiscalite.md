@@ -686,6 +686,9 @@ base 2014 et 2021 inscrits à `sources/citations-jo.yml`). Restent :
   deux présentations sur mobile du SMIG de 1996 (A : encadré au-dessus du graphique, en ligne ; B : note sur la
   ligne du tableau) et la question posée sans indice : « Quel taux horaire s'appliquait en janvier 1996, et quelle
   date vous permet de le dire ? ». Page : site/fr/marche-travail/_salaire_minimum.qmd (encadré de #167).
-- [ ] Décision de Mahdi après le test : forme retenue (encadré, note de ligne ou les deux) ; tableau « période par
+- [x] (30/12, Q377 a, Q378 c) Page publiée : tableau « Le SMIG période par période » (date d'effet, taux horaire et
+  mensuel, texte avec lien, J.O. daté) sous le graphique, note sur la ligne de 1996 en plus de l'encadré ; renvoi
+  de l'encadré corrigé (vers ce tableau, et non plus vers l'onglet Données annuel). Module site/fr/marche-travail/_smig_tableau.py.
+- [ ] (Q376 b : test sur juillet 2018) Après le test : forme retenue (encadré, note de ligne ou les deux) ; tableau « période par
   période » sur la page publiée ; renvoi faux de l'encadré à l'onglet Données à corriger ; puis retirer les pages
   essai-smig-* et le pas « Pages d'essai » de pages.yml.

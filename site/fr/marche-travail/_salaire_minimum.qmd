@@ -18,8 +18,9 @@ Un décret peut paraître après la date à laquelle il s'applique. Le décret n
 article 6 le rend applicable dès le **1er janvier 1996** [@decret96-154]. Le salaire de janvier 1996 se
 lit donc au nouveau taux, 209,10 F de l'heure.
 
-Pour un mois donné, retenez la **date d'effet** : c'est elle qui ouvre chaque période du graphique ci-dessous
-et de son onglet Données, non la date de signature ni celle de publication.
+Pour un mois donné, retenez la **date d'effet** : c'est elle qui ouvre chaque ligne du
+[tableau « Le SMIG période par période »](#smig-periodes) placé sous le graphique, et chaque palier du
+graphique, non la date de signature ni celle de publication.
 :::
 
 ```{python}
@@ -44,6 +45,19 @@ fr.figure_escalier_csv(
                   "est publié, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
                   "déflatée par l'indice : valeurs calculées, non observées."),
     generated="{{< meta date >}}")
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys
+sys.path.insert(0, str(racine() / "site" / "fr" / "marche-travail"))
+import _smig_tableau
+print(_smig_tableau.tableau(racine() / "data" / "smig.csv", disp, {
+    "1996-01-01": "<strong>Date à retenir : le 1er janvier 1996.</strong> Le décret a été signé le "
+                  "19 février et publié le 24 février 1996, mais son article 6 le rend applicable dès "
+                  "le 1er janvier : le salaire de janvier 1996 se lit au nouveau taux, 209,10 F de "
+                  "l'heure."}))
 ```
 
 ## L'état du droit
