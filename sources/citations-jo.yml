@@ -1380,3 +1380,20 @@ citations:
   page_jo: '1175'
   verifie_le: '2026-12-27'
   note: Sommaire imprimé « 1475 » ; texte recoupé avec la copie signée de dgtss.gouv.sn (TXT-28).
+- jo_numero: 6480
+  jo_date: 2009-07-18
+  url: https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf
+  texte_cite: 'Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts,
+    article unique (art. 333 : alcools 40 %, parfums 12,5 %, taxe additionnelle 800 / 3 000 F, boissons
+    gazeuses 2,75 % ; art. 368 : cigarettes économiques 20 %, premiums et autres tabacs 45 %)'
+  cite_par:
+  - dispositifs/droits-accises.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2009/JO-6480-du-18-juillet-2009.pdf
+  sha256: 56e3fd2c9aee1ba34f44d4bca667ee4dc5c686e2202c2296201bbaee0373386c
+  statut_corpus: scan_sans_texte
+  statut: verifie
+  page_constatee: 8-9
+  page_jo: 782-783
+  verifie_le: '2026-12-30'
+  note: Fascicule collecté le 30/12 (ppg-collect) ; taux lus sur l'image (p. 783) et à l'OCR ; même texte que la copie
+    web.archive.org de jo.gouv.sn (article7567) citée par openfisca-senegal 0.29.28.

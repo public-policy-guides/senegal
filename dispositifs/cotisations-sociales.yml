@@ -30,6 +30,22 @@ etapes:
         lecture: scan lu par OCR, articles vérifiés à l'œil sur l'image
         url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
 
+  - periode: 1976 - 2007 (plafonds IPRES)
+    nature: >
+      Plafonds mensuels de l'assiette de 246 000 F (régime général) et 738 000 F (cadres) avant 2008,
+      d'après le guide de l'employeur de l'IPRES cité à l'étape suivante ; ni leur date ni leur texte
+      ne sont établis. Par convention, le guide et le modèle les font partir du 1er janvier 1976,
+      entrée en vigueur de l'affiliation obligatoire au régime de retraite (décret n° 76-017, voir le
+      dispositif « retraites ») : c'est un point de départ, non la date d'un barème.
+    id: ipres-plafonds-avant-2008
+    date_effet: "1976-01-01"
+    statut: a_reconstituer
+    textes:
+      - titre: "IPRES, guide « mémo employeur » (document non identifié)"
+      - titre: Décret n° 76-017 du 9 janvier 1976 abrogeant et remplaçant les articles 11 et 21 du décret n° 75-455 du 24 avril 1975
+        jo: J.O. n° 4480 du 20-03-1976, p. 422-423
+        url: https://www.vie-publique.sn/docs/52f6b49a-6389-4361-b0e3-5c1832acbb1d/JO-4480-du-20-mars-1976.pdf
+
   - periode: janvier 2008 - mars 2016 (plafonds IPRES)
     nature: >
       Plafonds mensuels de l'assiette de 256 000 F (régime général) et 768 000 F (cadres) au 1er janvier
@@ -193,14 +209,14 @@ parametres:
     unite: FCFA
     chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_general.plafond_mensuel
     valeurs: {"2008-01-01": 256000, "2016-04-01": 300000, "2017-01-01": 360000, "2022-06-01": 432000}
-    etapes: {"2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
+    etapes: {"1976-01-01": ipres-plafonds-avant-2008, "2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
              "2022-06-01": ipres-2022}
   - id: ipres_cadres_plafond
     libelle: IPRES régime complémentaire des cadres, plafond mensuel de l'assiette
     unite: FCFA
     chemin: prelevements_obligatoires.prelevements_sociaux.ipres.regime_cadres.plafond_mensuel
     valeurs: {"2008-01-01": 768000, "2016-04-01": 900000, "2017-01-01": 1080000, "2022-06-01": 1296000}
-    etapes: {"2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
+    etapes: {"1976-01-01": ipres-plafonds-avant-2008, "2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
              "2022-06-01": ipres-2022}
   - id: rentes_at_revalorisation
     libelle: Coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles

@@ -45,6 +45,10 @@ _metadonnees:
       1710
   cotisations-sociales.ipres_cadres_plafond:
     reference:
+      '1976-01-01':
+      - 'Décret n° 75-455 du 24 avril 1975 (J.O. n° 4422, p. 627-628), art. 21 remplacé
+        par le décret n° 76-017 du 9 janvier 1976 (J.O. n° 4480 du 20-03-1976, p.
+        422-423) : entrée en vigueur au 1er janvier 1976'
       '2008-01-01':
       - 'IPRES, guide « mémo employeur » : 738 000 puis 768 000 FCFA au 1er janvier
         2008'
@@ -85,6 +89,10 @@ _metadonnees:
       / 40 % salarié), p. 1706
   cotisations-sociales.ipres_general_plafond:
     reference:
+      '1976-01-01':
+      - 'Décret n° 75-455 du 24 avril 1975 (J.O. n° 4422, p. 627-628), art. 21 remplacé
+        par le décret n° 76-017 du 9 janvier 1976 (J.O. n° 4480 du 20-03-1976, p.
+        422-423) : entrée en vigueur au 1er janvier 1976'
       '2008-01-01':
       - 'IPRES, guide « mémo employeur » : 246 000 puis 256 000 FCFA au 1er janvier
         2008'
@@ -143,6 +151,12 @@ _metadonnees:
         p. 1185, https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
   droits-accises.alcools:
     reference:
+      '2009-07-22':
+      - 'Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général
+        des impôts, article unique (art. 333 a : 40 % pour les alcools et liquides
+        alcoolisés, 12,5 % pour les parfums), J.O. n° 6480 du 18-07-2009 - https://web.archive.org/web/2020/http://www.jo.gouv.sn/spip.php?article7567'
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
       '2013-01-04':
       - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
         J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
@@ -212,6 +226,12 @@ _metadonnees:
         art. 10, J.O. n° 7409 - https://www.sentresor.org/app/uploads/Loi-n%C2%B02021-21-du-02-03-2021-fixant-re%CC%80gles-dapplicabilite%CC%81-des-lois-et-actes-administratifs-JO.pdf
   droits-accises.autres_boissons:
     reference:
+      '2009-07-22':
+      - 'Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général
+        des impôts, article unique (art. 333 b : 2,75 % pour les boissons gazeuses),
+        J.O. n° 6480 du 18-07-2009 - https://web.archive.org/web/2020/http://www.jo.gouv.sn/spip.php?article7567'
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
       '2013-01-04':
       - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
         J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
@@ -297,6 +317,13 @@ _metadonnees:
         art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
   droits-accises.tabacs:
     reference:
+      '2009-07-22':
+      - 'Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général
+        des impôts, article unique (art. 368 : 20 % pour les cigarettes économiques,
+        3 F au moins par cigarette ; 45 % pour les premiums et autres tabacs, 8 F
+        au moins par cigarette), J.O. n° 6480 du 18-07-2009 - https://web.archive.org/web/2020/http://www.jo.gouv.sn/spip.php?article7567'
+      - Loi n° 70-14 du 6 février 1970 fixant les règles d'applicabilité des lois,
+        art. 2 (règle rapportée par https://github.com/lexifina/senegal-law)
       '2013-01-04':
       - Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444,
         J.O. n° 6706 du 31-12-2012, p. 1535-1539 - https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf
@@ -1084,7 +1111,7 @@ cotisations-sociales.ipres_cadres_patronal:
   '1994-04-01': 0.036
   '2022-06-01': 0.036
 cotisations-sociales.ipres_cadres_plafond:
-  '1950-01-01': 738000
+  '1976-01-01': 738000
   '2008-01-01': 768000
   '2016-04-01': 900000
   '2017-01-01': 1080000
@@ -1096,7 +1123,7 @@ cotisations-sociales.ipres_general_patronal:
   '1994-04-01': 0.084
   '2022-06-01': 0.084
 cotisations-sociales.ipres_general_plafond:
-  '1950-01-01': 246000
+  '1976-01-01': 246000
   '2008-01-01': 256000
   '2016-04-01': 300000
   '2017-01-01': 360000
@@ -1111,6 +1138,7 @@ cotisations-sociales.pf_taux:
 cotisations-sociales.rentes_at_revalorisation:
   '2023-01-01': 0.1
 droits-accises.alcools:
+  '2009-07-22': 0.4
   '2013-01-04': 0.4
   '2022-05-29': 0.5
   '2025-10-04': 0.65
@@ -1126,6 +1154,7 @@ droits-accises.alcools_locaux:
   '2024-01-01': 0.25
   '2025-10-04': 0.4
 droits-accises.autres_boissons:
+  '2009-07-22': 0.0275
   '2013-01-04': 0.03
   '2018-04-04': 0.05
 droits-accises.bouillons_alimentaires:
@@ -1151,6 +1180,7 @@ droits-accises.produits_petroliers:
   supercarburant:
     '2013-01-04': 21665
 droits-accises.tabacs:
+  '2009-07-22': 0.45
   '2013-01-04': 0.45
   '2018-04-04': 0.5
   '2025-01-15': 0.7

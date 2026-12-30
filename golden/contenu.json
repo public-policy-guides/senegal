@@ -36,7 +36,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "51f7d11f09677da6f3fc1915428439fb726e4151",
    "figures": 0,
-   "mots_prose": 1104,
+   "mots_prose": 1157,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -218,12 +218,12 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "3e355b3a5f6bb0a2570c1cfc180ba9b8a3cc88ee",
-   "empreinte_cellules": "510c5f2576c9fd939fa335c5db8c1d2e4fce96ce",
+   "empreinte": "b32ede830e953da09a7e809d85556796e00af179",
+   "empreinte_cellules": "7c80ade274bea9d9af3e64c9769f672b8d367e6a",
    "empreinte_titres": "4690cee8a262efe50f01b844425fc0d25eba238f",
    "figures": 0,
-   "mots_prose": 1697,
-   "n_cellules": 284,
+   "mots_prose": 1729,
+   "n_cellules": 297,
    "titres": [
     "Table des matières",
     "6 Les droits d'accises",
@@ -484,8 +484,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "afefdad6a362f2debcf0e57308d283ab84f1a688",
-   "empreinte_cellules": "371194b9f5fb32eaa4fcafd440418ecf176592df",
+   "empreinte": "daa5994b70ecb23bfdbbd07490c9b93bc0742cd0",
+   "empreinte_cellules": "30229e77807031940fbc978f9c8ccc8763695276",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

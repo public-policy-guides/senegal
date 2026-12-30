@@ -5,6 +5,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n° 92-40 du 9 juillet 1992 portant Code général des impôts (J.O. n° 5476)
 - [Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du CGI, art. 4 (art. 328-344), 5 (art. 353, 368) ; exposé des motifs](http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695) (J.O. n° 6007 du 18-09-2001)
 - Loi n° 2012-31 du 31 décembre 2012 portant CGI, exposé des motifs (J.O. n° 6706 du 31-12-2012, p. 1448)
+- [Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts, article unique (art. 333 et 368) ; exposé des motifs](https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf) (J.O. n° 6480 du 18-07-2009, p. 782-783)
 - [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1535-1539)
 - Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, exposé des motifs (J.O. n° 7082 du 30-03-2018, p. 341)
 - [Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art. 434), 59 (art. 431)](https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf) (J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353)

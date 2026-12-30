@@ -8,6 +8,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | Période | Valeur | Texte |
 |---|---|---|
+| juillet 2009 - 2012 (boissons et tabacs, ancien CGI) | 45 % | [Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts, article unique (art. 333 et 368) ; exposé des motifs](https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf) (J.O. n° 6480 du 18-07-2009, p. 782-783) |
 | à partir de 2013 (CGI 2012) | 45 % | [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1535-1539) |
 | depuis 2018 (loi n° 2018-10) | 50 % | [Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art. 434), 59 (art. 431)](https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf) (J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353) ; [Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes), reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202](https://www.dgid.sn) |
 | depuis janvier 2025 (LF 2025) | 70 % | [Loi n° 2025-02 du 6 janvier 2025 portant loi de finances pour 2025, art. 35 (art. 413 a), 36 (art. 434)](https://www.vie-publique.sn/docs/798a2d73-b3f3-4fd6-8967-8eb2e1a6262c/JO-7800-du-13-janvier-2025.pdf) (J.O. n° 7800 du 13-01-2025, p. 37) |
@@ -17,6 +18,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | Période | Valeur | Texte |
 |---|---|---|
+| juillet 2009 - 2012 (boissons et tabacs, ancien CGI) | 40 % | [Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts, article unique (art. 333 et 368) ; exposé des motifs](https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf) (J.O. n° 6480 du 18-07-2009, p. 782-783) |
 | à partir de 2013 (CGI 2012) | 40 % | [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1535-1539) |
 | depuis mai 2022 (LFR 2022) | 50 % | [Loi n° 2022-19 du 27 mai 2022 portant loi de finances rectificative pour 2022, art. 68 (art. 413), 78 (art. 431), 79-80 (art. 444 bis-ter)](https://www.vie-publique.sn/docs/e191b9bd-d65a-4e22-b81b-2ec0fa7e28b7/JO-7533-du-27-mai-2022.pdf) (J.O. n° 7533 du 27-05-2022, p. 601, 603-604) |
 | depuis octobre 2025 (loi n° 2025-17, PRES) | 65 % | [Loi n° 2025-17 du 27 septembre 2025 modifiant la loi n° 2012-31 portant CGI, exposé des motifs ; art. 6 (art. 413), 7 (art. 434), 8 (art. 439)](https://www.vie-publique.sn/docs/d532f1b2-7729-4468-abbc-6ab1c8eb76e5/JO-7853-du-02-octobre-2025.pdf) (J.O. n° 7853 du 02-10-2025, p. 1272-1274) ; [Loi n° 2025-19 du 22 décembre 2025 portant loi de finances pour 2026 (contrôle négatif)](https://www.vie-publique.sn/docs/66e68dbe-8a18-4980-be2b-81f0ec0c3d69/JO-7873-du-08-janvier-2026-numero-special.pdf) (J.O. n° 7873 du 08-01-2026, p. 15-20) |
@@ -48,6 +50,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | Période | Valeur | Texte |
 |---|---|---|
+| juillet 2009 - 2012 (boissons et tabacs, ancien CGI) | 2,75 % | [Loi n° 2009-19 du 9 mars 2009 modifiant certaines dispositions du Code général des impôts, article unique (art. 333 et 368) ; exposé des motifs](https://www.vie-publique.sn/docs/594fb421-e122-4e26-a708-05bf2cd0f75d/JO-6480-du-18-juillet-2009.pdf) (J.O. n° 6480 du 18-07-2009, p. 782-783) |
 | à partir de 2013 (CGI 2012) | 3 % | [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, art. 408-444](https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf) (J.O. n° 6706 du 31-12-2012, p. 1535-1539) |
 | depuis 2018 (loi n° 2018-10) | 5 % | [Loi n° 2018-10 du 30 mars 2018 modifiant certaines dispositions du CGI, art. 7 (art. 439), 24 (art. 411), 31 (art. 444 bis-ter), 50 (art. 413 b), 51 (art. 434), 59 (art. 431)](https://www.vie-publique.sn/docs/1925c329-9f29-4f07-8707-f87596955ee8/loi-2018-10-modifiant-code-general-des-impots-senegal-2018.pdf) (J.O. n° 7082 du 30-03-2018, p. 341-343, 347, 353) ; [Arrêté n° 019479 du 17 août 2018 (prix sortie usine minimal des cigarettes), reproduit sous l'art. 408 du CGI annoté DGID, janvier 2025, p. 201-202](https://www.dgid.sn) |
 
