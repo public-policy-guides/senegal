@@ -36,9 +36,10 @@ etapes:
     textes:
       - titre: Loi n° 2001-07 du 18 septembre 2001 abrogeant et remplaçant certaines dispositions du livre II du Code général des impôts
         article: art. 2 (art. 299 du CGI) ; exposé des motifs
-        jo: J.O. n° 6007 du 18-09-2001
-        lecture: texte de la loi lu sur le site du J.O. (copie Wayback Machine) ; règle de la loi n° 70-14 reprise du modèle OpenFisca (texte de 1970 non lu)
-        url: http://web.archive.org/web/20220822112900/http://www.jo.gouv.sn/spip.php?article1695
+        jo: J.O. n° 6007 (numéro spécial) du 18-09-2001, p. 583-584
+        fascicule: senegal-2001-6007
+        lecture: exposé des motifs (p. 583, taux normal de 20 % et taux réduit de 10 % en vigueur) et art. 2 (p. 584, art. 299 « fixé à 18 % ») vérifiés sur l'image du fascicule (30/12/2026) ; règle de la loi n° 70-14 reprise du modèle OpenFisca (texte de 1970 non lu)
+        url: https://www.vie-publique.sn/docs/7ea111f8-5b0a-4f21-b5e2-d9e50ada785e/JO-6007-du-18-septembre-2001.pdf
 
   - id: taux-reduit-2011
     periode: à partir de 2011 (taux réduit)
@@ -49,9 +50,11 @@ etapes:
       Le texte instituant n'est pas identifié ici : la date (1er janvier 2011) est celle
       qu'annonçait le ministre du Tourisme à l'Assemblée nationale le 9 novembre 2010 (presse) ;
       l'exposé des motifs d'une loi de 2015 ne donne que le mois.
-    # TODO : texte instituant introuvable. LFI 2011 (loi n° 2010-16, J.O. 6600 du 09-07-2011, art. 1-8) et LFR 2010
-    # (loi n° 2010-23, J.O. 6580) lues sans mesure de TVA ; sommaires des J.O. 6561-6634 sans texte. Pistes : annexes
-    # de la LFI (p. 15-44), LFR 2011 (loi 2011-16, J.O. non identifié), texte d'origine de l'art. 369 du CGI de 2012.
+    # TODO : texte instituant introuvable au J.O. LFI 2011 (loi n° 2010-16, J.O. 6600 du 09-07-2011, océrisé en entier,
+    # annexes comprises) et LFR 2010 (loi n° 2010-23, J.O. 6580) sans mesure de TVA ; sommaires des J.O. 6563-6634
+    # (2011, numérotation sans lacune) sans texte de TVA. Lois 2010-16 à 2010-23 toutes identifiées, aucune autre fiscale.
+    # LFR 2011 = loi n° 2011-16 du 08-07-2011 (rapport d'exécution de la Cour des comptes), absente des sommaires 2011 :
+    # J.O. non identifié. J.O. de 2010 non collectés (56 numéros distants). Exposé des motifs du CGI 2012 muet (30/12/2026).
     date_effet: "2011-01-01"
     statut: annonce
     textes:

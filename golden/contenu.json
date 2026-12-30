@@ -341,11 +341,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "d7de1ea1c420bd4ca44a44e071845ffff3499ba5",
-   "empreinte_cellules": "c0ddfb7c5b7dc8b23e99e18c5e7f2001ee627b55",
+   "empreinte": "65c6e65a71f2561f9f58f3c3e8e720dd0cc42ace",
+   "empreinte_cellules": "f37ce651127516d18690ff634f302a97bb4346cc",
    "empreinte_titres": "5b1aa4479f556462f9f6e2ce980ec3248734bce0",
    "figures": 1,
-   "mots_prose": 5875,
+   "mots_prose": 5879,
    "n_cellules": 332,
    "titres": [
     "Table des matières",
@@ -425,7 +425,7 @@
    "empreinte_cellules": "f741a3fdc71dd9638755b1e6c2174417986a0c8e",
    "empreinte_titres": "5e1d3f46856bcf6b9edb6f4301c23384234257b8",
    "figures": 1,
-   "mots_prose": 583,
+   "mots_prose": 599,
    "n_cellules": 215,
    "titres": [
     "Table des matières",
@@ -484,8 +484,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "09d9b936acd4af89ed205dc37acd3853ab6ac273",
-   "empreinte_cellules": "52826919763f5909db7765bdc37bf94137f313f6",
+   "empreinte": "8675d0e6cb4f59b35e0951996dfc9d4b1c92f8b3",
+   "empreinte_cellules": "2d69ed6f4bc103bb09ad4abf7fee0b33ee11256c",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

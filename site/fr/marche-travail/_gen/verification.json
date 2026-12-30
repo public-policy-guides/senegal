@@ -2,5 +2,9 @@
  "_salaire_minimum.qmd": {
   "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
+ },
+ "index.qmd": {
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
+  "level": 2
  }
 }
