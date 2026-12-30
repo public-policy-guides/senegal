@@ -72,8 +72,17 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
 - **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
   revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
   écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
-- **TVA** : taux réduit de 10 % avant 2013 et loi de 2001 du taux unique de 18 % non vérifiés ;
-  date d'effet TVA du CGI 2012 = convention (1er janvier 2013).
+- **TVA** (30/12, tâche roadmap) : loi n° 2001-07 vérifiée sur l'image (J.O. 6007, p. 583 exposé des motifs : 20 %
+  et 10 % alors en vigueur ; p. 584 art. 299 : 18 %) ; dispositif et citations-jo.yml repointés sur le fascicule
+  (plus la copie Wayback). Taux réduit de 2011 : **toujours indécidable au J.O.** — LFR 2011 = loi n° 2011-16 du
+  08-07-2011 (rapport d'exécution de la Cour des comptes), absente des sommaires 2011 (numéros 6563-6634 sans
+  lacune) ; lois 2010-16 à 2010-23 toutes identifiées, aucune autre fiscale ; exposé du CGI 2012 muet. Pistes
+  restantes : J.O. de 2010 (56 numéros distants, non collectés), corps des J.O. 2011 après juillet (OCR complet),
+  texte de la LFR 2011. Taux de 20 % / 10 % d'avant 2001 : textes 1979-2001 non localisés. Date d'effet TVA du
+  CGI 2012 = convention (1er janvier 2013).
+- **Art. 718** (relu sur l'image le 30/12, p. 1602) : le texte ne tranche pas (al. 1 : titre Ier aux revenus
+  « acquis, perçus ou réalisés au 31 décembre 2012 » ; al. 2 : retenue sur salaires dus et versés à compter du
+  1er janvier 2013) ; choix de méthode posé à roadmap (question du 30/12).
 - **Numéros absents de vie-publique.sn** (LFR 2024 ou loi fiscale fin 2025 possibles) :
   2024 : 7692, 7699, 7702, 7720, 7734, 7735, 7759, 7769 ; 2025 : 7817, 7857-7871 ;
   2026 : 7874, 7899, 7922-7938.
