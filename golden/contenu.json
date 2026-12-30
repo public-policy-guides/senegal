@@ -425,7 +425,7 @@
    "empreinte_cellules": "f741a3fdc71dd9638755b1e6c2174417986a0c8e",
    "empreinte_titres": "5e1d3f46856bcf6b9edb6f4301c23384234257b8",
    "figures": 1,
-   "mots_prose": 583,
+   "mots_prose": 599,
    "n_cellules": 215,
    "titres": [
     "Table des matières",
@@ -484,8 +484,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "09d9b936acd4af89ed205dc37acd3853ab6ac273",
-   "empreinte_cellules": "52826919763f5909db7765bdc37bf94137f313f6",
+   "empreinte": "8675d0e6cb4f59b35e0951996dfc9d4b1c92f8b3",
+   "empreinte_cellules": "2d69ed6f4bc103bb09ad4abf7fee0b33ee11256c",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
