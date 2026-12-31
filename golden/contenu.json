@@ -32,11 +32,11 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "ffedf4562da54c1a9d8bec01c2f716b7174db5c0",
+   "empreinte": "e526486b57bb21fa8516576d8944b147ef5bd2bc",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "35b2259eacb66eb768c5d17ffa99393b9f516ac9",
+   "empreinte_titres": "d3b59636bb51ffd52a6b1e0ee5f8bb35a62a95de",
    "figures": 0,
-   "mots_prose": 1450,
+   "mots_prose": 1347,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -52,17 +52,17 @@
     "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
     "Transferts monétaires non contributifs (PNBSF, Registre national unique)",
     "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
-    "Cotisations sociales des salariés du secteur privé (CSS et IPRES)",
+    "Cotisations de retraite des salariés du secteur privé à l'IPRES (régime général et cadres)",
     "Produit intérieur brut et ses bases"
    ]
   },
   "fr/cotisations-sociales/_css.html": {
-   "empreinte": "2e018416332603d1ad146bf0c482603d7eb8edff",
-   "empreinte_cellules": "c10b5c2540a8e38120deda47a1b92062b187ae6d",
+   "empreinte": "19139c573406a84e65ebc7f9782e52cc50fcaffd",
+   "empreinte_cellules": "6404654f47a7f15956b6ac0a30c590272ab7291c",
    "empreinte_titres": "6dd1cb2e3fa3dedaaec69159d78a020bc38e7542",
    "figures": 0,
-   "mots_prose": 1083,
-   "n_cellules": 58,
+   "mots_prose": 1079,
+   "n_cellules": 38,
    "titres": [
     "Table des matières",
     "2 La CSS — prestations familiales et accidents du travail",
@@ -124,12 +124,12 @@
    ]
   },
   "fr/cotisations-sociales/_ipres.html": {
-   "empreinte": "35f2544e27fa34f5590ed834b9471a20e1b13f39",
-   "empreinte_cellules": "28e550d83a80fd6219d9a6ea8f5d83abfff35aad",
+   "empreinte": "86d4252c06ff7d36feb18a84b5c711e2e5ca222d",
+   "empreinte_cellules": "e591f090e075190801cc5fd623b66fab4849da08",
    "empreinte_titres": "8c7dfb23c15bd31b18be9a0f6232007363ea3d8d",
    "figures": 1,
-   "mots_prose": 977,
-   "n_cellules": 52,
+   "mots_prose": 974,
+   "n_cellules": 48,
    "titres": [
     "Table des matières",
     "1 L'IPRES — la retraite",
@@ -516,8 +516,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "bc3ee373f39a3cf1c9aa6fba9a28ee85645831d3",
-   "empreinte_cellules": "19fd9967efcb2b5a6fbd5ffa8bf35fe93137650f",
+   "empreinte": "2d438c2eec09d1a402a575ef689fb10a98042316",
+   "empreinte_cellules": "13ad8f0d5edb90780e1e13b6e7df4091be8a31c5",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
