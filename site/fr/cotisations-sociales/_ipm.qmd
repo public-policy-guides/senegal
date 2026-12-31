@@ -1,5 +1,13 @@
 # Les IPM — l'assurance maladie des salariés {#sec-ipm}
 
+```{python}
+#| echo: false
+from ppg_core import dispositif
+from ppg_core.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "assurance-maladie.yml")
+```
+
 Les salariés du secteur privé sont couverts contre la maladie par des **institutions de prévoyance
 maladie** ([IPM](#g-ipm)) d'entreprise ou interentreprises. Une IPM ne paie pas de revenu de
 remplacement : elle prend en charge **une partie des frais médicaux, pharmaceutiques et
@@ -96,6 +104,13 @@ fourchette transitoire de 4 à 15 %, plafond de 250 000 FCFA) sont celles de l'a
 de **1975 à 2012** (fourchette de 4 à 6 %, plafond de 60 000 FCFA) viennent du **rapport de
 présentation du décret de 2012** : l'arrêté conjoint qui les fixait n'est pas reproduit ici.
 :::
+
+## Les textes, date par date {#sec-ipm-textes}
+
+```{python}
+#| output: asis
+Markdown(dispositif.registre_md(disp, "L'assurance maladie des salariés : les textes, date par date", ancres="all"))
+```
 
 ## Base législative {.unnumbered}
 

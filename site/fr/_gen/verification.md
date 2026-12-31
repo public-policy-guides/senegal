@@ -4,7 +4,7 @@
 |---|---|---|
 | Les cotisations sociales | [L'IPRES — la retraite](cotisations-sociales/_ipres.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP (citant IPRES)) |
 | Les cotisations sociales | [La CSS — prestations familiales et accidents du travail](cotisations-sociales/_css.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP) |
-| Les cotisations sociales | [Les IPM — l'assurance maladie des salariés](cotisations-sociales/_ipm.html) | premier jet |
+| Les cotisations sociales | [Les IPM — l'assurance maladie des salariés](cotisations-sociales/_ipm.html) | premier jet, comparé automatiquement aux textes (4/4) |
 | Les cotisations sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | premier jet, comparé automatiquement aux textes (2/2) — concordance non mesurée |
 | Fiscalité | [L'impôt sur le revenu](fiscalite/_impot_revenu.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP) — 13/14 dispositions datées prouvées par un texte conservé |
 | Fiscalité | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP (DGB)) — 6/7 dispositions datées prouvées par un texte conservé |

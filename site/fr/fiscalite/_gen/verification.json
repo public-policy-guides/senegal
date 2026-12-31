@@ -20,7 +20,7 @@
   "level": 2
  },
  "_impot_revenu.qmd": {
-  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 1992, non vérifié — Impôt sur le revenu des personnes physiques</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| 1860-1960 (époque coloniale, AOF) | Fiscalité directe coloniale : impôt de capitation (forfait par tête), puis apparition d'impôts cédulaires sur le revenu dans les années 1930-1940. Les barèmes de la période ne sont pas établis ici. | Décret impérial du 4 août 1860 (capitation au Sénégal), promulgué le 5 août 1861 ; Loi de finances du 13 avril 1900 (autonomie financière des colonies), art. 33 |\n\n</details>",
   "level": 1
  },
  "_impot_societes.qmd": {
