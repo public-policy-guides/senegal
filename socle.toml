@@ -44,3 +44,19 @@ distribution = "openfisca-senegal"
 depot = "../../openfisca-senegal"
 # Explorateur des paramètres (en ligne depuis le 30/12/2026 ; lu par ppg-country criteria, lot B core#455).
 explorateur = "https://parameters.sn.tax-benefit.org/"
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a ; retraites provisoirement, Q439)
+# Impôts directs sur les ménages, cotisations, transferts monétaires, TVA et accises. Hors noyau : impôt sur les
+# sociétés, droits d'enregistrement, taxe foncière, annexes, SMIG (« En préparation »).
+[redistribution_core]
+chapters = [
+  "fiscalite/_impot_revenu.qmd",
+  "fiscalite/_impots_indirects.qmd",
+  "fiscalite/_droits_accises.qmd",
+  "cotisations-sociales/_ipres.qmd",
+  "cotisations-sociales/_css.qmd",
+  "cotisations-sociales/_ipm.qmd",
+  "cotisations-sociales/_prestations_familiales.qmd",
+  "retraites/_retraites_salaries_du_secteur_prive.qmd",
+  "retraites/_retraites_agents_publics.qmd",
+]
