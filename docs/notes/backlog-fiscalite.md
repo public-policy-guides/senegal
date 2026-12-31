@@ -82,11 +82,13 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
     (exposé budgétaire, LFI et annexes, DPPD/PAP) ; un communiqué ministériel reste « annonce » ou lacune.
   - [ ] Accises : étape « avant 2013 » non marquable before_series (chevauche 2009) ; la scinder ?
   - [ ] Entrée du registre 7279 sans champ `jo` : l'étape constat-2018 est reliée par l'adresse.
-  - [ ] Q444 b (31/12, #188, ppg-core 4df77fc) : _ipres et _css redescendus au niveau 1 « trop de lacunes »
-    (5/9 étapes de cotisations-sociales.yml ; plafond : 2 lacunes pour 9). Les 5 lacunes sont les plafonds IPRES
-    (avant-2008, 2008, 2016, 2017, 2022) : en prouver au moins 3 (délibérations du CA, notes de service, guide
-    « mémo employeur », rapports annuels IPRES, J.O.) ; ne pas déplacer une étape de milieu en before_series.
-    La CSS ne porte que des lacunes IPRES : scinder le fichier par chapitre est un choix de méthode (question à roadmap).
+  - [x] Q444 b (31/12, #188, #190) : fichier scindé en ipres.yml / css.yml (décision roadmap) ; _css niveau 3 ;
+    plafonds 2017 et 2022 prouvés (DPBEP 2021-2023 p. 73, DPBEP 2024-2026 p. 72 ; corpus sources-senegal#15).
+  - [ ] _ipres reste au niveau 1 (3 lacunes sur 8, plafond 2) : il manque UNE preuve. Pistes : copie officielle
+    (ipres.sn, Wayback en 429 le 31/12 : réessayer avec pauses longues) du « Mémo de l'employeur » (2008) ;
+    DPBEP 2017-2019, 2018-2020, 2019-2021, 2020-2022, 2022-2024, 2023-2025 (absents du corpus) pour dater 2016
+    (1er avril) ; délibération CA du 7/01/2016 et note de service n° 006 ; rapports annuels IPRES, Cour des comptes.
+    Le plafond cadres de 2017 n'est constaté qu'en 2020 (DPBEP 2021-2023 p. 69) : le confirmer pour 2017.
 - **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
   revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
   écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
