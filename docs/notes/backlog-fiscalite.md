@@ -77,8 +77,14 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   (plus la copie Wayback). Taux réduit de 2011 : **toujours indécidable au J.O.** — LFR 2011 = loi n° 2011-16 du
   08-07-2011 (rapport d'exécution de la Cour des comptes), absente des sommaires 2011 (numéros 6563-6634 sans
   lacune) ; lois 2010-16 à 2010-23 toutes identifiées, aucune autre fiscale ; exposé du CGI 2012 muet. Pistes
-  restantes : J.O. de 2010 (56 numéros distants, non collectés), corps des J.O. 2011 après juillet (OCR complet),
-  texte de la LFR 2011. Taux de 20 % / 10 % d'avant 2001 : textes 1979-2001 non localisés. Date d'effet TVA du
+  restantes : corps des J.O. 2011 après juillet (OCR complet), texte de la LFR 2011, corps de la LFI 2010 (J.O.
+  6516) au-delà des 3 premières pages.
+  - J.O. 2010 (31/12, tâche roadmap) : 56 numéros collectés (sources-senegal#14 ; 57/57 en local), sommaires
+    (3 p.) océrisés : **aucun texte de TVA ni de taux réduit**. LFI 2010 (loi 2009-35, J.O. 6516) : articles
+    budgétaires seuls dans les pages lues ; LFR 2010 (loi 2010-14 du 23-06-2010, J.O. 6540) : exposé des motifs
+    sans TVA (apurement d'engagements, réaménagements, ratification de décrets d'avance, redevance RUTEL de la loi
+    2008-46). Statut de l'étape inchangé : taux réduit 2011 indécidable au J.O. Le fascicule daté du 06-02-2010
+    porte le n° 6810 imprimé (sans doute 6510) : rangé tel quel. Taux de 20 % / 10 % d'avant 2001 : textes 1979-2001 non localisés. Date d'effet TVA du
   CGI 2012 = convention (1er janvier 2013).
 - **Art. 718** (relu sur l'image le 30/12, p. 1602) : le texte ne tranche pas (al. 1 : titre Ier aux revenus
   « acquis, perçus ou réalisés au 31 décembre 2012 » ; al. 2 : retenue sur salaires dus et versés à compter du
