@@ -1421,7 +1421,7 @@ citations:
   url: https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
   texte_cite: Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles (art. 1er à 3 ; 10 %, effet au 1er janvier 2023)
   cite_par:
-  - dispositifs/cotisations-sociales.yml
+  - dispositifs/css.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2023/JO-7665-du-07-octobre-2023.pdf
   sha256: 00558a2606b1902c8027ccad29205c10f4f4d5cdd19b6d6e943e560158b88eb2
   statut_corpus: verifie

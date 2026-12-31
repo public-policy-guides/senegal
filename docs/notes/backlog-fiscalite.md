@@ -77,7 +77,9 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
   - [ ] 9 lacunes signalées (`gap`) à lever si un texte apparaît : TVA taux réduit 2011, délai de stage 2017,
     CGU 2004 (J.O. 6149 absent de vie-publique.sn), plafonds IPRES 1976-2022 (délibérations CA), montant PNBSF.
   - [ ] PNBSF : décret 2012-1311 (J.O. non identifié ; OCR des sommaires de janvier 2013) ; décret 2026-1435
-    du 5-08-2026 (fascicule à collecter) ; manuel des opérations (35 000 F) chez la DGPSN.
+    du 5-08-2026 (fascicule à collecter) ; manuel des opérations (35 000 F) chez la DGPSN. Règle Q446 b (31/12) :
+    sans acte publié fixant les montants, une étape est prouvée par un document budgétaire présenté au Parlement
+    (exposé budgétaire, LFI et annexes, DPPD/PAP) ; un communiqué ministériel reste « annonce » ou lacune.
   - [ ] Accises : étape « avant 2013 » non marquable before_series (chevauche 2009) ; la scinder ?
   - [ ] Entrée du registre 7279 sans champ `jo` : l'étape constat-2018 est reliée par l'adresse.
   - [ ] Q444 b (31/12, #188, ppg-core 4df77fc) : _ipres et _css redescendus au niveau 1 « trop de lacunes »

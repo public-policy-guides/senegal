@@ -1,34 +1,38 @@
-# Dispositif « cotisations sociales » des salariés du secteur privé (CSS, IPRES) — étapes datées,
-# textes et paramètres chiffrés reliés au modèle openfisca-senegal (GUI-53, raccord guide ↔ modèle).
+# Dispositif « IPRES » des salariés du secteur privé (retraite, régime général et régime des cadres) —
+# étapes datées, textes et paramètres chiffrés reliés au modèle openfisca-senegal (GUI-53).
 # Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
-# Sources : docs/notes/sources-nationales-cotisations.md (2026-12-03) ; pages
-# site/fr/cotisations-sociales/_css.qmd et _ipres.qmd. Recherches des textes de relèvement (taux PF
-# 6 → 7 %, plafond CSS 60 000 → 63 000 F, plafonds IPRES) : docs/notes/backlog-cotisations-sociales.md.
+# Sources : docs/notes/sources-nationales-cotisations.md (2026-12-03) ; page site/fr/cotisations-sociales/_ipres.qmd.
+# Recherches des plafonds IPRES : docs/notes/backlog-cotisations-sociales.md.
 # Règle : `valeurs` ne porte que des montants lus dans une source nationale, à la date qu'elle donne ;
 # une valeur constatée sans date d'effet est datée de la source qui la constate (« au plus tard »).
-# L'assurance maladie (IPM, `prelevements_sociaux.maladie`) n'est pas documentée par le guide : non reliée.
+# Fichier scindé le 31/12/2026 (décision de roadmap après Q444 b) : un dispositif par chapitre ; les
+# étapes constat-2018 et code-secu-2026, communes aux deux régimes, figurent dans ipres.yml et css.yml ;
+# ipres-1976 reprend l'étape ipres-1975 de retraites.yml (point de départ prouvé de la série).
 
-id: cotisations-sociales
-titre: Cotisations sociales des salariés du secteur privé (CSS et IPRES)
+id: ipres
+titre: Cotisations de retraite des salariés du secteur privé à l'IPRES (régime général et cadres)
 etapes:
-  - periode: août 1973 - septembre 2026 (Code de la sécurité sociale de 1973)
+  - periode: 1976 (affiliation obligatoire au régime de retraite)
     nature: >
-      Cotisations à la charge exclusive de l'employeur. Prestations familiales : 6 % des
-      rémunérations (art. 142) dans la limite d'un plafond de 60 000 F par mois, l'assiette ne
-      pouvant être inférieure au SMIG (art. 137) ; le même plafond vaut pour les accidents du
-      travail et maladies professionnelles, dont les taux sont de 1, 3 ou 5 % selon le risque de
-      l'activité, d'après le barème joint à la loi (art. 143). Le relèvement du taux à 7 % et du
-      plafond à 63 000 F est postérieur ; ses textes ne sont pas identifiés ici.
-    id: css-1973
-    date_effet: "1973-08-04"
-    rupture: true
+      Le décret n° 75-455 du 24 avril 1975 rend obligatoire, pour tous les employeurs et tous les
+      travailleurs, l'affiliation à un régime de retraite confié à une institution de prévoyance
+      sociale (art. 1 et 2) et plafonne le taux de la cotisation de base à 9 % (art. 8) ; le décret
+      n° 76-017 du 9 janvier 1976 fixe son entrée en vigueur au 1er janvier 1976 (art. 21 nouveau).
+      Point de départ de la série ; même étape que « ipres-1975 » du dispositif « retraites ».
+    id: ipres-1976
+    date_effet: "1976-01-01"
     statut: verifie
     textes:
-      - titre: Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale
-        article: art. 137 (plafond, plancher SMIG), 142 (taux PF), 143 (taux AT/MP)
-        jo: J.O. n° 4308 (numéro spécial) du 04-08-1973, p. 1575-1576
-        lecture: scan lu par OCR, articles vérifiés à l'œil sur l'image
-        url: https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf
+      - titre: Décret n° 75-455 du 24 avril 1975 rendant obligatoire pour tous les employeurs et pour tous les travailleurs l'affiliation à un régime de retraite
+        article: art. 1, 2, 8, 21
+        jo: J.O. n° 4422 du 17-05-1975, p. 627-628
+        lecture: texte lu sur l'image du fascicule (absent du sommaire de la p. 1 ; TXT-28, 27/12)
+        url: https://www.vie-publique.sn/docs/dd0de156-0e5c-4bfb-b38b-cccc6cf215e2/JO-4422-du-17-mai-1975.pdf
+      - titre: Décret n° 76-017 du 9 janvier 1976 abrogeant et remplaçant les articles 11 et 21 du décret n° 75-455 du 24 avril 1975
+        article: art. 1er (art. 11 et 21 nouveaux)
+        jo: J.O. n° 4480 du 20-03-1976, p. 422-423
+        lecture: texte lu sur l'OCR et vérifié sur l'image de la p. 423 (absent des sommaires lus le 27/12 ; TXT-28, 29/12)
+        url: https://www.vie-publique.sn/docs/52f6b49a-6389-4361-b0e3-5c1832acbb1d/JO-4480-du-20-mars-1976.pdf
 
   - periode: 1976 - 2007 (plafonds IPRES)
     nature: >
@@ -133,20 +137,6 @@ etapes:
       - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « Le plafond de cotisations », consulté le 2026-12-03"
       - titre: Délibération du conseil d'administration de l'IPRES du 25 février 2022 (annoncée, non identifiée)
 
-  - periode: depuis le 1er janvier 2023 (rentes d'accidents du travail)
-    nature: >
-      Les rentes d'accidents du travail et de maladies professionnelles payées par la Caisse de
-      sécurité sociale sont revalorisées de 10 % à compter du 1er janvier 2023 ; la Caisse dispose de
-      trois mois après la publication de l'arrêté pour procéder à la revalorisation.
-    id: rentes-at-2023
-    date_effet: "2023-01-01"
-    statut: verifie
-    textes:
-      - titre: Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles
-        article: art. 1er (effet au 1er janvier 2023), 2 (10 %) et 3 (délai de trois mois)
-        jo: J.O. n° 7665 du 07-10-2023, p. 1185
-        url: https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
-
   - periode: depuis septembre 2026 (Code de la sécurité sociale de 2026)
     nature: >
       Le nouveau Code abroge les lois n° 73-37 et 75-50 sans chiffrer aucun taux : cotisations sur
@@ -166,36 +156,8 @@ etapes:
         jo: J.O. n° 7932 (numéro spécial) du 18-09-2026, p. 1688, 1691, 1706, 1710, 1719
 
 # Paramètres chiffrés (socle.repere), reliés au modèle par `chemin`.
-# - Prestations familiales : 6 % et 60 000 F au 1973 (loi 73-37) restent dans l'étape css-1973 et hors
-#   `valeurs` : le modèle porte 7 % et 63 000 F depuis 1950 par convention (décision de l'utilisateur du
-#   27/12, option A, backlog-cotisations-sociales.md § « Dates des taux CSS ») ; les saisir ferait un
-#   conflit connu et tranché.
 # - Plafonds IPRES : 2017 au statut « annoncé » (décision de l'auteur du 27/12, Q161 a ; openfisca-senegal#156).
 parametres:
-  - id: pf_taux
-    libelle: Cotisation de prestations familiales (employeur)
-    unite: "%"
-    chemin: prelevements_obligatoires.prelevements_sociaux.css.prestations_familiales.taux
-    valeurs: {"2018-01-04": 0.07}
-    etapes: {"2018-01-04": constat-2018}
-  - id: pf_plafond
-    libelle: Plafond mensuel des cotisations CSS (prestations familiales et AT/MP)
-    unite: FCFA
-    chemin: prelevements_obligatoires.prelevements_sociaux.css.prestations_familiales.plafond_mensuel
-    valeurs: {"2018-01-04": 63000}
-    etapes: {"2018-01-04": constat-2018}
-  - id: at_taux_minimum
-    libelle: Cotisation accidents du travail et maladies professionnelles, taux le plus bas
-    unite: "%"
-    chemin: prelevements_obligatoires.prelevements_sociaux.css.accidents_travail.taux_minimum
-    valeurs: {"1973-08-04": 0.01}
-    etapes: {"1973-08-04": css-1973}
-  - id: at_taux_maximum
-    libelle: Cotisation accidents du travail et maladies professionnelles, taux le plus haut
-    unite: "%"
-    chemin: prelevements_obligatoires.prelevements_sociaux.css.accidents_travail.taux_maximum
-    valeurs: {"1973-08-04": 0.05}
-    etapes: {"1973-08-04": css-1973}
   - id: ipres_general_patronal
     libelle: IPRES régime général, part patronale
     unite: "%"
@@ -234,9 +196,3 @@ parametres:
     valeurs: {"2008-01-01": 768000, "2016-04-01": 900000, "2017-01-01": 1080000, "2022-06-01": 1296000}
     etapes: {"1976-01-01": ipres-plafonds-avant-2008, "2008-01-01": ipres-plafonds-2008, "2016-04-01": ipres-plafonds-2016, "2017-01-01": ipres-plafonds-2017,
              "2022-06-01": ipres-2022}
-  - id: rentes_at_revalorisation
-    libelle: Coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles
-    unite: "%"
-    chemin: prestations_sociales.css.rentes_at.coefficient_revalorisation
-    valeurs: {"2023-01-01": 0.10}
-    etapes: {"2023-01-01": rentes-at-2023}
