@@ -1,4 +1,72 @@
 version: 1
 # Statut de vérification des chapitres (SOC-11), registre public : convention
 # public-policy-guides/core docs/conventions/verification.md. Vide : tous les chapitres en premier jet.
-chapters: {}
+# source_checks : chiffres concordants avec une source officielle (Q435 b), en attendant un relecteur.
+chapters:
+  fiscalite/_impot_revenu.qmd:
+    source_checks:
+    - id: ir-tranche-43-dpbep
+      claim: tranche à 43 % au-delà de 50 millions de FCFA (revenus 2022)
+      value: tranche supérieure de 43 % au-delà de 50 millions de FCFA
+      source: 'MEFP, DPBEP 2027-2029 (juin 2026), p. 55 du PDF (partie politique fiscale) : « La progressivité de
+        l''impôt sur le revenu est par ailleurs maintenue, avec une tranche supérieure de 43 % au-delà de 50 millions
+        de FCFA. »'
+      issuer: MEFP
+      copy: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-dpbep-2027-2029.pdf
+      sha256: 5e8d4a73c36a273e0398f5249ec9cf5a90eb10877e52bee72b296ec15e623fba
+      date: '2026-12-31'
+      anchor: sec-ir-reforme-2022
+  fiscalite/_impots_indirects.qmd:
+    source_checks:
+    - id: tva-18-10-voies-moyens
+      claim: TVA 18 %, taux réduit 10 %
+      value: Le taux de la taxe est fixé à 18 %, réduit à 10 % pour les prestations fournies par les établissements
+        d'hébergement touristique agréés
+      source: 'DGB/MEFP, Annexe Voies et moyens au PLF 2024, p. 19 du PDF (aussi PLFR 2026 voies et moyens, p. 21)
+        : « Le taux de la taxe est fixé à 18%, réduit à 10% pour les prestations fournies par les établissements
+        d''hébergement touristique agrées. »'
+      issuer: MEFP (DGB)
+      copy: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-voies-moyens-plf-2024.pdf
+      sha256: 42de2be5741e8ee72d6109e0a6a196027e926cdc2f894466c86de97a3acee541
+      date: '2026-12-31'
+      anchor: sec-indirects
+  fiscalite/_droits_accises.qmd:
+    source_checks:
+    - id: accises-tabac-100-alcool-65
+      claim: tabacs 100 % ; alcools 65 % (40 % produits locaux)
+      value: Relèvement à 100 % (contre 70 % actuellement) de la taxation sur le tabac ; alcool et boissons alcoolisées
+        à 65 % sur les produits importés et 40 % pour ceux fabriqués localement
+      source: 'MEFP/DGB, Rapport économique et financier annexé à la LFI 2026 (oct. 2025), p. 42 du PDF : « Le relèvement
+        à 100% (contre 70% actuellement) de la taxation sur le tabac (8,2 milliards) »'
+      issuer: MEFP (DGB)
+      copy: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-ref-lfi-2026.pdf
+      sha256: 3be4ea2daf8e27f8c9e693fb79f97e72c2b2ef958daf8b5d300930e387f5fdee
+      date: '2026-12-31'
+      anchor: sec-accises-taux
+  cotisations-sociales/_ipres.qmd:
+    source_checks:
+    - id: ipres-14-432000-dpbep
+      claim: 14 % (régime général) ; plafond 432 000 FCFA/mois ; 6 % cadres, plafond 1 296 000
+      value: Taux d'appel de cotisation 14 % (RG) / 6 % (cadres) ; plafond de salaire mensuel 432 000 / 1 296 000
+        FCFA ; répartition 60 % patronale, 40 % salariale (donc 8,4 / 5,6 points)
+      source: 'MEFP, DPBEP 2027-2029, Tableau 13 « Paramètres de l''IPRES » (source IPRES, note de service 2026),
+        p. 76 ; 60/40 p. 75 : « Taux d''appel de cotisation 14% 6% ; Plafond de salaire mensuel 432 000 1 296 000
+        »'
+      issuer: MEFP (citant IPRES)
+      copy: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-dpbep-2027-2029.pdf
+      sha256: 5e8d4a73c36a273e0398f5249ec9cf5a90eb10877e52bee72b296ec15e623fba
+      date: '2026-12-31'
+      anchor: sec-ipres
+  cotisations-sociales/_css.qmd:
+    source_checks:
+    - id: css-plafond-63000
+      claim: plafond mensuel de l'assiette 63 000 FCFA
+      value: cristallisation des cotisations dont le plafond fixé à 63 000 FCFA n'a presque pas varié depuis près
+        de 45 ans ; le SMIG dépasse le plafond
+      source: 'MEFP, DPBEP 2027-2029, § II.1 La Caisse de Sécurité sociale, p. 73-74 du PDF : « dont le plafond
+        fixé à 63 000 FCFA n''a presque pas varié depuis près de 45 ans (début p. 74, phrase commencée p. 73) »'
+      issuer: MEFP
+      copy: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-dpbep-2027-2029.pdf
+      sha256: 5e8d4a73c36a273e0398f5249ec9cf5a90eb10877e52bee72b296ec15e623fba
+      date: '2026-12-31'
+      anchor: sec-css

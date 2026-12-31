@@ -1,6 +1,6 @@
 {
  "_css.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP). [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_ipm.qmd": {
@@ -8,7 +8,7 @@
   "level": 1
  },
  "_ipres.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP (citant IPRES)). [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_prestations_familiales.qmd": {
