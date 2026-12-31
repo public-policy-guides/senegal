@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "decretpnbsf2023",
+      "type": "legislation",
+      "title": "Décret n° 2023-847 du 7 avril 2023 portant création et fixant les règles d'organisation et de fonctionnement du Programme national de bourses de sécurité familiale",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "7617",
+      "page": "475-477",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            14
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf",
+      "title-short": "Décret n° 2023-847 du 7 avril 2023"
+    },
+    {
+      "id": "decretdgpsn2023",
+      "type": "legislation",
+      "title": "Décret n° 2023-846 du 7 avril 2023 portant création et fixant les règles d'organisation et de fonctionnement de la Délégation générale à la protection sociale et à la solidarité nationale",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "7617",
+      "page": "470-474",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            14
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf",
+      "title-short": "Décret n° 2023-846 du 7 avril 2023"
+    },
+    {
+      "id": "decretrnu2021",
+      "type": "legislation",
+      "title": "Décret n° 2021-1052 du 2 août 2021 relatif au Registre national unique",
+      "container-title": "Journal officiel de la République du Sénégal",
+      "number": "7457",
+      "page": "1318-1320",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.vie-publique.sn/docs/bb1fbb54-6af6-49ee-8b90-e95260d62b8a/JO-7457-du-18-septembre-2021.pdf",
+      "title-short": "Décret n° 2021-1052 du 2 août 2021"
+    }
+  ]
+}

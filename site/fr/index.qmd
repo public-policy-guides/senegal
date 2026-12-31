@@ -24,7 +24,7 @@ Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs text
 
 [Distribution secondaire du revenu]{.etiquette-compte}
 
-Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménages : impôt sur le revenu et impôts indirects, cotisations à l'IPRES et à la Caisse de sécurité sociale, prestations familiales et pensions de retraite.
+Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménages : impôt sur le revenu et impôts indirects, cotisations à l'IPRES et à la Caisse de sécurité sociale, prestations familiales, bourses de sécurité familiale et pensions de retraite.
 
 - [Fiscalité](./fiscalite/)
 
@@ -33,6 +33,10 @@ Ce que l'État et les caisses prélèvent sur les revenus et servent aux ménage
 - [Les cotisations sociales](./cotisations-sociales/)
 
   Qui paie quoi sur un salaire : la part patronale seule pour la CSS, une part de chacun pour l'IPRES et les IPM ; taux et plafonds en vigueur, et leur poids dans le PIB.
+
+- [Les transferts monétaires](./transferts/)
+
+  Les bourses de sécurité familiale versées aux ménages pauvres : textes de 2021 et 2023, montant annoncé et ménages bénéficiaires.
 
 - [Les retraites](./retraites/)
 

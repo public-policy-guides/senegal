@@ -1416,3 +1416,47 @@ citations:
   verifie_le: '2026-12-30'
   note: "Fascicule collecté le 30/12 (ppg-collect) ; art. 1er (209,10 F), 5 et 6 (effet au 1er janvier 1996) lus à
     l'OCR de la p. 5 du PDF (core#466 : le décret n'était plus prouvé par le décret 2019-103 qui l'abroge)."
+- jo_numero: 7617
+  jo_date: 2023-04-14
+  url: https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf
+  texte_cite: Décrets n° 2023-846 (création de la DGPSN), 2023-847 (création du PNBSF) et 2023-848 (régime non contributif BSF-CEC) du 7 avril 2023
+  cite_par:
+  - dispositifs/transferts-monetaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2023/JO-7617-du-14-avril-2023.pdf
+  sha256: df12e304cb3ffef8a45c7d62abba51edeabf9123f5e63b15cc41bd186a76850e
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 22-29
+  page_jo: 470-477
+  verifie_le: '2026-12-30'
+  note: 'PDF avec couche texte. 2023-846 : p. 470 (rapport, abrogation du décret 2012-1311), art. 1 et 3 p. 471, art. 24 p. 474.
+    2023-847 : art. 1-3 p. 475 (pdf 27), art. 4-13 p. 476, art. 14-15 p. 477 ; aucun montant de bourse. Le rapport de présentation
+    constate que le PNBSF (2013) n''avait pas de cadre juridique. 2023-848 : rapport lu (p. 477), articles non détaillés.'
+- jo_numero: 7457
+  jo_date: 2021-09-18
+  url: https://www.vie-publique.sn/docs/bb1fbb54-6af6-49ee-8b90-e95260d62b8a/JO-7457-du-18-septembre-2021.pdf
+  texte_cite: Décret n° 2021-1052 du 2 août 2021 relatif au Registre national unique (RNU)
+  cite_par:
+  - dispositifs/transferts-monetaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2021/JO-7457-du-18-septembre-2021.pdf
+  sha256: af87e91bfd948c14564b66d7078fb5c5e842599e124c64a2a3b3f6ef3a22c10b
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 8-9
+  page_jo: 1318-1320
+  verifie_le: '2026-12-30'
+  note: 'Couche texte. Titre p. 1318 (pdf 8) ; art. 1-2 (institution et base de ciblage) pdf 9. Visa du décret 2012-1311.'
+- jo_numero: 7294
+  jo_date: 2020-03-28
+  url: https://www.vie-publique.sn/docs/124c377e-a3ad-463f-aea4-2bda40c7ad88/JO-7294-du-28-mars-2020.pdf
+  texte_cite: Arrêté ministériel n° 007767 (Comité interministériel de pilotage de la Stratégie nationale de protection sociale)
+  cite_par:
+  - dispositifs/transferts-monetaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2020/JO-7294-du-28-mars-2020.pdf
+  sha256: f24ee501793b9b4c400b4f27042ebbf9f209ec87becce89348bed4cf5c43afef
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 9
+  page_jo: 783
+  verifie_le: '2026-12-30'
+  note: 'Couche texte ; art. 1-2 lus (pdf 9). Date de signature de l''arrêté non relevée.'

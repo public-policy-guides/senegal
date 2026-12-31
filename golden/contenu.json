@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 28,
+ "n_pages": 30,
  "pages": {
   "fr/a-propos.html": {
    "empreinte": "e3f764e49ed561260fc940e79ef3edec378c67eb",
@@ -32,11 +32,11 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "7c38d5dce6d12abd2cec0ae36a4318e610754b5a",
+   "empreinte": "ffedf4562da54c1a9d8bec01c2f716b7174db5c0",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "51f7d11f09677da6f3fc1915428439fb726e4151",
+   "empreinte_titres": "35b2259eacb66eb768c5d17ffa99393b9f516ac9",
    "figures": 0,
-   "mots_prose": 1157,
+   "mots_prose": 1450,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -50,6 +50,7 @@
     "Contributions foncières des propriétés bâties et non bâties, surtaxe foncière",
     "Droits d'accises (taxes spécifiques du Code général des impôts)",
     "Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)",
+    "Transferts monétaires non contributifs (PNBSF, Registre national unique)",
     "Retraites — IPRES (salariés) et Fonds national de retraite (fonctionnaires)",
     "Cotisations sociales des salariés du secteur privé (CSS et IPRES)",
     "Produit intérieur brut et ses bases"
@@ -484,13 +485,41 @@
     "Les sujets limitrophes"
    ]
   },
+  "fr/transferts/_transferts_monetaires.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 9,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "fr/transferts/index.html": {
+   "empreinte": "f30caacbad22df3bbbce25682e9e10d48956b46f",
+   "empreinte_cellules": "12709b2e4136e3f8d0e62598f542400982e1fb48",
+   "empreinte_titres": "7e25b7f6e332caadb016f0ba68b78c996adc14f8",
+   "figures": 0,
+   "mots_prose": 956,
+   "n_cellules": 49,
+   "titres": [
+    "Table des matières",
+    "Les transferts monétaires",
+    "1 Les bourses de sécurité familiale",
+    "1.1 Les textes de 2021 et 2023",
+    "1.2 Le montant de la bourse et les ménages bénéficiaires",
+    "1.3 Les textes, date par date",
+    "1.4 Hors du chapitre",
+    "Base législative",
+    "1.5 Les sujets limitrophes"
+   ]
+  },
   "fr/verification.html": {
-   "empreinte": "16c5d9488547330302ffd93b6c4fcc98e125778e",
-   "empreinte_cellules": "ff917831e5091eef417f78362aa5d1c3fe1eda76",
+   "empreinte": "8b14632982494a5307d7392c1dc3e4c707dc8f3b",
+   "empreinte_cellules": "1eecdcbcf2aad4ed6fb758f118f263847da09ec5",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 51,
+   "n_cellules": 54,
    "titres": [
     "Comment ce guide est vérifié"
    ]
