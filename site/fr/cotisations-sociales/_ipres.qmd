@@ -1,5 +1,12 @@
 # L'IPRES — la retraite {#sec-ipres}
 
+```{python}
+#| echo: false
+from ppg_core import dispositif
+from ppg_core.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
+```
+
 L'**Institution de prévoyance retraite du Sénégal** ([IPRES](#g-ipres)) gère la retraite des
 salariés du secteur privé. Elle sert deux régimes : le **régime général** (vieillesse et décès),
 obligatoire pour tous les salariés, et un **régime complémentaire des [cadres](#g-regime-cadres)**.
@@ -112,6 +119,13 @@ Le poids des cotisations sociales dans le PIB du Sénégal, d'après les comptes
 l'ANSD, est présenté dans la [présentation du volume](index.html#fig-cotisations-sociales-weight).
 :::
 <!-- TODO (documentaliste) : source primaire des effectifs IPRES (rapport DST, ANSD) ; l'ANSD refuse la lecture automatique de ses publications. -->
+
+## Les textes, date par date {#sec-ipres-textes}
+
+```{python}
+#| output: asis
+Markdown(dispositif.registre_md(disp, "Les cotisations sociales : les textes, date par date", ancres="all"))
+```
 
 ## Base législative {.unnumbered}
 

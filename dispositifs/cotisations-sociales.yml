@@ -39,6 +39,9 @@ etapes:
       dispositif « retraites ») : c'est un point de départ, non la date d'un barème.
     id: ipres-plafonds-avant-2008
     date_effet: "1976-01-01"
+    gap:
+      reason: "introuvable : barème des plafonds d'avant 2008 connu par un guide de l'employeur de l'IPRES non identifié ; aucun texte au J.O."
+      search: "ppg-corpus/catalogue gazette.sqlite (IPRES, plafond) et sommaires des J.O. 1976-1978, 2008, 2016-2018, 2022 ; portail CSS-IPRES et secusociale.ipres.sn ; 27/12-29/12/2026"
     statut: a_reconstituer
     textes:
       - titre: "IPRES, guide « mémo employeur » (document non identifié)"
@@ -53,6 +56,9 @@ etapes:
       employeur ») ; document non identifié ici.
     id: ipres-plafonds-2008
     date_effet: "2008-01-01"
+    gap:
+      reason: "introuvable : décision de l'IPRES non publiée au J.O. ; seul un « mémo employeur » de l'IPRES non identifié la rapporte"
+      search: "ppg-corpus/catalogue gazette.sqlite (IPRES, plafond) et sommaires des J.O. 1976-1978, 2008, 2016-2018, 2022 ; portail CSS-IPRES et secusociale.ipres.sn ; 27/12-29/12/2026"
     statut: annonce
     textes:
       - titre: "IPRES, guide « mémo employeur » (document non identifié)"
@@ -66,6 +72,9 @@ etapes:
       « depuis le 1er janvier 2016 ». Valeurs vérifiées au J.O., date annoncée.
     id: ipres-plafonds-2016
     date_effet: "2016-04-01"
+    gap:
+      reason: "introuvable : délibération du conseil d'administration de l'IPRES du 7 janvier 2016 et note de service n° 006, non publiées au J.O. (valeurs constatées au J.O. 7279, date non établie)"
+      search: "ppg-corpus/catalogue gazette.sqlite (IPRES, plafond) et sommaires des J.O. 1976-1978, 2008, 2016-2018, 2022 ; portail CSS-IPRES et secusociale.ipres.sn ; 27/12-29/12/2026"
     statut: annonce
     textes:
       - titre: Délibération du conseil d'administration de l'IPRES du 7 janvier 2016 ; note de service n° 006 du 15 janvier 2016 (textes non identifiés)
@@ -82,6 +91,9 @@ etapes:
       d'une note de service de l'IPRES.
     id: ipres-plafonds-2017
     date_effet: "2017-01-01"
+    gap:
+      reason: "introuvable : délibération de l'IPRES non publiée au J.O. ; valeurs connues par l'IPRES et la presse"
+      search: "ppg-corpus/catalogue gazette.sqlite (IPRES, plafond) et sommaires des J.O. 1976-1978, 2008, 2016-2018, 2022 ; portail CSS-IPRES et secusociale.ipres.sn ; 27/12-29/12/2026"
     statut: annonce
     textes:
       - titre: "Guide de l'employeur IPRES-CSS (secusociale.ipres.sn/guide-de-lemployeur ; page hors ligne le 27/12/2026)"
@@ -102,6 +114,7 @@ etapes:
     textes:
       - titre: Convention collective nationale de l'enseignement privé du 4 janvier 2018, notes sous les art. 32-33
         jo: J.O. n° 7279 du 07-03-2020, p. 473-474
+        url: https://www.vie-publique.sn/docs/a3bee1a2-b2c8-41e0-bcec-3d133f3b1f5f/JO-7279-du-07-mars-2020.pdf
       - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques « Le taux de cotisations » et « Le plafond de cotisations », consulté le 2026-12-03"
 
   - periode: depuis le 1er juin 2022 (plafonds IPRES relevés)
@@ -112,6 +125,9 @@ etapes:
       avec effet au 1er juin 2022 : date annoncée, délibération non identifiée. Taux inchangés.
     id: ipres-2022
     date_effet: "2022-06-01"
+    gap:
+      reason: "introuvable : délibération du conseil d'administration de l'IPRES du 25 février 2022, non publiée au J.O. ; valeurs affichées par le portail officiel CSS-IPRES"
+      search: "ppg-corpus/catalogue gazette.sqlite (IPRES, plafond) et sommaires des J.O. 1976-1978, 2008, 2016-2018, 2022 ; portail CSS-IPRES et secusociale.ipres.sn ; 27/12-29/12/2026"
     statut: annonce
     textes:
       - titre: "Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubrique « Le plafond de cotisations », consulté le 2026-12-03"

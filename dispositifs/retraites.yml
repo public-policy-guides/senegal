@@ -141,6 +141,9 @@ etapes:
     # TODO : arrêté d'approbation introuvable : sommaires des J.O. 6899-7253 (2016-2019) parcourus (seul l'arrêté
     # 9115, autre objet) ; corps des fascicules 2016-2017 et 2e page de la liste dgtss.gouv.sn (arrêtés) à lire.
     date_effet: "2017-01"
+    gap:
+      reason: "introuvable : délibération du conseil d'administration de l'IPRES, non publiée au J.O."
+      search: "sommaires des J.O. 2016-2018 et catalogue gazette.sqlite (IPRES, délai de stage, stage préalable) ; site de l'IPRES ; 29/12/2026"
     statut: annonce
     textes:
       - titre: "Portail national CSS-IPRES « Ndamli », chronologie (« Janvier 2017 »)"

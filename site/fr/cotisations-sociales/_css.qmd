@@ -1,5 +1,12 @@
 # La CSS — prestations familiales et accidents du travail {#sec-css}
 
+```{python}
+#| echo: false
+from ppg_core import dispositif
+from ppg_core.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
+```
+
 La **Caisse de sécurité sociale** ([CSS](#g-css)) sert les **prestations familiales** et répare les
 **accidents du travail et maladies professionnelles**. Ces branches sont financées par des
 cotisations **à la charge exclusive de l'employeur**, toute convention contraire étant nulle
@@ -95,6 +102,13 @@ Tous les taux (7 % ; 1 %, 3 %, 5 %), le plafond (63 000 FCFA) et l'allocation (2
 7 %, le plafond et le barème à trois taux, **recoupés au Journal officiel** (1973 et 2020). Les
 **décrets et arrêtés** qui fixent les valeurs actuelles ne sont pas identifiés ici.
 :::
+
+## Les textes, date par date {#sec-css-textes}
+
+```{python}
+#| output: asis
+Markdown(dispositif.registre_md(disp, "Les cotisations sociales : les textes, date par date", ancres="all"))
+```
 
 ## Base législative {.unnumbered}
 
