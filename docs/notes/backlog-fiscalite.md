@@ -69,6 +69,17 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
 
 ## Reports
 
+- **GUI-69 noyau** (31/12, #182-#186) : noyau de 10 chapitres (socle.toml) ; IR, TVA, accises, IPRES, CSS au niveau 3
+  (chiffres concordants MEFP, pas de relecteur) ; IPM, PF, retraites ×2, PNBSF au niveau 2. Restes :
+  - [ ] source_checks pour IPM, prestations familiales, retraites ×2, PNBSF : aucune source secondaire locale ;
+    à collecter : FMI Article IV récent, rapports annuels CSS/IPRES, Revenue Statistics in Africa (texte).
+  - [ ] Subventions indirectes (Q437 a, carburants, électricité, denrées) : aucun chapitre ; à créer sur demande.
+  - [ ] 9 lacunes signalées (`gap`) à lever si un texte apparaît : TVA taux réduit 2011, délai de stage 2017,
+    CGU 2004 (J.O. 6149 absent de vie-publique.sn), plafonds IPRES 1976-2022 (délibérations CA), montant PNBSF.
+  - [ ] PNBSF : décret 2012-1311 (J.O. non identifié ; OCR des sommaires de janvier 2013) ; décret 2026-1435
+    du 5-08-2026 (fascicule à collecter) ; manuel des opérations (35 000 F) chez la DGPSN.
+  - [ ] Accises : étape « avant 2013 » non marquable before_series (chevauche 2009) ; la scinder ?
+  - [ ] Entrée du registre 7279 sans champ `jo` : l'étape constat-2018 est reliée par l'adresse.
 - **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
   revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
   écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
