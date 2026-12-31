@@ -80,6 +80,11 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
     du 5-08-2026 (fascicule à collecter) ; manuel des opérations (35 000 F) chez la DGPSN.
   - [ ] Accises : étape « avant 2013 » non marquable before_series (chevauche 2009) ; la scinder ?
   - [ ] Entrée du registre 7279 sans champ `jo` : l'étape constat-2018 est reliée par l'adresse.
+  - [ ] Q444 b (31/12, #188, ppg-core 4df77fc) : _ipres et _css redescendus au niveau 1 « trop de lacunes »
+    (5/9 étapes de cotisations-sociales.yml ; plafond : 2 lacunes pour 9). Les 5 lacunes sont les plafonds IPRES
+    (avant-2008, 2008, 2016, 2017, 2022) : en prouver au moins 3 (délibérations du CA, notes de service, guide
+    « mémo employeur », rapports annuels IPRES, J.O.) ; ne pas déplacer une étape de milieu en before_series.
+    La CSS ne porte que des lacunes IPRES : scinder le fichier par chapitre est un choix de méthode (question à roadmap).
 - **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
   revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
   écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
