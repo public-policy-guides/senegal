@@ -11,6 +11,7 @@ id: prestations-familiales
 titre: Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)
 etapes:
   - periode: avant 1973
+    before_series: true   # Q438 a : avant la première étape prouvée (1973)
     nature: >
       Régime antérieur à la loi n° 73-37 (principe des allocations familiales admis pour le secteur
       privé en AOF en 1952, selon l'historique du portail CSS-IPRES). Le rapport de

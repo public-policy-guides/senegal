@@ -1,6 +1,6 @@
 {
  "_css.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP). [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_ipm.qmd": {
@@ -8,11 +8,11 @@
   "level": 2
  },
  "_ipres.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (MEFP (citant IPRES)). [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_prestations_familiales.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (2/2). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (2/2). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 1973, non vérifié — Prestations familiales (allocations prénatales, de maternité, familiales ; indemnités journalières de maternité)</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| avant 1973 | Régime antérieur à la loi n° 73-37 (principe des allocations familiales admis pour le secteur privé en AOF en 1952, selon l'historique du portail CSS-IPRES). Le rapport de l'intercommission sur le projet de loi 73-37 indique que la réforme relève le plafond des salaires soumis à cotisation de 45 000 à 60 000 F par mois, porte le taux de cotisation de 5,2 % à 6 % et supprime « l'allocation de 7 800 F précédemment versée du chef des trois premiers enfants issus du premier mariage du travailleur ». Les textes antérieurs (Code du travail d'outre-mer de 1952, décrets) et les montants mensuels ne sont pas établis ici. | [Loi n° 73-37 : dossier législatif (exposé des motifs, rapport de l'intercommission), vie-publique.sn, pdf p. 4](https://www.vie-publique.sn/docs/f4d16269-9030-4084-82d9-e222af52e12a/loi-n-73-37-du-31-juillet-1973-portant-code-de-la-securite-sociale-6391.pdf) |\n\n</details>",
   "level": 2
  }
 }

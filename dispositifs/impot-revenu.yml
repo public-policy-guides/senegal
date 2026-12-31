@@ -9,6 +9,7 @@ id: impot-revenu
 titre: Impôt sur le revenu des personnes physiques
 etapes:
   - periode: 1860-1960 (époque coloniale, AOF)
+    before_series: true   # Q438 a : avant la première étape prouvée (1992)
     nature: >
       Fiscalité directe coloniale : impôt de capitation (forfait par tête), puis apparition
       d'impôts cédulaires sur le revenu dans les années 1930-1940. Les barèmes de la période ne
