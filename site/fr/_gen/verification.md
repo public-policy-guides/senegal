@@ -2,7 +2,7 @@
 
 | Volume | Chapitre | Statut |
 |---|---|---|
-| Les cotisations sociales | [L'IPRES — la retraite](cotisations-sociales/_ipres.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP (citant IPRES)) · 5 lacunes signalées (trop de lacunes) — 3/3 dispositions datées prouvées par un texte conservé |
+| Les cotisations sociales | [L'IPRES — la retraite](cotisations-sociales/_ipres.html) | premier jet, 1 chiffre concordant avec une source officielle (MEFP (citant IPRES)) · 3 lacunes signalées (trop de lacunes) — 5/5 dispositions datées prouvées par un texte conservé |
 | Les cotisations sociales | [La CSS — prestations familiales et accidents du travail](cotisations-sociales/_css.html) | premier jet, comparé automatiquement aux textes (4/4) · 1 chiffre concordant avec une source officielle (MEFP) |
 | Les cotisations sociales | [Les IPM — l'assurance maladie des salariés](cotisations-sociales/_ipm.html) | premier jet, comparé automatiquement aux textes (4/4) |
 | Les cotisations sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | premier jet, comparé automatiquement aux textes (2/2) — concordance non mesurée |
