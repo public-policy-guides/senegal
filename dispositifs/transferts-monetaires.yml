@@ -18,15 +18,14 @@ etapes:
       de la Délégation générale à la Protection sociale et à la Solidarité nationale (DGPSN, rattachée à la
       Présidence) est connu seulement par les visas du décret n° 2021-1052 (J.O. 7457) et par le rapport de
       présentation et l'art. 24 du décret n° 2023-846 (J.O. 7617), qui l'abroge. Le fascicule qui le publie
-      n'est pas identifié (non lu : le catalogue local ne contient pas les J.O. de 2013-2014 en texte ; les
-      J.O. 6698 à 6705 de novembre-décembre 2012 consultés sur vie-publique.sn ne le listent pas) : texte à
-      reconstituer.
+      n'est pas identifié : les sommaires des J.O. 6698 à 6705 (novembre-décembre 2012) ne le listent pas, et
+      les J.O. de 2013-2014 du corpus local restent à lire en entier.
     date_effet: "2012-11-16"
     statut: a_reconstituer
     textes:
-      - titre: "Décret n° 2012-1311 du 16 novembre 2012 portant organisation et fixant les règles de fonctionnement de la DGPSN (cité, non lu)"
+      - titre: "Décret n° 2012-1311 du 16 novembre 2012 portant organisation et fixant les règles de fonctionnement de la DGPSN (connu par ses citations)"
         jo: "à identifier (J.O. de fin 2012 ou 2013)"
-        lecture: "cité par visa et par abrogation, texte non lu"
+        lecture: "cité par visa et par abrogation ; fascicule non identifié"
 
   - periode: "2013 - avril 2023 (PNBSF sans texte normatif)"
     before_series: true

@@ -13,18 +13,18 @@ somme aux ménages en extrême pauvreté inscrits au Registre national unique. L
 l'inscription des enfants à l'état civil, à leur scolarisation et à leur suivi sanitaire. Le
 programme est « mis en place depuis 2013 », mais le rapport de présentation du décret n° 2023-847
 du 7 avril 2023 constate « l'inexistence d'un cadre juridique réglementant ledit programme »
-(Journal officiel n° 7617 du 14 avril 2023, p. 475).
+[@decretpnbsf2023, p. 475].
 
 ## Les textes de 2021 et 2023 {#sec-transferts-textes-2023}
 
 Le décret n° 2021-1052 du 2 août 2021 institue le **Registre national unique**, base de données des
 ménages pauvres ou vulnérables, et en fait la base de ciblage des programmes sociaux (articles 1 et
-2, Journal officiel n° 7457 du 18 septembre 2021, p. 1318-1320). Élaboré en 2015, le registre
+2) [@decretrnu2021]. Élaboré en 2015, le registre
 n'avait pas été institué par un texte jusque-là.
 
 Deux décrets du 7 avril 2023 donnent ensuite un cadre au programme. Le décret n° 2023-846 crée la
 Délégation générale à la protection sociale et à la solidarité nationale (DGPSN), établissement
-public, et abroge le décret n° 2012-1311 qui l'organisait au sein de la Présidence. Le décret
+public, et abroge le décret n° 2012-1311 qui l'organisait au sein de la Présidence [@decretdgpsn2023, art. 24]. Le décret
 n° 2023-847 crée le PNBSF au sein de la DGPSN. Est éligible tout ménage pauvre ou vulnérable
 inscrit au Registre national unique, les plus pauvres en priorité (article 10). Le ménage reçoit la
 bourse pendant cinq ans, puis sa situation est réévaluée (articles 12 et 13). Le décret ne chiffre
@@ -32,7 +32,7 @@ pas la bourse : montant, périodicité et critères de vulnérabilité relèvent
 opérations, que valide le comité de pilotage (articles 5 et 6) et qui n'est pas publié au Journal
 officiel.
 
-## Le montant de la bourse {#sec-transferts-montant}
+## Le montant de la bourse et les ménages bénéficiaires {#sec-transferts-montant}
 
 Aucun texte publié ne fixe le montant. Au lancement, la bourse est de 25 000 FCFA par ménage et par
 trimestre, soit 100 000 FCFA par an, quelle que soit la taille du ménage ; ce chiffre ne vient que
@@ -42,8 +42,6 @@ communiqué de la DGPSN, rapporté par l'Agence de presse sénégalaise le 18 ma
 de 70 à 140 milliards de FCFA pour atteindre 1 000 649 ménages, soit environ 140 000 FCFA par ménage
 et par an, quatre bourses de 35 000 FCFA. La date du passage de 25 000 à 35 000 FCFA n'est pas
 établie. Ces montants restent au statut « annoncé ».
-
-## Les ménages bénéficiaires {#sec-transferts-menages}
 
 Les documents de programmation budgétaire et économique pluriannuelle comptent 316 941 ménages
 bénéficiaires en 2021, 315 626 en 2022 et 354 984 en 2023. Celui de 2027-2029 signale la suspension
