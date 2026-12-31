@@ -17,14 +17,14 @@ _metadonnees:
       p. 1179
     - Arrêté interministériel n° 2159 du 18 février 2013, art. 5, J.O. n° 6742 du
       03-08-2013, p. 679-680
-  cotisations-sociales.at_taux_maximum:
+  css.at_taux_maximum:
     reference:
     - Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale, J.O. n°
       4308 (numéro spécial) du 04-08-1973, art. 143 (taux 1 %, 3 % ou 5 % selon le
       risque), p. 1576
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
-  cotisations-sociales.at_taux_minimum:
+  css.at_taux_minimum:
     reference:
     - Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale, J.O. n°
       4308 (numéro spécial) du 04-08-1973, art. 143 (taux 1 %, 3 % ou 5 % selon le
@@ -34,7 +34,7 @@ _metadonnees:
     - J.O. n° 7279 du 07-03-2020, p. 474 (taux 1 % pour l'enseignement)
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
-  cotisations-sociales.ipres_cadres_patronal:
+  ipres.ipres_cadres_patronal:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -43,7 +43,7 @@ _metadonnees:
     - Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, J.O.
       n° 7932 du 18-09-2026 (abroge la loi n° 73-37), art. 245 (partage 60/40), p.
       1710
-  cotisations-sociales.ipres_cadres_plafond:
+  ipres.ipres_cadres_plafond:
     reference:
       '1976-01-01':
       - 'Décret n° 75-455 du 24 avril 1975 (J.O. n° 4422, p. 627-628), art. 21 remplacé
@@ -69,7 +69,7 @@ _metadonnees:
         (annoncée, délibération non consultée)
       - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
         et plafonds de cotisation, consulté en décembre 2026
-  cotisations-sociales.ipres_cadres_salarial:
+  ipres.ipres_cadres_salarial:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -78,7 +78,7 @@ _metadonnees:
     - Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, J.O.
       n° 7932 du 18-09-2026 (abroge la loi n° 73-37), art. 245 (partage 60/40), p.
       1710
-  cotisations-sociales.ipres_general_patronal:
+  ipres.ipres_general_patronal:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -87,7 +87,7 @@ _metadonnees:
     - Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, J.O.
       n° 7932 du 18-09-2026 (abroge la loi n° 73-37), art. 212 (partage 60 % employeur
       / 40 % salarié), p. 1706
-  cotisations-sociales.ipres_general_plafond:
+  ipres.ipres_general_plafond:
     reference:
       '1976-01-01':
       - 'Décret n° 75-455 du 24 avril 1975 (J.O. n° 4422, p. 627-628), art. 21 remplacé
@@ -113,7 +113,7 @@ _metadonnees:
         (annoncée, délibération non consultée)
       - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
         et plafonds de cotisation, consulté en décembre 2026
-  cotisations-sociales.ipres_general_salarial:
+  ipres.ipres_general_salarial:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -122,7 +122,7 @@ _metadonnees:
     - Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, J.O.
       n° 7932 du 18-09-2026 (abroge la loi n° 73-37), art. 212 (partage 60 % employeur
       / 40 % salarié), p. 1706
-  cotisations-sociales.pf_plafond:
+  css.pf_plafond:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -131,7 +131,7 @@ _metadonnees:
       000 FCFA, p. 474'
     - Loi n° 73-37 du 31 juillet 1973 portant Code de la sécurité sociale, J.O. n°
       4308 (numéro spécial) du 04-08-1973, art. 137 (plafond initial 60 000 FCFA)
-  cotisations-sociales.pf_taux:
+  css.pf_taux:
     reference:
     - Portail officiel CSS-IPRES « Ndamli » (online.secusociale.sn), rubriques taux
       et plafonds de cotisation, consulté en décembre 2026
@@ -142,7 +142,7 @@ _metadonnees:
       4308 (numéro spécial) du 04-08-1973, art. 142 (taux initial 6 %)
     - Loi n° 2026-19 du 3 septembre 2026 portant Code de la sécurité sociale, J.O.
       n° 7932 du 18-09-2026 (abroge la loi n° 73-37)
-  cotisations-sociales.rentes_at_revalorisation:
+  css.rentes_at_revalorisation:
     reference:
       '2023-01-01':
       - Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient
@@ -1103,39 +1103,39 @@ assurance-maladie.ipm_taux_minimal_employeur:
   '1975-08-14': 0.02
 assurance-maladie.ipm_taux_minimal_salarie:
   '1975-08-14': 0.02
-cotisations-sociales.at_taux_maximum:
+css.at_taux_maximum:
   '1973-08-04': 0.05
-cotisations-sociales.at_taux_minimum:
+css.at_taux_minimum:
   '1973-08-04': 0.01
-cotisations-sociales.ipres_cadres_patronal:
+ipres.ipres_cadres_patronal:
   '1994-04-01': 0.036
   '2022-06-01': 0.036
-cotisations-sociales.ipres_cadres_plafond:
+ipres.ipres_cadres_plafond:
   '1976-01-01': 738000
   '2008-01-01': 768000
   '2016-04-01': 900000
   '2017-01-01': 1080000
   '2022-06-01': 1296000
-cotisations-sociales.ipres_cadres_salarial:
+ipres.ipres_cadres_salarial:
   '1994-04-01': 0.024
   '2022-06-01': 0.024
-cotisations-sociales.ipres_general_patronal:
+ipres.ipres_general_patronal:
   '1994-04-01': 0.084
   '2022-06-01': 0.084
-cotisations-sociales.ipres_general_plafond:
+ipres.ipres_general_plafond:
   '1976-01-01': 246000
   '2008-01-01': 256000
   '2016-04-01': 300000
   '2017-01-01': 360000
   '2022-06-01': 432000
-cotisations-sociales.ipres_general_salarial:
+ipres.ipres_general_salarial:
   '1994-04-01': 0.056
   '2022-06-01': 0.056
-cotisations-sociales.pf_plafond:
+css.pf_plafond:
   '1950-01-01': 63000
-cotisations-sociales.pf_taux:
+css.pf_taux:
   '1950-01-01': 0.07
-cotisations-sociales.rentes_at_revalorisation:
+css.rentes_at_revalorisation:
   '2023-01-01': 0.1
 droits-accises.alcools:
   '2009-07-22': 0.4

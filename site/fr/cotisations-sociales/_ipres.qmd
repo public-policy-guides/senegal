@@ -4,7 +4,7 @@
 #| echo: false
 from ppg_core import dispositif
 from ppg_core.quarto import racine
-disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
+disp = dispositif.charger(racine() / "dispositifs" / "ipres.yml")
 ```
 
 L'**Institution de prévoyance retraite du Sénégal** ([IPRES](#g-ipres)) gère la retraite des
@@ -124,7 +124,7 @@ l'ANSD, est présenté dans la [présentation du volume](index.html#fig-cotisati
 
 ```{python}
 #| output: asis
-Markdown(dispositif.registre_md(disp, "Les cotisations sociales : les textes, date par date", ancres="all"))
+Markdown(dispositif.registre_md(disp, "L'IPRES : les textes, date par date", ancres="all"))
 ```
 
 ## Base législative {.unnumbered}

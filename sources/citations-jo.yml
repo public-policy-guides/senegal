@@ -1421,7 +1421,7 @@ citations:
   url: https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
   texte_cite: Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles (art. 1er à 3 ; 10 %, effet au 1er janvier 2023)
   cite_par:
-  - dispositifs/cotisations-sociales.yml
+  - dispositifs/css.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2023/JO-7665-du-07-octobre-2023.pdf
   sha256: 00558a2606b1902c8027ccad29205c10f4f4d5cdd19b6d6e943e560158b88eb2
   statut_corpus: verifie
@@ -1474,3 +1474,25 @@ citations:
   page_jo: 783
   verifie_le: '2026-12-30'
   note: 'Couche texte ; art. 1-2 lus (pdf 9). Date de signature de l''arrêté non relevée.'
+- texte_cite: "Ministère des Finances et du Budget, Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2021-2023, juin 2020"
+  url: https://www.budget.gouv.sn/telecharger-le-document/5ef61e64-b390-4ce9-851d-e8070a2a028a/telechargement
+  cite_par:
+  - dispositifs/ipres.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-dpbep-2021-2023.pdf
+  sha256: 3da8630d41a85d8030ac87daf544d10128b20cd1450babe27db2857f78e73e3c
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 69, 73
+  verifie_le: '2026-12-31'
+  note: "Document budgétaire présenté au Parlement (Q446 b) : « Le plafond de salaire soumis à cotisation est depuis 2017 de 4 320 000 FCFA par an » (p. 73) ; cadres 12 960 000 FCFA/an en 2020 (p. 69). Étape ipres-plafonds-2017 (Q444 b, Q-A b de roadmap)."
+- texte_cite: "Ministère des Finances et du Budget, Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2024-2026, juin 2023"
+  url: https://budget.sec.gouv.sn/telecharger-le-document/649b1f52-971c-47fc-95e1-495d0a2a028a/telechargement
+  cite_par:
+  - dispositifs/ipres.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/national-sources/sn-dpbep-2024-2026-juin-2023.pdf
+  sha256: 869e1cad90abe8f7e0438628cbc5a2dbb8f355e14c9085c0919c0f8dd5557fd0
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 72
+  verifie_le: '2026-12-31'
+  note: "Document budgétaire présenté au Parlement (Q446 b) : « passant de 360 000 FCFA à 432 000F FCFA par mois à compter du 1er juin 2022 au régime général … de 1 080 000 FCFA à 1 296 000 FCFA au régime complémentaire des cadres » (§ II.2). Étape ipres-2022."
