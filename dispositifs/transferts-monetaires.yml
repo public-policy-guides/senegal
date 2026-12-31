@@ -133,6 +133,9 @@ etapes:
       revalorisation de 25 000 à 35 000 F : non établie (entre 2023 et mars 2026).
     id: pnbsf-montant
     date_effet: "2026-03-19"   # première date de paiement à 35 000 F attestée (communiqué DGPSN, 18-03-2026)
+    gap:
+      reason: "introuvable : le montant relève du manuel des opérations du PNBSF (décret n° 2023-847, art. 5-6), non publié au J.O. ; connu par un communiqué de la DGPSN et le projet de loi de finances 2027"
+      search: "catalogue gazette.sqlite et J.O. 2013-2026 (bourse de sécurité familiale, PNBSF, DGPSN) ; sites dgpsn.sn, finances.gouv.sn, vie-publique.sn ; 31/12/2026"
     statut: annonce
     textes:
       - titre: "Projet de loi de finances 2027, exposé des motifs : enveloppe BSF 70 -> 140 milliards F, 1 000 649 ménages"

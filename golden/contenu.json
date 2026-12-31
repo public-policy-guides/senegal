@@ -57,18 +57,19 @@
    ]
   },
   "fr/cotisations-sociales/_css.html": {
-   "empreinte": "ad9d651fae984ec4603af5ead4c04063242abfe3",
-   "empreinte_cellules": "be9318c60466bee6f7eb52346fa67868c5f3e785",
-   "empreinte_titres": "7ebca8ee85f4aa2b24a5cfee008e224a42a9ad1d",
+   "empreinte": "2e018416332603d1ad146bf0c482603d7eb8edff",
+   "empreinte_cellules": "c10b5c2540a8e38120deda47a1b92062b187ae6d",
+   "empreinte_titres": "6dd1cb2e3fa3dedaaec69159d78a020bc38e7542",
    "figures": 0,
-   "mots_prose": 1049,
-   "n_cellules": 18,
+   "mots_prose": 1083,
+   "n_cellules": 58,
    "titres": [
     "Table des matières",
     "2 La CSS — prestations familiales et accidents du travail",
     "2.1 Les prestations familiales",
     "2.2 Les accidents du travail et maladies professionnelles",
     "2.3 L'assiette minimale",
+    "2.4 Les textes, date par date",
     "Base législative"
    ]
   },
@@ -123,18 +124,19 @@
    ]
   },
   "fr/cotisations-sociales/_ipres.html": {
-   "empreinte": "ae7b3dc04827daf1448fe3a3c25c79004f0a8118",
-   "empreinte_cellules": "4e6248dca9f507a59265b5d4cfdbde9090cba780",
-   "empreinte_titres": "e8e4b0ecb1bd65ceb773b7fc70e54a49d005f608",
+   "empreinte": "35f2544e27fa34f5590ed834b9471a20e1b13f39",
+   "empreinte_cellules": "28e550d83a80fd6219d9a6ea8f5d83abfff35aad",
+   "empreinte_titres": "8c7dfb23c15bd31b18be9a0f6232007363ea3d8d",
    "figures": 1,
-   "mots_prose": 941,
-   "n_cellules": 12,
+   "mots_prose": 977,
+   "n_cellules": 52,
    "titres": [
     "Table des matières",
     "1 L'IPRES — la retraite",
     "1.1 Les taux de cotisation",
     "1.2 Les assiettes et plafonds",
     "1.3 Combien de cotisants ?",
+    "1.4 Les textes, date par date",
     "Base législative"
    ]
   },
@@ -343,11 +345,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "65c6e65a71f2561f9f58f3c3e8e720dd0cc42ace",
-   "empreinte_cellules": "f37ce651127516d18690ff634f302a97bb4346cc",
+   "empreinte": "e6f084d4d5a1739efd0fc6dff7460f64ddb1395a",
+   "empreinte_cellules": "ab1b8eb7a61025ef40cc21ea220f6e0c9defa83c",
    "empreinte_titres": "5b1aa4479f556462f9f6e2ce980ec3248734bce0",
    "figures": 1,
-   "mots_prose": 5879,
+   "mots_prose": 5884,
    "n_cellules": 332,
    "titres": [
     "Table des matières",
@@ -514,8 +516,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "8b14632982494a5307d7392c1dc3e4c707dc8f3b",
-   "empreinte_cellules": "1eecdcbcf2aad4ed6fb758f118f263847da09ec5",
+   "empreinte": "faa87449720500676d1ceda5f0ea9fbaad206635",
+   "empreinte_cellules": "64f42afce363cac2f7d9d8a2fb527b88115e68eb",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

@@ -56,6 +56,9 @@ etapes:
     # LFR 2011 = loi n° 2011-16 du 08-07-2011 (rapport d'exécution de la Cour des comptes), absente des sommaires 2011 :
     # J.O. non identifié. J.O. de 2010 non collectés (56 numéros distants). Exposé des motifs du CGI 2012 muet (30/12/2026).
     date_effet: "2011-01-01"
+    gap:
+      reason: "introuvable : loi de finances rectificative 2011 (loi n° 2011-16 du 8 juillet 2011) absente des sommaires du J.O. ; LFI 2011 (J.O. 6600) et LFR 2010 sans disposition de TVA"
+      search: "J.O. 2010 (57 numéros) et 2011 (6563-6634) : sommaires océrisés et catalogue gazette.sqlite (taux réduit, 2011-16, loi de finances) ; J.O. 6600 lu en entier ; Cour des comptes (rapport d'exécution 2011) ; web (legi.sn refusé) ; 27/12-31/12/2026"
     statut: annonce
     textes:
       - titre: Loi n° 2015-13 du 3 juillet 2015 portant statut fiscal spécial des entreprises touristiques installées dans le pôle touristique de la Casamance

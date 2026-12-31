@@ -1416,6 +1416,20 @@ citations:
   verifie_le: '2026-12-30'
   note: "Fascicule collecté le 30/12 (ppg-collect) ; art. 1er (209,10 F), 5 et 6 (effet au 1er janvier 1996) lus à
     l'OCR de la p. 5 du PDF (core#466 : le décret n'était plus prouvé par le décret 2019-103 qui l'abroge)."
+- jo_numero: 7665
+  jo_date: 2023-10-07
+  url: https://www.vie-publique.sn/docs/a1d82cad-951f-4d86-a62d-aafb3c0fde22/JO-7665-du-07-octobre-2023.pdf
+  texte_cite: Arrêté interministériel n° 024319 du 6 juillet 2023 fixant le coefficient de revalorisation des rentes d'accidents du travail et de maladies professionnelles (art. 1er à 3 ; 10 %, effet au 1er janvier 2023)
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/senegal/corpus/official-gazettes/2023/JO-7665-du-07-octobre-2023.pdf
+  sha256: 00558a2606b1902c8027ccad29205c10f4f4d5cdd19b6d6e943e560158b88eb2
+  statut_corpus: verifie
+  statut: verifie
+  page_constatee: 3
+  page_jo: 1185
+  verifie_le: '2026-12-31'
+  note: "Couche texte ; titre imprimé « n° 24319 » (sommaire, pdf 1 : n° 024319) ; art. 1er et taux de 10 % lus p. 1185."
 - jo_numero: 7617
   jo_date: 2023-04-14
   url: https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf

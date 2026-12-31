@@ -130,6 +130,9 @@ etapes:
       (art. 77), un tarif pour les prestataires de services, un pour les commerçants. Applicable à
       compter du 1er janvier 2004 (art. 6).
     date_effet: "2004-01-01"
+    gap:
+      reason: "copie officielle introuvable : J.O. n° 6149 du 23-02-2004 absent de vie-publique.sn (années 2003-2004 non publiées) ; texte lu sur la transcription de jo.gouv.sn, archivée par web.archive.org seulement"
+      search: "ppg-corpus coverage (2003-2004 sans fascicule) ; listing vie-publique.sn 2004 ; jo.gouv.sn (hors ligne, capture Wayback du 20-08-2022) ; 24/12 et 31/12/2026"
     statut: verifie
     textes:
       - titre: Loi n° 2004-12 du 6 février 2004 modifiant certaines dispositions du Code général des impôts
