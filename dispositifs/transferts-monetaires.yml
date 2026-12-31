@@ -1,0 +1,172 @@
+# Dispositif « transferts monétaires non contributifs » (Programme national de bourses de
+# sécurité familiale, PNBSF, et filets associés) du Sénégal. Format socle.dispositif ; brouillon du juriste (31/12) relu. statut : verifie | annonce | a_reconstituer.
+# Règle de preuve : core docs/conventions/verification.md (Q389 b, Q403 a, Q419 c, Q438 a).
+# Constat central : le PNBSF a fonctionné de 2013 à avril 2023 SANS texte normatif (aveu du rapport de
+# présentation du décret n° 2023-847, J.O. 7617 p. 475). Aucun texte ne fixe le montant de la bourse :
+# montants et nombre de ménages restent « annonce » (communiqués DGPSN, lois de finances en projet).
+# Page à citer : pagination du J.O. = page pdf + 448 pour le J.O. 7617 (vérifié sur le sommaire : décret
+# 2023-846 p. 470 = pdf 22 ; 2023-847 p. 475 = pdf 27 ; 2023-848 p. 477 = pdf 29).
+
+id: transferts-monetaires
+titre: "Transferts monétaires non contributifs (PNBSF, Registre national unique) "
+etapes:
+  # ---- Avant la première étape prouvée (Q438 a) -------------------------------------------------
+  - periode: "novembre 2012 - avril 2023 (DGPSN : décret n° 2012-1311)"
+    before_series: true
+    nature: >
+      Le décret n° 2012-1311 du 16 novembre 2012 « fixant les règles d'organisation et de fonctionnement »
+      de la Délégation générale à la Protection sociale et à la Solidarité nationale (DGPSN, rattachée à la
+      Présidence) est connu seulement par les visas du décret n° 2021-1052 (J.O. 7457) et par le rapport de
+      présentation et l'art. 24 du décret n° 2023-846 (J.O. 7617), qui l'abroge. Le fascicule qui le publie
+      n'est pas identifié : les sommaires des J.O. 6698 à 6705 (novembre-décembre 2012) ne le listent pas, et
+      les J.O. de 2013-2014 du corpus local restent à lire en entier.
+    date_effet: "2012-11-16"
+    statut: a_reconstituer
+    textes:
+      - titre: "Décret n° 2012-1311 du 16 novembre 2012 portant organisation et fixant les règles de fonctionnement de la DGPSN (connu par ses citations)"
+        jo: "à identifier (J.O. de fin 2012 ou 2013)"
+        lecture: "cité par visa et par abrogation ; fascicule non identifié"
+
+  - periode: "2013 - avril 2023 (PNBSF sans texte normatif)"
+    before_series: true
+    nature: >
+      Le PNBSF est « mis en place depuis 2013 » : transfert monétaire trimestriel aux ménages en extrême
+      pauvreté inscrits au Registre national unique, conditionné à l'inscription des enfants à l'état civil,
+      à la scolarisation et au suivi sanitaire (rapport de présentation du décret n° 2023-847). Le même
+      rapport constate « l'inexistence d'un cadre juridique réglementant ledit programme ». Le montant
+      annoncé est de 25 000 F CFA par ménage et par trimestre (soit 100 000 F par an), pendant cinq ans,
+      quelle que soit la taille du ménage : source non officielle (presse 2013 ; évaluations FAO et Banque
+      mondiale), aucun texte ni document budgétaire local ne le porte.
+    date_effet: "2013"
+    statut: annonce
+    textes:
+      - titre: "Décret n° 2023-847 du 7 avril 2023, rapport de présentation (« mis en place depuis 2013 ; inexistence d'un cadre juridique »)"
+        article: "rapport de présentation (p. 475)"
+        jo: "J.O. n° 7617 du 14-04-2023, p. 475"
+        url: "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf"
+        lecture: "couche texte du PDF, lue page à page (pdf 27)"
+      - titre: "Montant 25 000 F par trimestre — Banque mondiale, Rapport d'évaluation d'impact du PNBSF (juillet 2023) ; tiers, non probant"
+        url: "https://documents1.worldbank.org/curated/en/099534312062331367/pdf/IDU0fd8619170761704f4a0ad830d55e502021bf.pdf"
+        lecture: "organisation internationale (non nationale) ; à corroborer par un texte ou un manuel des opérations officiel"
+
+  # ---- Étapes prouvées ----------------------------------------------------------------------------
+  - periode: "depuis mars 2020 (Stratégie nationale de protection sociale, SNPS 2015-2035)"
+    nature: >
+      Aucun texte législatif ou réglementaire ne porte la SNPS elle-même (document de politique). Un arrêté
+      n° 007767 crée le Comité interministériel de pilotage chargé de sa mise en œuvre et de son suivi
+      (art. 1). Il n'existe pas de « loi d'orientation sociale » de protection sociale : la loi
+      d'orientation sociale n° 2010-15 du 6 juillet 2010 vise les personnes handicapées (cadre de la
+      Carte d'égalité des chances), son J.O. n'est pas localisé ici.
+    id: snps
+    date_effet: "2020-03-28"   # publication ; date de signature de l'arrêté non relevée
+    statut: verifie
+    textes:
+      - titre: "Arrêté ministériel n° 007767 portant création et fixant les règles de fonctionnement du Comité interministériel de Pilotage de la Stratégie nationale de Protection sociale"
+        article: "art. 1 et 2"
+        jo: "J.O. n° 7294 du 28-03-2020, p. 783"
+        url: "https://www.vie-publique.sn/docs/124c377e-a3ad-463f-aea4-2bda40c7ad88/JO-7294-du-28-mars-2020.pdf"
+        lecture: "couche texte du PDF, lue (pdf 9) ; l'étape prouve la gouvernance de la SNPS, pas ses règles"
+
+  - periode: "depuis septembre 2021 (Registre national unique)"
+    nature: >
+      Le décret n° 2021-1052 du 2 août 2021 institue le Registre national unique (RNU), base de données
+      des ménages pauvres ou vulnérables (art. 1), et en fait la base de ciblage des programmes sociaux
+      (art. 2). Son rapport de présentation constate que le RNU, élaboré en 2015, n'avait pas été institué
+      par un texte. Gestion confiée à la structure en charge de la protection sociale (DGPSN) ; comité de
+      suivi ; période transitoire d'apurement des données.
+    id: rnu-2021
+    date_effet: "2021-08-02"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Décret n° 2021-1052 du 2 août 2021 relatif au Registre national unique (RNU)"
+        article: "rapport de présentation (p. 1318-1319), art. 1 et 2 (p. 1319)"
+        jo: "J.O. n° 7457 du 18-09-2021, p. 1318-1320"
+        url: "https://www.vie-publique.sn/docs/bb1fbb54-6af6-49ee-8b90-e95260d62b8a/JO-7457-du-18-septembre-2021.pdf"
+        lecture: "couche texte du PDF, lue (pdf 8-9) ; p. 1320 non relue"
+
+  - periode: "depuis avril 2023 (création de la DGPSN et du PNBSF)"
+    nature: >
+      Le décret n° 2023-846 du 7 avril 2023 crée la DGPSN, personne morale de droit public à autonomie
+      administrative et financière, sous tutelle technique du ministère en charge de l'équité sociale
+      (art. 1), chargée de la lutte contre la pauvreté et de la coordination de la Stratégie nationale
+      de protection sociale (art. 3) ; il abroge le décret n° 2012-1311 (art. 24). Le décret n° 2023-847
+      du même jour crée, au sein de la DGPSN, le PNBSF (art. 1) : quatre composantes dont les transferts
+      monétaires (art. 3) ; comité de pilotage qui valide le manuel des opérations, le choix et la
+      recertification des bénéficiaires (art. 5-6) ; ressources inscrites au budget de l'État et
+      financements des partenaires (art. 9) ; éligibilité : tout ménage pauvre ou vulnérable inscrit au RNU,
+      priorité aux plus pauvres, pauvre = niveau de vie inférieur ou égal au seuil national (art. 10) ;
+      bénéfice pendant cinq ans, réévalué à la fin de la cinquième année (art. 12-13) ; plan de transition
+      des bénéficiaires actuels dans les six mois (art. 14). Le décret NE CHIFFRE PAS la bourse : montant,
+      périodicité et critères de vulnérabilité relèvent du manuel des opérations (non publié au J.O.).
+      Le décret n° 2023-848 du même jour institue le régime de couverture maladie non contributif des
+      ménages du PNBSF et des titulaires de la Carte d'égalité des chances (prestation en nature : voir
+      le dispositif assurance maladie).
+    id: pnbsf-2023
+    date_effet: "2023-04-07"   # date de signature ; entrée en vigueur non précisée (publication le 14-04-2023)
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Décret n° 2023-846 du 7 avril 2023 portant création et fixant les règles d'organisation et de fonctionnement de la DGPSN"
+        article: "rapport de présentation (p. 470), art. 1 et 3 (p. 471), art. 24 (abrogation du décret n° 2012-1311, p. 474)"
+        jo: "J.O. n° 7617 du 14-04-2023, p. 470-474"
+        url: "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf"
+        lecture: "couche texte du PDF, lue (pdf 22-26) ; p. 472-473 non relues en détail"
+      - titre: "Décret n° 2023-847 du 7 avril 2023 portant création et fixant les règles d'organisation et de fonctionnement du PNBSF"
+        article: "art. 1 à 3 (p. 475), art. 4 à 13 (p. 476), art. 14-15 (p. 477)"
+        jo: "J.O. n° 7617 du 14-04-2023, p. 475-477"
+        url: "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf"
+        lecture: "couche texte du PDF, lue en entier (pdf 27-29)"
+      - titre: "Décret n° 2023-848 du 7 avril 2023 portant institution d'un régime de couverture non contributif (BSF-CEC)"
+        jo: "J.O. n° 7617 du 14-04-2023, p. 477-"
+        url: "https://www.vie-publique.sn/docs/b5d0d4ea-0cab-4c72-907f-f9e12711c2f2/JO-7617-du-14-avril-2023.pdf"
+        lecture: "rapport de présentation lu (pdf 29) ; articles non détaillés ici"
+
+  - periode: "depuis 2026 (montant de la bourse : 35 000 F par trimestre, 25 000 F au lancement)"
+    nature: >
+      Règle de montant jamais portée par un texte au J.O. : 25 000 F par ménage et par trimestre
+      (100 000 F par an) au lancement ; 35 000 F par trimestre (140 000 F par an) pour la bourse du
+      1er trimestre 2026, payée à partir du 19 mars 2026 à 355 013 ménages (communiqué de la DGPSN
+      rapporté par l'APS). Cohérence avec un document budgétaire officiel : le projet de loi de finances
+      pour 2027 porte l'enveloppe de 70 milliards (2026, rectificative) à 140 milliards F pour atteindre
+      1 000 649 ménages, soit environ 139 900 F par ménage et par an (140 000 / 1 000 649). Date de la
+      revalorisation de 25 000 à 35 000 F : non établie (entre 2023 et mars 2026).
+    id: pnbsf-montant
+    date_effet: "2026-03-19"   # première date de paiement à 35 000 F attestée (communiqué DGPSN, 18-03-2026)
+    statut: annonce
+    textes:
+      - titre: "Projet de loi de finances 2027, exposé des motifs : enveloppe BSF 70 -> 140 milliards F, 1 000 649 ménages"
+        url: "https://www.vie-publique.sn/docs/8ff2ab7d-c73b-43d4-8843-c6ff36ec8906/projet-loi-finances-2027-senegal.pdf"
+        lecture: "copie locale lue (pdf 10) ; projet de loi, pas loi votée"
+      - titre: "Projet de loi de finances rectificative 2026 : enveloppe BSF 35 -> 70 milliards F (LFI 2026 : 35 milliards)"
+        url: "https://www.vie-publique.sn/docs/76752759-9aea-4190-832a-f6cbe6aa19f3/projet-loi-finances-rectificative-plfr-2026-senegal.pdf"
+        lecture: "copie locale lue (pdf 5) ; projet de loi"
+      - titre: "APS, 18 mars 2026 : bourses du 1er trimestre 2026, 355 013 ayants droit, 35 000 F chacun (communiqué DGPSN)"
+        url: "https://aps.sn/les-bourses-de-securite-familiale-du-1er-trimestre-2026-payees-a-compter-de-jeudi-officiel/"
+        lecture: "agence de presse nationale rapportant un communiqué ; pas la copie du communiqué sur un site de l'État"
+
+  - periode: "2022 - 2026 (nombre de ménages bénéficiaires, documents budgétaires)"
+    nature: >
+      Ménages bénéficiaires : 316 941 en 2021 et 315 626 en 2022 (DPBEP 2024-2026, pdf 17) ; 354 984 en
+      2023 (DPBEP 2025-2027 actualisé, pdf 18). Suspension des paiements du PNBSF en 2025, qui réduit
+      fortement le taux de couverture des filets sociaux (DPBEP 2027-2029, pdf 16). Crédits : 27,2 milliards
+      F exécutés en 2019 (projet de loi de règlement 2019, pdf 11) ; 15,725 milliards en 2020 ; 36,8
+      milliards en 2021 ; 49 milliards en 2023 (rapports d'exécution budgétaire). Données d'exécution :
+      pas des règles. Le décret n° 2026-1435 du 5 août 2026 (durée de séjour de cinq ans ; organisation du
+      comité de pilotage, selon la presse et le site de la DGPSN) n'est pas lu : à chercher au J.O.
+      (postérieur au dernier fascicule du catalogue, J.O. du 17-10-2026).
+    statut: annonce
+    textes:
+      - titre: "DPBEP 2024-2026 (juin 2023), DPBEP 2025-2027 actualisé (décembre 2024), DPBEP 2027-2029 (juin 2026)"
+        url: "https://www.vie-publique.sn/docs/75327a68-9ad2-4228-8b7a-b6e2526e0816/document-programmation-budgetaire-economique-pluriannuelle-dpbep-2027-2029-senegal.pdf"
+        lecture: "copies locales lues (documents de programmation, pas lois)"
+
+  # ---- Autres filets monétaires : à ne pas retenir faute de texte (voir note) ----------------------
+  - periode: "2018 - 2026 (Yokk Koom Koom, inclusion productive)"
+    nature: >
+      Projet d'inclusion productive de la DGPSN financé par la Banque mondiale (ménages du RNU) ; aucun
+      texte national au J.O. retrouvé (catalogue interrogé le 2026 : « Yokk Koom Koom » 0 résultat). Règles
+      (montants, ciblage) : annonce, source non nationale. À retenir seulement si une loi de ratification de
+      l'accord de financement est trouvée (étape « ratification », Q419 c).
+    statut: a_reconstituer
+    textes: []

@@ -57,6 +57,7 @@ chapters = [
   "cotisations-sociales/_css.qmd",
   "cotisations-sociales/_ipm.qmd",
   "cotisations-sociales/_prestations_familiales.qmd",
+  "transferts/_transferts_monetaires.qmd",
   "retraites/_retraites_salaries_du_secteur_prive.qmd",
   "retraites/_retraites_agents_publics.qmd",
 ]
