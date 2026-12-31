@@ -1,0 +1,573 @@
+{
+  "items": [
+    {
+      "id": "cgi2012",
+      "type": "legislation",
+      "title": "Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            12,
+            31
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "note": "J.O. n° 6706 du 31 décembre 2012 (numéro spécial), pp. 1445-1603.",
+      "URL": "https://www.vie-publique.sn/docs/0f92e56e-183c-4368-9316-c5d289d1e91e/JO-6706-du-31-decembre-2012.pdf",
+      "title-short": "Loi n° 2012-31 du 31 décembre 2012"
+    },
+    {
+      "id": "diouf2005",
+      "type": "thesis",
+      "title": "Fiscalité et domination coloniale : l'exemple du Sine, 1859-1940",
+      "author": [
+        {
+          "family": "Diouf",
+          "given": "Cheikh"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2005
+          ]
+        ]
+      },
+      "publisher": "Université Cheikh Anta Diop de Dakar",
+      "genre": "Mémoire de maîtrise d'histoire",
+      "URL": "https://www.memoireonline.com/08/09/2635/Fiscalite-et-Domination-Coloniale-lexemple-du-Sine-1859-1940.html"
+    },
+    {
+      "id": "cogneau2018",
+      "type": "report",
+      "title": "Fiscal Capacity and Dualism in Colonial States: The French Empire 1830-1962",
+      "author": [
+        {
+          "family": "Cogneau",
+          "given": "Denis"
+        },
+        {
+          "family": "Dupraz",
+          "given": "Yannick"
+        },
+        {
+          "family": "Mesplé-Somps",
+          "given": "Sandrine"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "publisher": "Paris School of Economics / HAL",
+      "number": "Working Paper 2018-27",
+      "URL": "http://piketty.pse.ens.fr/files/Cogneauetal2018.pdf"
+    },
+    {
+      "id": "mesplesomps2022",
+      "type": "article-newspaper",
+      "title": "Fiscalité des États africains : le poids de l'héritage colonial",
+      "author": [
+        {
+          "family": "Mesplé-Somps",
+          "given": "Sandrine"
+        },
+        {
+          "family": "Cogneau",
+          "given": "Denis"
+        },
+        {
+          "family": "Knebelmann",
+          "given": "Justine"
+        },
+        {
+          "family": "Dupraz",
+          "given": "Yannick"
+        }
+      ],
+      "container-title": "The Conversation",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            7,
+            25
+          ]
+        ]
+      },
+      "URL": "https://theconversation.com/fiscalite-des-etats-africains-le-poids-de-lheritage-colonial-185453"
+    },
+    {
+      "id": "senegal1992cgi",
+      "type": "legislation",
+      "title": "Loi 92-40 du 9 juillet 1992 portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            1992,
+            7,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Sénégal",
+      "URL": "https://www.librairienumeriqueafricaine.com/sites/default/files/private/publications/9782917591000/htmls/SenFiscal/CGISenCorpsLivrel.026.01.html",
+      "title-short": "Loi 92-40 du 9 juillet 1992"
+    },
+    {
+      "id": "cgi-92-40-consolide",
+      "type": "legislation",
+      "title": "Code général des impôts (loi 92-40), version consolidée annotée (art. 104-112)",
+      "jurisdiction": "Sénégal",
+      "URL": "http://www.fiduciasn.com/images/cgi_fondas.pdf",
+      "title-short": "Code général des impôts (loi 92-40), version consolidée"
+    },
+    {
+      "id": "ansd2018prcn",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Synthèse des résultats du Projet de Rénovation des Comptes Nationaux (PRCN) — base 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2022-11/Synthese_Resultats_PRCN_0.pdf"
+    },
+    {
+      "id": "ansd2018retro",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes nationaux rétropolés sur la période 1999-2013 — note d'analyse",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "publisher": "ANSD",
+      "URL": "https://www.ansd.sn/sites/default/files/2022-11/Note_Analyse_Comptes_Retropoles_1999_2013_Vf.pdf"
+    },
+    {
+      "id": "ansd2024pharen",
+      "type": "article-magazine",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Le changement d'année de base des comptes nationaux",
+      "container-title": "Bulletin trimestriel PHAREN n°18",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            5
+          ]
+        ]
+      },
+      "URL": "https://www.ansd.sn/sites/default/files/2024-05/pharen018.pdf"
+    },
+    {
+      "id": "africacheck2018pib",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Africa Check"
+        }
+      ],
+      "title": "Sénégal : une augmentation de 30 % du PIB ?",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "URL": "https://fr.africacheck.org/reports/augmentation-de-30-du-pib/"
+    },
+    {
+      "id": "aps2025rebasing",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Agence de Presse Sénégalaise"
+        }
+      ],
+      "title": "Le rebasing des comptes nationaux du Sénégal a entraîné une modification des agrégats macroéconomiques, selon l'ANSD",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            25
+          ]
+        ]
+      },
+      "URL": "https://aps.sn/le-rebasing-des-comptes-nationaux-du-senegal-a-entraine-une-modification-des-agregats-macroeconomiques-selon-lansd/"
+    },
+    {
+      "id": "afristat2000",
+      "type": "report",
+      "title": "Rapport d'activités 2000",
+      "author": [
+        {
+          "literal": "AFRISTAT"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      },
+      "publisher": "Observatoire économique et statistique d'Afrique subsaharienne",
+      "URL": "https://afristat.org/wp-content/uploads/2022/02/rapact2000.pdf"
+    },
+    {
+      "id": "wb1973senegal",
+      "type": "report",
+      "title": "The Economy of Senegal, Volume V: Statistical Appendix",
+      "author": [
+        {
+          "literal": "World Bank"
+        }
+      ],
+      "number": "212-SE",
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            8,
+            15
+          ]
+        ]
+      },
+      "publisher": "IBRD/IDA",
+      "URL": "https://documents1.worldbank.org/curated/en/702271468107085725/txt/multi0page.txt"
+    },
+    {
+      "id": "bceaoeden",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "BCEAO"
+        }
+      ],
+      "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
+      "URL": "https://edenpub.bceao.int/"
+    },
+    {
+      "id": "ansd2024secteurs",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Comptes des secteurs institutionnels du Sénégal 2014-2022 (base 2014) — classeur de synthèse du 24 décembre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            24
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2024-12/Synthese-compte-secteur_2022_24_12_2024_0.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            22
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ansd2022secteurs",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANSD"
+        }
+      ],
+      "title": "Les comptes des secteurs institutionnels et les tableaux des comptes économiques intégrés du Sénégal 2014-2019",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique et de la démographie",
+      "URL": "https://www.ansd.sn/sites/default/files/2022-11/Note%20analyse%20comptes%20des%20secteurs%20institutionnels.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mfbexec2019t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            2
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Daté de février 2020 en couverture.",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/5e6a1c2c-e104-4807-b7a4-46a40a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2020t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Daté de février 2021 en couverture. Copie de l'Internet Archive (17 mai 2021) du fichier mis en ligne sur finances.gouv.sn en avril 2021.",
+      "URL": "http://web.archive.org/web/20210517110443id_/http://www.finances.gouv.sn/wp-content/uploads/2021/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2020_2021-04-07_20-28.pdf"
+    },
+    {
+      "id": "mfbexec2021t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Synthèse de la situation d'exécution du budget, quatrième trimestre 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Document non daté ; date tirée des métadonnées du PDF (31 mars 2022).",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6246d815-18c4-4fa8-9a2f-9b1d0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2022t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "note": "Date non imprimée en couverture ; fichier mis en ligne sur finances.gouv.sn en avril 2023. Copie de l'Internet Archive (19 novembre 2023).",
+      "URL": "https://web.archive.org/web/20231119092856id_/https://www.finances.gouv.sn/wp-content/uploads/2023/04/www.budget.gouv_.sn_rapport_trimestriel_d_execution_budgetaire_quatrieme_trimestre_2022_2023-04-26_12-28.pdf"
+    },
+    {
+      "id": "mfbexec2023t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie, des Finances et du Plan (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution budgétaire, quatrième trimestre 2023",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère de l'Économie, des Finances et du Plan",
+      "publisher-place": "Dakar",
+      "note": "Daté d'avril 2024 en couverture ; ministère de l'Économie, des Finances et du Plan.",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6621341c-c2ec-4b89-ba12-4ff00a2a028a/telechargement"
+    },
+    {
+      "id": "mfbexec2024t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport d'exécution budgétaire du quatrième trimestre 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/dabf59eb-3463-49b7-8a17-a489ec3babac/rapport-trimestriel-d-execution-budgetaire-4e-trimestre-2024.pdf"
+    },
+    {
+      "id": "mfbexec2025t4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Rapport trimestriel d'exécution du budget au 31 décembre 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://www.vie-publique.sn/docs/e2622141-7b99-4d9f-b67d-f78da04e8b7d/rapport-trimestriel-d-execution-budgetaire-du-budget-de-l-etat-du-senegal-au-31-decembre-2025-ministere-des-finances-et.pdf"
+    },
+    {
+      "id": "mfbplr2018",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2018",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/60d1ba3a-57b0-4009-b4e0-4d0e0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2019",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/60d1bac4-0200-4408-ae37-4bf90a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2020",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/618a602b-82e8-48e8-92c6-19ab0a2a028a/telechargement"
+    },
+    {
+      "id": "mfbplr2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget (Sénégal)"
+        }
+      ],
+      "title": "Projet de loi de règlement, gestion 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "note": "Date : métadonnée du fichier PDF publié, le document n'étant pas daté.",
+      "publisher": "Direction générale du Budget",
+      "publisher-place": "Dakar",
+      "URL": "https://budget.sec.gouv.sn/documents/public_download/6356e5ca-efcc-4b2d-ab44-441f0a2a028a/telechargement"
+    }
+  ]
+}

@@ -55,7 +55,7 @@ parties:
   compte: distribution_secondaire
   resume: 'Ce que l''État et les caisses prélèvent sur les revenus et servent aux ménages : impôt
     sur le revenu et impôts indirects, cotisations à l''IPRES et à la Caisse de sécurité sociale,
-    prestations familiales et pensions de retraite.'
+    prestations familiales, bourses de sécurité familiale et pensions de retraite.'
   volumes:
   - slug: fiscalite
     titre: Fiscalité
@@ -103,6 +103,16 @@ parties:
     adjacent_topics:
     - {topic: "Les pensions que financent les cotisations à l'IPRES", volume: retraites}
     - {topic: "L'impôt sur le revenu et sa réduction pour charges de famille", volume: fiscalite, chapter: _impot_revenu.qmd}
+  - slug: transferts
+    titre: Les transferts monétaires
+    resume: 'Les bourses de sécurité familiale versées aux ménages pauvres : textes de 2021 et 2023, montant
+      annoncé et ménages bénéficiaires.'
+    chapitres:
+    - index.qmd
+    - _transferts_monetaires.qmd
+    policies: [transferts-monetaires]
+    adjacent_topics:
+    - {topic: "Les prestations familiales servies par la CSS", volume: cotisations-sociales, chapter: _prestations_familiales.qmd}
   - slug: retraites
     titre: Les retraites
     resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'

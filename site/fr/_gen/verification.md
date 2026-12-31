@@ -18,3 +18,4 @@
 | Le marché du travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | *En préparation* — premier jet, comparé automatiquement aux textes (5/5) |
 | Les retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 9/10 dispositions datées prouvées par un texte conservé |
 | Les retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 9/10 dispositions datées prouvées par un texte conservé |
+| Les transferts monétaires | [Les bourses de sécurité familiale](transferts/_transferts_monetaires.html) | premier jet — 3/4 dispositions datées prouvées par un texte conservé |
