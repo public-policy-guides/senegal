@@ -293,7 +293,7 @@ Markdown("\n".join(lignes))
 *Note de lecture* : application arithmétique du barème de l'article 173 à un revenu imposable
 donné, sans réduction pour charges de famille ; montants en francs CFA courants.
 
-- **Deux abattements forfaitaires** commandent l'essentiel de l'assiette salariale : 30 % plafonné
+- **Deux abattements forfaitaires** commandent la plus grande part de l'assiette salariale : 30 % plafonné
   à 900 000 FCFA sur les salaires, 40 % avec un plancher de 1 800 000 FCFA sur les pensions.
 - **Le barème s'applique au revenu global**, non à chaque catégorie : c'est la différence avec le
   système à deux droits de 1992.
@@ -707,7 +707,7 @@ l'indice harmonisé des prix à la consommation est publié : chaque montant est
 rapport de l'indice de 2024 à celui de l'année [@bceaoeden]. Les seuils n'ayant pas bougé en francs
 courants, la fin de la tranche à taux nul passe de 801 100 FCFA de 2024 pour les revenus 2013 à
 630 000 pour les revenus 2024, et un revenu de 2 millions de FCFA de 2024 supporte un taux moyen
-de 12,5 % en 2013, de 13,8 % en 2021 et de 16,2 % en 2024 ; l'essentiel de la hausse tient à la
+de 12,5 % en 2013, de 13,8 % en 2021 et de 16,2 % en 2024 ; la hausse tient surtout à la
 poussée des prix de 2022 et 2023, non au barème. La loi n° 2022-19 ne joue qu'au sommet : à
 60 millions de FCFA de 2024, le taux marginal passe de 40 % à 43 %.<!-- Choix des vues : un même revenu réel rend la dérive lisible par un taux ; les seuils en FCFA constants en montrent l'origine. -->
 

@@ -1,10 +1,17 @@
 {
+ "_preparation": {
+  "label": "En préparation",
+  "pages": [
+   "_salaire_minimum.html",
+   "index.html"
+  ]
+ },
  "_salaire_minimum.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "index.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  }
 }
