@@ -105,18 +105,19 @@
    ]
   },
   "fr/cotisations-sociales/_ipm.html": {
-   "empreinte": "dea94d1cb41783101e84e8716f07eeda8a277fd8",
-   "empreinte_cellules": "073d43c50ed4fe19f38dce445ce605c373ed0ee2",
-   "empreinte_titres": "8c9694877270caee82ae2cc008ee4c8d8068d00f",
+   "empreinte": "ae7b8e34277153f983d72316e5a5be1d74072e00",
+   "empreinte_cellules": "35ce4ab7d3232a2c3b8dc8123ab066ee7801950f",
+   "empreinte_titres": "e88ae284e5c21d4b5935c2f30ce008f0ae140095",
    "figures": 0,
-   "mots_prose": 1407,
-   "n_cellules": 12,
+   "mots_prose": 1428,
+   "n_cellules": 32,
    "titres": [
     "Table des matières",
     "3 Les IPM — l'assurance maladie des salariés",
     "3.1 Un régime créé en 1975",
     "3.2 La réforme de 2012",
     "3.3 Le Code de la sécurité sociale de 2026",
+    "3.4 Les textes, date par date",
     "Base législative"
    ]
   },
@@ -137,12 +138,12 @@
    ]
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
-   "empreinte": "3a0ea3b5cd1f43b31559840a3e515744626f4242",
-   "empreinte_cellules": "b3589b24a9dc58d78f73d0d6be6e4079b38a8712",
+   "empreinte": "2d7bd9fe42622239265839d4db80e96f8c122f65",
+   "empreinte_cellules": "817892aa72f676da6d851fa78522b28049bfe410",
    "empreinte_titres": "9445f3a2551ed00c6f39865c1eca2d93e8359bf1",
    "figures": 0,
    "mots_prose": 490,
-   "n_cellules": 30,
+   "n_cellules": 36,
    "titres": [
     "Table des matières",
     "4 Les prestations familiales",
@@ -288,12 +289,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "be6d2034ef3483a8db7631539452014235cce66d",
-   "empreinte_cellules": "f23dd18c9087b36f86d1aa214148ad343ca4fc93",
+   "empreinte": "705f9a82ee982cb390d056d35f5466122e3984e3",
+   "empreinte_cellules": "b465f9419109aaa7a999d6aa29eeff075476b85d",
    "empreinte_titres": "d0a4b9c804c360ce1e8525e8d7ff5f9685213f8e",
    "figures": 4,
-   "mots_prose": 8614,
-   "n_cellules": 965,
+   "mots_prose": 8610,
+   "n_cellules": 971,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -484,8 +485,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "7037aa8b0a9e03cdc362d183ad97080157af9c63",
-   "empreinte_cellules": "74c658000321a598a6089f3c6868e57938d1d2ba",
+   "empreinte": "16c5d9488547330302ffd93b6c4fcc98e125778e",
+   "empreinte_cellules": "ff917831e5091eef417f78362aa5d1c3fe1eda76",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
