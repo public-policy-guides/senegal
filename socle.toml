@@ -28,6 +28,16 @@ pays = ["senegal", "uemoa", "bceao"]
 [publication]
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
+# Pages d'essai hors sommaire (test de lecture du SMIG, présentations A et B ; tâche roadmap du 30/12, test prévu
+# le 14/01) : rendues seules après l'assemblage, hors golden et hors recette. Retirer ce pas et les fichiers
+# essai-* après le test (core#509 : pas déclaré ici, réinséré par ppg-deploy installer).
+build_steps = [
+  {name = "Pages d'essai hors sommaire (marche-travail/essai-smig-*)", run = """
+cd site/fr/marche-travail
+for f in essai-smig-*.qmd; do uv run quarto render "$f"; done
+cp -a essai-smig-*.html essai-smig-*_files ../../_site/fr/marche-travail/
+"""},
+]
 
 [parametres]
 # Source des chiffres publiés (socle.repere.source_parametres) : "modele" depuis le 23/12/2026 —
