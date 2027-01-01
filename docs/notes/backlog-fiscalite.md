@@ -89,6 +89,15 @@ Reports et lacunes du chapitre (ancres `RECHERCHE` / `TODO` du qmd) :
     DPBEP 2017-2019, 2018-2020, 2019-2021, 2020-2022, 2022-2024, 2023-2025 (absents du corpus) pour dater 2016
     (1er avril) ; délibération CA du 7/01/2016 et note de service n° 006 ; rapports annuels IPRES, Cour des comptes.
     Le plafond cadres de 2017 n'est constaté qu'en 2020 (DPBEP 2021-2023 p. 69) : le confirmer pour 2017.
+    01/01 : Wayback toujours en 429 (N3). Lus sans preuve nouvelle : DOB juin 2017 (DPBEP 2018-2020, 19 p.), DPBEP
+    2020-2022 (p. 62 : « revalorisations ad hoc des plafonds de 15 % en 2016, puis de 20 % en 2017 », sans valeur
+    ni date), 2022-2024 (juin et oct. 2021), 2023-2025 act. (p. 78 : 1er juin 2022, déjà prouvé), 2026-2028 act.
+    (tableau 14 : note de service IPRES du 16-01-2024). Introuvables : DPBEP 2017-2019, 2018-2020 complet, 2019-2021
+    (liste budget.sec.gouv.sn « autres documents », pages 3-7 : liens décalés par rapport aux titres). Piste non
+    lue : rapports économiques et financiers annexés aux LF 2017 et 2018 (présentés au Parlement, Q446 b).
+  - [ ] PNBSF (Q446 b, 01/01) : DPBEP 2024-2026 (juin 2023) « faire passer … le montant de la bourse de 25 000 à
+    35 000 FCFA » (intention, sans date) → à ajouter comme texte d'appui de pnbsf-montant au prochain rendu ;
+    lacune maintenue (date non écrite) ; PLF 2027 et PLFR 2026 sans montant daté.
 - **À trancher** : date d'effet du barème du CGI 2012 — l'art. 718 (JO 6706, p. 1602) vise « les
   revenus acquis, perçus ou réalisés au 31 décembre 2012 » ; le repère dit revenus 2013 (réserve
   écrite dans le chapitre, ancre `RECHERCHE ir-art718`).
