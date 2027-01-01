@@ -1,4 +1,4 @@
-# Généré par ppg-deploy (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
+# Généré par ppg-deploy (ppg_core.deployment). Idempotent : réexécuter la commande pour régénérer.
 name: Déployer le site (GitHub Pages)
 
 on:
@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # full history: « modified since » of ppg-verification (D3), history checks
 
       - name: Clé de lecture du socle (dépôt privé)
         uses: webfactory/ssh-agent@v0.10.0
@@ -45,6 +47,8 @@ jobs:
 
       # Contrôles du guide sans rendu (D11) : bloquant depuis le 20/12 (huit guides BILAN OK en CI).
       - name: Contrôles du guide (ppg-verify-all --no-render)
+        env:
+          PPG_HIDDEN_SOURCES: ${{ secrets.PPG_HIDDEN_SOURCES }}
         run: uv run ppg-verify-all --no-render
 
       - name: Assembler le multi-book
@@ -73,6 +77,13 @@ jobs:
           cd site/fr/marche-travail
           for f in essai-smig-*.qmd; do uv run quarto render "$f"; done
           cp -a essai-smig-*.html essai-smig-*_files ../../_site/fr/marche-travail/
+
+      # Third-party sources never cited (SOC-17), zero tolerance, on the rendered site too. Extra names come
+      # from the PPG_HIDDEN_SOURCES secret (organisation or repository); built-in patterns otherwise.
+      - name: Sources cachées (ppg-check-hidden-sources)
+        env:
+          PPG_HIDDEN_SOURCES: ${{ secrets.PPG_HIDDEN_SOURCES }}
+        run: uv run ppg-check-hidden-sources
 
       - name: Assembler le site public
         run: |
