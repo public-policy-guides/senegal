@@ -1,0 +1,19 @@
+# Figure-data — généré le 2026-12-24
+# séries : sn-ipc
+# sources (citation) : [Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, exposé des motifs ; art. 47-55 (champ et revenu net global), 164-172 (salaires, pensions, abattements), 173 (barème), 174-178 (charges de famille — parts, cas dérogatoires, non-résidents, enfants à charge ; plafond 40 %) et 718 (application)](https://www.dgid.sn/loi-reglement) (J.O. n° 6706 du 31-12-2012, p. 1448, 1462-1464, 1482-1485 et 1602); Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022), art. 52 (CGI art. 173, barème) et art. 42 (CGI art. 174-1, plafond 43 %) (J.O. n° 7533 du 27-05-2022, p. 597 (art. 42), 598-599 (art. 52 et barème)); BCEAO, EDEN (tableau A_5, IHPC annuel), via DBnomics (BCEAO/IHPC, série KKKSR3017A0BP, indexée 2025-03-19)
+# fiches : 
+# méthode/hypothèses : 
+# note : Barème de l'impôt sur le revenu lu année par année, 2013-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante
+Année de revenus,Barème,Tranches (dont la tranche à taux nul),Fin de la tranche à taux nul (valeurs courantes),Fin de la tranche à taux nul (valeurs de 2024),Seuil du taux maximal (valeurs courantes),Seuil du taux maximal (valeurs de 2024),Taux marginal maximal (%),Taux marginal à 2 000 000 (valeurs de 2024) (%),Taux moyen à 2 000 000 (valeurs de 2024) (%),Taux marginal à 8 000 000 (valeurs de 2024) (%),Taux moyen à 8 000 000 (valeurs de 2024) (%),Taux marginal à 60 000 000 (valeurs de 2024) (%),Taux moyen à 60 000 000 (valeurs de 2024) (%),Indice des prix
+2013,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,801116,13500000,17166766,40.0,30.0,12.45,35.0,27.43,40.0,37.79,101.1
+2014,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,809928,13500000,17355600,40.0,30.0,12.26,35.0,27.35,40.0,37.77,100.0
+2015,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,809119,13500000,17338262,40.0,30.0,12.28,35.0,27.36,40.0,37.77,100.1
+2016,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,801909,13500000,17183762,40.0,30.0,12.43,35.0,27.43,40.0,37.79,101.0
+2017,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,784586,13500000,16812554,40.0,30.0,12.81,35.0,27.59,40.0,37.84,103.2
+2018,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,781030,13500000,16736355,40.0,30.0,12.89,35.0,27.62,40.0,37.85,103.7
+2019,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,773201,13500000,16568592,40.0,30.0,13.06,35.0,27.7,40.0,37.87,104.8
+2020,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,754123,13500000,16159777,40.0,30.0,13.48,35.0,27.88,40.0,37.92,107.4
+2021,Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts,6,630000,738312,13500000,15820966,40.0,30.0,13.83,35.0,28.03,40.0,37.97,109.7
+2022,Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022),7,630000,672698,50000000,53388704,43.0,30.0,15.26,35.0,28.65,43.0,38.48,120.4
+2023,Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022),7,630000,635088,50000000,50403827,43.0,30.0,16.09,35.0,29.0,43.0,38.73,127.5
+2024,Loi n° 2022-19 du 27 mai 2022 (loi de finances rectificative 2022),7,630000,630000,50000000,50000000,43.0,30.0,16.2,35.0,29.05,43.0,38.77,128.6
